@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20261126-01-05bf3",
   "channel": "도개",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-11-25T16:01:59Z",
   "topic": {
     "title": "고려청자",
@@ -85,6 +85,11 @@
       "status": "SCHEDULED",
       "at": "2026-11-26T09:05:12Z",
       "note": "예약공개 11-28 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-11-28T20:07:32Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -635,7 +640,7 @@
     "variable": "length_bucket",
     "arm": "medium"
   },
-  "updated_at": "2026-11-26T09:05:12Z",
+  "updated_at": "2026-11-28T20:07:32Z",
   "pack": {
     "topic": {
       "title": "고려청자",

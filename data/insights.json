@@ -1,37 +1,44 @@
 {
  "도개": {
-  "n_videos": 4,
+  "n_videos": 5,
   "base_age_h": 72,
-  "generated_at": "2026-11-28T07:53:09Z",
+  "generated_at": "2026-11-28T20:07:34Z",
   "confidence": "참고 수준",
-  "median_views": 547.5,
+  "median_views": 797,
   "categories": {
    "역사유산": {
     "n": 1,
     "median_views": 863,
-    "relative": 1.58,
+    "relative": 1.08,
     "median_avg_view_pct": 36.9,
     "confidence": "표본 부족"
    },
    "제조산업": {
     "n": 1,
     "median_views": 61,
-    "relative": 0.11,
+    "relative": 0.08,
     "median_avg_view_pct": 127.5,
     "confidence": "표본 부족"
    },
    "대중문화": {
     "n": 1,
     "median_views": 298,
-    "relative": 0.54,
+    "relative": 0.37,
     "median_avg_view_pct": 89.9,
     "confidence": "표본 부족"
    },
    "첨단기술": {
     "n": 1,
     "median_views": 797,
-    "relative": 1.46,
+    "relative": 1.0,
     "median_avg_view_pct": 57.3,
+    "confidence": "표본 부족"
+   },
+   "생활편의": {
+    "n": 1,
+    "median_views": 926,
+    "relative": 1.16,
+    "median_avg_view_pct": 66.9,
     "confidence": "표본 부족"
    }
   },
@@ -39,29 +46,36 @@
    "surprising_fact": {
     "n": 1,
     "median_views": 863,
-    "relative": 1.58,
+    "relative": 1.08,
     "median_avg_view_pct": 36.9,
     "confidence": "표본 부족"
    },
    "number_gap": {
     "n": 1,
     "median_views": 61,
-    "relative": 0.11,
+    "relative": 0.08,
     "median_avg_view_pct": 127.5,
     "confidence": "표본 부족"
    },
    "problem_solution": {
     "n": 1,
     "median_views": 298,
-    "relative": 0.54,
+    "relative": 0.37,
     "median_avg_view_pct": 89.9,
     "confidence": "표본 부족"
    },
    "contrary_result": {
     "n": 1,
     "median_views": 797,
-    "relative": 1.46,
+    "relative": 1.0,
     "median_avg_view_pct": 57.3,
+    "confidence": "표본 부족"
+   },
+   "comparison": {
+    "n": 1,
+    "median_views": 926,
+    "relative": 1.16,
+    "median_avg_view_pct": 66.9,
     "confidence": "표본 부족"
    }
   },
@@ -69,33 +83,40 @@
    "26~40초": {
     "n": 3,
     "median_views": 797,
-    "relative": 1.46,
+    "relative": 1.0,
     "median_avg_view_pct": 57.3,
     "confidence": "표본 부족"
    },
    ">40초": {
     "n": 1,
     "median_views": 61,
-    "relative": 0.11,
+    "relative": 0.08,
     "median_avg_view_pct": 127.5,
+    "confidence": "표본 부족"
+   },
+   "≤25초": {
+    "n": 1,
+    "median_views": 926,
+    "relative": 1.16,
+    "median_avg_view_pct": 66.9,
     "confidence": "표본 부족"
    }
   },
   "publish_hours": {
    "20": {
-    "n": 4,
-    "median_views": 547.5,
+    "n": 5,
+    "median_views": 797,
     "relative": 1.0,
-    "median_avg_view_pct": 73.6,
+    "median_avg_view_pct": 66.9,
     "confidence": "참고 수준"
    }
   },
   "topic_sources": {
    "seed": {
-    "n": 4,
-    "median_views": 547.5,
+    "n": 5,
+    "median_views": 797,
     "relative": 1.0,
-    "median_avg_view_pct": 73.6,
+    "median_avg_view_pct": 66.9,
     "confidence": "참고 수준"
    }
   },
@@ -103,37 +124,37 @@
   "winners": []
  },
  "웃짬": {
-  "n_videos": 4,
+  "n_videos": 5,
   "base_age_h": 72,
-  "generated_at": "2026-11-28T07:53:09Z",
+  "generated_at": "2026-11-28T20:07:34Z",
   "confidence": "참고 수준",
-  "median_views": 533.5,
+  "median_views": 143,
   "categories": {
    "금융위기": {
-    "n": 1,
-    "median_views": 1240,
-    "relative": 2.32,
-    "median_avg_view_pct": 72.2,
+    "n": 2,
+    "median_views": 632.5,
+    "relative": 4.42,
+    "median_avg_view_pct": 71.7,
     "confidence": "표본 부족"
    },
    "환율달러": {
     "n": 1,
     "median_views": 924,
-    "relative": 1.73,
+    "relative": 6.46,
     "median_avg_view_pct": 53.9,
     "confidence": "표본 부족"
    },
    "에너지자원": {
     "n": 1,
     "median_views": 106,
-    "relative": 0.2,
+    "relative": 0.74,
     "median_avg_view_pct": 37.9,
     "confidence": "표본 부족"
    },
    "물가금리": {
     "n": 1,
     "median_views": 143,
-    "relative": 0.27,
+    "relative": 1.0,
     "median_avg_view_pct": 52.5,
     "confidence": "표본 부족"
    }
@@ -142,74 +163,94 @@
    "result_first": {
     "n": 1,
     "median_views": 1240,
-    "relative": 2.32,
+    "relative": 8.67,
     "median_avg_view_pct": 72.2,
     "confidence": "표본 부족"
    },
    "contrary_result": {
     "n": 1,
     "median_views": 924,
-    "relative": 1.73,
+    "relative": 6.46,
     "median_avg_view_pct": 53.9,
     "confidence": "표본 부족"
    },
    "number_gap": {
     "n": 1,
     "median_views": 106,
-    "relative": 0.2,
+    "relative": 0.74,
     "median_avg_view_pct": 37.9,
     "confidence": "표본 부족"
    },
    "surprising_fact": {
     "n": 1,
     "median_views": 143,
-    "relative": 0.27,
+    "relative": 1.0,
     "median_avg_view_pct": 52.5,
+    "confidence": "표본 부족"
+   },
+   "who_wins": {
+    "n": 1,
+    "median_views": 25,
+    "relative": 0.17,
+    "median_avg_view_pct": 71.1,
     "confidence": "표본 부족"
    }
   },
   "lengths": {
    "≤25초": {
-    "n": 1,
-    "median_views": 1240,
-    "relative": 2.32,
-    "median_avg_view_pct": 72.2,
+    "n": 2,
+    "median_views": 632.5,
+    "relative": 4.42,
+    "median_avg_view_pct": 71.7,
     "confidence": "표본 부족"
    },
    "26~40초": {
     "n": 1,
     "median_views": 924,
-    "relative": 1.73,
+    "relative": 6.46,
     "median_avg_view_pct": 53.9,
     "confidence": "표본 부족"
    },
    ">40초": {
     "n": 2,
     "median_views": 124.5,
-    "relative": 0.23,
+    "relative": 0.87,
     "median_avg_view_pct": 45.2,
     "confidence": "표본 부족"
    }
   },
   "publish_hours": {
    "20": {
-    "n": 4,
-    "median_views": 533.5,
+    "n": 5,
+    "median_views": 143,
     "relative": 1.0,
-    "median_avg_view_pct": 53.2,
+    "median_avg_view_pct": 53.9,
     "confidence": "참고 수준"
    }
   },
   "topic_sources": {
    "seed": {
-    "n": 4,
-    "median_views": 533.5,
+    "n": 5,
+    "median_views": 143,
     "relative": 1.0,
-    "median_avg_view_pct": 53.2,
+    "median_avg_view_pct": 53.9,
     "confidence": "참고 수준"
    }
   },
   "chart_share_corr": null,
-  "winners": []
+  "winners": [
+   {
+    "job_id": "ch9ede5c-20261118-02-f3bd6",
+    "title": "한국 국제통화기금 조기 졸업의 구조",
+    "category": "금융위기",
+    "views": 1240
+   },
+   {
+    "job_id": "ch9ede5c-20261119-01-aee4b",
+    "title": "브레턴우즈 체제: 고도성장과 美적자의 모순",
+    "category": "환율달러",
+    "views": 924
+   }
+  ]
  }
 }
