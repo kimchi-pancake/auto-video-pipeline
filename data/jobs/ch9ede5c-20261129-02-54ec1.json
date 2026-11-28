@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261129-02-54ec1",
   "channel": "웃짬",
-  "status": "SCRIPT_READY",
+  "status": "SCHEDULED",
   "created_at": "2026-11-28T16:04:33Z",
   "topic": {
     "title": "네덜란드병",
@@ -55,6 +55,36 @@
       "status": "SCRIPT_READY",
       "at": "2026-11-28T16:05:28Z",
       "note": "대본·주장 검증 완료"
+    },
+    {
+      "status": "ASSETS_READY",
+      "at": "2026-11-28T16:06:30Z",
+      "note": "장면 자료 6개 확보"
+    },
+    {
+      "status": "RENDERING",
+      "at": "2026-11-28T16:06:30Z",
+      "note": "합성 시작"
+    },
+    {
+      "status": "QUALITY_CHECK",
+      "at": "2026-11-28T16:08:57Z",
+      "note": "합성 완료"
+    },
+    {
+      "status": "READY_TO_UPLOAD",
+      "at": "2026-11-28T16:09:04Z",
+      "note": "품질 검사 통과"
+    },
+    {
+      "status": "UPLOADING",
+      "at": "2026-11-28T16:10:33Z",
+      "note": "업로드 시작"
+    },
+    {
+      "status": "SCHEDULED",
+      "at": "2026-11-28T16:11:12Z",
+      "note": "예약공개 12-02 20:00"
     }
   ],
   "attempts": {},
@@ -684,20 +714,147 @@
       "note": "출처 본문에서 인용 확인"
     }
   ],
-  "assets": null,
-  "files": {},
-  "qc": null,
+  "assets": [
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Overzicht op Museumplein met o.a. spandoek The Dutch disease is better for peac, Bestanddeelnr 253-8626.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Overzicht_op_Museumplein_met_o.a._spandoek_The_Dutch_disease_is_better_for_peac,_Bestanddeelnr_253-8626.jpg",
+          "license": "CC0",
+          "artist": "Rob Bogaerts for Anefo",
+          "caption": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Overzicht op Museumplein met o.a. spandoek \"The Dutch disease is bette"
+        }
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Overzicht op Museumplein met spandoek The Dutch disease is better for peace o, Bestanddeelnr 253-8627.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Overzicht_op_Museumplein_met_spandoek_The_Dutch_disease_is_better_for_peace_o,_Bestanddeelnr_253-8627.jpg",
+          "license": "CC0",
+          "artist": "Rob Bogaerts for Anefo",
+          "caption": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Overzicht op Museumplein met spandoek \"The Dutch disease is better for"
+        }
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    }
+  ],
+  "files": {
+    "video": "/tmp/v2_work/ch9ede5c-20261129-02-54ec1/out/video.mp4",
+    "thumbnail": "/tmp/v2_work/ch9ede5c-20261129-02-54ec1/out/thumbnail_shorts.jpg",
+    "ass": "/tmp/v2_work/ch9ede5c-20261129-02-54ec1/out/subtitles.ass",
+    "bgm": "ambient_piano.mp3",
+    "voice": "ko-KR-HyunsuMultilingualNeural"
+  },
+  "qc": {
+    "passed": true,
+    "failed": [],
+    "checks": [
+      {
+        "name": "claims_verified",
+        "ok": true,
+        "detail": "11개 중 미검증 0개"
+      },
+      {
+        "name": "photo_licenses",
+        "ok": true,
+        "detail": "사진 2장, 라이선스 기록 누락 0장"
+      },
+      {
+        "name": "not_duplicate",
+        "ok": true,
+        "detail": "최근 제목과 최대 유사도 0.33"
+      },
+      {
+        "name": "visual_fallbacks",
+        "ok": true,
+        "detail": "대체된 장면 0개"
+      },
+      {
+        "name": "playable",
+        "ok": true,
+        "detail": "55.0s"
+      },
+      {
+        "name": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "name": "duration",
+        "ok": true,
+        "detail": "55.0s (허용 8~75초)"
+      },
+      {
+        "name": "audio_stream",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "first_frame",
+        "ok": true,
+        "detail": "밝기 67/편차 42; 밝기 68/편차 42"
+      },
+      {
+        "name": "last_frame",
+        "ok": true,
+        "detail": "밝기 31/편차 28"
+      },
+      {
+        "name": "no_long_silence",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "audible",
+        "ok": true,
+        "detail": "평균 -18.2dB"
+      },
+      {
+        "name": "subtitle_sync",
+        "ok": true,
+        "detail": "자막 24개, 마지막 54.6s / 영상 55.0s"
+      }
+    ]
+  },
   "youtube": {
-    "video_id": null,
-    "scheduled_at": null,
-    "privacy": null
+    "video_id": "dLFzjey7QBk",
+    "scheduled_at": "2026-12-02T20:00:00+09:00",
+    "privacy": "private"
   },
   "experiment": {
     "id": "웃짬-length_bucket-20261118",
     "variable": "length_bucket",
     "arm": "medium"
   },
-  "updated_at": "2026-11-28T16:05:28Z",
+  "updated_at": "2026-11-28T16:11:12Z",
   "pack": {
     "topic": {
       "title": "네덜란드병",
