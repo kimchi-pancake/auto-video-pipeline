@@ -1,0 +1,390 @@
+{
+  "id": "ch9ede5c-20261129-01-20840",
+  "channel": "웃짬",
+  "status": "NEEDS_REVIEW",
+  "created_at": "2026-11-28T16:02:36Z",
+  "topic": {
+    "title": "마샬 플랜",
+    "wiki_title": "마샬 플랜",
+    "category": "경제사",
+    "source": "seed",
+    "angle": "그때 국민이 실제로 잃은 것",
+    "score": 0.681,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.5,
+      "stimulus": 0.35,
+      "explore": 0.583
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.50(n=0) · 탐색 0.58 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.737,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 0.5,
+        "stimulus": 0.35,
+        "explore": 0.583
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.50(n=0) · 탐색 0.58 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-11-28T16:02:36Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-11-28T16:02:36Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-11-28T16:03:10Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "NEEDS_REVIEW",
+      "at": "2026-11-28T16:04:31Z",
+      "note": "script: LLMValidationError: JSON 응답을 얻지 못했습니다: JSON을 찾지 못했습니다"
+    }
+  ],
+  "attempts": {
+    "script": 1
+  },
+  "error": {
+    "stage": "script",
+    "class": "content_quality",
+    "message": "LLMValidationError: JSON 응답을 얻지 못했습니다: JSON을 찾지 못했습니다",
+    "at": "2026-11-28T16:04:31Z"
+  },
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "number_gap",
+      "first_line": "받은 나라는 3% 성장했는데 미국은 5%를 썼습니다.",
+      "screen_text": "GDP 5% vs 성장 0.5%",
+      "title": "마셜 플랜, 비용 대비 효과는 얼마인가",
+      "promise": "130억 달러의 실질적 성장 기여도와 미국 부담률을 수치로 비교합니다.",
+      "evidence_quote": "aid accounted for about 3% of the combined national income... increase in GDP growth of less than half a percent.",
+      "eval": {
+        "score": 0.98,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.8,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "number_gap",
+        "first_line": "받은 나라는 3% 성장했는데 미국은 5%를 썼습니다.",
+        "screen_text": "GDP 5% vs 성장 0.5%",
+        "title": "마셜 플랜, 비용 대비 효과는 얼마인가",
+        "promise": "130억 달러의 실질적 성장 기여도와 미국 부담률을 수치로 비교합니다.",
+        "evidence_quote": "aid accounted for about 3% of the combined national income... increase in GDP growth of less than half a percent.",
+        "eval": {
+          "score": 0.98,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.8,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "소련은 거절당했고, 동유럽은 선택권조차 없었습니다.",
+        "screen_text": "소련 거절, 동유럽 차단",
+        "title": "마셜 플랜, 누가 배제되고 누가 얻었나",
+        "promise": "참여 조건과 소련의 거부, 동유럽 봉쇄가 만든 손익 지도를 설명합니다.",
+        "evidence_quote": "Soviet Union refused Plan benefits and also blocked benefits to Eastern Bloc countries, such as Romania and Poland.",
+        "eval": {
+          "score": 0.9337,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "영국 26%, 프랑스 18%, 서독 11%... 나눈 기준이 달랐습니다.",
+        "screen_text": "수혜국별 차등 지급 원칙",
+        "title": "마셜 플랜, 나라별로 왜 금액이 달랐나",
+        "promise": "인구 비례 아닌 '산업국 우선·연합국 우대' 배분 논리를 보여드립니다.",
+        "evidence_quote": "A larger amount was given to the major industrial powers... Somewhat more aid per capital was also directed toward the Allied nations",
+        "eval": {
+          "score": 0.9335,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "돈보다 '미국식 경영·무역 장벽 철폐'가 더 컸습니다.",
+        "screen_text": "제도 이식·관세 철폐 병행",
+        "title": "마셜 플랜, 현금 아닌 '시스템'을 심었다",
+        "promise": "자금 3%보다 강력했던 '미국식 제도 이식'과 유럽 통합의 씨앗을 설명합니다.",
+        "evidence_quote": "modernize European industrial and business practices using high-efficiency American models, reducing artificial trade barriers",
+        "eval": {
+          "score": 0.9085,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "마셜 플랜 돈 83%가 미국 땅에서 쓰였습니다.",
+        "screen_text": "자금 83% 미국 내 지출",
+        "title": "마셜 플랜, 유럽 아닌 미국이 챙긴 돈",
+        "promise": "원조금이 어떻게 미국 경제로 되돌아왔는지 구조를 보여드립니다.",
+        "evidence_quote": "According to a report from the U.S. Congressional Research Service, 83% of the Marshall Plan funds were spent within the United States.",
+        "eval": {
+          "score": 0.9062,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "전쟁 전 수준 회복, 원조 덕분만은 아니랍니다.",
+        "screen_text": "원조 비중 3% 불과",
+        "title": "마셜 플랜, 진짜 성장 원인은 따로 있다",
+        "promise": "역사학자들이 지적하는 '신무간섭주의' 시장 복원 효과를 짚어드립니다.",
+        "evidence_quote": "Some historians argue... benefits were... due to new laissez faire policies",
+        "eval": {
+          "score": 0.2958,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": null,
+  "claims": [],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-length_bucket-20261118",
+    "variable": "length_bucket",
+    "arm": "medium"
+  },
+  "updated_at": "2026-11-28T16:04:31Z",
+  "pack": {
+    "topic": {
+      "title": "마샬 플랜",
+      "wiki_title": "마샬 플랜",
+      "category": "경제사",
+      "source": "seed",
+      "angle": "그때 국민이 실제로 잃은 것",
+      "score": 0.681,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.5,
+        "stimulus": 0.35,
+        "explore": 0.583
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.50(n=0) · 탐색 0.58 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.737,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 0.5,
+          "stimulus": 0.35,
+          "explore": 0.583
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.50(n=0) · 탐색 0.58 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 마셜 플랜",
+        "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%85%9C_%ED%94%8C%EB%9E%9C",
+        "published": "2026-11-22",
+        "fetched_at": "2026-11-28",
+        "text": "마셜 플랜(영어: Marshall Plan, 문화어: 마샬계획) 또는 공식적으로 유럽 부흥 계획(영어: European Recovery Program, ERP)은 제2차 세계 대전 이후 유럽의 황폐화된 동맹국을 위해 미국이 계획한 재건, 원조 계획이다. 미국의 국무장관 조지 마셜이 제창했기 때문에 마셜 플랜 또는 마셜 계획이라고도 불리며, 황폐해진 유럽을 재건축하고 미국 경제를 복구시키며 공산주의의 확산을 막는 것이 목적이었다.\n\n개요\n유럽 부흥 계획은 1947년 6월에 있었던 구-미 회의에서 조직되었다. 미국은 소련과 그 동맹국에게도 '정치적 개혁과 외부 감독을 받는 조건하에' 동일한 원조 계획을 제시했었다. 사실 소련이 이 계획의 이점을 취할 것을 우려해 미국은 일부러 받아들이기 곤란한 조건을 제시했었다. 물론 소련은 제안을 거절했다.\n\n지원\n미국은 경제 협력 개발 기구에 가입한 유럽 국가들에게 유럽 부흥 계획에 따라 1947년 7월부터 4년(회계 연도 기준)간 총 130억 달러에 해당되는 경제적, 기술적 지원을 해 주었다. 이를 현재 가치로 환산하면 약 1300억 달러에 해당된다. 원조가 끝난 후 독일을 제외한 모든 국가의 경제력은 전쟁 전 수준으로 회복되었다. 그리고 그 후 20년간 서유럽 국가들은 유례없는 성장과 번영을 누렸다. 또한 유럽 부흥 계획은 유럽 내 각국간의 관세 거래 장벽을 철폐하고 각국의 경제 수준을 맞추기 위해 설치한 기구 등을 통해 유럽 통합화의 첫 번째 계기가 되었다. 본래 이것들은 미국의 경영 방식을 체계적으로 도입하기 위해 만들어진 것이었다.\n\n비판\n최근 역사가들은 유럽 부흥 계획의 근본적 동기와 전체적 효율성에 대해 의심을 품어 오고 있다. 일부 역사가들은 유럽 부흥 계획을 통한 이익들은 사실 시장이 경제 성장을 통해 안정화 할 수 있게 한 신무간섭주의(新無干涉主義, new laissez faire) 정책에 의한 이익들이었을 뿐이라 주장하기도 한다.\n\n지원 금액\n\n다음 표는 각 유럽 국가들이 유럽 부흥 계획에 따라 미국으로부터 지원받은 금액을 나타낸 것이다. 단위는 1백만 미국 달러이다.\n\n같이 보기\n모건소 플랜\n페이퍼클립 작전\n역코스 - 냉전 초기에 미국이 시행한 일본의 공산화 방지를 명분으로 전범들과 우익재벌들에 대한 사면 등으로 재우경화 허용 정책\n\n각주\n\n외부 링크\n\n마셜 재단\n경제학자 타일러 코언이 기존 통념에 대해 제기한 의문\n온라인 트루먼 도서관의 유럽 부흥 계획 관련 정보 보관됨 2019-03-29 - 웨이백 머신\nMCE의 유럽 부흥 계획 관련 정보\n앨런 W. 덜즈의 책에서 발췌한 글\n미국 국무장관 제임스 F. 바이런즈의 슈투트가르트 연설, 1946년 9월 6일\n유럽 부흥 계획 기념판: 유럽 부흥 계획의 교훈과 다음 세대를 내다보며",
+        "lang": "ko",
+        "wiki_title": "마셜 플랜",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Marshall Plan",
+        "url": "https://en.wikipedia.org/wiki/Marshall_Plan",
+        "published": "2026-11-28",
+        "fetched_at": "2026-11-28",
+        "text": "The Marshall Plan (officially the European Recovery Program, ERP) was an American initiative enacted in 1948 to provide foreign aid to Western Europe. The United States transferred US$13.3 billion to 17 European countries (equivalent to $141 billion in 2025) in economic recovery programs to Western European economies after the end of World War II in Europe. Replacing an earlier proposal for a Morgenthau Plan, it operated for four years beginning on April 3, 1948; though in 1951, the Marshall Plan was largely replaced by the Mutual Security Act. The goals of the United States were to rebuild war-torn regions, remove trade barriers, modernize industry, improve European prosperity and prevent the spread of communism. The Marshall Plan proposed the reduction of interstate barriers and the economic integration of the European continent while also encouraging an increase in productivity as well as the adoption of modern business procedures. According to a report from the U.S. Congressional Research Service, 83% of the Marshall Plan funds were spent within the United States.\nThe Marshall Plan aid was divided among the participating states roughly on a per capital basis. A larger amount was given to the major industrial powers, as the prevailing opinion was that their resuscitation was essential for the general European revival. Somewhat more aid per capital was also directed toward the Allied nations, with less for those that had been part of the Axis or remained neutral. The largest recipient of Marshall Plan money was the United Kingdom (receiving about 26% of the total). The next highest contributions went to France (18%) and West Germany (11%). Some eighteen European countries received Plan benefits. Although offered participation, the Soviet Union refused Plan benefits and also blocked benefits to Eastern Bloc countries, such as Romania and Poland. The United States provided similar aid programs in Asia, but they were not part of the Marshall Plan.\nIts role in rapid recovery has been debated. The Marshall Plan's accounting reflects that aid accounted for about 3% of the combined national income of the recipient countries between 1948 and 1951, which means an increase in GDP growth of less than half a percent.\nGraham T. Allison states that \"the Marshall Plan has become a favorite analogy for policy-makers. Yet few know much about it.\" Some new studies highlight not only the role of economic cooperation but also approach the Marshall Plan as a case concerning strategic thinking to face some typical challenges in policy, such as problem definition, risk analysis, decision support to policy formulation, and program implementation.\nIn 1947, two years after the end of the war, industrialist Lewis H. Brown wrote, at the request of General Lucius D. Clay, A Report on Germany, which served as a detailed recommendation for the reconstruction of post-war Germany and served as a basis for the Marshall Plan. The initiative was named after United States secretary of state George C. Marshall. The plan had bipartisan support in Washington, where the Republicans controlled Congress and the Democrats controlled the White House with Harry S. Truman as president. Some businessmen feared the Marshall Plan, unsure whether reconstructing European economies and encouraging foreign competition was in the US' best interests. The plan was largely the creation of State Department officials, especially William L. Clayton and George F. Kennan, with help from the Brookings Institution, as requested by Senator Arthur Vandenberg, chairman of the United States Senate Committee on Foreign Relations. Marshall spoke of an urgent need to help the European recovery in his address at Harvard University in June 1947. The purpose of the Marshall Plan was to aid in the economic recovery of nations after World War II and secure US geopolitical influence over Western Europe. To combat the effects of the Marshall Plan, the USSR developed its own economic recovery program, known as the Molotov Plan.\nThe phrase \"equivalent of the Marshall Plan\" is often used to describe a proposed large-scale economic rescue program.\n\nDevelopment and deployment\nThe reconstruction plan which was developed at a meeting of the participating European states, was officially drafted on June 5, 1947. It offered the same aid to the Soviet Union and its allies, but they refused to accept it, under Soviet pressure (as was the case for Finland's rejection), as doing so would allow a degree of US control over the communist economies. Secretary Marshall became convinced Stalin had no interest in helping restore economic health in Western Europe.\n\nPresident Harry Truman signed the Marshall Plan on April 3, 1948, granting $5 billion in aid to 16 European nations. During the four years that the plan was in effect, the United States donated $17 billion (equivalent to $254.61 billion in 2025) in economic and technical assistance to help the recovery of the European countries that joined the Organisation for European Economic Co-operation. The $17 billion was in the context of a US GDP of $258 billion in 1948, and on top of $17 billion in American aid to Europe between the end of the war and the start of the plan that is counted separately from the Marshall Plan. The Marshall Plan was replaced by the Mutual Security Plan at the end of 1951; that new plan gave away about $7.5 billion annually until 1961 when it was replaced by another program.\nThe ERP addressed each of the obstacles to postwar recovery. The plan looked to the future and did not focus on the destruction caused by the war. Much more important were efforts to modernize European industrial and business practices using high-efficiency American models, reducing artificial trade barriers, and instilling a sense of hope and self-reliance.\nBy 1952, as the funding ended, the economy of every participant state had surpassed pre-war levels; for all Marshall Plan recipients, output in 1951 was at least 35% higher than in 1938. Over the next two decades, Western Europe enjoyed unprecedented growth and prosperity, but economists are not sure what proportion was due directly to the ERP, what proportion indirectly, and how much would have happened without it.\n",
+        "lang": "en",
+        "wiki_title": "Marshall Plan",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Erp Flußstraße Waschhaus 1853.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Erp_Flu%C3%9Fstra%C3%9Fe_Waschhaus_1853.jpg/1920px-Erp_Flu%C3%9Fstra%C3%9Fe_Waschhaus_1853.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Erp_Flu%C3%9Fstra%C3%9Fe_Waschhaus_1853.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Erp_Flu%C3%9Fstra%C3%9Fe_Waschhaus_1853.jpg",
+        "width": 4947,
+        "height": 3414,
+        "license": "CC BY 3.0",
+        "artist": "HOWI - Horsch, Willy",
+        "caption": "Erftstadt-Erp, Flußstraße Höhe 17. Wsschhaus mit Pumpe von 1853r",
+        "id": "P1"
+      },
+      {
+        "file": "File:Padvinderskamp Ommen bij Marshall-plan, Bestanddeelnr 904-1063.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Padvinderskamp_Ommen_bij_Marshall-plan%2C_Bestanddeelnr_904-1063.jpg/1920px-Padvinderskamp_Ommen_bij_Marshall-plan%2C_Bestanddeelnr_904-1063.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Padvinderskamp_Ommen_bij_Marshall-plan%2C_Bestanddeelnr_904-1063.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Padvinderskamp_Ommen_bij_Marshall-plan,_Bestanddeelnr_904-1063.jpg",
+        "width": 3286,
+        "height": 2539,
+        "license": "CC0",
+        "artist": "Nationaal Archief",
+        "caption": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Padvinderskamp Ommen bij Marshall-plan Datum : 1 augustus 1950 Locatie",
+        "id": "P2"
+      },
+      {
+        "file": "File:Tractor) - (Marshall Plan Financed Tractors Arrive in France - DPLA - 97fd8543c33a076050221e2496e3377f.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Tractor%29_-_%28Marshall_Plan_Financed_Tractors_Arrive_in_France_-_DPLA_-_97fd8543c33a076050221e2496e3377f.jpg/1920px-Tractor%29_-_%28Marshall_Plan_Financed_Tractors_Arrive_in_France_-_DPLA_-_97fd8543c33a076050221e2496e3377f.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Tractor%29_-_%28Marshall_Plan_Financed_Tractors_Arrive_in_France_-_DPLA_-_97fd8543c33a076050221e2496e3377f.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Tractor)_-_(Marshall_Plan_Financed_Tractors_Arrive_in_France_-_DPLA_-_97fd8543c33a076050221e2496e3377f.jpg",
+        "width": 3802,
+        "height": 4074,
+        "license": "Public domain",
+        "artist": "Department of State. Agency for International Development. 1961-10/1/1979",
+        "caption": "Tractor] - [Marshall Plan Financed Tractors Arrive in France",
+        "id": "P3"
+      },
+      {
+        "file": "File:Marshall Plan, Haydarpaşa railway station.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Marshall_Plan%2C_Haydarpa%C5%9Fa_railway_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Marshall_Plan%2C_Haydarpa%C5%9Fa_railway_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Marshall_Plan,_Haydarpa%C5%9Fa_railway_station.jpg",
+        "width": 1200,
+        "height": 871,
+        "license": "Public domain",
+        "artist": "Unknown authorUnknown author",
+        "caption": "Haydarpaşa Garı'nda Marshall Planı'nı anlatan bir pano",
+        "id": "P4"
+      },
+      {
+        "file": "File:Présidence du Conseil. Secrétariat général du Gouvernement. Direction de la Documentation. Service cartographique. Carte économique des pays européens bénéficiaires du plan Marshall - btv1b531896491.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Pr%C3%A9sidence_du_Conseil._Secr%C3%A9tariat_g%C3%A9n%C3%A9ral_du_Gouvernement._Direction_de_la_Documentation._Service_cartographique._Carte_%C3%A9conomique_des_pays_europ%C3%A9ens_b%C3%A9n%C3%A9ficiaires_du_plan_Marshall_-_btv1b531896491.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Pr%C3%A9sidence_du_Conseil._Secr%C3%A9tariat_g%C3%A9n%C3%A9ral_du_Gouvernement._Direction_de_la_Documentation._Service_cartographique._Carte_%C3%A9conomique_des_pays_europ%C3%A9ens_b%C3%A9n%C3%A9ficiaires_du_plan_Marshall_-_btv1b531896491.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9sidence_du_Conseil._Secr%C3%A9tariat_g%C3%A9n%C3%A9ral_du_Gouvernement._Direction_de_la_Documentation._Service_cartographique._Carte_%C3%A9conomique_des_pays_europ%C3%A9ens_b%C3%A9n%C3%A9ficiaires_du_plan_Marshall_-_btv1b531896491.jpg",
+        "width": 7262,
+        "height": 8884,
+        "license": "Public domain",
+        "artist": "France. Direction de la documentation française. Auteur du texte Institut géographique national (France). Auteur du text",
+        "caption": "Sujet : Économie Plan Marshall (1948-1952) Europe -- Économie Échelle(s) : 500 kms [= 0m, 066 ; 1:7 500 000] Langue : français Éditeur : Institut Géographique N",
+        "id": "P5"
+      },
+      {
+        "file": "File:Plan Marshall plaque.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Plan_Marshall_plaque.jpg/1920px-Plan_Marshall_plaque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Plan_Marshall_plaque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Plan_Marshall_plaque.jpg",
+        "width": 4080,
+        "height": 3072,
+        "license": "CC0",
+        "artist": "ManoSolo13241324",
+        "caption": "Plaque commémorative du plan Marshall.",
+        "id": "P6"
+      },
+      {
+        "file": "File:Aunay-sur-Odon-Digital-Public-Library-of-America-286-MP-fra-01405.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Aunay-sur-Odon-Digital-Public-Library-of-America-286-MP-fra-01405.jpg/1920px-Aunay-sur-Odon-Digital-Public-Library-of-America-286-MP-fra-01405.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Aunay-sur-Odon-Digital-Public-Library-of-America-286-MP-fra-01405.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Aunay-sur-Odon-Digital-Public-Library-of-America-286-MP-fra-01405.jpg",
+        "width": 4565,
+        "height": 3672,
+        "license": "Public domain",
+        "artist": "Economic Cooperation Administration. 1948-12/30/1951",
+        "caption": "Photo prise le 30 décembre 1951 de la construction de la nouvelle église Saint-Samson d’Aunay-sur-Odon dans le Calvados.",
+        "id": "P7"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-11-28T16:02:36Z"
+  }
+}

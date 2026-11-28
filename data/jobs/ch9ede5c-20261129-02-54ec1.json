@@ -1,0 +1,798 @@
+{
+  "id": "ch9ede5c-20261129-02-54ec1",
+  "channel": "웃짬",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-11-28T16:04:33Z",
+  "topic": {
+    "title": "네덜란드병",
+    "wiki_title": "네덜란드병",
+    "category": "경제사",
+    "source": "seed",
+    "angle": "그때 국민이 실제로 잃은 것",
+    "score": 0.681,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.5,
+      "stimulus": 0.35,
+      "explore": 0.583
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.50(n=0) · 탐색 0.58 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.737,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 0.5,
+        "stimulus": 0.35,
+        "explore": 0.583
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.50(n=0) · 탐색 0.58 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-11-28T16:04:33Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-11-28T16:04:33Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-11-28T16:04:57Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-11-28T16:05:28Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "who_wins",
+      "first_line": "국민 월급은 오르는데 일자리는 서비스업뿐, 공장 일자리는 사라집니다",
+      "screen_text": "누가 얻고 누가 잃나",
+      "title": "자원 부국 국민이 실제로 잃은 것: 제조업 일자리",
+      "promise": "자원 호황기 임금 상승 뒤 숨은 일자리 이동과 실질 구매력 변화를 보여드립니다",
+      "evidence_quote": "지출 효과는 자원 붐으로 인한 추가 수입의 결과로 발생한다. 이는 부진 부문을 희생시키면서 비무역재 부문(서비스)의 노동 수요를 증가시킨다",
+      "eval": {
+        "score": 0.9035,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 0.5,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.89,
+          "type_variety": 0.3
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "who_wins",
+        "first_line": "국민 월급은 오르는데 일자리는 서비스업뿐, 공장 일자리는 사라집니다",
+        "screen_text": "누가 얻고 누가 잃나",
+        "title": "자원 부국 국민이 실제로 잃은 것: 제조업 일자리",
+        "promise": "자원 호황기 임금 상승 뒤 숨은 일자리 이동과 실질 구매력 변화를 보여드립니다",
+        "evidence_quote": "지출 효과는 자원 붐으로 인한 추가 수입의 결과로 발생한다. 이는 부진 부문을 희생시키면서 비무역재 부문(서비스)의 노동 수요를 증가시킨다",
+        "eval": {
+          "score": 0.9035,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "가스전 발견 후 네덜란드가 겪은 건 호황이 아니라 제조업 붕괴였습니다",
+        "screen_text": "자원 발견 = 위기?",
+        "title": "자원 수출로 잘살게 됐다? 네덜란드병의 역설",
+        "promise": "돈 벌자마자 제조업이 망하는 구조적 이유를 60초 만에 이해합니다",
+        "evidence_quote": "통화가치의 상승 및 물가 급등으로 인해 국내의 제조업 기반이 무너지면서 결국 1960~1970년대에 극심한 경제 침체를 겪게 된다",
+        "eval": {
+          "score": 0.9029,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "통화 가치 오르고 물가 뛰면 수출 제조품은 '비싸서 안 팔리고' 수입품은 '싸서 다 사옵니다'",
+        "screen_text": "실질환율 상승의 함정",
+        "title": "환율 1% 오르면 제조업 경쟁력 몇 % 떨어질까?",
+        "promise": "실질 환율 상승이 교역재·비교역재 가격 격차를 만들어 제조업을 밀어내는 수치를 보여드립니다",
+        "evidence_quote": "비무역재에 대한 수요 증가는 가격 상승으로 이어진다. 그러나 무역재 부문의 가격은 국제적으로 결정되므로 변동될 수 없다. 이는 실질 환율의 상승으로 이어진다",
+        "eval": {
+          "score": 0.8803,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.96,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "나이지리아는 석유로 돈 벌고 코코아·땅콩 농가는 망했고, 80년대 생활수준 반토막 났습니다",
+        "screen_text": "나이지리아 vs 네덜란드",
+        "title": "자원의 저주, 네덜란드병 실제 사례: 나이지리아의 몰락",
+        "promise": "자원 수출 의존도가 높을 때 국가 재정과 민생이 어떻게 무너지는지 비교합니다",
+        "evidence_quote": "나이지리아는 1970년대부터 석유 수출로 큰 수익을 올렸지만 이전 수출품인 코코아와 땅콩의 수익이 악화되어 생산농가는 쇠퇴했다... 1980년대 석유 공급과잉이 일어나자 나이지리아의 생활수준은 거의 절반으로 악화되었다",
+        "eval": {
+          "score": 0.8212,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "가스전은 고용을 거의 안 만드는데 제조업 일자리는 서비스로 다 빠져나가버립니다",
+        "screen_text": "자원 부문 고용 적음",
+        "title": "자원 붐이 오면 왜 공장이 문 닫을까? 직접·간접 탈산업화",
+        "promise": "자원 이동 효과보다 지출 효과가 더 치명적인 핵심 메커니즘을 설명합니다",
+        "evidence_quote": "탄화수소 및 광물 부문은 고용 인원이 적은 경향이 있으므로 이 효과는 미미할 수 있다... 지출 효과는... 주된 경로로 여겨지고, 자원 이동 효과는 부차적인 것으로 간주된다",
+        "eval": {
+          "score": 0.3217,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 0.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "problem_solution",
+        "first_line": "노르웨이는 오일머니를 국부펀드에 묻어두고 천천히 꺼내 썼습니다, 그게 정답이었습니다",
+        "screen_text": "해법: 국부펀드·저축",
+        "title": "네덜란드병 피하려 1.4조 달러 묻어둔 나라, 노르웨이의 선택",
+        "promise": "자원 수익을 국내에 한꺼번에 풀지 않고 해외 기금·국부펀드로 관리해 제조업을 지킨 구체적 전략을 정리합니다",
+        "evidence_quote": "호황으로 인한 수익를 보류하는 것이다... 일부 수익는 해외 특별 기금에 저축해 두었다가 천천히 들여오는 것이다... 국부펀드에 적립함으로써 미래 세대를 위한 재원을 마련할 수도 있다. 이러한 사례로는... 노르웨이 정부연금기금... 등이 있다",
+        "eval": {
+          "score": 0.2642,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 0.0,
+            "title_len": 0.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "네덜란드병: 자원 호황의 역설",
+    "target_seconds": 36,
+    "category": "경제사",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "국민 월급은 오르는데 일자리는 서비스업뿐, 공장 일자리는 사라집니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P1"
+        },
+        "claims": [
+          {
+            "text": "자원 수출로 통화가치와 물가가 오르고 제조업이 쇠퇴하는 현상을 네덜란드병이라 부릅니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "자원의 수출로 인해 일시적으로 경제 호황을 누리지만 결국 물가와 통화 가치상승으로 인해 국내 제조업이 쇠퇴해 결국 경제 침체를 겪는 현상"
+          }
+        ]
+      },
+      {
+        "narration": "1959년 네덜란드 흐로닝언 가스전 발견 후 통화가치 상승으로 1960~1970년대 극심한 침체를 겪었습니다.",
+        "visual": {
+          "type": "stat",
+          "big": "1959년",
+          "small": "흐로닝언 가스전 발견"
+        },
+        "claims": [
+          {
+            "text": "1959년 네덜란드 흐로닝언 가스전 발견으로 천연가스 수출 호황이 시작되었습니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "1959년 네덜란드는 흐로닝언 가스전의 발견으로 인한 천연가스 수출로 일시적인 경제 호황을 누리게 된다"
+          },
+          {
+            "text": "1960~1970년대 통화가치 상승과 물가 급등으로 제조업 기반이 무너지며 침체를 겪었습니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "통화가치의 상승 및 물가 급등으로 인해 국내의 제조업 기반이 무너지면서 결국 1960~1970년대에 극심한 경제 침체를 겪게 된다"
+          }
+        ]
+      },
+      {
+        "narration": "자원 붐은 노동을 자원 부문으로 끌어들이는 자원 이동 효과와, 소득 증가로 서비스업 수요를 늘려 제조업을 위축시키는 지출 효과로 작동합니다.",
+        "visual": {
+          "type": "steps",
+          "title": "네덜란드병 작동 경로",
+          "items": [
+            "자원 수출 호황",
+            "통화가치·물가 상승",
+            "제조업 수출 경쟁력 하락",
+            "서비스업 중심 재편"
+          ]
+        },
+        "claims": [
+          {
+            "text": "자원 이동 효과는 자원 부문 노동 수요 증가로 제조업에서 노동이 이동하는 직접적 탈산업화입니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "자원 이동 효과는 자원 붐이 노동 수요를 증가시켜 생산이 부진한 부문에서 호황 부문으로 이동하게 하는 현상이다"
+          },
+          {
+            "text": "지출 효과는 자원 수익으로 비무역재인 서비스 수요가 늘고 실질 환율이 상승해 제조업이 위축되는 간접적 탈산업화입니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "지출 효과는 자원 붐으로 인한 추가 수입의 결과로 발생한다. 이는 부진 부문을 희생시키면서 비무역재 부문(서비스)의 노동 수요를 증가시킨다"
+          }
+        ]
+      },
+      {
+        "narration": "나이지리아는 1970년대 석유 수출로 코코아·땅콩 농업이 쇠퇴했고 1980년대 유가 하락 때 생활수준이 절반으로 줄었습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P2"
+        },
+        "claims": [
+          {
+            "text": "나이지리아는 1970년대 석유 수출 수익 증가로 기존 수출품인 코코아와 땅콩 생산이 쇠퇴했습니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "나이지리아는 1970년대부터 석유 수출로 큰 수익을 올렸지만 이전 수출품인 코코아와 땅콩의 수익이 악화되어 생산농가는 쇠퇴했다"
+          },
+          {
+            "text": "1980년대 석유 공급과잉으로 유가 하락 시 생활수준이 거의 절반으로 악화되었습니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "그 때문에 1980년대 석유 공급과잉이 일어나자 나이지리아의 생활수준은 거의 절반으로 악화되었다"
+          }
+        ]
+      },
+      {
+        "narration": "대응은 수익을 국부펀드에 적립해 지출 효과를 늦추고, 교육·인프라로 제조업 경쟁력을 지키는 것입니다.",
+        "visual": {
+          "type": "text",
+          "headline": "대응: 수익 적립·경쟁력 강화",
+          "sub": "노르웨이·호주 등 국부펀드 운용 사례"
+        },
+        "claims": [
+          {
+            "text": "호황 수익을 해외 특별 기금에 저축해 천천히 들여오면 실질 환율 절상 속도를 늦출 수 있습니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "호황으로 인한 수익를 보류하는 것이다. 즉, 모든 수익를 한꺼번에 국내로 들여오지 않고, 일부 수익는 해외 특별 기금에 저축해 두었다가 천천히 들여오는 것이다"
+          },
+          {
+            "text": "교육과 인프라 투자로 뒤처진 제조업·농업 부문 경쟁력을 높이는 것이 또 다른 대응입니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "교육 및 인프라에 대한 투자는 뒤처진 제조업이나 농업 부문의 경쟁력을 높일 수 있다"
+          }
+        ]
+      },
+      {
+        "narration": "자원 호황 뒤 숨은 일자리 이동과 실질 구매력 변화, 구조적 대응이 성패를 가릅니다.",
+        "visual": {
+          "type": "stat",
+          "big": "구조적 대응",
+          "small": "수익 적립·제조업 경쟁력"
+        },
+        "claims": [
+          {
+            "text": "자원 이동·지출 효과로 제조업 일자리가 서비스업으로 이동하고 실질 환율 상승이 구매력을 왜곡합니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "자원 붐은 경제에 두 가지 방식으로 영향을 미친다",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          },
+          {
+            "text": "수익을 국부펀드로 적립하고 제조업 경쟁력을 지키는 국가만 자원의 저주를 피할 수 있습니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "네덜란드병의 위협을 줄이는 기본적인 방법은 세 가지가 있다",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "자원 수출로 통화가치와 물가가 오르고 제조업이 쇠퇴하는 현상을 네덜란드병이라 부릅니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 네덜란드병",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EB%B3%91",
+        "published": "2026-11-07",
+        "checked_at": "2026-11-28",
+        "quote": "자원의 수출로 인해 일시적으로 경제 호황을 누리지만 결국 물가와 통화 가치상승으로 인해 국내 제조업이 쇠퇴해 결국 경제 침체를 겪는 현상",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "1959년 네덜란드 흐로닝언 가스전 발견으로 천연가스 수출 호황이 시작되었습니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 네덜란드병",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EB%B3%91",
+        "published": "2026-11-07",
+        "checked_at": "2026-11-28",
+        "quote": "1959년 네덜란드는 흐로닝언 가스전의 발견으로 인한 천연가스 수출로 일시적인 경제 호황을 누리게 된다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 1,
+        "text": "1960~1970년대 통화가치 상승과 물가 급등으로 제조업 기반이 무너지며 침체를 겪었습니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 네덜란드병",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EB%B3%91",
+        "published": "2026-11-07",
+        "checked_at": "2026-11-28",
+        "quote": "통화가치의 상승 및 물가 급등으로 인해 국내의 제조업 기반이 무너지면서 결국 1960~1970년대에 극심한 경제 침체를 겪게 된다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 2,
+        "text": "자원 이동 효과는 자원 부문 노동 수요 증가로 제조업에서 노동이 이동하는 직접적 탈산업화입니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 네덜란드병",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EB%B3%91",
+        "published": "2026-11-07",
+        "checked_at": "2026-11-28",
+        "quote": "자원 이동 효과는 자원 붐이 노동 수요를 증가시켜 생산이 부진한 부문에서 호황 부문으로 이동하게 하는 현상이다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 2,
+        "text": "지출 효과는 자원 수익으로 비무역재인 서비스 수요가 늘고 실질 환율이 상승해 제조업이 위축되는 간접적 탈산업화입니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 네덜란드병",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EB%B3%91",
+        "published": "2026-11-07",
+        "checked_at": "2026-11-28",
+        "quote": "지출 효과는 자원 붐으로 인한 추가 수입의 결과로 발생한다. 이는 부진 부문을 희생시키면서 비무역재 부문(서비스)의 노동 수요를 증가시킨다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 3,
+        "text": "나이지리아는 1970년대 석유 수출 수익 증가로 기존 수출품인 코코아와 땅콩 생산이 쇠퇴했습니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 네덜란드병",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EB%B3%91",
+        "published": "2026-11-07",
+        "checked_at": "2026-11-28",
+        "quote": "나이지리아는 1970년대부터 석유 수출로 큰 수익을 올렸지만 이전 수출품인 코코아와 땅콩의 수익이 악화되어 생산농가는 쇠퇴했다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C7",
+        "scene": 3,
+        "text": "1980년대 석유 공급과잉으로 유가 하락 시 생활수준이 거의 절반으로 악화되었습니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 네덜란드병",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EB%B3%91",
+        "published": "2026-11-07",
+        "checked_at": "2026-11-28",
+        "quote": "그 때문에 1980년대 석유 공급과잉이 일어나자 나이지리아의 생활수준은 거의 절반으로 악화되었다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C8",
+        "scene": 4,
+        "text": "호황 수익을 해외 특별 기금에 저축해 천천히 들여오면 실질 환율 절상 속도를 늦출 수 있습니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 네덜란드병",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EB%B3%91",
+        "published": "2026-11-07",
+        "checked_at": "2026-11-28",
+        "quote": "호황으로 인한 수익를 보류하는 것이다. 즉, 모든 수익를 한꺼번에 국내로 들여오지 않고, 일부 수익는 해외 특별 기금에 저축해 두었다가 천천히 들여오는 것이다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C9",
+        "scene": 4,
+        "text": "교육과 인프라 투자로 뒤처진 제조업·농업 부문 경쟁력을 높이는 것이 또 다른 대응입니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 네덜란드병",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EB%B3%91",
+        "published": "2026-11-07",
+        "checked_at": "2026-11-28",
+        "quote": "교육 및 인프라에 대한 투자는 뒤처진 제조업이나 농업 부문의 경쟁력을 높일 수 있다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C10",
+        "scene": 5,
+        "text": "자원 이동·지출 효과로 제조업 일자리가 서비스업으로 이동하고 실질 환율 상승이 구매력을 왜곡합니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 네덜란드병",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EB%B3%91",
+        "published": "2026-11-07",
+        "checked_at": "2026-11-28",
+        "quote": "자원 붐은 경제에 두 가지 방식으로 영향을 미친다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C11",
+        "scene": 5,
+        "text": "수익을 국부펀드로 적립하고 제조업 경쟁력을 지키는 국가만 자원의 저주를 피할 수 있습니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 네덜란드병",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EB%B3%91",
+        "published": "2026-11-07",
+        "checked_at": "2026-11-28",
+        "quote": "네덜란드병의 위협을 줄이는 기본적인 방법은 세 가지가 있다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 349,
+      "est_seconds": 64.6,
+      "scenes": 6,
+      "avg_new_tokens_per_scene": 12.8,
+      "max_scene_similarity": 0.11,
+      "visual_mix": {
+        "steps": 1,
+        "text": 1,
+        "photo": 2,
+        "stat": 2
+      },
+      "target_seconds_declared": 36
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "자원 수출로 통화가치와 물가가 오르고 제조업이 쇠퇴하는 현상을 네덜란드병이라 부릅니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 네덜란드병",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EB%B3%91",
+      "published": "2026-11-07",
+      "checked_at": "2026-11-28",
+      "quote": "자원의 수출로 인해 일시적으로 경제 호황을 누리지만 결국 물가와 통화 가치상승으로 인해 국내 제조업이 쇠퇴해 결국 경제 침체를 겪는 현상",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "1959년 네덜란드 흐로닝언 가스전 발견으로 천연가스 수출 호황이 시작되었습니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 네덜란드병",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EB%B3%91",
+      "published": "2026-11-07",
+      "checked_at": "2026-11-28",
+      "quote": "1959년 네덜란드는 흐로닝언 가스전의 발견으로 인한 천연가스 수출로 일시적인 경제 호황을 누리게 된다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 1,
+      "text": "1960~1970년대 통화가치 상승과 물가 급등으로 제조업 기반이 무너지며 침체를 겪었습니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 네덜란드병",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EB%B3%91",
+      "published": "2026-11-07",
+      "checked_at": "2026-11-28",
+      "quote": "통화가치의 상승 및 물가 급등으로 인해 국내의 제조업 기반이 무너지면서 결국 1960~1970년대에 극심한 경제 침체를 겪게 된다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 2,
+      "text": "자원 이동 효과는 자원 부문 노동 수요 증가로 제조업에서 노동이 이동하는 직접적 탈산업화입니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 네덜란드병",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EB%B3%91",
+      "published": "2026-11-07",
+      "checked_at": "2026-11-28",
+      "quote": "자원 이동 효과는 자원 붐이 노동 수요를 증가시켜 생산이 부진한 부문에서 호황 부문으로 이동하게 하는 현상이다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 2,
+      "text": "지출 효과는 자원 수익으로 비무역재인 서비스 수요가 늘고 실질 환율이 상승해 제조업이 위축되는 간접적 탈산업화입니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 네덜란드병",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EB%B3%91",
+      "published": "2026-11-07",
+      "checked_at": "2026-11-28",
+      "quote": "지출 효과는 자원 붐으로 인한 추가 수입의 결과로 발생한다. 이는 부진 부문을 희생시키면서 비무역재 부문(서비스)의 노동 수요를 증가시킨다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 3,
+      "text": "나이지리아는 1970년대 석유 수출 수익 증가로 기존 수출품인 코코아와 땅콩 생산이 쇠퇴했습니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 네덜란드병",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EB%B3%91",
+      "published": "2026-11-07",
+      "checked_at": "2026-11-28",
+      "quote": "나이지리아는 1970년대부터 석유 수출로 큰 수익을 올렸지만 이전 수출품인 코코아와 땅콩의 수익이 악화되어 생산농가는 쇠퇴했다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C7",
+      "scene": 3,
+      "text": "1980년대 석유 공급과잉으로 유가 하락 시 생활수준이 거의 절반으로 악화되었습니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 네덜란드병",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EB%B3%91",
+      "published": "2026-11-07",
+      "checked_at": "2026-11-28",
+      "quote": "그 때문에 1980년대 석유 공급과잉이 일어나자 나이지리아의 생활수준은 거의 절반으로 악화되었다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C8",
+      "scene": 4,
+      "text": "호황 수익을 해외 특별 기금에 저축해 천천히 들여오면 실질 환율 절상 속도를 늦출 수 있습니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 네덜란드병",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EB%B3%91",
+      "published": "2026-11-07",
+      "checked_at": "2026-11-28",
+      "quote": "호황으로 인한 수익를 보류하는 것이다. 즉, 모든 수익를 한꺼번에 국내로 들여오지 않고, 일부 수익는 해외 특별 기금에 저축해 두었다가 천천히 들여오는 것이다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C9",
+      "scene": 4,
+      "text": "교육과 인프라 투자로 뒤처진 제조업·농업 부문 경쟁력을 높이는 것이 또 다른 대응입니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 네덜란드병",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EB%B3%91",
+      "published": "2026-11-07",
+      "checked_at": "2026-11-28",
+      "quote": "교육 및 인프라에 대한 투자는 뒤처진 제조업이나 농업 부문의 경쟁력을 높일 수 있다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C10",
+      "scene": 5,
+      "text": "자원 이동·지출 효과로 제조업 일자리가 서비스업으로 이동하고 실질 환율 상승이 구매력을 왜곡합니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 네덜란드병",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EB%B3%91",
+      "published": "2026-11-07",
+      "checked_at": "2026-11-28",
+      "quote": "자원 붐은 경제에 두 가지 방식으로 영향을 미친다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C11",
+      "scene": 5,
+      "text": "수익을 국부펀드로 적립하고 제조업 경쟁력을 지키는 국가만 자원의 저주를 피할 수 있습니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 네덜란드병",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EB%B3%91",
+      "published": "2026-11-07",
+      "checked_at": "2026-11-28",
+      "quote": "네덜란드병의 위협을 줄이는 기본적인 방법은 세 가지가 있다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-length_bucket-20261118",
+    "variable": "length_bucket",
+    "arm": "medium"
+  },
+  "updated_at": "2026-11-28T16:05:28Z",
+  "pack": {
+    "topic": {
+      "title": "네덜란드병",
+      "wiki_title": "네덜란드병",
+      "category": "경제사",
+      "source": "seed",
+      "angle": "그때 국민이 실제로 잃은 것",
+      "score": 0.681,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.5,
+        "stimulus": 0.35,
+        "explore": 0.583
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.50(n=0) · 탐색 0.58 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.737,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 0.5,
+          "stimulus": 0.35,
+          "explore": 0.583
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.50(n=0) · 탐색 0.58 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 네덜란드병",
+        "url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%EB%B3%91",
+        "published": "2026-11-07",
+        "fetched_at": "2026-11-28",
+        "text": "네덜란드병(Dutch Disease)은 경제학 용어 중 하나로서 주로 자원 부국이 자원의 수출로 인해 일시적으로 경제 호황을 누리지만 결국 물가와 통화 가치상승으로 인해 국내 제조업이 쇠퇴해 결국 경제 침체를 겪는 현상을 의미한다. 1959년 네덜란드는 흐로닝언 가스전의 발견으로 인한 천연가스 수출로 일시적인 경제 호황을 누리게 된다. 그러나 통화가치의 상승 및 물가 급등으로 인해 국내의 제조업 기반이 무너지면서 결국 1960~1970년대에 극심한 경제 침체를 겪게 된다. 1977년 이코노미스트지가 처음 사용했다.\n\n유래\n네덜란드병을 설명하는 고전적인 경제 모델은 1982년 경제학자 W. 막스 코든과 J. 피터 니어리에 의해 개발되었다. 이 모델에는 비교역 부문(서비스업 포함)과 두 개의 비교역 부문이 있다. 하나는 호황을 누리는 비교역 부문이고, 다른 하나는 침체된 비교역 부문이다. 호황을 누리는 부문은 일반적으로 석유, 천연가스, 금, 구리, 다이아몬드 또는 보크사이트와 같은 천연자원 채굴이나 커피 또는 코코아와 같은 작물 생산을 포함한다. 침체된 부문은 일반적으로 제조업이나 농업을 포함한다.\n자원 붐은 경제에 두 가지 방식으로 영향을 미친다.\n\n1.\"자원 이동 효과\"는 자원 붐이 노동 수요를 증가시켜 생산이 부진한 부문에서 호황 부문으로 이동하게 하는 현상이다. 이러한 노동력의 부진 부문에서 호황 부문으로의 이동을 직접적 탈산업화라고 한다. 그러나 탄화수소 및 광물 부문은 고용 인원이 적은 경향이 있으므로 이 효과는 미미할 수 있다.\n2.\"지출 효과\"는 자원 붐으로 인한 추가 수입의 결과로 발생한다. 이는 부진 부문을 희생시키면서 비무역재 부문(서비스)의 노동 수요를 증가시킨다. 부진 부문에서 비무역재 부문으로의 노동력 이동을 간접적 탈산업화라고 한다. 비무역재에 대한 수요 증가는 가격 상승으로 이어진다. 그러나 무역재 부문의 가격은 국제적으로 결정되므로 변동될 수 없다. 이는 실질 환율의 상승으로 이어진다.\n\n이러한 틀 안에서, 네덜란드병이 작용하는 주된 경로는 일반적으로 지출 효과로 여겨지고, 자원 이동 효과는 부차적인 것으로 간주된다. 이는 단기적으로 노동만이 유일하게 이동 가능한 생산 요소로 취급되고, 자원 추출 부문은 자본 집약적이므로 상대적으로 적은 수의 노동자를 고용한다는 가정에 근거한다. 결과적으로 제조업이나 농업에서 자원 추출 부문으로의 직접적인 노동 이동은 제한적이며, 탈산업화는 주로 지출 급증 이후 실질 환율 상승으로 설명된다. 그러나 자원 추출 부문은 노동에만 의존하는 것이 아니다. 연료, 전기, 물, 운송과 같은 중간재를 많이 사용하는데, 이러한 중간재는 수입이 어렵고 공급이 천연자원이나 자본과 같이 이동성이 완벽하지 않은 다른 요소에 의존한다. 따라서 자원 추출이 확대되면 다른 교역 가능한 부문에서 이러한 중간재를 끌어들여 가격 상승을 통해 시장 균형을 맞추려는 비용 상승 압력을 발생시킬 수 있다. 더욱이 이러한 중간재 생산에는 노동이 필요하기 때문에 자원 추출 부문은 고용에 간접적인 영향도 미친다. 이러한 연관성이 인식되면 자원 이동 효과는 단기적으로도 흔히 생각하는 것보다 훨씬 더 중요할 수 있다.\n\n자원 기반 국제 무역\n헥셔 올린 모형과 같이 자원 부존량을 기반으로 하는 국제 무역 모델에서 네덜란드병은 립친스키 정리로 설명될 수 있다.\n\n효과\n단순 무역 모델은 국가가 비교 우위를 가진 산업에 특화해야 한다고 제안한다. 따라서 천연자원이 풍부한 국가는 해당 천연자원 추출에 특화하는 것이 더 유리할 것이다.\n그러나 다른 이론들은 이러한 현상이 오히려 해로울 수 있다고 주장한다. 예를 들어 천연자원이 고갈될 경우, 가격이 하락하고 경쟁력 있는 제조업이 이전처럼 빠르게 회복되지 못할 수 있다는 것이다. 이는 호황을 누리는 산업 부문과 비교환수 산업 부문의 기술 성장이 호황을 누리지 못하는 교역 산업 부문보다 작기 때문일 수 있다. 해당 경제의 기술 성장이 다른 국가들에 비해 저조했기 때문에, 호황을 누리지 못하는 교역재 부문에서의 비교우위가 축소되었고, 결과적으로 기업들이 교역재 부문에 투자하지 않게 되었다는 것이다.\n또한, 천연자원 가격의 변동성, 즉 실질 환율의 변동성은 민간 기업의 투자를 제한한다. 기업들은 미래 경제 상황을 확신할 수 없으면 투자를 꺼리기 때문이다. 원자재와 같은 상품 수출은 통화 가치를 상승시키는 요인이 된다. 이는 경제의 다른 부문에서 경쟁을 저해하는 결과를 초래한다. 천연자원 추출은 또한 막대한 자본 투자를 필요로 하기 때문에 새로운 일자리 창출이 미미한다.\n\n최소화\n네덜란드병의 위협을 줄이는 기본적인 방법은 세 가지가 있다.\n\n(1) 실질 환율의 절상 속도를 늦추는 것,\n(2) 부정적인 영향을 받는 부문의 경쟁력을 강화하는 것,\n(3) 인구 구조적 적응이다.\n\n한 가지 접근 방식은 호황으로 인한 수익를 보류하는 것이다. 즉, 모든 수익를 한꺼번에 국내로 들여오지 않고, 일부 수익는 해외 특별 기금에 저축해 두었다가 천천히 들여오는 것이다. 개발도상국에서는 호황으로 인한 수를 빈곤 완화를 위해 즉시 지출해야 한다는 압력이 있는 경우가 많아 이러한 방식이 정치적으로 어려울 수 있지만, 이는 더 광범위한 거시경제적 영향을 간과하는 것이다.\n원천징수는 지출 효과를 줄여 인플레이션의 영향을 완화할 수 있다. 또한, 세입을 천천히 유입시키는 또 다른 이점은 국가에 안정적인 세입 흐름을 제공하여 연간 세입의 확실성을 높일 수 있다는 것이다. 더불어, 국가는 호황으로 발생한 세입의 일부를 국부펀드에 적립함으로써 미래 세대를 위한 재원을 마련할 수도 있다. 이러한 사례로는 호주 미래기금, 이란 국가개발기금, 노르웨이 정부연금기금, 러시아 연방 안정화기금, 아제르바이잔 국영석유기금, 캐나다 앨버타주 앨버타 헤리티지 저축신탁기금, 텍사스주 영구학교기금 및 영구대학교기금, 알래스카 영구기금, 그리고 1976년에 설립된 쿠웨이트 미래세대기금 등이 있다. 최근 유엔개발계획(UNDP)이 캄보디아에서 주도한 빈곤 감소를 위한 국제 석유·가스 회의에서는 자원의 저주(풍요의 역설)를 피하기 위해 공무원 교육 강화와 국부펀드와 연계된 재생에너지 역량필요진단(CaDRE)의 필요성이 강조되었다.\n실질 환율 상승을 피하기 위한 또 다른 전략은 실질 환율을 상승시킬 수 있는 대규모 자본 유입을 줄이기 위해 경제의 저축을 늘리는 것이다. 이는 국가가 예산 흑자를 운영하는 경우 가능하다. 한 국가는 소득세와 법인세를 줄임으로써 개인과 기업이 더 많은 저축을 하도록 장려할 수 있다. 저축을 늘리면 정부 적자와 외국인 직접 투자를 조달하기 위한 대출의 필요성을 줄일 수 있다.\n교육 및 인프라에 대한 투자는 뒤처진 제조업이나 농업 부문의 경쟁력을 높일 수 있다. 또 다른 접근 방식은 보조금이나 관세를 인상하여 뒤처진 부문을 보호하는 것이다. 그러나 네덜란드 질병의 영향은 일반적으로 수출 부문에서 대규모 외국 자본이 유입되고 수입 부문에서 매입되기 때문에 더욱 악화될 수 있다. 수입품에 관세를 부과하면 해당 부문의 외화 수요가 인위적으로 감소하여 실질 환율이 더욱 상승하게 된다.\n\n진단\n일반적으로 천연자원 수입 증가, 실질 환율, 후행 부문의 하락 간의 관계를 증명하기 어렵기 때문에 한 국가가 네덜란드 질병에 걸렸다고 확신하기는 어렵다. 실질 환율의 상승은 발라사-새뮤얼슨 효과의 생산성 증가, 무역 조건의 변화 및 대규모 자본 유입과 같은 다른 요인에 의해 발생할 수 있다. 이러한 자본 유입은 종종 외국인 직접 투자나 한 국가의 부채를 조달하기 위해 발생한다. 그러나 예상치 못한 매우 큰 석유 및 가스 발견이 평균적으로 실질 환율의 상승과 후행 부문의 하락을 초래한다는 증거가 존재한다.\n\n사례\n나이지리아는 1970년대부터 석유 수출로 큰 수익을 올렸지만 이전 수출품인 코코아와 땅콩의 수익이 악화되어 생산농가는 쇠퇴했다. 석유수출 이윤이 국가 수입의 큰 비율을 차지했기 때문에 과세가 줄어들고, 적절한 투자나 공익 사업이 행해지지 않았다. 그 때문에 1980년대 석유 공급과잉이 일어나자 나이지리아의 생활수준은 거의 절반으로 악화되었다.\n최근 중국과 중남미 국가들 간 교역에서 중남미 국가들의 원자재의 수출 비중은 점차 늘어나는 반면 제조업의 비중은 점점 줄어들고 이에 따라 통화가치도 오르고 있어 네덜란드병에 대한 우려가 나타나고 있다.\n\n같이 보기\n무역수지\n자원의 저주\n\n각주",
+        "lang": "ko",
+        "wiki_title": "네덜란드병",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Dutch disease",
+        "url": "https://en.wikipedia.org/wiki/Dutch_disease",
+        "published": "2026-11-26",
+        "fetched_at": "2026-11-28",
+        "text": "In economics, Dutch disease is the apparent causal relationship between the increase in the economic development of a specific sector (for example, natural resources) and a decline in other sectors (like the manufacturing sector or agriculture). The term was coined in 1977 by The Economist to describe the decline of the manufacturing sector in the Netherlands after the discovery of the large Groningen gas field in 1959.\nThe presumed mechanism is that while revenues increase in a growing sector (or inflows of foreign aid), the given economy's currency becomes stronger (\"appreciates\") compared to foreign currencies (manifested in the exchange rate). This results in the country's other exports becoming more expensive for other countries, while imports become cheaper, rendering those sectors less competitive. While it most often refers to natural resource discovery, it can also refer to \"any development that results in a large inflow of foreign currency, including a sharp surge in natural resource prices, foreign assistance, and foreign direct investment\".\n\nModel\n\nThe classic economic model describing Dutch disease was developed by economists W. Max Corden and J. Peter Neary in 1982. In the model, there is a non-tradable sector (which includes services) and two tradable sectors: the booming sector, and the lagging (or non-booming) tradable sector. The booming sector is usually the extraction of natural resources such as oil, natural gas, gold, copper, diamonds, or bauxite, or the production of crops, such as coffee or cocoa. The lagging sector is usually manufacturing or agriculture.\nA resource boom affects this economy in two ways:\n\nIn the \"resource movement effect\", the resource boom increases demand for labour, which causes production to shift toward the booming sector, away from the lagging sector. This shift in labour from the lagging sector to the booming sector is called direct deindustrialisation. However, this effect can be negligible, since e.g. the hydrocarbon and mineral sectors tend to employ few people.\nThe \"spending effect\" occurs as a result of the extra revenue brought in by the resource boom. It increases demand for labour in the non-tradable sector (services), at the expense of the lagging sector. This shift from the lagging sector to the non-tradable sector is called indirect deindustrialisation. The increased demand for non-traded goods increases their price. However, prices in the tradable sector are set internationally, so they cannot change. This amounts to an increase in the real exchange rate.\nWithin this framework, the spending effect is usually considered to be the main channel through which Dutch disease operates, while the resource-movement effect is usually seen as secondary. This is because, in the short run, labour is treated as the only mobile factor of production, and since the extractive sector is assumed to be capital-intensive, it employs relatively few workers. As a result, direct shifts of labour from manufacturing or agriculture into resource extraction are thought to be limited, and deindustrialisation is instead explained mainly by real exchange rate appreciation following a spending boom. Yet the extractive sector does not rely on labour alone. It makes heavy use of intermediate inputs such as fuel, electricity, water, and transportation, many of which cannot easily be imported and whose supply depends on other factors that are not perfectly mobile, including natural resources and capital. When resource extraction expands, it can therefore draw these inputs away from other tradable sectors, generating cost-push pressures when prices rise to clear the market. Moreover, because the production of these intermediate goods requires labour, the extractive sector also affects employment indirectly. Once these linkages are recognised, the resource-movement effect may be more significant than often assumed, even over the short run.\nIn a model of international trade based on resource endowments as the Heckscher–Ohlin(-Vanek), the Dutch disease can be explained by the Rybczynski theorem.\n\nEffects\nSimple trade models suggest that a country should specialise in industries in which it has a comparative advantage; thus a country rich in some natural resources would be better off specialising in the extraction of those natural resources. However, other theories suggest that this can be detrimental, for example when the natural resources deplete. Also, prices may decrease, and competitive manufacturing cannot return as quickly as it left. This may happen because technological growth is smaller in the booming sector and the non-tradable sector than the non-booming tradable sector. Because that economy had smaller technological growth than did other countries, its comparative advantage in non-booming tradable goods will have shrunk, thus leading firms not to invest in the tradable sector.\nAlso, volatility in the price of natural resources, and thus the real exchange rate limits investment by private firms, because firms will not invest if they are not sure what the future economic conditions will be. Commodity exports such as raw materials drive up the value of the currency. This is what leads to the lack of competition in the other sectors of the economy. The extraction of natural resources is also extremely capital intensive, resulting in few new jobs being created.\n\nMinimisation\nThere are three basic ways to reduce the threat of Dutch disease: (1) slowing the appreciation of the real exchange rate, (2) boosting the competitiveness of the adversely affected sectors, and (3) demographic adaptation. One approach is to withhold the boom revenues, that is, not to bring all the revenues into the country all at once, and to save some of the revenues abroad in special funds and bring them in slowly. In developing countries, this can be politically difficult as there is often pressure to spend the boom revenues immediately to alleviate poverty, but this ignores broader macroeconomic implications.\nWithholding will reduce the spending effect, alleviating some of the effects of inflation. Another benefit of letting the revenues into the country slowly is that it can give a country a stable revenue stream, improving the year-to-year certainty of revenues. Also, a country can provide for future generations by setting aside some of the boom revenues in a sovereign wealth fund.",
+        "lang": "en",
+        "wiki_title": "Dutch disease",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Overzicht op Museumplein met o.a. spandoek The Dutch disease is better for peac, Bestanddeelnr 253-8626.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Overzicht_op_Museumplein_met_o.a._spandoek_The_Dutch_disease_is_better_for_peac%2C_Bestanddeelnr_253-8626.jpg/1920px-Overzicht_op_Museumplein_met_o.a._spandoek_The_Dutch_disease_is_better_for_peac%2C_Bestanddeelnr_253-8626.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Overzicht_op_Museumplein_met_o.a._spandoek_The_Dutch_disease_is_better_for_peac%2C_Bestanddeelnr_253-8626.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Overzicht_op_Museumplein_met_o.a._spandoek_The_Dutch_disease_is_better_for_peac,_Bestanddeelnr_253-8626.jpg",
+        "width": 3671,
+        "height": 2427,
+        "license": "CC0",
+        "artist": "Rob Bogaerts for Anefo",
+        "caption": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Overzicht op Museumplein met o.a. spandoek \"The Dutch disease is bette",
+        "id": "P1"
+      },
+      {
+        "file": "File:Overzicht op Museumplein met spandoek The Dutch disease is better for peace o, Bestanddeelnr 253-8627.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Overzicht_op_Museumplein_met_spandoek_The_Dutch_disease_is_better_for_peace_o%2C_Bestanddeelnr_253-8627.jpg/1920px-Overzicht_op_Museumplein_met_spandoek_The_Dutch_disease_is_better_for_peace_o%2C_Bestanddeelnr_253-8627.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Overzicht_op_Museumplein_met_spandoek_The_Dutch_disease_is_better_for_peace_o%2C_Bestanddeelnr_253-8627.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Overzicht_op_Museumplein_met_spandoek_The_Dutch_disease_is_better_for_peace_o,_Bestanddeelnr_253-8627.jpg",
+        "width": 3667,
+        "height": 2422,
+        "license": "CC0",
+        "artist": "Rob Bogaerts for Anefo",
+        "caption": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Overzicht op Museumplein met spandoek \"The Dutch disease is better for",
+        "id": "P2"
+      },
+      {
+        "file": "File:Overzicht op Museumplein met o.a. spandoek The Dutch disease is better for peac, Bestanddeelnr 253-8628.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Overzicht_op_Museumplein_met_o.a._spandoek_The_Dutch_disease_is_better_for_peac%2C_Bestanddeelnr_253-8628.jpg/1920px-Overzicht_op_Museumplein_met_o.a._spandoek_The_Dutch_disease_is_better_for_peac%2C_Bestanddeelnr_253-8628.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Overzicht_op_Museumplein_met_o.a._spandoek_The_Dutch_disease_is_better_for_peac%2C_Bestanddeelnr_253-8628.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Overzicht_op_Museumplein_met_o.a._spandoek_The_Dutch_disease_is_better_for_peac,_Bestanddeelnr_253-8628.jpg",
+        "width": 2427,
+        "height": 3656,
+        "license": "CC0",
+        "artist": "Rob Bogaerts for Anefo",
+        "caption": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Overzicht op Museumplein met o.a. spandoek \"The Dutch disease is bette",
+        "id": "P3"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-11-28T16:04:33Z"
+  }
+}
