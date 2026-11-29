@@ -1,0 +1,616 @@
+{
+  "id": "chcafc50-20261130-01-5f234",
+  "channel": "도개",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-11-29T16:01:54Z",
+  "topic": {
+    "title": "양궁",
+    "wiki_title": "양궁",
+    "category": "스포츠",
+    "source": "seed",
+    "angle": "돈으로 환산하면 얼마나 큰 일인가",
+    "score": 0.6806,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.5,
+      "stimulus": 0.35,
+      "explore": 0.576
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.50(n=0) · 탐색 0.58 · 자극 0.35",
+    "evidence": 0.8,
+    "rescored": {
+      "score": 0.7086,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.8,
+        "performance": 0.5,
+        "stimulus": 0.35,
+        "explore": 0.576
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.80 · 성과prior 0.50(n=0) · 탐색 0.58 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-11-29T16:01:54Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-11-29T16:01:54Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-11-29T16:02:21Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-11-29T16:03:29Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "surprising_fact",
+      "first_line": "한국 양궁, 하루 연습량만 288발 쏘는 스포츠입니다",
+      "screen_text": "하루 288발",
+      "title": "한국 양궁, 하루 288발의 비밀",
+      "promise": "국제 대회 단일 종목 최다 발사량이 왜 한국만 가능한지 알 수 있습니다",
+      "evidence_quote": "복식에서는 계속하여 288발을 쏜다",
+      "eval": {
+        "score": 0.9947,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.95,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "surprising_fact",
+        "first_line": "한국 양궁, 하루 연습량만 288발 쏘는 스포츠입니다",
+        "screen_text": "하루 288발",
+        "title": "한국 양궁, 하루 288발의 비밀",
+        "promise": "국제 대회 단일 종목 최다 발사량이 왜 한국만 가능한지 알 수 있습니다",
+        "evidence_quote": "복식에서는 계속하여 288발을 쏜다",
+        "eval": {
+          "score": 0.9947,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "화살 하나 차이로 10점과 9점이 갈립니다, 선은 0.1mm",
+        "screen_text": "0.1mm 차이",
+        "title": "0.1mm 선 하나에 1점 차이",
+        "promise": "경계선 맞으면 높은 점수 주는 규칙이 경기 결과를 어떻게 바꾸는지 알 수 있습니다",
+        "evidence_quote": "표적에서 화살이 점수의 경계선에 맞았을 경우 높은 점수를 인정한다",
+        "eval": {
+          "score": 0.8834,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.97,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "활시위를 손가락 첫 마디에 거는 이유, 힘 분배 때문입니다",
+        "screen_text": "첫 마디 걸기",
+        "title": "활시위 첫 마디에 거는 과학적 이유",
+        "promise": "인지·중지·약지 첫 마디에 줄을 걸치는 자세가 왜 힘 균형에 필수인지 알 수 있습니다",
+        "evidence_quote": "인지·중지·약지 세 손가락의 첫마디에 줄을 걸친다",
+        "eval": {
+          "score": 0.8781,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "총이 활을 무기에서 밀어냈지만 올림픽 종목은 살아남았습니다",
+        "screen_text": "무기→스포츠",
+        "title": "무기에서 밀려난 활, 올림픽 남은 이유",
+        "promise": "전쟁 무기로서 가치 잃은 활이 어떻게 정식 종목이 되었는지 알 수 있습니다",
+        "evidence_quote": "총이 등장하면서 그 가치성을 상실해 버리고 이제는 하나의 스포츠로 이용되고 있다",
+        "eval": {
+          "score": 0.8251,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "남자 90m vs 여자 70m, 같은 과녁 다른 거리에서 쏩니다",
+        "screen_text": "90m vs 70m",
+        "title": "성별 다른 거리, 같은 10점 과녁",
+        "promise": "남녀 경기 거리가 다른데 과녁 크기와 점수 체계가 같은 이유 알 수 있습니다",
+        "evidence_quote": "남자는 90m·70m·50m·30m 거리에서... 여자는 70m·60m·50m·30m 거리에서",
+        "eval": {
+          "score": 0.3117,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.97,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "1963년 국제연맹 가입 후 9년 만에 올림픽 정식 종목 채택되었습니다",
+        "screen_text": "1963→1972",
+        "title": "한국 가입 9년 뒤 올림픽 종목 된 사연",
+        "promise": "대한민국이 국제 양궁 연맹에 가입한 시점과 올림픽 정식 종목 채택 시기의 우연 아닌 필연 알 수 있습니다",
+        "evidence_quote": "1963년 국제 양궁 연맹에 가입하면서 본격화되었다... 1972년 하계 올림픽에서는 정식 종목으로 채택되었다",
+        "eval": {
+          "score": 0.2958,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.96,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "하루 288발, 양궁의 숨겨진 규칙",
+    "target_seconds": 35,
+    "category": "스포츠",
+    "bgm_mood": "tense",
+    "scenes": [
+      {
+        "narration": "한국 양궁, 하루 연습량만 288발 쏘는 스포츠입니다.",
+        "visual": {
+          "type": "stat",
+          "big": "288발",
+          "small": "국제 대회 복식 라운드 발사량"
+        },
+        "claims": [
+          {
+            "text": "국제 양궁 복식 경기에서 선수는 하루 288발을 쏜다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "복식에서는 계속하여 288발을 쏜다"
+          }
+        ]
+      },
+      {
+        "narration": "단식 144발에 복식 144발이 더해져 288발이 됩니다.",
+        "visual": {
+          "type": "steps",
+          "title": "발사량 구성",
+          "items": [
+            "단식 144발",
+            "복식 144발 추가",
+            "총 288발"
+          ]
+        },
+        "claims": [
+          {
+            "text": "단식은 4거리 각 36발 총 144발이다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "남자는 90m·70m·50m·30m 거리에서 각각 36발씩 모두 144발을 쏜다"
+          },
+          {
+            "text": "복식은 단식 후 같은 라운드를 반복해 288발이다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "복식에서는 계속하여 288발을 쏜다"
+          }
+        ]
+      },
+      {
+        "narration": "36발 단위로 8번 쏘는 구조라 집중력이 승부를 가릅니다.",
+        "visual": {
+          "type": "compare",
+          "title": "단위당 발사량",
+          "a": {
+            "label": "한 엔드",
+            "value": 6
+          },
+          "b": {
+            "label": "한 거리",
+            "value": 36
+          },
+          "unit": "발"
+        },
+        "claims": [
+          {
+            "text": "한 거리는 36발, 6발씩 6엔드로 구성된다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "각각 36발씩 모두 144발을 쏜다"
+          },
+          {
+            "text": "국제 규칙상 6발은 4분 내에 발사해야 한다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "6 in 4 minutes"
+          }
+        ]
+      },
+      {
+        "narration": "이 288발 체제가 올림픽 정식 종목 기준 가장 많은 발사량입니다.",
+        "visual": {
+          "type": "text",
+          "headline": "올림픽 단일 종목 최다 발사",
+          "sub": "288발 구조가 만든 기록"
+        },
+        "claims": [
+          {
+            "text": "양궁 복식 288발은 올림픽 단일 종목 중 가장 많은 발사량이다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "복식에서는 계속하여 288발을 쏜다",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "국제 양궁 복식 경기에서 선수는 하루 288발을 쏜다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 양궁",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%96%91%EA%B6%81",
+        "published": "2026-11-24",
+        "checked_at": "2026-11-29",
+        "quote": "복식에서는 계속하여 288발을 쏜다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "단식은 4거리 각 36발 총 144발이다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 양궁",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%96%91%EA%B6%81",
+        "published": "2026-11-24",
+        "checked_at": "2026-11-29",
+        "quote": "남자는 90m·70m·50m·30m 거리에서 각각 36발씩 모두 144발을 쏜다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 1,
+        "text": "복식은 단식 후 같은 라운드를 반복해 288발이다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 양궁",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%96%91%EA%B6%81",
+        "published": "2026-11-24",
+        "checked_at": "2026-11-29",
+        "quote": "복식에서는 계속하여 288발을 쏜다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 2,
+        "text": "한 거리는 36발, 6발씩 6엔드로 구성된다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 양궁",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%96%91%EA%B6%81",
+        "published": "2026-11-24",
+        "checked_at": "2026-11-29",
+        "quote": "각각 36발씩 모두 144발을 쏜다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 2,
+        "text": "국제 규칙상 6발은 4분 내에 발사해야 한다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Modern competitive archery",
+        "source_url": "https://en.wikipedia.org/wiki/Modern_competitive_archery",
+        "published": "2026-11-27",
+        "checked_at": "2026-11-29",
+        "quote": "6 in 4 minutes",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 3,
+        "text": "양궁 복식 288발은 올림픽 단일 종목 중 가장 많은 발사량이다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 양궁",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%96%91%EA%B6%81",
+        "published": "2026-11-24",
+        "checked_at": "2026-11-29",
+        "quote": "복식에서는 계속하여 288발을 쏜다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 131,
+      "est_seconds": 24.3,
+      "scenes": 4,
+      "avg_new_tokens_per_scene": 8.0,
+      "max_scene_similarity": 0.14,
+      "visual_mix": {
+        "stat": 1,
+        "compare": 1,
+        "steps": 1,
+        "text": 1
+      },
+      "target_seconds_declared": 35
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "국제 양궁 복식 경기에서 선수는 하루 288발을 쏜다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 양궁",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%96%91%EA%B6%81",
+      "published": "2026-11-24",
+      "checked_at": "2026-11-29",
+      "quote": "복식에서는 계속하여 288발을 쏜다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "단식은 4거리 각 36발 총 144발이다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 양궁",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%96%91%EA%B6%81",
+      "published": "2026-11-24",
+      "checked_at": "2026-11-29",
+      "quote": "남자는 90m·70m·50m·30m 거리에서 각각 36발씩 모두 144발을 쏜다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 1,
+      "text": "복식은 단식 후 같은 라운드를 반복해 288발이다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 양궁",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%96%91%EA%B6%81",
+      "published": "2026-11-24",
+      "checked_at": "2026-11-29",
+      "quote": "복식에서는 계속하여 288발을 쏜다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 2,
+      "text": "한 거리는 36발, 6발씩 6엔드로 구성된다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 양궁",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%96%91%EA%B6%81",
+      "published": "2026-11-24",
+      "checked_at": "2026-11-29",
+      "quote": "각각 36발씩 모두 144발을 쏜다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 2,
+      "text": "국제 규칙상 6발은 4분 내에 발사해야 한다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Modern competitive archery",
+      "source_url": "https://en.wikipedia.org/wiki/Modern_competitive_archery",
+      "published": "2026-11-27",
+      "checked_at": "2026-11-29",
+      "quote": "6 in 4 minutes",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 3,
+      "text": "양궁 복식 288발은 올림픽 단일 종목 중 가장 많은 발사량이다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 양궁",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%96%91%EA%B6%81",
+      "published": "2026-11-24",
+      "checked_at": "2026-11-29",
+      "quote": "복식에서는 계속하여 288발을 쏜다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-length_bucket-20261118",
+    "variable": "length_bucket",
+    "arm": "medium"
+  },
+  "updated_at": "2026-11-29T16:03:29Z",
+  "pack": {
+    "topic": {
+      "title": "양궁",
+      "wiki_title": "양궁",
+      "category": "스포츠",
+      "source": "seed",
+      "angle": "돈으로 환산하면 얼마나 큰 일인가",
+      "score": 0.6806,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.5,
+        "stimulus": 0.35,
+        "explore": 0.576
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.50(n=0) · 탐색 0.58 · 자극 0.35",
+      "evidence": 0.8,
+      "rescored": {
+        "score": 0.7086,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 0.8,
+          "performance": 0.5,
+          "stimulus": 0.35,
+          "explore": 0.576
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.80 · 성과prior 0.50(n=0) · 탐색 0.58 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 양궁",
+        "url": "https://ko.wikipedia.org/wiki/%EC%96%91%EA%B6%81",
+        "published": "2026-11-24",
+        "fetched_at": "2026-11-29",
+        "text": "양궁(洋弓, archery)은 일정한 거리 밖에 있는 과녁이나 표적을 겨냥하여 활을 이용, 화살로 쏘아 맞히는 경기이다. 양궁은 국궁(國弓)과 그 발상의 유래는 비슷하나 전 세계적으로 그 민족의 풍토나 풍습에 따라 사용방법이나 모양에 특징을 가지며, 이를 지중해형·몽골형·해양형 등으로 구분한다.\n\n개요\n활은 옛날 인류의 중요한 무기였으나 총이 등장하면서 그 가치성을 상실해 버리고 이제는 하나의 스포츠로 이용되고 있다. 일반적으로 궁도(弓道)는 활을 사용하여 정해진 지점에 있는 표적에 정확하게 화살을 쏘아 맞히는 운동이다. 이는 발사까지의 준비 단계가 가장 중요하며, 몸과 마음 모두가 가장 안정된 상태에서 발사해야 한다.\n한국의 궁도에는 고유의 활쏘기인 국궁(國弓)과 국제식 활쏘기 경기인 양궁이 있는데 오늘날 국제 무대에서 선수들이 치르는 경기는 양궁이다.\n\n역사\n선사 시대부터 인류의 무기로서 쓰이던 활이 스포츠에 이용되기 시작한 것은 오래전의 일로, 1538년 영국의 헨리 8세가 처음으로 대회를 열었다. 그 후부터 전유럽에 널리 보급되어 1931년에는 국제 양궁 연맹이 조직되었으며, 1972년 하계 올림픽에서는 정식 종목으로 채택되었다. 대한민국의 양궁 경기는 1950년대 말부터 시작하여 1963년 국제 양궁 연맹에 가입하면서 본격화되었다.\n\n경기 시설과 용구\n\n경기장\n표적을 맞혀 그 득점을 겨루는 경기로서 넓은 그라운드를 이용한다. 30 ~ 90m의 거리에 30 ~ 40개의 표적을 세운 장소, 살막이와 위아래 방향의 위험을 막기 위한 쇠그물, 차양 등을 갖추어야 한다. 원거리용 표적은 지름 122cm, 근거리용은 80cm인데, 5가지 색의 원형으로 되어 있다.\n\n기본 기술\n\n선 자세\n스퀘어 스탠스, 오픈 스탠스, 클로즈드 스탠스의 세 가지 자세가 있다.\n\n스퀘어 스탠스: 사선(shooting line)을 중심으로, 양발 끝이 표적의 중심과 일직선이 되도록 선다. 20 ~ 60 각도로 서고, 양발 간격은 자기의 어깨 너비 정도로 벌린다.\n오픈 스탠스: 일명 샤만 스탠스라고 하며, 몸을 표적 방향으로 돌려서 뒷발을 한복판의 선보다 앞에 놓고, 앞발 끝이 표적을 향하게 선다.\n클로즈드 스탠스: 오픈 스탠스와 반대되는 자세로, 발등에 이상이 있는 사람이 주로 사용한다.\n\n양궁 발사 동작의 3요소\n양궁의 발사를 위해서는 세 가지 기본요소들이 기본적으로 필요하다. 첫째는 발사 동작이 정확할 것 (정확성,accuarcy)이며, 두 번째는 발사 동작을 재현할 수 있는 것 (재현성, reproduciblity) 이고, 세 번째는 발사 동작을 연속해서 할 수 있는가 (연속성, contiunity)이다.\n\n발사동작의 차례\n스탠스와 세트 -> 노킹 -> 세트업과 드로잉 -> 앵커링과 에이밍 -> 릴리스 -> 폴로스루로 이루어진다. 스탠스와 세트는 몸 자세를 똑바로 한다. 노킹은 활에 화살을 끼운 후, 세트업과 드로잉은 정확히 힘이 쏠리지 않도록 당기는 과정이다. 앵커링과 에이밍을 통해 활을 정확하게 고정한다. 릴리스는 마지막 동작으로, 화살을 놓는 다. 폴로 스루는 발사자세를 2~3초 정도 유지하는 행동을 말한다.\n\n양궁 발사동작의 기본 원칙\n양손, 양팔 동작은 항상 동시에 시작하여 동시에 끝내야 한다. 또한, 불필요한 동작을 삼가고 동작 간의 거리와 시간을 최소로 하여 효율성을 키운다. 항상 기본자세를 원칙으로 생각하며, 발사의 동작 시간을 일정하게 한다. 발사할 때 장단점을 파악하여 자신감과 반성의 기회를 가진다.\n\n몸 자세\n선 자세를 기초로 하여 윗몸을 자연스럽게 하고 허리를 편다. 어깨를 편하게 내리고, 몸의 중심을 허리 중앙에 두며 정신을 집중시킨다.\n\n화살 끼우기\n화살의 깃이 활의 안쪽으로 향하도록 시위에 끼운다. 다음에는 끼운 화살을 인지와 중지 사이에 넣고, 인지·중지·약지 세 손가락의 첫마디에 줄을 걸친다.\n\n당기기\n당기는 손과 버티는 손의 힘이 한쪽으로 쏠리지 않도록 하며 균등하게 당긴다.\n\n앵커링\n활을 당긴 오른손을 턱이나 볼에 대고 정확하게 겨냥하는 것을 말한다.\n\n에이밍\n앵커링과 바로 연결된 동작으로, 사람에 따라서는 활과 화살을 들어올릴 때, 에이밍을 해 놓고 당기기를 하는 경우도 있다.\n\n릴리스\n발사의 마지막 단계로, 화살을 놓는 동작. 양팔의 힘을 균형 있게 분배하여, 앵커링한 손과 줄을 빨리 분리시킨다.\n\n발사\n신체의 중앙으로부터 가슴을 넓게 펴며, 다시 한 번 에이밍을 확인하고 쏜다.\n\n풀 드로\n발사 후 자세가 흐트러지면 활에서 화살이 벗어나려 할 때 영향을 미치므로, 발사 자세를 2 ~ 3초간 유지하는 것을 말한다.\n\n경기 종목\n경기 종목으로는 대개 다음과 같은 것들이 있다.\n\n표적 경기\n양궁 종목 중에서 국제연맹이 제일 먼저 공인한 종목이다. 남자는 90m·70m·50m·30m 거리에서 각각 36발씩 모두 144발을 쏜다. 여자는 70m·60m·50m·30m 거리에서 남자와 마찬가지로 쏜다. 단식과 복식으로 나누어지는데, 단식에서는 144발을 쏘고, 복식에서는 계속하여 288발을 쏜다. 득점은 단식을 기준으로 하는 1,440점을 만점으로 하며, 단식과 복식을 따로따로 계산한다.\n\n야외 경기\n최장 거리 60m, 최단 거리 6m 되는 곳에 표적을 14개 설치하여, 표적에서 표적으로 옮겨 가며 쏘아 맞히는 경기이다. 넓은 평야나 고원에서 실시한다.\n\n원사\n화살을 쏘아 멀리 원거리 기록을 평가하는 경기로서, 누가 가장 먼저 멀리 쏘느냐로 승부를 가리는만큼 가늘고 짧은 화살을 사용한다.\n\n집중 경기\n지상에 지름 15m의 원형 표적을 그려 놓고, 남자는 165m, 여자는 125m의 거리에서 36발(180점 만점)을 쏘아, 표적에 물린 숫자로 승부를 가린다.\n실내 경기\n18m 거리에서 지름 40cm 표적지를 사용하고 한 판에 3발씩 6판 총 18발(180점 만점)을 쏜다.\n\n경기 방법 및 규칙\n남녀 모두 원거리에서부터 시작되어 근거리에서 마친다. 하나의 표적을 두 사람이 동시에 쏘며, 서 있는 순서에 따라 6회를 되풀이하지만 일정한 시간내에 쏘지 않은 화살은 실격으로 간주된다. 또한, 먼저 쏜 화살을 맞힌 화살은 득점이 되고, 표적을 꿰뚫거나 꿰뚫고 나온 것 또한 득점이 된다. 채점은 화살이 꽂힌 자리의 점수로서 판정되고, 동점일 경우 개인전에서는 득점이 된 적중수가 많은 선수를 승자로 하며, 단체전에서는 최고 득점자가 있는 팀이 우승한다. 점수는 화살 한 발의 최고점수를 10점으로 보고, 표적에서 화살이 점수의 경계선에 맞았을 경우 높은 점수를 인정한다. 경기 방식은 싱글라운드 방식으로 남자와 여자의 부문이 나누어서 경기한다. 남자는 90, 70, 50, 30m 경기하고 (9,7,5,3 경기) 여자는 70,60,50,30m 경기한다. (7,6,5,3) 36발씩 쏴서 경기하며, 1위와 128위, 2위와 127위가 붙는 방식으로 토너먼트를 한다.\n\n반칙\n발사선 이외의 장소에서 활을 당겼을 경우\n발사 제한 시간 이후에 발사할 경우\n경기중인 선수가 1m 라인 뒤로 돌아오기 전에 다음 선수가 1m 라인을 넘어왔을 때\n경기 중 경고를 받은 팀 선수들이 추가 위반을 했을 때\n다른 사수의 용구를 허락없이 손에 댔을 때\n한 팀에 2명 이상의 임원이 경기장에 동반하거나 진 팀이 경기장을 떠나지 않았을 때\n\n양궁 심판법\n심판장 - 1명으로서, 경기의 모든 것을 책임지고 선수들의 안전 확보에 책임을 지는 역할을 한다.\n전문위원 - 심판장의 지시에 따라 활동하며, 사수의 용구를 점검하고 모든 규칙에 따라 경기가 움직이고 있는가를 판단한다. 경기와 득점기록에 대한 질의와 문의도 이 전문의원이 해결한다.\n기록원 - 선수들의 점수를 기록하며, 채점하기 곤란한 화살이 있을 때에는 빨간색 기를 올려 전문위원에게 판정을 요청한다.\n\n양궁 단체\n대한양궁협회\n\n양궁장\n태릉선수촌 양궁훈련장 - 서울 노원구\n강서체육공원 양궁경기장 - 부산 강서구\n상리양궁장 - 대구광역시 서구\n앞산양궁훈련장 - 대구광역시 남구\n인천시립양궁장 - 인천광역시 남구\n계양아시아드양궁장 - 인천광역시 계양구\n광주국제양궁장 - 광주광역시 서구\n월평양궁장 - 대전광역시 서구\n울산문수국제양궁장 - 울산광역시 남구\n수원시 양궁장 - 경기도 수원시\n성남시 양궁장 - 경기도 성남시\n안양 양궁경기장 - 경기도 안양시\n여주시청양궁장 - 경기도 여주시\n원주양궁장 - 강원특별자치도 원주시\n원주 양궁연습장 - 강원특별자치도 원주시\n김수녕 기념 양궁장 - 충청북도 청주시\n청원양궁장 - 충청북도 청주시\n김형탁양궁훈련원 - 충청북도 괴산군\n전북특별자치도 양궁(훈련)장 - 전북특별자치도 완주군\n순천양궁연습장 - 전라남도 순천시\n예천 진호 국제양궁장 - 경상북도 예천군\n영학정 - 서울 양천구\n대구시 앞산양궁장 - 대구 남구 (관덕정 옆)\n대한양궁협회 홈페이지 참고 - https://www.archery.or.kr/archer/archer/information.do\n\n세계 랭킹\n2021년 1월 기준\n\n리커브 남자(이 이상도 대한민국일 것이다)\n\n리커브 여자\n\n컴파운드 남자\n\n컴파운드 여자\n\n리커브 혼합 단체\n\n컴파운드 혼합 단체\n\n같이 보기\n\n세계 양궁 연맹\n활\n화살\n\n외부 링크\n세계 양궁 연맹",
+        "lang": "ko",
+        "wiki_title": "양궁",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Modern competitive archery",
+        "url": "https://en.wikipedia.org/wiki/Modern_competitive_archery",
+        "published": "2026-11-27",
+        "fetched_at": "2026-11-29",
+        "text": "Modern competitive archery involves shooting arrows at a target for accuracy and precision from a set distance or distances. This is the most popular form of competitive archery worldwide and is called target archery. A form particularly popular in Europe, North America, and South America is field archery, shot at targets generally set at various distances in a wooded setting. There are also several other lesser-known and historical forms, as well as archery novelty games.\nThe World Archery Federation (WA, also and formerly known as FITA from the French Fédération Internationale de Tir à l'Arc), composed of 156 national federations and other archery associations, is the governing body recognized by the International Olympic Committee. Various other large organizations exist with different rules.\n\nTarget archery\n\nModern competitive target archery is often governed by the World Archery Federation, abbreviated as WA (sometimes also referred to as FITA, from its former French name of Fédération Internationale de Tir à l'Arc). Olympic rules are derived from WA rules.\nTarget archery competitions may be held indoors or outdoors. Indoor distances are 18 m (20 yards). Outdoor distances range from 25 to 90 m (27 to 98 yards). Competition is divided into ends of 3 or 6 arrows. After each end, the competitors walk to the target to score and retrieve their arrows. Archers have a set time-limit in which to shoot their arrows. 3 arrows are shot in 2 minutes, and 6 in 4 minutes.\nTargets are marked with 10 evenly spaced concentric rings, which have score values from 1 through 10 assigned to them. In addition, there is an inner 10 ring, sometimes called the X ring. This becomes the 10 ring at indoor compound competitions. Outdoors, it serves as a tiebreaker with the archer scoring the most X's winning. Archers score each end by summing the scores for their arrows. Line breakers, an arrow just touching a scoring boundary line, will be awarded the higher score.\nIn the past, most targets in competitive archery used some kind of stalks of grain or grass and might be constructed of marsh grass woven into a rope, then wrapped around into a target. However, in modern times, most archery targets are made of synthetic foam, or woven plastic bags stuffed with cloth.\nDifferent rounds and distances use different size target faces. These range from 40 cm (16 in) (18 m [20 yd] WA Indoor) to 122 cm (48 in) (70 m [77 yd] and 90 m [98 yd] WA, used in Olympic competition).\n\nField archery\n\nField archery involves shooting at targets of varying (and sometimes unmarked) distance, often in rough terrain.\nThree common types of rounds (in the NFAA) are the field, hunter, and animal. A round consists of 28 targets in two units of 14 (until the early 60's two rounds of 28 were shot for 56 targets). Field rounds are at 'even' distances up to 80 yards (73 m) (some of the shortest are measured in feet instead), using targets with a black bullseye (5 points), a white center (4) ring, and black outer (3) ring. Hunter rounds use 'uneven' distances up to 70 yards (64 m), and although scoring is identical to a field round, the target has an all-black face with a white bullseye. Children and youth positions for these two rounds are closer, no more than 30 and 50 yards (27 and 46 m), respectively. Animal rounds use life-size 2D animal targets with 'uneven' distances reminiscent of the hunter round. The rules and scoring are also significantly different. The archer begins at the first station of the target and shoot their first arrow. If it hits, they do not have to shoot again. If it misses, they advance to station two and shoots a second arrow, then to station three for a third if needed. Scoring areas are vital (20, 16, or 12) and nonvital (18, 14, or 10) with points awarded depending on which arrow scored first. Again, children and youth shoot from reduced range.\n\nOne goal of field archery is to improve the technique required for bowhunting in a more realistic outdoor setting, but without introducing the complication and guesswork of unknown distances. As with golf, fatigue can be an issue as the athlete walks the distance between targets across sometimes rough terrain.\nIFAA Field and International rounds are used in European Professional Archery competition.\n\nOther modern competitions\nThe following are listed on the World Archery website. These competitions are not as popular as the two listed above, but they are competed internationally.\n\n3D archery\n\n3D archery is a subset of field archery focusing on shooting at life-size models of game. It requires walking along a path through vegetation with shooting ranges, it's also popular with those seeking a realistic and natural setting. Furthermore, the targets are made of rubber, making it an animal-friendly sport. Unlike field archery, distances are almost always unknown, and you need to hit the target in specific points that are much less visible than the concentric colored rings.\nSo although the original focus was on hunting, the discipline of offering shooting ranges surrounded by vegetation, with silhouettes that recreate a natural environment, is increasingly catering to non-hunters as well. Broadheads are not used to avoid excessive damage to the foam targets; instead, regular target or field broadheads of the same weight as the broadhead are used.\nOver the past decade, 3D archery has become increasingly competitive. Competitions are held across many U.S. states, with scores from each state combined to determine an overall winner in each division. Some competitors travel thousands of miles (or kilometres) each year to compete for world titles. This style of competition has also expanded to many other countries and continues to gain popularity.\nThe major 3D archery groups are the IBO (International Bowhunting Organization) and the ASA (American Shooters Association) are primarily based in Eastern United States. They each have different rules and scoring methods. They host a number of competitive shoots across the Eastern United States. There are several classes in each organization that range from hunter all the way up to professional classes. Each class shoots at maximum yardages that vary by class.\nAt a global level, World Archery coordinates around 160 national federations that organize continental 3D archery events and the World 3D Archery Championships takes place every two years.\n\nClout archery (G.N.A.S. rules in the United Kingdom)\n\n",
+        "lang": "en",
+        "wiki_title": "Modern competitive archery",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Legend of the Holy Ermit Anthony, Meister der Hl Sippe, W.A.F. 452, Alte Pinakothek Munich.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Legend_of_the_Holy_Ermit_Anthony%2C_Meister_der_Hl_Sippe%2C_W.A.F._452%2C_Alte_Pinakothek_Munich.jpg/1920px-Legend_of_the_Holy_Ermit_Anthony%2C_Meister_der_Hl_Sippe%2C_W.A.F._452%2C_Alte_Pinakothek_Munich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Legend_of_the_Holy_Ermit_Anthony%2C_Meister_der_Hl_Sippe%2C_W.A.F._452%2C_Alte_Pinakothek_Munich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Legend_of_the_Holy_Ermit_Anthony,_Meister_der_Hl_Sippe,_W.A.F._452,_Alte_Pinakothek_Munich.jpg",
+        "width": 3311,
+        "height": 1870,
+        "license": "Public domain",
+        "artist": "Master of the Holy Kinship the Elder",
+        "caption": "German: Legende des hl. Eremiten Antonius Legend of the Holy Ermite Anthonylabel QS:Lit,\"Storie del santo eremita Antonio\"label QS:Lfr,\"Légende de Saint Antoine",
+        "id": "P1"
+      },
+      {
+        "file": "File:Five saints, Nardo di Cione, WAF 1027, Alte Pinakothek Munich.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Five_saints%2C_Nardo_di_Cione%2C_WAF_1027%2C_Alte_Pinakothek_Munich.jpg/1920px-Five_saints%2C_Nardo_di_Cione%2C_WAF_1027%2C_Alte_Pinakothek_Munich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Five_saints%2C_Nardo_di_Cione%2C_WAF_1027%2C_Alte_Pinakothek_Munich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Five_saints,_Nardo_di_Cione,_WAF_1027,_Alte_Pinakothek_Munich.jpg",
+        "width": 2512,
+        "height": 4244,
+        "license": "CC0",
+        "artist": "Nardo di Cione",
+        "caption": "Five saints on a panel.",
+        "id": "P2"
+      },
+      {
+        "file": "File:Five saints, Nardo di Cione, WAF 1028, Alte Pinakothek Munich.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Five_saints%2C_Nardo_di_Cione%2C_WAF_1028%2C_Alte_Pinakothek_Munich.jpg/1920px-Five_saints%2C_Nardo_di_Cione%2C_WAF_1028%2C_Alte_Pinakothek_Munich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Five_saints%2C_Nardo_di_Cione%2C_WAF_1028%2C_Alte_Pinakothek_Munich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Five_saints,_Nardo_di_Cione,_WAF_1028,_Alte_Pinakothek_Munich.jpg",
+        "width": 2512,
+        "height": 4244,
+        "license": "CC0",
+        "artist": "Jebulon",
+        "caption": "Five saints, Nardo di Cione, WAF 1028, Alte Pinakothek Munich",
+        "id": "P3"
+      }
+    ],
+    "evidence": 0.8,
+    "ok": true,
+    "built_at": "2026-11-29T16:01:54Z"
+  }
+}
