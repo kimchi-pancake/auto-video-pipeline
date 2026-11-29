@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20261127-02-d1525",
   "channel": "도개",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-11-26T16:07:00Z",
   "topic": {
     "title": "성덕대왕신종",
@@ -85,6 +85,11 @@
       "status": "SCHEDULED",
       "at": "2026-11-26T16:15:18Z",
       "note": "예약공개 11-29 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-11-29T20:34:17Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -678,7 +683,7 @@
     "variable": "length_bucket",
     "arm": "short"
   },
-  "updated_at": "2026-11-26T16:15:18Z",
+  "updated_at": "2026-11-29T20:34:17Z",
   "pack": {
     "topic": {
       "title": "성덕대왕신종",
