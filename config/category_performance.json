@@ -1,19 +1,12 @@
 {
   "웃짬": {
-    "computed_at": "2026-11-23T02:24:35+00:00",
-    "long": [
-      {
-        "category": "부부갈등",
-        "count": 1,
-        "avg_views": 1.0,
-        "avg_retention": 0.0
-      }
-    ],
+    "computed_at": "2026-11-30T03:14:15+00:00",
+    "long": [],
     "shorts": [
       {
         "category": "물가금리",
         "count": 1,
-        "avg_views": 12.0,
+        "avg_views": 13.0,
         "avg_retention": 97.98
       },
       {
@@ -41,21 +34,9 @@
         "avg_retention": 9.62
       },
       {
-        "category": "부부갈등",
-        "count": 1,
-        "avg_views": 1.0,
-        "avg_retention": 0.0
-      },
-      {
-        "category": "복수사이다",
-        "count": 1,
-        "avg_views": 1.0,
-        "avg_retention": 0.0
-      },
-      {
         "category": "직장생활",
-        "count": 3,
-        "avg_views": 1.3333333333333333,
+        "count": 2,
+        "avg_views": 1.5,
         "avg_retention": 0.0
       },
       {
@@ -73,14 +54,8 @@
     ]
   },
   "도개": {
-    "computed_at": "2026-11-23T02:24:35+00:00",
+    "computed_at": "2026-11-30T03:14:15+00:00",
     "long": [
-      {
-        "category": "부부갈등",
-        "count": 1,
-        "avg_views": 1.0,
-        "avg_retention": 3.65
-      },
       {
         "category": "손주문제",
         "count": 1,
@@ -90,23 +65,11 @@
       {
         "category": "수면건강",
         "count": 1,
-        "avg_views": 11.0,
-        "avg_retention": 0.0
-      },
-      {
-        "category": "이웃분쟁",
-        "count": 1,
-        "avg_views": 1.0,
+        "avg_views": 5.0,
         "avg_retention": 0.0
       },
       {
         "category": "연애감정",
-        "count": 1,
-        "avg_views": 1.0,
-        "avg_retention": 0.0
-      },
-      {
-        "category": "복수사이다",
         "count": 1,
         "avg_views": 1.0,
         "avg_retention": 0.0
@@ -120,18 +83,6 @@
     ],
     "shorts": [
       {
-        "category": "직장생활",
-        "count": 3,
-        "avg_views": 38.333333333333336,
-        "avg_retention": 126.12666666666667
-      },
-      {
-        "category": "부부갈등",
-        "count": 1,
-        "avg_views": 123.0,
-        "avg_retention": 100.54
-      },
-      {
         "category": "제조산업",
         "count": 1,
         "avg_views": 302.0,
@@ -142,12 +93,6 @@
         "count": 1,
         "avg_views": 15.0,
         "avg_retention": 61.71
-      },
-      {
-        "category": "갑질사건",
-        "count": 1,
-        "avg_views": 34.0,
-        "avg_retention": 61.4
       },
       {
         "category": "우주과학",
@@ -162,34 +107,28 @@
         "avg_retention": 40.995
       },
       {
-        "category": "복수사이다",
+        "category": "직장생활",
         "count": 2,
-        "avg_views": 35.0,
-        "avg_retention": 36.195
-      },
-      {
-        "category": "생활편의",
-        "count": 1,
-        "avg_views": 34.0,
-        "avg_retention": 36.12
-      },
-      {
-        "category": "층간소음",
-        "count": 1,
-        "avg_views": 51.0,
-        "avg_retention": 30.28
+        "avg_views": 22.5,
+        "avg_retention": 27.575
       },
       {
         "category": "이웃분쟁",
-        "count": 4,
-        "avg_views": 14.0,
-        "avg_retention": 19.1025
+        "count": 1,
+        "avg_views": 2.0,
+        "avg_retention": 23.67
       },
       {
-        "category": "반전인생",
+        "category": "복수사이다",
         "count": 1,
-        "avg_views": 126.0,
-        "avg_retention": 13.43
+        "avg_views": 65.0,
+        "avg_retention": 21.69
+      },
+      {
+        "category": "생활편의",
+        "count": 2,
+        "avg_views": 17.0,
+        "avg_retention": 18.06
       },
       {
         "category": "첨단기술",
@@ -198,21 +137,15 @@
         "avg_retention": 6.59
       },
       {
-        "category": "부모자식갈등",
+        "category": "층간소음",
         "count": 1,
         "avg_views": 1.0,
         "avg_retention": 0.0
       },
       {
-        "category": "스트레스",
+        "category": "갑질사건",
         "count": 1,
-        "avg_views": 1.0,
-        "avg_retention": 0.0
-      },
-      {
-        "category": "수면건강",
-        "count": 1,
-        "avg_views": 3.0,
+        "avg_views": 0.0,
         "avg_retention": 0.0
       },
       {
