@@ -123,6 +123,14 @@
   "pending-47530": {
    "exp_id": "웃짬-length_bucket-20261118",
    "arm": "short"
+  },
+  "chcafc50-20261201-02-fa40b": {
+   "exp_id": "도개-length_bucket-20261118",
+   "arm": "short"
+  },
+  "pending-990314": {
+   "exp_id": "웃짬-length_bucket-20261118",
+   "arm": "medium"
   }
  },
  "history": []

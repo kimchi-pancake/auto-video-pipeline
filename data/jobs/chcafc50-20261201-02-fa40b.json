@@ -1,0 +1,737 @@
+{
+  "id": "chcafc50-20261201-02-fa40b",
+  "channel": "도개",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-11-30T16:04:43Z",
+  "topic": {
+    "title": "한글",
+    "wiki_title": "한글",
+    "category": "역사유산",
+    "source": "seed",
+    "angle": "실패에서 뒤집힌 반전",
+    "score": 0.6772,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.68,
+      "stimulus": 0.35,
+      "explore": 0.22
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.68(n=1) · 탐색 0.22 · 자극 0.35",
+    "evidence": 0.8,
+    "rescored": {
+      "score": 0.7052,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.8,
+        "performance": 0.68,
+        "stimulus": 0.35,
+        "explore": 0.22
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.80 · 성과prior 0.68(n=1) · 탐색 0.22 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-11-30T16:04:43Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-11-30T16:04:43Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-11-30T16:05:28Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-11-30T16:05:57Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "contrary_result",
+      "first_line": "반대파 7명을 가뒀는데도 한글은 450년이나 무시당했습니다",
+      "screen_text": "가둔 왕 vs 외면한 백성",
+      "title": "세종이 가뒀는데 왜 450년 천대받았나",
+      "promise": "창제 직후 강경 진압에도 불구하고 지배층이 한글을 '상것 글'로 외면한 구체적 이유",
+      "evidence_quote": "조선의 많은 선비들은 한글을 미천한 글자라고 무시하고 홀대했으며",
+      "eval": {
+        "score": 0.9627,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 0.5,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.93,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "contrary_result",
+        "first_line": "반대파 7명을 가뒀는데도 한글은 450년이나 무시당했습니다",
+        "screen_text": "가둔 왕 vs 외면한 백성",
+        "title": "세종이 가뒀는데 왜 450년 천대받았나",
+        "promise": "창제 직후 강경 진압에도 불구하고 지배층이 한글을 '상것 글'로 외면한 구체적 이유",
+        "evidence_quote": "조선의 많은 선비들은 한글을 미천한 글자라고 무시하고 홀대했으며",
+        "eval": {
+          "score": 0.9627,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "세종은 '백성 이롭게'라 했는데 양반들은 '벼슬아치만 늘린다' 했습니다",
+        "screen_text": "백성 vs 양반, 누가 이득?",
+        "title": "한글 창제, 백성 이득인가 양반 손해인가",
+        "promise": "최만리 상소문 속 '출세만 급급한 벼슬아치 양산' 주장이 드러낸 기득권의 진짜 계산",
+        "evidence_quote": "이두와는 달리 출세에만 급급한 벼슬아치들을 양산하여 학문의 발전을 쇠퇴시킬것이고",
+        "eval": {
+          "score": 0.9333,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "소리 나는 대로 적히는데 '가갸거겨' 순서가 아닙니다",
+        "screen_text": "기역 니은 아닌 진짜 순서",
+        "title": "훈민정음 해례본에만 있는 자모의 과학적 배열법",
+        "promise": "최세진이 1527년 정리하기 전까지 아무도 몰랐던 발음 기관 기반의 숨은 정렬 원리",
+        "evidence_quote": "훈민정음 제정 당시에 자모 낱자의 명칭을 무엇이라 했는지는 알 수 없다",
+        "eval": {
+          "score": 0.8512,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "갑오개혁으로 공용문자 됐어도 일제는 '조선어학회 사건'으로 탄압했습니다",
+        "screen_text": "공용문자 48년 만의 위기",
+        "title": "공식 문자 된 지 48년 만에 맞은 민족말살정책의 실체",
+        "promise": "1894년 제1공용문자 지위 획득 후 1942년 조선어학회 사건이 조작되기까지의 공백",
+        "evidence_quote": "갑오개혁이 단행된 1894년이 되어서야 형식적이나마 제1의 공용문자로서 지위를 획득했다... 일제강점기에는 조선어학회 사건(1942)이 조작되는 등",
+        "eval": {
+          "score": 0.8146,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "한글 반포식도 안 했고 중국에 부고에도 업적으로 안 적었습니다",
+        "screen_text": "자랑 안 한 세계 최초 문자",
+        "title": "세종이 한글 창제를 숨겨야 했던 외교적 이유",
+        "promise": "문화적 독립을 선언하는 새 문자 창제를 명나라 눈치 보며 비밀리 진행한 내막",
+        "evidence_quote": "새로운 문자 창제란 '문화적 독립'을 의미하는데... 외교적으로 심각한 문제를 야기할 소지가 있어 조심스럽게 진행했던 것이다",
+        "eval": {
+          "score": 0.3232,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "이두는 한자 알아야 쓰지만 한글은 몰라도 소리만 알면 씁니다",
+        "screen_text": "한자 선행 vs 소리만 알면",
+        "title": "이두와 한글, 똑같은 표음문자인데 운명 갈린 결정적 차이",
+        "promise": "표기법 일원성 없고 한자 교육 선행 필요한 이두 vs 소리틀 본뜬 자질문자 한글의 학습 장벽 비교",
+        "evidence_quote": "이두는 비록 한국어를 표기하는데 사용되었지만 한국어를 자신의 자유자재로 적을 수 없는 한계가 있었다... 한글은 홀소리와 닿소리 모두 소리틀을 본떠 만들었으며",
+        "eval": {
+          "score": 0.2955,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 0.5,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "한글, 450년 '상것 글'로 버려진 이유",
+    "target_seconds": 28,
+    "category": "역사유산",
+    "bgm_mood": "tense",
+    "scenes": [
+      {
+        "narration": "반대파 7명을 가뒀는데도 한글은 450년이나 무시당했습니다.",
+        "visual": {
+          "type": "stat",
+          "big": "450년",
+          "small": "창제 후 공식 지위까지 걸린 시간"
+        },
+        "claims": [
+          {
+            "text": "한글은 창제 후 약 450년간 공식 지위를 얻지 못했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "한글(훈민정음)은 창제된 이후 약 450년 동안 많은 시련을 겪었다"
+          }
+        ]
+      },
+      {
+        "narration": "1444년 2월 20일, 최만리 등 7명이 한글 반포 반대 상소를 올렸습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P3"
+        },
+        "claims": [
+          {
+            "text": "1444년 2월 20일 최만리 등 7명이 연명상소로 한글 반포를 반대했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "최만리는 신석조, 김문, 하위지, 송처검, 조근, 정창손과 함께 1444년 2월 20일에 연명상소(갑자상소)를 올려 한글 반포를 반대했다"
+          }
+        ]
+      },
+      {
+        "narration": "세종은 이들을 의금부에 가두고 정창손을 파직했지만 반대는 멈추지 않았습니다.",
+        "visual": {
+          "type": "steps",
+          "title": "세종의 강경 대응",
+          "items": [
+            "7명 하루 수감",
+            "정창손 파직",
+            "김문 곤장 100대"
+          ]
+        },
+        "claims": [
+          {
+            "text": "세종은 반대파 7명을 의금부에 하루 가두고 정창손을 파직했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "세종은 정창손을 파직시킴과 동시에 7명 전원을 의금부에 하루동안 가두어 버렸다"
+          },
+          {
+            "text": "김문은 입장 번복으로 곤장 100대를 맞았다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "김문은 석방된 후 곤장 100대를 맞았는데 이는 한글 반포에 대해 찬성하던 기존 입장을 번복하여 반대했음에 대한 처결이었다"
+          }
+        ]
+      },
+      {
+        "narration": "양반들은 한글을 '진서'인 한자에 맞선 '가짜 글', '언문'이라 부르며 철저히 외면했습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P1"
+        },
+        "claims": [
+          {
+            "text": "양반들은 한글을 '언문', '언서', '반절', '암클'이라 부르며 하대했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "당대의 양반들은 한자를 제외한 한글을 '언문'이라 칭하며 상것들이나 쓰는 글이라 하며 하대하였다"
+          },
+          {
+            "text": "한자를 '진서(진짜 글)'라 하고 한글을 '가짜 글'로 취급했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "한글을 '가짜글'이라는 의미를 부여하여 '언서(諺書)'라고 부르며 낮추어 보았는데, 이는 한자(漢字)를 진짜 글이라는 의미의 '진서(眞書)'라 부른데서 연유하였다"
+          }
+        ]
+      },
+      {
+        "narration": "1446년 반포 뒤에도 조선의 공식 문자는 한자였고, 1894년 갑오개혁이 되어서야 비로소 제1 공용 문자가 됐습니다.",
+        "visual": {
+          "type": "compare",
+          "title": "공용 문자 지위 획득",
+          "a": {
+            "label": "한글 반포",
+            "value": 1446
+          },
+          "b": {
+            "label": "공용 문자 지정",
+            "value": 1894
+          },
+          "unit": "년"
+        },
+        "claims": [
+          {
+            "text": "1446년 한글 반포 후에도 조선의 공식 문자는 한자였다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "조선의 공식문자는 여전히 한자였으며, 갑오개혁이 단행된 1894년이 되어서야 형식적이나마 제1의 공용문자로서 지위를 획득했다"
+          },
+          {
+            "text": "1894년 갑오개혁 때 비로소 제1 공용 문자가 됐다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "갑오개혁이 단행된 1894년이 되어서야 형식적이나마 제1의 공용문자로서 지위를 획득했다"
+          }
+        ]
+      },
+      {
+        "narration": "지배층이 소리글자를 '천한 것'으로 규정한 450년, 백성의 글은 권력 밖에서 살아남았습니다.",
+        "visual": {
+          "type": "text",
+          "headline": "권력 밖에서 살아남은 글",
+          "sub": ""
+        },
+        "claims": [
+          {
+            "text": "지배층의 외면 속에서도 한글은 민간에서 명맥을 이어갔다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "이런 가운데에서도 주시경, 최현배 등 많은 선각자들이 한글을 체계적으로 연구하여 한글의 우수성을 알리고 널리 보급하려는 노력은 꾸준히 이어졌다",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "한글은 창제 후 약 450년간 공식 지위를 얻지 못했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 한글",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B8%80",
+        "published": "2026-11-24",
+        "checked_at": "2026-11-30",
+        "quote": "한글(훈민정음)은 창제된 이후 약 450년 동안 많은 시련을 겪었다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "1444년 2월 20일 최만리 등 7명이 연명상소로 한글 반포를 반대했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 한글",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B8%80",
+        "published": "2026-11-24",
+        "checked_at": "2026-11-30",
+        "quote": "최만리는 신석조, 김문, 하위지, 송처검, 조근, 정창손과 함께 1444년 2월 20일에 연명상소(갑자상소)를 올려 한글 반포를 반대했다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "세종은 반대파 7명을 의금부에 하루 가두고 정창손을 파직했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 한글",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B8%80",
+        "published": "2026-11-24",
+        "checked_at": "2026-11-30",
+        "quote": "세종은 정창손을 파직시킴과 동시에 7명 전원을 의금부에 하루동안 가두어 버렸다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 2,
+        "text": "김문은 입장 번복으로 곤장 100대를 맞았다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 한글",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B8%80",
+        "published": "2026-11-24",
+        "checked_at": "2026-11-30",
+        "quote": "김문은 석방된 후 곤장 100대를 맞았는데 이는 한글 반포에 대해 찬성하던 기존 입장을 번복하여 반대했음에 대한 처결이었다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 3,
+        "text": "양반들은 한글을 '언문', '언서', '반절', '암클'이라 부르며 하대했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 한글",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B8%80",
+        "published": "2026-11-24",
+        "checked_at": "2026-11-30",
+        "quote": "당대의 양반들은 한자를 제외한 한글을 '언문'이라 칭하며 상것들이나 쓰는 글이라 하며 하대하였다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 3,
+        "text": "한자를 '진서(진짜 글)'라 하고 한글을 '가짜 글'로 취급했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 한글",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B8%80",
+        "published": "2026-11-24",
+        "checked_at": "2026-11-30",
+        "quote": "한글을 '가짜글'이라는 의미를 부여하여 '언서(諺書)'라고 부르며 낮추어 보았는데, 이는 한자(漢字)를 진짜 글이라는 의미의 '진서(眞書)'라 부른데서 연유하였다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C7",
+        "scene": 4,
+        "text": "1446년 한글 반포 후에도 조선의 공식 문자는 한자였다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 한글",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B8%80",
+        "published": "2026-11-24",
+        "checked_at": "2026-11-30",
+        "quote": "조선의 공식문자는 여전히 한자였으며, 갑오개혁이 단행된 1894년이 되어서야 형식적이나마 제1의 공용문자로서 지위를 획득했다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C8",
+        "scene": 4,
+        "text": "1894년 갑오개혁 때 비로소 제1 공용 문자가 됐다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 한글",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B8%80",
+        "published": "2026-11-24",
+        "checked_at": "2026-11-30",
+        "quote": "갑오개혁이 단행된 1894년이 되어서야 형식적이나마 제1의 공용문자로서 지위를 획득했다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C9",
+        "scene": 5,
+        "text": "지배층의 외면 속에서도 한글은 민간에서 명맥을 이어갔다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 한글",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B8%80",
+        "published": "2026-11-24",
+        "checked_at": "2026-11-30",
+        "quote": "이런 가운데에서도 주시경, 최현배 등 많은 선각자들이 한글을 체계적으로 연구하여 한글의 우수성을 알리고 널리 보급하려는 노력은 꾸준히 이어졌다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 288,
+      "est_seconds": 53.3,
+      "scenes": 6,
+      "avg_new_tokens_per_scene": 10.8,
+      "max_scene_similarity": 0.12,
+      "visual_mix": {
+        "text": 1,
+        "compare": 1,
+        "stat": 1,
+        "photo": 2,
+        "steps": 1
+      },
+      "target_seconds_declared": 28
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "한글은 창제 후 약 450년간 공식 지위를 얻지 못했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 한글",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B8%80",
+      "published": "2026-11-24",
+      "checked_at": "2026-11-30",
+      "quote": "한글(훈민정음)은 창제된 이후 약 450년 동안 많은 시련을 겪었다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "1444년 2월 20일 최만리 등 7명이 연명상소로 한글 반포를 반대했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 한글",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B8%80",
+      "published": "2026-11-24",
+      "checked_at": "2026-11-30",
+      "quote": "최만리는 신석조, 김문, 하위지, 송처검, 조근, 정창손과 함께 1444년 2월 20일에 연명상소(갑자상소)를 올려 한글 반포를 반대했다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "세종은 반대파 7명을 의금부에 하루 가두고 정창손을 파직했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 한글",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B8%80",
+      "published": "2026-11-24",
+      "checked_at": "2026-11-30",
+      "quote": "세종은 정창손을 파직시킴과 동시에 7명 전원을 의금부에 하루동안 가두어 버렸다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 2,
+      "text": "김문은 입장 번복으로 곤장 100대를 맞았다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 한글",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B8%80",
+      "published": "2026-11-24",
+      "checked_at": "2026-11-30",
+      "quote": "김문은 석방된 후 곤장 100대를 맞았는데 이는 한글 반포에 대해 찬성하던 기존 입장을 번복하여 반대했음에 대한 처결이었다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 3,
+      "text": "양반들은 한글을 '언문', '언서', '반절', '암클'이라 부르며 하대했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 한글",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B8%80",
+      "published": "2026-11-24",
+      "checked_at": "2026-11-30",
+      "quote": "당대의 양반들은 한자를 제외한 한글을 '언문'이라 칭하며 상것들이나 쓰는 글이라 하며 하대하였다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 3,
+      "text": "한자를 '진서(진짜 글)'라 하고 한글을 '가짜 글'로 취급했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 한글",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B8%80",
+      "published": "2026-11-24",
+      "checked_at": "2026-11-30",
+      "quote": "한글을 '가짜글'이라는 의미를 부여하여 '언서(諺書)'라고 부르며 낮추어 보았는데, 이는 한자(漢字)를 진짜 글이라는 의미의 '진서(眞書)'라 부른데서 연유하였다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C7",
+      "scene": 4,
+      "text": "1446년 한글 반포 후에도 조선의 공식 문자는 한자였다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 한글",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B8%80",
+      "published": "2026-11-24",
+      "checked_at": "2026-11-30",
+      "quote": "조선의 공식문자는 여전히 한자였으며, 갑오개혁이 단행된 1894년이 되어서야 형식적이나마 제1의 공용문자로서 지위를 획득했다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C8",
+      "scene": 4,
+      "text": "1894년 갑오개혁 때 비로소 제1 공용 문자가 됐다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 한글",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B8%80",
+      "published": "2026-11-24",
+      "checked_at": "2026-11-30",
+      "quote": "갑오개혁이 단행된 1894년이 되어서야 형식적이나마 제1의 공용문자로서 지위를 획득했다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C9",
+      "scene": 5,
+      "text": "지배층의 외면 속에서도 한글은 민간에서 명맥을 이어갔다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 한글",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B8%80",
+      "published": "2026-11-24",
+      "checked_at": "2026-11-30",
+      "quote": "이런 가운데에서도 주시경, 최현배 등 많은 선각자들이 한글을 체계적으로 연구하여 한글의 우수성을 알리고 널리 보급하려는 노력은 꾸준히 이어졌다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-length_bucket-20261118",
+    "variable": "length_bucket",
+    "arm": "short"
+  },
+  "updated_at": "2026-11-30T16:05:57Z",
+  "pack": {
+    "topic": {
+      "title": "한글",
+      "wiki_title": "한글",
+      "category": "역사유산",
+      "source": "seed",
+      "angle": "실패에서 뒤집힌 반전",
+      "score": 0.6772,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.68,
+        "stimulus": 0.35,
+        "explore": 0.22
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.68(n=1) · 탐색 0.22 · 자극 0.35",
+      "evidence": 0.8,
+      "rescored": {
+        "score": 0.7052,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 0.8,
+          "performance": 0.68,
+          "stimulus": 0.35,
+          "explore": 0.22
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.80 · 성과prior 0.68(n=1) · 탐색 0.22 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 한글",
+        "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B8%80",
+        "published": "2026-11-24",
+        "fetched_at": "2026-11-30",
+        "text": "한글은 한국어의 공식 표기 문자이며 세종대왕이 한국어를 표기하기 위하여 1443년 창제한 《훈민정음》을 20세기 초반부터 달리 이르는 명칭이다.\n‘한글’이란 이름은 주시경 등 국어연구학회 회원들이 지은 것으로 알려져 있다. 그 뜻은 ‘한나라의 글’, ‘큰글’, ‘세상에서 첫째가는 글’ 등으로 해석된다. 《훈민정음》의 별칭은 여럿인데, 한글 외에도 정음(正音), 언문(諺文), 언서(諺書), 가갸글 등이 있다.\n음소문자인 한글은 홀소리(모음)와 닿소리(자음) 모두 소리틀을 본떠 만들었으며 창제된 초기에는 닿소리 17개에 홀소리 11개, 총 28개였으나, 점차 4자(ㅿ, ㆁ, ㆆ, ㆍ)를 사용하지 않게 되어 현재는 홀소리 10자, 닿소리 14자만 쓰고 있다. 한글은 표음문자(소리글자)이자 자질문자로서 표의문자인 한자에 비해서 배우기 쉽고 읽고 쓰기가 편한 장점을 가지고 있다. 조선민주주의인민공화국(북한)에서는 '조선글'이라 부른다. 과거에는 세로쓰기를 하여 한 줄은 위에서 아래로 쓰고, 줄은 오른쪽에서 왼쪽으로 썼으나, 오늘날에는 왼쪽에서 오른쪽으로 쓰는 가로쓰기가 보편적이다.\n한글(훈민정음)은 창제된 이후 약 450년 동안 많은 시련을 겪었다. 조선의 많은 선비들은 한글을 미천한 글자라고 무시하고 홀대했으며 연산군은 한글 사용을 탄압하기도 했다. 조선의 공식문자는 여전히 한자였으며, 갑오개혁이 단행된 1894년이 되어서야 형식적이나마 제1의 공용문자로서 지위를 획득했다. 이후 일제강점기에는 조선어학회 사건(1942)이 조작되는 등 민족말살정책 하에 표준어와 한글 보급에 난관이 이어졌다.\n그러나 이런 가운데에서도 주시경, 최현배 등 많은 선각자들이 한글을 체계적으로 연구하여 한글의 우수성을 알리고 널리 보급하려는 노력은 꾸준히 이어졌다. 1908년 국어연구학회가 창립된 이래 여러 시련에도 불구하고 한글연구의 명맥은 꾸준히 이어졌으며, 한글날 제정, 사전편찬, 맞춤법 제정 등 많은 성과들을 일구어냈다. 광복후 '조선어학회'가 활동을 재개하였고 1949년에 '한글학회'로 개칭되면서 한글 표준화 사업등 많은 노력이 있었다. 그 결과 한글은 한국어를 표기하는 국어로서의 위상을 지키게 되었다.\n\n역사\n\n창제 이전\n한국은 삼국 시대부터 이두(吏讀)와 구결(口訣)을 써 왔다. 구결은 본래 한문에 구두(句讀)를 떼는 데 쓰기 위한 일종의 보조 편법에 지나지 않았고, 이두는 비록 한국어를 표기하는데 사용되었지만 한국어를 자신의 자유자재로 적을 수 없는 한계가 있었다. 그 표기법의 일원성(一元性)이 없어서 설사 이두로써 족하다 해도 한자교육이 선행되어야 했다. 이러한 문자 생활의 불편은 배우고 사용하기 쉬운 새로운 글자의 출현을 절실히 요구하고 있었다.\n\n한글 창제\n\n창제 이유\n이러한 사조가 세종 때에 특히 두드러져 드디어 1443년 음력 12월에 문자 혁명의 결실을 보게 되었다. 훈민정음 창제 취지는 세종이 손수 저술한 《훈민정음 해례본》 예의편(例義篇) 첫머리에 잘 나타나 있다. 한국어는 중국 말과 다르므로 한자를 가지고는 제대로 표기하기 어렵고 우리는 고유한 글자가 없어서 문자 생활의 불편이 매우 심했다.\n‘훈민정음’은 '백성을 가르치는 바른 소리'라는 뜻으로, 세종의 어제 서문과 정인지 서(序)에서 분명히 밝히고 있는바, 당시까지 한문 의존에 따른 어려움을 근본부터 극복하기 위해 한국어의 고유 문자로서 창제되었다.\n한편 훈민정음(이하 한글) 창제 5년 뒤에 《동국정운(東國正韻)》이 간행되는데, 당시 조선에서 통용되던 한자음을 중국어 원음으로 교정후 통일하기 위한 책으로서, 한글을 사용하여 이 책에 수록된 한자의 발음을 표기하였다. 따라서 세종의 한글 창제의 목적이 한자 및 한문의 폐지를 위한 것은 아니라고 보이며, 한글의 활용 범위가 상당히 넓었음을 짐작할 수 있다.\n\n신하들의 반대\n집현전 부제학 최만리는 신석조, 김문, 하위지, 송처검, 조근, 정창손과 함께 1444년 2월 20일에 연명상소(갑자상소)를 올려 한글 반포를 반대했다. 이들은 새로운 문자를 제작, 보급하는 일은 사대의 관례에 어긋나는 일로 오랑캐의 소행에 해당하며, 한글이란 시골촌부나 사용할만한 상스러운 문자이고, 이두와는 달리 출세에만 급급한 벼슬아치들을 양산하여 학문의 발전을 쇠퇴시킬것이고, 한글사용은 가벼운 재주를 부리는 것과 같아 정치에도 무익하고, 억울한 옥살이의 원인은 문맹(文盲)이 아니라 관리의 공정성에 있으며, 새로운 문자사용이란 널리 의논하고 매우 신중하고 거듭 신중해야 하는일이라 등등의 주장을 펼치며 반대했다.\n이에 대해 세종은 이두와 한글의 사용은 모두 백성을 이롭게 한다는 점에서 동일하다고 반박했고, 언어학과 음운학을 거론하며 이들의 주장을 모두 물리쳤다. 그러나 세종의 반박과 설득에도 불구하고 최만리를 비롯한 연명상소를 올린 7명이 지속적인 반대가 극심하자 세종은 정창손을 파직시킴과 동시에 7명 전원을 의금부에 하루동안 가두어 버렸다. 하옥된 7명은 다음날 석방되었으나 최만리는 이내 벼슬에서 물러난후 낙향하였다. 다만 김문(金汶)은 석방된 후 곤장 100대를 맞았는데 이는 한글 반포에 대해 찬성하던 기존 입장을 번복하여 반대했음에 대한 처결이었다.\n정찬손이 파직된 것은 세종의 뜻을 정면으로 거슬렀기 때문이다. 세종은 지난 1428년에 발생하여 충격을 준 패륜범죄의 재발을 막고자, 배우고 사용하기 쉬운 한글을 보급한후, 과거에 편찬했던 『삼강행실도』를 한글로 번역, 배포하여 백성들을 교화하고 계몽하고자 했다. 그러나 정창손은 과거에 『삼강행실도』를 배포했음에도 불구하고 큰 변화가 없었음을 거론하며, 삼강행실(三綱行實)의 실천 여부는 개인의 성품과 자질에 따른 문제이지 쉬운 문자로 쓴 책을 보급한다하여 달라질게 없다고 하며 한글 사용을 반대했다. 정창손의 발언은 유학적 가르침에 위배되는 것으로 격노한 세종은 파직을 명했던 것이다.\n야비하고 상스러운 문자라는 등의 표현을 사용하며 반대하는 것에 화가 난 세종은 평소답지 않게 왕으로서의 권위를 내세워 강하게 대처하는 실수를 하고 말았다. 그러나 이런 강경책 덕분인지 이후로는 적극적으로 한글에 대해 반대하는 신하가 없었으며 1446년 정식 반포 이후 단 한 건의 반대 상소도 남아 있지 않다. 세종은 최만리를 비롯한 일부 학자들과 달리 혁신적인 사고방식을 가지고 있었고 한글에 대한 자부심과 문자개혁 정책의 추진이 널리 백성들을 두루 이롭게 할 것이라는 신념이 있었다. 따라서 대소신료들의 반대를 무릅쓰고 이들을 하옥해가면서까지 자신이 창제한 새로운 글자를 더욱 연구하며 한글반포 작업을 추진하였다.\n\n한글 반포\n\n1446년 9월에 한글이 반포되었다. 세종은 한글을 창제한후에 약 3년간 실제 궁중에서 한글을 직접 사용하면서 문제점을 보완하고 다듬어 왔다. 성삼문, 신숙주, 최항, 정인지, 박팽년 등 집현전 학자들에게 명하여 해설서인 『훈민정음 해례본(訓民正音 解例本)』을 발간하도록 했으며 1444년 2월에 최항과 박팽년에게 『고금운회거요』의 한글번역을 명했다. 반포하기도 전에 『고금운회거요』의 번역을 시켰다는 것은 이미 '한글'의 완성도는 매우 높았으며 새 문자에 대한 자신감이 있었다는 뜻으로 보인다. 1445년(세종 27) 4월에는 한글을 처음으로 사용하여 악장(樂章)인 《용비어천가》를 편찬하고 1447년(세종 29) 5월에 간행하였다. 목판본 10권 5책 모두 125장에 달하는 서사시로서, 한글로 엮어진 책으로는 한국 최초의 것이 된다.\n한글을 반포한후에는 하급 관리를 뽑을 때 한글을 시험 과목에 추가하였고, ‘삼강행실’과 같은 국가 윤리를 한글로 풀어 백성들에게 가르치도록 하였는데 이 두가지 사항을 조선 최고의 법전인 경국대전에 명문화하였다. 사서(四書)를 한글로 번역하게했고 백성들이 관가에 제출하는 서류를 한글로 작성토록 했으며 형률 적용 과정에서 그 내용을 한글로 번역하여 알려 주도록 했다. 궁중의 여인들에게 모두 한글을 익히도록 하고 세종 자신은 조정의 대신과 기관에 한글로 글을 내리기도 했다. 이후로 민간과 조정의 일부 문서에서 한글을 사용하였다. 이러한 한글 보급 정책에 따라 한글은 점차 퍼져 나갔다.\n\n중국의 반응\n1539년 중종때 주양우(朱良佑)라는 자가 한글을 중국인에게 가르쳐 준 사실이 발각되어 처벌을 받았다는 것으로 보아 당대에는 새 문자 창제 사실을 중국에 적극적으로 알리지 않았던 것으로 보인다. 『동국정운』(1448)과 『홍무정운역훈』(1455)을 편찬하는등 여러사업을 진행했지만 세종은 한글 반포식을 거행하지 않았으며, 훗날 중국에 보내는 세종의 부고에도 훈민정음을 세종의 업적으로 언급하지 않았다. 새로운 문자 창제란 '문화적 독립'을 의미하는데, 이는 약소국이었던 조선이 당대 동아시아의 패권국가인 중국을 무시하고 한자 중심 세계를 공개적으로 거부하는 행위에 해당한다. 외교적으로 심각한 문제를 야기할 소지가 있어 조심스럽게 진행했던 것이다.\n중국(명나라)은 조선의 새로운 문자 창제에 대해서 정치적으로나 학문적으로나 공식적인 반응을 보이지 않았다. 철저히 무시한 것이다. 명나라의 내정도 그리 편치만은 않았다. 1368년에 태조 주원장이 명(明)을 건국한 이래 3대 영락제에 이르러 국력이 크게 융성하였으나 1435년에 정통제가 9살의 어린나이에 즉위한후 점차 침제되기 시작했다. 선대의 충신들이 사망하고 1442년에 섭정인 성효소황후 마저 죽자 환관 왕진이 권력을 잡고 전횡을 일삼으며 국정을 농단했다. 1449년에 정통제가 직접 참전했다가 황제가 적국에 생포당하는 중국역사상 전례없는 사건이 벌어지기도 했다. 정통제는 생환후 태상황이 되어 유폐된채 지내다가 1457년에 쿠데타(탈문의 변)를 통해 복위하는 등에 일련의 사건들이 있었으며 이후의 황제들도 치세가 그리 순탄치만은 못했다.\n\n자모 낱자 명칭\n훈민정음 제정 당시에 자모 낱자의 명칭을 무엇이라 했는지는 알 수 없다. <훈민정음 해례본>에는 이에 대한 언급이 없기 때문이다. 문서나 교재를 통해 한글을 교육할때에는 개별 명칭이 굳이 필요없지만 말로 설명하고자 할때는 명칭이 필요하게 된다. 그러나 이에 대해서 특별히 언급한 당대의 문헌이 존재하지 않는다. 처음으로 자모 명칭에 대해 언급한 문헌은 1527년에 최세진이 쓴 《훈몽자회》이다.\n이 책은 아동들의 한자 공부를 위해 저술한 학습서인데 이 책의 말머리에 〈언문자모(諺文字母)〉란 제목 아래 한글자모에 관한 설명과 자모의 운용 원리에 대한 설명이 있으며, 한글 자모 낱자의 명칭을 한자의 음과 훈을 이용하여 달아놓았고 자모낱자의 순서등도 기록해놓았다. 자모 낱자의 명칭은 각 글자 밑에, 기역 其役, 니은 尼隱, 디귿 池○末, 리을 梨乙, 미음 眉音, 비읍 非邑, 시옷 時○衣, 이응 異凝”, “키 ○箕, 티 治, 피 皮, 지 之, 치 齒, 而, 이 伊, 히 屎”, “아 阿, 야 也, 어 於, 여 余, 오 吾, 요 要, 우 牛, 유 由, 으 應 不用終聲, 이 伊 只用中聲, 思 不用初聲”과 같이 표기되어 있다.\n최세진이 자모 낱자의 명칭과 자모의 순서를 처음으로 정한 것인지 아니면 전대로부터 전해 내려온 것을 정리한 것이지를 판단할 수 있는 어떠한 언급도 이 책에는 없다. 또한 한글 자모 낱자가 모두 27개라고 소개하고 있다. 그 사이에 문자 체계의 변화가 생겨서 'ㆆ(여린히읗)'에 사용이 폐지되었음을 알 수 있다. 아무튼 《훈몽자회》에 기록된 자모 낱자 명칭은 오늘날까지 그대로 사용되고 있다.\n\n한글의 수난\n한글이 ‘훈민정음’이라는 이름으로 반포된 초기에는 '정음(正音)' 또는 '언문(諺文)'이라고도 불렸다. '정음'은 훈민정음을 약칭한 것이고, '언문'이란 《세종실록》에서 '상친제언문이십팔자(上親製諺文二十八字)'라고 한 것에 비롯되었다. 그런데 당대의 양반들은 한자를 제외한 한글을 ‘언문’이라 칭하며 상것들이나 쓰는 글이라 하며 하대하였다. 또한 한글을 '가짜글'이라는 의미를 부여하여 '언서(諺書)'라고 부르며 낮추어 보았는데, 이는 한자(漢字)를 진짜 글이라는 의미의 '진서(眞書)'라 부른데서 연유하였다.\n‘반절(反切)’이라는 말을 쓰기도 했는데, 중국 음운학의 반절법에서 초·중·종성을 따로 분리하는 방법을 쓰기 때문에, 정음이 초·중·종성을 분리하여 표기하는 점에서 이와 비슷하다고 보아 붙인 이름인 듯하다. 그러나 일부에서는 '반토막 글'이라는 의미로 ‘반절(反切)’이라 하였다. '암클'이라고도 불렸는데 소수에게 불린 명칭이며 이것은 여성이 쓰기 때문에 붙은 이름은 아니고 한글은 남성, 여성 모두 사용했으나 '암'은 여성이라는 뜻 말고도 부족하다라는 뜻도 있기 때문에 글을 배우지 못한 경우 쓰는 부족한 글씨 즉 '암클'로 불리기도 하였다. 또한 아직 글을 배우지 못한 아이들이나 쓰는 글이라 하며 '아햇글'이라고 부르기도 했다. 승려나 중인(中人)이하에서나 쓰는 글자라는 하대하는 뜻을 가진 '중글'은 절의 승려들이 한글로 불경을 번역하고 신도들에게 교리 교육에도 사용하였다고 해서 비롯된 말이다. '나랏글'이라는 의미의 '국문(國文)'으로 불린 것은 1894년 갑오개혁 때이나 일제강점으로 오래 가지 못했고 '한글'이라 불리게 된 것은 1910년 경부터이다.\n이와 같이 한글이 반포된 이후 조선의 양반들은 한글 사용 자체를 반대하지는 않았으나 한글을 달갑게 생각하지 않았고 한자와 달리 얕잡아 보며 2류 문자 취급하면서 철저히 무시했다.",
+        "lang": "ko",
+        "wiki_title": "한글",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Hangul",
+        "url": "https://en.wikipedia.org/wiki/Hangul",
+        "published": "2026-11-28",
+        "fetched_at": "2026-11-30",
+        "text": "The Korean alphabet is the modern writing system for the Korean language. It has gone by a variety of names, such as Chosŏn'gŭl in North Korea, Hangul internationally, and Hangeul in South Korea. The script's original name was Hunminjeongeum.\nBefore Hangul's creation, Korea had been using Hanja (Chinese characters) since antiquity. As Hanja was poorly suited for representing the Korean language, and because its difficulty contributed to high illiteracy, Joseon king Sejong the Great (r. 1418–1450) moved to create Hangul. The script was announced around late 1443 to early 1444 and officially published in 1446 via the text Hunminjeongeum and its companion commentary Hunminjeongeum Haerye. While Hangul saw gradual adoption among both the elite and commoners, it was looked down upon by the elite for centuries. It only began to receive societal acceptance in the late 19th century. It is now the predominant script for Korean in both Koreas and among the Korean diaspora. It is also used to write the Jeju language, and to a limited degree, the Cia-Cia language of Indonesia.\nHangul orthography has changed over time and differs between North and South Korea. Modern Korean language orthographies use 24 basic letters, which are called jamo. The 14 consonants can be combined amongst themselves to represent additional and composite sounds; the same principle applies for the 10 vowels. Such combinations yield 27 additional letters, resulting in a total of 51. They are arranged in syllable blocks consisting of an initial consonant (including the zero initial ㅇ), a vowel, and an optional final consonant. The syllables can be arranged in vertical or horizontal rows, although the latter practice has become dominant. Hangul punctuation is now largely similar to Western punctuation, with some differences. Spaces between words or phrases are a modern feature of Hangul.\nHangul letters were designed to be graphically simple, and traditionally consisted of only straight lines, dots, and circles. The shapes of five basic consonants are based on those of human speech organs. Most of the other basic consonants, which are considered to correspond to \"harsher\" sounds than those five, are derived by adding additional lines to those letters to indicate progressively harsher sounds. There are a number of other hypothesized inspirations for the letter shapes, but these are still debated.\nThe script has received significant praise from international linguists and historians. It is now a major point of pride for Korean people.\n\nNames\n\nThe Korean alphabet has been referred to by various names since its invention. Its original name was Hunminjeongeum (훈민정음; 訓民正音; Hunminjŏngŭm; 'Correct Sounds for the Instruction of the People'). It shared this name with the manuscript that introduced it.\nInternationally, the script goes by Hangul. This spelling has been adopted as a word in the English language and is used by organizations like the International Organization for Standardization (which gives it the four-letter code Hang and numeric code 286). Hangul is an ad-hoc romanization of the name South Korea uses for the script; South Korea's preferred Revised Romanization system renders this as Hangeul (한글). The McCune–Reischauer and related romanization systems render this as Han'gŭl. Without diacritics, this is rendered as Hangul. The name means script of Han, where Han is one of the names of Korea. The name appeared some time around the early 1910s.\nIn North Korea, the name Hangul was briefly used until it was replaced by Chosŏn'gŭl in 1949. This is in part due to differing preferences for names of Korea: North Korea refers to the whole of Korea as Chosŏn (cf. Joseon), while South Korea uses Hanguk.\nThe script also went by various names with varying connotations as follows:\n\nŏnmun (언문; 諺文; 'vernacular script') – the name used in contrast with chinmun (진문; 眞文; 'true script') or chinsŏ (진서; 眞書; 'true writing') referring to Chinese characters and Classical Chinese.\npanjŏl (반절; 反切) – the Korean reading of the name of the Chinese linguistic system fanqie, which transcribes readings of Chinese characters by combining other Chinese characters. This name arose because some felt Hangul's design was similar to that of the system.\nkungmun (국문; 國文; 'national script') – this name was used to portray Hangul as a national symbol.\n\nClassifications\nHangul is a phonographic script: a writing system where graphemes represent the sounds of a language. It is also an alphabet. The script is often described as \"syllabic\" because of how its letters are grouped into syllables (see § Syllable blocks), although linguist John DeFrancis is skeptical of this. Several linguists have instead argued for calling it an \"alphabetic syllabary\", \"syllabic alphabet\", or \"alpha-syllabary\". While Hangul was originally a more phonemic script (where spelling is strictly tied to pronunciation), modern Hangul has become more morphophonemic (where some pronunciation changes are not reflected in spelling) over time (see Hangul orthography § Punch'ŏl vs. yŏnch'ŏl debate).\nHangul and mixed script are considered to have a property called ŏnmun ilch'i (언문일치; 言文一致; lit. 'spoken–written agreement'): tight correspondence between pronunciation and text. By contrast, the Idu and Kugyŏl scripts for writing Korean do not have this property. Pae, Winskel, and Kim argue this property was initially stronger but weakened over time due to changes in the language and script.\n\nFeatural script\nSome scholars argue that Hangul is what is called a \"featural script\": a writing system where the shapes of the symbols encode phonological features of the spoken language they represent. The term was coined by Sampson in a 1985 book, wherein he argued Hangul was featural. This argument is largely based on the Haerye's explanations for the derivations of the letter shapes.\nIn a 1989 book, DeFrancis praises Hangul but questions Sampson's classification of Hangul as featural. He argues that Hangul encodes too few features of Korean and that most people literate in Hangul do not actively learn or process the featural principles used to construct the shapes of the letters. In a 1997 book, Chin-Woo Kim rebuts DeFrancis's argument. He argues that DeFrancis relies on a count of Korean's features that is too high, and that other scholars provide lower counts. He also argues that, even if one accepts that most do not learn or perceive Hangul's featural aspects, that does not mean such aspects do not exist.",
+        "lang": "en",
+        "wiki_title": "Hangul",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Hangul Korean language.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Hangul_Korean_language.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Hangul_Korean_language.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Hangul_Korean_language.png",
+        "width": 1139,
+        "height": 854,
+        "license": "CC0",
+        "artist": "LandAndTree",
+        "caption": "Hangeul (한글), the Korean alphabet, is famous for its very convenient writing system.",
+        "id": "P1"
+      },
+      {
+        "file": "File:Hangeul-basic.png",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Hangeul-basic.png/1920px-Hangeul-basic.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Hangeul-basic.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Hangeul-basic.png",
+        "width": 2022,
+        "height": 2022,
+        "license": "Public domain",
+        "artist": "Serg!o",
+        "caption": "The word \"Han-geul\" in Han-geul with transcription. Below the basic jamos with their revised romanization, the rest of the jamos and all hangeul characters can ",
+        "id": "P2"
+      },
+      {
+        "file": "File:Hangul construction.png",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Hangul_construction.png/1920px-Hangul_construction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Hangul_construction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Hangul_construction.png",
+        "width": 2433,
+        "height": 3471,
+        "license": "CC0",
+        "artist": "Greeirds",
+        "caption": "Hangul construction",
+        "id": "P3"
+      }
+    ],
+    "evidence": 0.8,
+    "ok": true,
+    "built_at": "2026-11-30T16:04:43Z"
+  }
+}
