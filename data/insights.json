@@ -1,50 +1,50 @@
 {
  "도개": {
-  "n_videos": 6,
+  "n_videos": 7,
   "base_age_h": 72,
-  "generated_at": "2026-11-30T08:27:32Z",
+  "generated_at": "2026-12-01T02:10:00Z",
   "confidence": "참고 수준",
-  "median_views": 547.5,
+  "median_views": 298,
   "categories": {
    "역사유산": {
     "n": 1,
     "median_views": 863,
-    "relative": 1.58,
+    "relative": 2.9,
     "median_avg_view_pct": 36.9,
     "confidence": "표본 부족"
    },
    "제조산업": {
     "n": 1,
     "median_views": 61,
-    "relative": 0.11,
+    "relative": 0.2,
     "median_avg_view_pct": 127.5,
     "confidence": "표본 부족"
    },
    "대중문화": {
     "n": 1,
     "median_views": 298,
-    "relative": 0.54,
+    "relative": 1.0,
     "median_avg_view_pct": 89.9,
     "confidence": "표본 부족"
    },
    "첨단기술": {
     "n": 1,
     "median_views": 797,
-    "relative": 1.46,
+    "relative": 2.67,
     "median_avg_view_pct": 57.3,
     "confidence": "표본 부족"
    },
    "생활편의": {
-    "n": 1,
-    "median_views": 926,
-    "relative": 1.69,
-    "median_avg_view_pct": 66.9,
+    "n": 2,
+    "median_views": 558.0,
+    "relative": 1.87,
+    "median_avg_view_pct": 110.3,
     "confidence": "표본 부족"
    },
    "음식문화": {
     "n": 1,
     "median_views": 33,
-    "relative": 0.06,
+    "relative": 0.11,
     "median_avg_view_pct": 106,
     "confidence": "표본 부족"
    }
@@ -53,128 +53,154 @@
    "surprising_fact": {
     "n": 1,
     "median_views": 863,
-    "relative": 1.58,
+    "relative": 2.9,
     "median_avg_view_pct": 36.9,
     "confidence": "표본 부족"
    },
    "number_gap": {
     "n": 2,
     "median_views": 47.0,
-    "relative": 0.09,
+    "relative": 0.16,
     "median_avg_view_pct": 116.8,
     "confidence": "표본 부족"
    },
    "problem_solution": {
     "n": 1,
     "median_views": 298,
-    "relative": 0.54,
+    "relative": 1.0,
     "median_avg_view_pct": 89.9,
     "confidence": "표본 부족"
    },
    "contrary_result": {
-    "n": 1,
-    "median_views": 797,
-    "relative": 1.46,
-    "median_avg_view_pct": 57.3,
+    "n": 2,
+    "median_views": 493.5,
+    "relative": 1.66,
+    "median_avg_view_pct": 105.5,
     "confidence": "표본 부족"
    },
    "comparison": {
     "n": 1,
     "median_views": 926,
-    "relative": 1.69,
+    "relative": 3.11,
     "median_avg_view_pct": 66.9,
     "confidence": "표본 부족"
    }
   },
   "lengths": {
    "26~40초": {
-    "n": 3,
-    "median_views": 797,
-    "relative": 1.46,
-    "median_avg_view_pct": 57.3,
-    "confidence": "표본 부족"
+    "n": 4,
+    "median_views": 547.5,
+    "relative": 1.84,
+    "median_avg_view_pct": 73.6,
+    "confidence": "참고 수준"
    },
    ">40초": {
     "n": 2,
     "median_views": 47.0,
-    "relative": 0.09,
+    "relative": 0.16,
     "median_avg_view_pct": 116.8,
     "confidence": "표본 부족"
    },
    "≤25초": {
     "n": 1,
     "median_views": 926,
-    "relative": 1.69,
+    "relative": 3.11,
     "median_avg_view_pct": 66.9,
     "confidence": "표본 부족"
    }
   },
   "publish_hours": {
    "20": {
-    "n": 6,
-    "median_views": 547.5,
+    "n": 7,
+    "median_views": 298,
     "relative": 1.0,
-    "median_avg_view_pct": 78.4,
+    "median_avg_view_pct": 89.9,
     "confidence": "참고 수준"
    }
   },
   "topic_sources": {
    "seed": {
-    "n": 6,
-    "median_views": 547.5,
+    "n": 7,
+    "median_views": 298,
     "relative": 1.0,
-    "median_avg_view_pct": 78.4,
+    "median_avg_view_pct": 89.9,
     "confidence": "참고 수준"
    }
   },
   "chart_share_corr": {
-   "high_chart_share_median": 797,
+   "high_chart_share_median": 493.5,
    "low_chart_share_median": 298,
-   "n_high": 3,
+   "n_high": 4,
    "n_low": 3
   },
-  "winners": []
+  "winners": [
+   {
+    "job_id": "chcafc50-20261119-01-0c846",
+    "title": "측우기, 장영실 혼자 만든 게 아닙니다",
+    "category": "역사유산",
+    "views": 863
+   },
+   {
+    "job_id": "chcafc50-20261122-01-036a3",
+    "title": "첫 칩 폐기, 수율의 벽",
+    "category": "첨단기술",
+    "views": 797
+   },
+   {
+    "job_id": "chcafc50-20261123-01-dece1",
+    "title": "하루 12만 톤 한강물, 끊긴 백운동 물길",
+    "category": "생활편의",
+    "views": 926
+   }
+  ]
  },
  "웃짬": {
-  "n_videos": 6,
+  "n_videos": 7,
   "base_age_h": 72,
-  "generated_at": "2026-11-30T08:27:32Z",
+  "generated_at": "2026-12-01T02:10:00Z",
   "confidence": "참고 수준",
-  "median_views": 124.5,
+  "median_views": 143,
   "categories": {
    "금융위기": {
     "n": 2,
     "median_views": 632.5,
-    "relative": 5.08,
+    "relative": 4.42,
     "median_avg_view_pct": 71.7,
     "confidence": "표본 부족"
    },
    "환율달러": {
     "n": 1,
     "median_views": 924,
-    "relative": 7.42,
+    "relative": 6.46,
     "median_avg_view_pct": 53.9,
     "confidence": "표본 부족"
    },
    "에너지자원": {
     "n": 1,
     "median_views": 106,
-    "relative": 0.85,
+    "relative": 0.74,
     "median_avg_view_pct": 37.9,
     "confidence": "표본 부족"
    },
    "물가금리": {
     "n": 1,
     "median_views": 143,
-    "relative": 1.15,
+    "relative": 1.0,
     "median_avg_view_pct": 52.5,
     "confidence": "표본 부족"
    },
    "산업패권": {
     "n": 1,
     "median_views": 45,
-    "relative": 0.36,
+    "relative": 0.31,
     "median_avg_view_pct": 49.3,
+    "confidence": "표본 부족"
+   },
+   "무역제재": {
+    "n": 1,
+    "median_views": 1135,
+    "relative": 7.94,
+    "median_avg_view_pct": 114.8,
     "confidence": "표본 부족"
    }
   },
@@ -182,35 +208,35 @@
    "result_first": {
     "n": 1,
     "median_views": 1240,
-    "relative": 9.96,
+    "relative": 8.67,
     "median_avg_view_pct": 72.2,
     "confidence": "표본 부족"
    },
    "contrary_result": {
     "n": 1,
     "median_views": 924,
-    "relative": 7.42,
+    "relative": 6.46,
     "median_avg_view_pct": 53.9,
     "confidence": "표본 부족"
    },
    "number_gap": {
     "n": 1,
     "median_views": 106,
-    "relative": 0.85,
+    "relative": 0.74,
     "median_avg_view_pct": 37.9,
     "confidence": "표본 부족"
    },
    "surprising_fact": {
-    "n": 2,
-    "median_views": 94.0,
-    "relative": 0.76,
-    "median_avg_view_pct": 50.9,
+    "n": 3,
+    "median_views": 143,
+    "relative": 1.0,
+    "median_avg_view_pct": 52.5,
     "confidence": "표본 부족"
    },
    "who_wins": {
     "n": 1,
     "median_views": 25,
-    "relative": 0.2,
+    "relative": 0.17,
     "median_avg_view_pct": 71.1,
     "confidence": "표본 부족"
    }
@@ -219,40 +245,40 @@
    "≤25초": {
     "n": 2,
     "median_views": 632.5,
-    "relative": 5.08,
+    "relative": 4.42,
     "median_avg_view_pct": 71.7,
     "confidence": "표본 부족"
    },
    "26~40초": {
-    "n": 1,
-    "median_views": 924,
-    "relative": 7.42,
-    "median_avg_view_pct": 53.9,
+    "n": 2,
+    "median_views": 1029.5,
+    "relative": 7.2,
+    "median_avg_view_pct": 84.4,
     "confidence": "표본 부족"
    },
    ">40초": {
     "n": 3,
     "median_views": 106,
-    "relative": 0.85,
+    "relative": 0.74,
     "median_avg_view_pct": 49.3,
     "confidence": "표본 부족"
    }
   },
   "publish_hours": {
    "20": {
-    "n": 6,
-    "median_views": 124.5,
+    "n": 7,
+    "median_views": 143,
     "relative": 1.0,
-    "median_avg_view_pct": 53.2,
+    "median_avg_view_pct": 53.9,
     "confidence": "참고 수준"
    }
   },
   "topic_sources": {
    "seed": {
-    "n": 6,
-    "median_views": 124.5,
+    "n": 7,
+    "median_views": 143,
     "relative": 1.0,
-    "median_avg_view_pct": 53.2,
+    "median_avg_view_pct": 53.9,
     "confidence": "참고 수준"
    }
   },
@@ -269,6 +295,12 @@
     "title": "브레턴우즈 체제: 고도성장과 美적자의 모순",
     "category": "환율달러",
     "views": 924
+   },
+   {
+    "job_id": "ch9ede5c-20261124-02-4dd70",
+    "title": "스무트-홀리 관세법: 전문가 반대에도 강행된 이유",
+    "category": "무역제재",
+    "views": 1135
    }
   ]
  }

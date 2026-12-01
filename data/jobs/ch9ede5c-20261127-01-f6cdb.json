@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261127-01-f6cdb",
   "channel": "웃짬",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-11-26T16:09:11Z",
   "topic": {
     "title": "플라자 합의",
@@ -85,6 +85,11 @@
       "status": "SCHEDULED",
       "at": "2026-11-26T16:14:37Z",
       "note": "예약공개 11-30 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-01T02:09:59Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -777,7 +782,7 @@
     "variable": "length_bucket",
     "arm": "medium"
   },
-  "updated_at": "2026-11-26T16:14:37Z",
+  "updated_at": "2026-12-01T02:09:59Z",
   "pack": {
     "topic": {
       "title": "플라자 합의",

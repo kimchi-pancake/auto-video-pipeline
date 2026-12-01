@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20261128-01-dbb3e",
   "channel": "도개",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-11-27T16:02:23Z",
   "topic": {
     "title": "첨성대",
@@ -85,6 +85,11 @@
       "status": "SCHEDULED",
       "at": "2026-11-27T16:15:49Z",
       "note": "예약공개 11-30 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-01T02:09:57Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -685,7 +690,7 @@
     "variable": "length_bucket",
     "arm": "medium"
   },
-  "updated_at": "2026-11-27T16:15:49Z",
+  "updated_at": "2026-12-01T02:09:57Z",
   "pack": {
     "topic": {
       "title": "첨성대",
