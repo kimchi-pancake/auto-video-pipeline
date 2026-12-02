@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261128-01-0212d",
   "channel": "웃짬",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-11-27T16:08:58Z",
   "topic": {
     "title": "양적 완화",
@@ -85,6 +85,11 @@
       "status": "SCHEDULED",
       "at": "2026-11-27T16:15:11Z",
       "note": "예약공개 12-01 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-02T02:37:36Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -619,7 +624,7 @@
     "variable": "length_bucket",
     "arm": "short"
   },
-  "updated_at": "2026-11-27T16:15:11Z",
+  "updated_at": "2026-12-02T02:37:36Z",
   "pack": {
     "topic": {
       "title": "양적 완화",
