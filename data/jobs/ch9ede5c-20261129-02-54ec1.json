@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261129-02-54ec1",
   "channel": "웃짬",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-11-28T16:04:33Z",
   "topic": {
     "title": "네덜란드병",
@@ -85,6 +85,11 @@
       "status": "SCHEDULED",
       "at": "2026-11-28T16:11:12Z",
       "note": "예약공개 12-02 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-03T07:27:19Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -854,7 +859,7 @@
     "variable": "length_bucket",
     "arm": "medium"
   },
-  "updated_at": "2026-11-28T16:11:12Z",
+  "updated_at": "2026-12-03T07:27:19Z",
   "pack": {
     "topic": {
       "title": "네덜란드병",
