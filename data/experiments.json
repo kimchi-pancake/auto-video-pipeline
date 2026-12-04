@@ -143,6 +143,10 @@
   "pending-925686": {
    "exp_id": "도개-length_bucket-20261118",
    "arm": "medium"
+  },
+  "pending-212636": {
+   "exp_id": "도개-length_bucket-20261118",
+   "arm": "short"
   }
  },
  "history": []
