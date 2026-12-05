@@ -185,5 +185,7 @@ def test_pick_free_openrouter_models():
         {"id": "qwen/qwen3-coder:free", "pricing": z, "context_length": 262144},
         {"id": "img/maker:free", "pricing": z, "context_length": 64000, "architecture": {"output_modalities": ["image"]}},
         {"id": "openrouter/auto", "pricing": z, "context_length": 2000000},
+        {"id": "google/lyria-3-clip-preview", "pricing": z, "context_length": 1000000,
+         "architecture": {"input_modalities": ["text"], "output_modalities": ["text", "audio"]}},
     ]
     assert pick_free_models(models) == ["qwen/qwen3-coder:free", "deepseek/deepseek-v4:free", "zzz/other:free"]

@@ -129,14 +129,16 @@ def _openrouter_free_models() -> list[str]:
 
 def pick_free_models(models: list[dict]) -> list[str]:
     """/models 응답의 data 배열에서 무료 텍스트 모델을 골라 우선순위대로 정렬한다."""
+    # 2026-12-05 첫 실행에서 가격 0원 조건으로 google/lyria-3-clip-preview(음악 생성 모델)가
+    # 끼어 들어와 400/오류만 냈다. :free 접미사가 붙은 것만, 출력이 텍스트뿐인 것만 쓴다.
     def is_free(m: dict) -> bool:
-        pr = m.get("pricing") or {}
-        return str(m.get("id", "")).endswith(":free") or (
-            str(pr.get("prompt")) in ("0", "0.0") and str(pr.get("completion")) in ("0", "0.0"))
+        return str(m.get("id", "")).endswith(":free")
 
     def text_out(m: dict) -> bool:
-        outs = ((m.get("architecture") or {}).get("output_modalities")) or ["text"]
-        return "text" in outs
+        arch = m.get("architecture") or {}
+        outs = arch.get("output_modalities") or ["text"]
+        ins = arch.get("input_modalities") or ["text"]
+        return set(outs) == {"text"} and "text" in ins
 
     def rank(m: dict) -> tuple:
         mid = m["id"]
@@ -524,7 +526,10 @@ def _call_openrouter(prompt: str, max_tokens: int = 16000) -> str:
                     time.sleep(wait)
                     continue
                 if next_model:
+                    # 2026-12-05: 무료 모델의 429는 하루 한도 소진이라 몇 분 지나도 안 풀린다. 쿨다운을
+                    # 안 걸었더니 호출마다 2분씩 재시도하며 헛기다렸다(한 실행에서 15번 이상).
                     logger.warning("%s가 계속 429 — 다음 모델 %s로 넘어갑니다.", model, next_model)
+                    _start_cooldown(model)
                     break
                 raise ScriptGenerationError("요청 한도를 초과했습니다. 잠시 후 다시 시도하세요.") from e
             except openai.APIStatusError as e:
