@@ -188,4 +188,38 @@ def test_pick_free_openrouter_models():
         {"id": "google/lyria-3-clip-preview", "pricing": z, "context_length": 1000000,
          "architecture": {"input_modalities": ["text"], "output_modalities": ["text", "audio"]}},
     ]
-    assert pick_free_models(models) == ["qwen/qwen3-coder:free", "deepseek/deepseek-v4:free", "zzz/other:free"]
+    assert pick_free_models(models) == ["deepseek/deepseek-v4:free", "qwen/qwen3-coder:free", "zzz/other:free"]
+
+
+def test_attempt_order_strongest_first(monkeypatch):
+    import core.ai_script_generator as g
+    monkeypatch.setenv("OPENROUTER_API_KEY", "x")
+    monkeypatch.setenv("NVIDIA_API_KEY", "y")
+    monkeypatch.setattr(g, "_free_models_cache", ["google/gemma-4-26b-a4b-it:free", "google/gemma-4-31b-it:free"])
+    seen = []
+
+    import openai
+    try:
+        import httpx2 as httpx
+    except ImportError:
+        import httpx
+
+    def _resp(code):
+        return httpx.Response(code, request=httpx.Request("POST", "https://x"))
+
+    def fake2(client, model, prompt, max_tokens=16000):
+        seen.append(("NV" if "nvidia" in str(client.base_url) else "OR", model))
+        if len(seen) < 5:
+            raise openai.NotFoundError("gone", response=_resp(404), body=None)
+        return "OK", "stop"
+
+    monkeypatch.setattr(g, "_stream_once", fake2)
+    monkeypatch.setattr(g, "_model_cooldown_until", {})
+    assert g._call_openrouter("hi") == "OK"
+    assert seen == [
+        ("NV", "nvidia/nemotron-3-ultra-550b-a55b"),
+        ("NV", "nvidia/nemotron-3.5-super-vl-120b-a12b"),
+        ("NV", "google/gemma-4-31b-it"),
+        ("OR", "google/gemma-4-31b-it:free"),
+        ("OR", "google/gemma-4-26b-a4b-it:free"),
+    ]

@@ -127,6 +127,38 @@ def _openrouter_free_models() -> list[str]:
     return _free_models_cache
 
 
+# 2026-12-05 사용자 지시 "더 나은 모델 우선": 공급자(OpenRouter 무료/NVIDIA)와 상관없이 강한
+# 모델부터 시도한다. 벤치 점수는 API로 얻을 수 없어서 모델 크기로 근사한다 —
+# 점수 = sqrt(전체 파라미터 × 활성 파라미터)(B 단위, MoE와 dense를 같이 비교하는 흔한 근사).
+# 이름에 크기가 없는 모델은 아래 표로 보충. 이 순서는 2026-11-18 실측 순서
+# (nemotron-3-ultra > nemotron-3.5-super-vl > gemma-4-31b)와도 일치한다.
+# 크기가 품질을 완벽히 대변하진 않으니, 실측으로 뒤집히면 MODEL_SCORE_OVERRIDE에 점수를 직접 넣으면 된다.
+_KNOWN_SIZES = {  # 이름 일부: (전체B, 활성B)
+    "deepseek": (671, 37), "kimi-k2": (1000, 32), "glm-4.5-air": (106, 12), "glm-4.5": (355, 32),
+    "glm-4.6": (355, 32), "llama-4-maverick": (400, 17), "llama-4-scout": (109, 17),
+    "gpt-oss-120b": (117, 5.1), "gpt-oss-20b": (21, 3.6),
+}
+MODEL_SCORE_OVERRIDE: dict[str, float] = {}
+_UNKNOWN_MODEL_SCORE = 20.0
+
+
+def model_score(model_id: str) -> float:
+    """모델 id에서 대략적인 '강함' 점수를 계산한다(클수록 먼저 시도)."""
+    if model_id in MODEL_SCORE_OVERRIDE:
+        return MODEL_SCORE_OVERRIDE[model_id]
+    mid = model_id.lower().split("/", 1)[-1].removesuffix(":free")
+    for key, (total, active) in _KNOWN_SIZES.items():
+        if key in mid:
+            return (total * active) ** 0.5
+    active_m = re.search(r"(?:^|[-_])a(\d+(?:\.\d+)?)b(?=$|[-_])", mid)
+    sizes = [float(x) for x in re.findall(r"(?:^|[-_])(\d+(?:\.\d+)?)b(?=$|[-_])", mid)]
+    if not sizes:
+        return _UNKNOWN_MODEL_SCORE
+    total = max(sizes)
+    active = float(active_m.group(1)) if active_m else total
+    return (total * active) ** 0.5
+
+
 def pick_free_models(models: list[dict]) -> list[str]:
     """/models 응답의 data 배열에서 무료 텍스트 모델을 골라 우선순위대로 정렬한다."""
     # 2026-12-05 첫 실행에서 가격 0원 조건으로 google/lyria-3-clip-preview(음악 생성 모델)가
@@ -143,7 +175,7 @@ def pick_free_models(models: list[dict]) -> list[str]:
     def rank(m: dict) -> tuple:
         mid = m["id"]
         pref = next((i for i, p in enumerate(OPENROUTER_FREE_PREFERRED) if mid.startswith(p)), len(OPENROUTER_FREE_PREFERRED))
-        return (pref, -(m.get("context_length") or 0), mid)
+        return (-model_score(mid), pref, -(m.get("context_length") or 0), mid)
 
     cands = [m for m in models if m.get("id") and m["id"] != "openrouter/auto" and is_free(m) and text_out(m)
              and (m.get("context_length") or 0) >= OPENROUTER_FREE_MIN_CONTEXT]
@@ -494,6 +526,13 @@ def _call_openrouter(prompt: str, max_tokens: int = 16000) -> str:
     if nvidia_key:
         nvidia_client = openai.OpenAI(base_url=NVIDIA_BASE_URL, api_key=nvidia_key, timeout=420.0)
         attempts.extend(("NVIDIA", nvidia_client, m) for m in NVIDIA_MODELS)
+    # 강한 모델부터(공급자 무관). 점수가 같으면 하루 한도가 없는 NVIDIA를 먼저 — 같은 모델이
+    # 양쪽에 있으면(gemma-4-31b) NVIDIA 쪽이 먼저 걸린다. 유료 qwen(USE_PAID_OPENROUTER)은 맨 앞 유지.
+    paid = [a for a in attempts if a[2] == MODEL and USE_PAID_OPENROUTER]
+    rest = [a for a in attempts if a not in paid]
+    rest.sort(key=lambda a: (-model_score(a[2]), 0 if a[0] == "NVIDIA" else 1))
+    attempts = paid + rest
+    logger.info("모델 시도 순서: %s", " → ".join(f"{m}({model_score(m):.0f})" for _, _, m in attempts))
 
     for idx, (label, client, model) in enumerate(attempts):
         next_model = attempts[idx + 1][2] if idx + 1 < len(attempts) else None
