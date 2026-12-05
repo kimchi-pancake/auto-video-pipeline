@@ -1,0 +1,569 @@
+{
+  "id": "ch9ede5c-20261206-02-440f1",
+  "channel": "웃짬",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-05T16:05:15Z",
+  "topic": {
+    "title": "세계무역기구",
+    "wiki_title": "세계무역기구",
+    "category": "국제정세",
+    "source": "seed",
+    "angle": "누가 이득을 보고 누가 손해를 봤나",
+    "score": 0.6695,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 0.929,
+      "evidence": 0.6,
+      "performance": 0.5,
+      "stimulus": 0.35,
+      "explore": 0.606
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 0.93 · 근거 0.60 · 성과prior 0.50(n=0) · 탐색 0.61 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.7255,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.929,
+        "evidence": 1.0,
+        "performance": 0.5,
+        "stimulus": 0.35,
+        "explore": 0.606
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.93 · 근거 1.00 · 성과prior 0.50(n=0) · 탐색 0.61 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-05T16:05:15Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-05T16:05:15Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-05T16:05:38Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-05T16:07:53Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "who_wins",
+      "first_line": "미국 목화 보조금, WTO가 불법 판결해도 무시합니다",
+      "screen_text": "강자만의 특권",
+      "title": "WTO 판결, 미국은 왜 안 지키나",
+      "promise": "분쟁해결 제도의 강제력 한계와 그 수혜자를 1분 만에 정리해 드립니다",
+      "evidence_quote": "미국과 같은 국가는 상대적으로 경제가 취약한 국가가 불만을 표시할 때 이를 실질적으로 무시할 수 있다는 것을 의미한다",
+      "eval": {
+        "score": 0.9952,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.95,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "who_wins",
+        "first_line": "미국 목화 보조금, WTO가 불법 판결해도 무시합니다",
+        "screen_text": "강자만의 특권",
+        "title": "WTO 판결, 미국은 왜 안 지키나",
+        "promise": "분쟁해결 제도의 강제력 한계와 그 수혜자를 1분 만에 정리해 드립니다",
+        "evidence_quote": "미국과 같은 국가는 상대적으로 경제가 취약한 국가가 불만을 표시할 때 이를 실질적으로 무시할 수 있다는 것을 의미한다",
+        "eval": {
+          "score": 0.9952,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "problem_solution",
+        "first_line": "컨센서스 방식, 한 나라 반대만 없으면 통과됩니다",
+        "screen_text": "만장일치 아님",
+        "title": "WTO가 유럽·미국 주도 협상이 되는 구조적 이유",
+        "promise": "투표 아닌 컨센서스 제도가 어떻게 강대국 위주 타협을 강제하는지 풀어드립니다",
+        "evidence_quote": "단지 하나의 회원국이라도 반대를 하지 않으면 되는 것이다",
+        "eval": {
+          "score": 0.9943,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "미국 농가 10%가 보조금 70%를 독식하는 구조입니다",
+        "screen_text": "상위 10%가 70%",
+        "title": "WTO 체제 아래 더 벌어진 농가 양극화",
+        "promise": "소농 보호 명분이 어떻게 대형 농장 집중 지원으로 바뀌었는지 숫자로 확인하세요",
+        "evidence_quote": "미국에서는 70%의 지원금이 10%의 농가에게 가며, 유럽에서는 지원금의 절반이 1%의 농가에게 간다",
+        "eval": {
+          "score": 0.9057,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "개도국 보호한다는 S&D 상자, 실상은 선진국 농가만 두텁게 합니다",
+        "screen_text": "특혜의 역설",
+        "title": "개도국 우대 조치가 선진국 부농을 키운 이유",
+        "promise": "특별우대 조항이 왜 개발도상국 소농이 아닌 거대 농기업에 유리했는지 설명합니다",
+        "evidence_quote": "이러한 지원금은 소규모농가에게 가지 않고, 거의 대부분이 대규모 사업농가에게 간다",
+        "eval": {
+          "score": 0.8837,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.98,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "GATT는 기구 없었지만 WTO는 분쟁 판결 강제력 가집니다",
+        "screen_text": "판결의 무게 차이",
+        "title": "WTO 출범 후 달라진 것, 안 달라진 것",
+        "promise": "실질 기구로 승격하며 생긴 강제력과 여전히 남은 보복 수단의 한계를 비교합니다",
+        "evidence_quote": "세계무역기구는 어떤 회원국이 다른 회원국에 대해 불만을 표시할 때 이를 중재하기 위해 내린 결정을 강제할 힘을 가지고 있다",
+        "eval": {
+          "score": 0.8259,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.96,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "WTO 농업협정이 유럽·미국 연 3800억 달러 보조금을 보장합니다",
+        "screen_text": "보조금 3800억불",
+        "title": "자유무역 기구가 거대농가 보조금을 지킨다",
+        "promise": "녹색·황색·청색 상자 분류가 어떻게 거액 보조금을 합법화하는지 보여드립니다",
+        "evidence_quote": "농업협정의 국내보조는 현재 유럽과 미국이 매년 농업 지원금조로 3800억 달러를 사용하도록 허용하고 있다",
+        "eval": {
+          "score": 0.8236,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "세계무역기구 분쟁해결, 강자만의 특권",
+    "target_seconds": 35,
+    "category": "국제정세",
+    "bgm_mood": "tense",
+    "scenes": [
+      {
+        "narration": "미국 목화 보조금, 세계무역기구가 불법 판결해도 무시합니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P1"
+        },
+        "claims": [
+          {
+            "text": "미국 목화 보조금이 WTO 분쟁해결기구 판결에서 불법으로 선언된 사례가 있다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "예로, 2005년 3월 상고심 판결에서 미국의 목화 보조금이 불법이라고 선언한 DS 276 건을 들 수 있다."
+          }
+        ]
+      },
+      {
+        "narration": "분쟁해결기구가 판결을 내려도 이행하지 않으면 보복 관세만 허용될 뿐, 강제력은 없습니다.",
+        "visual": {
+          "type": "text",
+          "headline": "판결 불이행 시 보복만 가능",
+          "sub": "다른 강제 수단 없음"
+        },
+        "claims": [
+          {
+            "text": "WTO 분쟁해결기구 결정을 이행하지 않을 경우 보복 수단 허가만 가능하며 다른 강제 수단은 존재하지 않는다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "만약 WTO 분쟁해결기구가 내린 결정을 이행하지 않는다면, 이는 보복 수단을 허가할 근거는 되지만, 다른 강제 수단은 존재하지 않는다."
+          }
+        ]
+      },
+      {
+        "narration": "경제력이 강한 나라는 보복 관세 영향이 작아 판결을 무시할 유인이 큽니다.",
+        "visual": {
+          "type": "steps",
+          "title": "강대국의 판결 무시 구조",
+          "items": [
+            "판결 불이행",
+            "보복 관세 부과",
+            "경제적 타격 미미",
+            "무시 유인 발생"
+          ]
+        },
+        "claims": [
+          {
+            "text": "경제적으로 강력한 국가는 보복 수단을 통해 자국 무역에 손해를 입힐 힘이 없는 상대국의 판결을 실질적으로 무시할 수 있다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "이는 경제적으로 강력한 미국과 같은 국가는 상대적으로 경제가 취약한 국가, 다시 말해 보복 수단을 통해 미국 무역에 손해를 입힐 힘이 없는 국가가 불만을 표시할 때 이를 실질적으로 무시할 수 있다는 것을 의미하다."
+          }
+        ]
+      },
+      {
+        "narration": "약소국은 보복 수단이 실효성이 없어 판결을 따를 수밖에 없는 비대칭 구조입니다.",
+        "visual": {
+          "type": "compare",
+          "title": "판결 이행력의 비대칭",
+          "a": {
+            "label": "강대국",
+            "value": 1
+          },
+          "b": {
+            "label": "약소국",
+            "value": 0
+          },
+          "unit": "무시 가능성"
+        },
+        "claims": [
+          {
+            "text": "강제력 부재로 약소국은 판결을 따르지만 강대국은 무시하는 비대칭 구조가 나타난다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "이는 경제적으로 강력한 미국과 같은 국가는 상대적으로 경제가 취약한 국가, 다시 말해 보복 수단을 통해 미국 무역에 손해를 입힐 힘이 없는 국가가 불만을 표시할 때 이를 실질적으로 무시할 수 있다는 것을 의미하다.",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      },
+      {
+        "narration": "결국 세계무역기구 분쟁해결 제도는 강대국에게만 특권처럼 작동한다는 비판을 받습니다.",
+        "visual": {
+          "type": "text",
+          "headline": "강자만의 특권으로 작동",
+          "sub": "제도적 한계 지적됨"
+        },
+        "claims": [
+          {
+            "text": "WTO 분쟁해결 제도의 강제력 한계가 강대국에게만 유리하게 작동한다는 비판의 근거가 된다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "이는 경제적으로 강력한 미국과 같은 국가는 상대적으로 경제가 취약한 국가, 다시 말해 보복 수단을 통해 미국 무역에 손해를 입힐 힘이 없는 국가가 불만을 표시할 때 이를 실질적으로 무시할 수 있다는 것을 의미하다.",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "미국 목화 보조금이 WTO 분쟁해결기구 판결에서 불법으로 선언된 사례가 있다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 세계무역기구",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EB%AC%B4%EC%97%AD%EA%B8%B0%EA%B5%AC",
+        "published": "2026-11-14",
+        "checked_at": "2026-12-05",
+        "quote": "예로, 2005년 3월 상고심 판결에서 미국의 목화 보조금이 불법이라고 선언한 DS 276 건을 들 수 있다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "WTO 분쟁해결기구 결정을 이행하지 않을 경우 보복 수단 허가만 가능하며 다른 강제 수단은 존재하지 않는다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 세계무역기구",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EB%AC%B4%EC%97%AD%EA%B8%B0%EA%B5%AC",
+        "published": "2026-11-14",
+        "checked_at": "2026-12-05",
+        "quote": "만약 WTO 분쟁해결기구가 내린 결정을 이행하지 않는다면, 이는 보복 수단을 허가할 근거는 되지만, 다른 강제 수단은 존재하지 않는다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "경제적으로 강력한 국가는 보복 수단을 통해 자국 무역에 손해를 입힐 힘이 없는 상대국의 판결을 실질적으로 무시할 수 있다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 세계무역기구",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EB%AC%B4%EC%97%AD%EA%B8%B0%EA%B5%AC",
+        "published": "2026-11-14",
+        "checked_at": "2026-12-05",
+        "quote": "이는 경제적으로 강력한 미국과 같은 국가는 상대적으로 경제가 취약한 국가, 다시 말해 보복 수단을 통해 미국 무역에 손해를 입힐 힘이 없는 국가가 불만을 표시할 때 이를 실질적으로 무시할 수 있다는 것을 의미하다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 3,
+        "text": "강제력 부재로 약소국은 판결을 따르지만 강대국은 무시하는 비대칭 구조가 나타난다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 세계무역기구",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EB%AC%B4%EC%97%AD%EA%B8%B0%EA%B5%AC",
+        "published": "2026-11-14",
+        "checked_at": "2026-12-05",
+        "quote": "이는 경제적으로 강력한 미국과 같은 국가는 상대적으로 경제가 취약한 국가, 다시 말해 보복 수단을 통해 미국 무역에 손해를 입힐 힘이 없는 국가가 불만을 표시할 때 이를 실질적으로 무시할 수 있다는 것을 의미하다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 4,
+        "text": "WTO 분쟁해결 제도의 강제력 한계가 강대국에게만 유리하게 작동한다는 비판의 근거가 된다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 세계무역기구",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EB%AC%B4%EC%97%AD%EA%B8%B0%EA%B5%AC",
+        "published": "2026-11-14",
+        "checked_at": "2026-12-05",
+        "quote": "이는 경제적으로 강력한 미국과 같은 국가는 상대적으로 경제가 취약한 국가, 다시 말해 보복 수단을 통해 미국 무역에 손해를 입힐 힘이 없는 국가가 불만을 표시할 때 이를 실질적으로 무시할 수 있다는 것을 의미하다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 213,
+      "est_seconds": 39.4,
+      "scenes": 5,
+      "avg_new_tokens_per_scene": 9.6,
+      "max_scene_similarity": 0.13,
+      "visual_mix": {
+        "photo": 1,
+        "text": 2,
+        "compare": 1,
+        "steps": 1
+      },
+      "target_seconds_declared": 35
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "미국 목화 보조금이 WTO 분쟁해결기구 판결에서 불법으로 선언된 사례가 있다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 세계무역기구",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EB%AC%B4%EC%97%AD%EA%B8%B0%EA%B5%AC",
+      "published": "2026-11-14",
+      "checked_at": "2026-12-05",
+      "quote": "예로, 2005년 3월 상고심 판결에서 미국의 목화 보조금이 불법이라고 선언한 DS 276 건을 들 수 있다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "WTO 분쟁해결기구 결정을 이행하지 않을 경우 보복 수단 허가만 가능하며 다른 강제 수단은 존재하지 않는다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 세계무역기구",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EB%AC%B4%EC%97%AD%EA%B8%B0%EA%B5%AC",
+      "published": "2026-11-14",
+      "checked_at": "2026-12-05",
+      "quote": "만약 WTO 분쟁해결기구가 내린 결정을 이행하지 않는다면, 이는 보복 수단을 허가할 근거는 되지만, 다른 강제 수단은 존재하지 않는다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "경제적으로 강력한 국가는 보복 수단을 통해 자국 무역에 손해를 입힐 힘이 없는 상대국의 판결을 실질적으로 무시할 수 있다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 세계무역기구",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EB%AC%B4%EC%97%AD%EA%B8%B0%EA%B5%AC",
+      "published": "2026-11-14",
+      "checked_at": "2026-12-05",
+      "quote": "이는 경제적으로 강력한 미국과 같은 국가는 상대적으로 경제가 취약한 국가, 다시 말해 보복 수단을 통해 미국 무역에 손해를 입힐 힘이 없는 국가가 불만을 표시할 때 이를 실질적으로 무시할 수 있다는 것을 의미하다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 3,
+      "text": "강제력 부재로 약소국은 판결을 따르지만 강대국은 무시하는 비대칭 구조가 나타난다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 세계무역기구",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EB%AC%B4%EC%97%AD%EA%B8%B0%EA%B5%AC",
+      "published": "2026-11-14",
+      "checked_at": "2026-12-05",
+      "quote": "이는 경제적으로 강력한 미국과 같은 국가는 상대적으로 경제가 취약한 국가, 다시 말해 보복 수단을 통해 미국 무역에 손해를 입힐 힘이 없는 국가가 불만을 표시할 때 이를 실질적으로 무시할 수 있다는 것을 의미하다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 4,
+      "text": "WTO 분쟁해결 제도의 강제력 한계가 강대국에게만 유리하게 작동한다는 비판의 근거가 된다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 세계무역기구",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EB%AC%B4%EC%97%AD%EA%B8%B0%EA%B5%AC",
+      "published": "2026-11-14",
+      "checked_at": "2026-12-05",
+      "quote": "이는 경제적으로 강력한 미국과 같은 국가는 상대적으로 경제가 취약한 국가, 다시 말해 보복 수단을 통해 미국 무역에 손해를 입힐 힘이 없는 국가가 불만을 표시할 때 이를 실질적으로 무시할 수 있다는 것을 의미하다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-length_bucket-20261118",
+    "variable": "length_bucket",
+    "arm": "medium"
+  },
+  "updated_at": "2026-12-05T16:07:53Z",
+  "pack": {
+    "topic": {
+      "title": "세계무역기구",
+      "wiki_title": "세계무역기구",
+      "category": "국제정세",
+      "source": "seed",
+      "angle": "누가 이득을 보고 누가 손해를 봤나",
+      "score": 0.6695,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.929,
+        "evidence": 0.6,
+        "performance": 0.5,
+        "stimulus": 0.35,
+        "explore": 0.606
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.93 · 근거 0.60 · 성과prior 0.50(n=0) · 탐색 0.61 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.7255,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 0.929,
+          "evidence": 1.0,
+          "performance": 0.5,
+          "stimulus": 0.35,
+          "explore": 0.606
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 0.93 · 근거 1.00 · 성과prior 0.50(n=0) · 탐색 0.61 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 세계무역기구",
+        "url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EA%B3%84%EB%AC%B4%EC%97%AD%EA%B8%B0%EA%B5%AC",
+        "published": "2026-11-14",
+        "fetched_at": "2026-12-05",
+        "text": "세계무역기구(世界貿易機構, 영어: World Trade Organization : WTO, 프랑스어: Organisation mondiale du commerce : OMC, 스페인어: Organización Mundial del Comercio : OMC)는 회원국들간의 무역 관계를 정의하는 많은 수의 협정을 관리 감독하기 위한 기구이다. 세계무역기구는 1947년 시작된 관세 및 무역에 관한 일반협정(General Agreement on Tariffs and Trade, GATT) 체제를 대체하기 위해 등장했으며, 세계 무역 장벽을 감소시키거나 없애기 위한 목적을 가지고 있다. 이는 국가 간의 무역을 보다 부드럽고, 자유롭게 보장해 준다.\n세계무역기구의 본부는 스위스 제네바에 위치해 있다. 2005년 5월 13일, 파스칼 라미가 사무총장으로 선출되었다. 그는 수파차이 파닛차팍 전 사무총장으로부터 2005년 9월 1일 사무총장의 직책을 건네받았다. 2017년 2월 일반의사회의 컨센서스로 호베르투 아제베도(Roberto Azevêdo)가 선출되어, 동년 9월에 임기가 시작되었다. 2013년 3월 기준 159개의 회원국이 있으며, 대부분의 국가는 개발도상국이다. 모든 회원국은 \"무조건 최혜국대우 공여원칙\"을 지킬 것을 의무로 갖는데, 이는 (일부 예외를 제외하고) 하나의 회원국이 받는 특권이 모든 다른 국가에게도 적용되어야 한다는 것을 의미한다.\n1990년대 후반, 세계무역기구는 반세계화 운동의 주요한 공격 대상이 됐다.\n\n설립\n세계무역기구는 1995년 1월 1일, 제2차 세계 대전 후 자유 무역을 지향하기 위해 만들어졌던 관세 및 무역에 관한 일반협정(GATT) 체제를 대체하기 위해 설립되었다. 세계무역기구는 GATT의 원칙과 협정을 수용하며, 나아가 이를 관리 감독, 확대하는 것 또한 목적으로 삼고 있다. 무형의 협정 체제였던 GATT와는 달리 세계무역기구는 실제로 기구가 존재한다.\n세계무역기구는 실질적으로는, GATT 체제를 대체하기로 했었던 국제무역기구(International Trade Organization, ITO)의 후임이다. 국제무역기구는, 1948년 3월 아바나에서 있었던, 유엔의 무역 및 고용에 관한 회의 결과 합의되었지만, 미국 상원에 의해서 기각되었다. 일부 역사가들은 이 실패는 국제무역기구가 대형 사업을 자유롭게 하는 것이 아니라, 오히려 규제하는 데 사용될 것이라는 미국 기업가들의 두려움에서 야기된 것이라고 한다(리사 윌킨스, 1997년). ITO 설립이 좌초됨에 따라 GATT 체제를 대체하는 기구는 WTO가 이 역할을 물려받게 되었다.\n\n조직\n모든 회원국은 항소심, 분쟁해결기구, 다자간회의를 제외한 모든 이사회, 위원회 등에 참여할 수 있다. 세계무역기구는 여러 단계의 계층적 조직을 가진다. WTO는 총회, 각료회의, 무역위원회, 사무국 등의 조직으로 구성\n\n최고 단계: 각료회의\n세계무역기구의 최고의사결정기관은 각료회의이다. 이는 최소한 2년에 한 번은 개최되는 비상설 기관이다. 각료회의는 모든 회원국을 소집하며 모든 협정에서 발생하는 모든 문제에 대한 결정을 내릴 수 있다. 제1차 각료회의는 1996년 싱가포르에서 개최되었다.\n\n2차 단계: 일반이사회\n일상적인 문제는 일반이사회, 분쟁해결기구, 무역정책검사기구의 3기구에서 다루어진다.\n\n일반이사회 - 일반이사회는 제네바에 위치한, 최고 수준의 의사결정기관이며, 세계무역기구의 역할을 수행하기 위해 규칙적으로 소집된다. 이는 모든 회원국 정부가 파견한 대표(대개 대사나 동등한 직위)로 구성되며, 매 2년 개최되는 각료회의를 대신하여 직무를 행할 권리가 있다. 이사회는 세계무역기구의 모든 사무를 각료회의를 대신하여 이행한다. 현재 의장은 케냐의 아미나 모하메드이다.\n분쟁해결기구 - 분쟁해결기구는 모든 회원국의 대표(대사나 동등한 직위)로 구성된다. 현재 의장은 노르웨이의 Eirik GLENNE이다.\n무역정책검사기구 - 일반이사회는 회원국의 무역 정책을 검사하기 위해 무역정책검사기구를 구성한다. 그러므로 무역정책기구는 모든 회원국에게 열려있다. 현재 의장은 캐나다의 돈 스피븐슨이다.\n\n3차 단계: 상품이사회 등\n상품이사회는 일반이사회 하에 존재한다. 이는 서로 다른 역할을 수행하는 상품이사회, 서비스이사회, 무역관련 지적재산권이사회의 3개 이사회로 구성된다. 이러한 3개의 이사회와는 별개로, 6개의 다른 기구가 있으며 이러한 기구에서는 일반이사회에 무역, 개발, 환경, 지역무역협정, 가입 등의 문제를 보고하는 역할을 한다.\n\n상품이사회 - 상품의 국제 무역을 정의하는 관세 및 무역에 관한 일반협정(GATT)의 역할은 현재 상품이사회 소관이다. 이는 모든 회원국의 대표로 구성된다. 현재 의장은 핀란드의 Vesa Tapani HIMANEN이다.\n무역관련 지적재산권이사회 - 무역관련 지적재산권에 관한 모든 협정 및 이와 관련된 세계무역기구의 문제는 무역관련 지적재산권이사회의 소관이다. 현재 의장은 대한민국의 최혁이다.\n서비스이사회 - 서비스이사회는 일반이사회의 규정하에서 서비스무역 관련 일반협정을 감독하는 역할을 수행한다. 모든 회원국에 열려 있으며, 임의의 보조기구를 생성할 수 있다. 현재 의장은 콜롬비아의 Claudia URIBE이다.\n\n기본 원칙\n세계무역기구의 목표는 무역장벽을 낮추고 무역 협상의 기반을 제공함으로써 원활하고 자유로운 무역을 지원하는 것이다. 또한, 회원국들간에 분쟁이 일어날 경우 이를 조정하는 역할도 수행한다. 주요한 목적은 상품 및 서비스 생산자, 수출입자 등을 돕는 것이다.\n\n무역 체계의 원칙\n세계무역기구의 심의는 다음과 같은 무역의 기본 원리를 따라야 한다.\n\n무역 체계는 차별이 없어야 한다. 즉 국가는 다른 국가에 대해 우월적 권리를 행사하거나, 외국 상품이나 서비스를 차별해서는 안 된다. 그것은 두 가지 주요 요소로 이루어져 있다. 둘 다 상품, 서비스, 지적 재산에 대한 주요 WTO 규정에 포함되지만, 그들의 정확한 범위와 성격은 이들 영역마다 다르다.\n무역 체계는 자유로워야 한다. 즉 관세이든 비관세이든 최소한의 무역장벽을 유지해야 한다.\n무역 체계는 예상할 수 있어야 한다. 즉 외국 기업이나 정부는 무역장벽이 갑작스럽게 높아지지 않으리라는 것과 시장은 그대로 열려 있을 것을 보장받아야 한다.\n무역 체계는 보다 경쟁적이 되어야 한다.\n무역 체계는 후진국들을 고려해야한다. 즉 유예기간, 유연성, 권리 등을 보장해줘야 한다.\n\n임무\n1. 세계무역기구는 (WTO는) 본 계약의 이행, 관리 및 운영을 촉진하고 다자간 무역협정(Multiple Trade Agreement)의 체결 및 운용을 위한 프레임워크를 제공해야 한다.\n2. 계약 별첨의 계약에 따라 처리되는 문제에 있어 다자간 무역관계에 관한 회원국 간의 협상 포럼을 제공해야 한다\n3. WTO는 분쟁 해결을 위한 규칙과 절차에 대한 이해를 관리한다.\n4. WTO는 무역정책심의기구를 운영한다\n5. 세계적 경제정책 수립의 일관성을 제고하기 위하여, WTO는 적절한 경우 국제통화기금 및 국제부흥개발은행(IBRD)과 협력하여야 한다\n\n협상\n대부분의 범국제 기구가 '일국 일표제'나 혹은 '비례 표수제'를 도입해 투표를 통해 의결하는 반면, 세계무역기관의 협정과 같은 대개의 결정은 컨센서스에 의해 정해진다. 이는 모든 회원국의 찬성을 의미하는 것이 아니다. 단지 하나의 회원국이라도 반대를 하지 않으면 되는 것이다. 투표는 특별한 경우에만 이용된다.\n컨센서스의 장점은, 가장 널리 받아들여지는 결론을 도출하기 위한 국가 간의 상호 노력을 장려하는 것이다. 반면 단점으로는, 오랜 시간 및 수많은 협상 과정이 필요하다는 것이다. 리차드 스타인버그(2002년)에 따르면 세계무역기구의 협상 방식인 컨센서스는 법 기반의 협상을 의도하였음에도, 현재의 협상 과정을 보면 유럽이나 미국의 힘에 의한 협상으로 마무리되고, 파레토 개선을 이끌어내지 못한다고 비판하였다. 컨센서스에 실패한 최근의 가장 유명한 예로는, 1999년 시애틀과 2003년 캉쿤에서 있었던 각료회의인데, 일부 개발 도상국의 거부가 원인이었다.\n세계무역기구는 2001년 11월 도하에서 제4차 각료회의의 협상을 시작하였다. 회담은 논쟁에 휘말려 있으며, 캉쿤, 제네바, 파리에서의 계속된 협상에도 불구하고 합의는 아직 도출되지 않았다. 제6차 각료회의는 2005년 12월 13일부터 12월 18일까지 홍콩에서 열렸다.\n\n분쟁 해결\n다른 범국제 기구와 달리, 세계무역기구는 어떤 회원국이 다른 회원국에 대해 불만을 표시할 때 이를 중재하기 위해 내린 결정을 강제할 힘을 가지고 있다. 만약 WTO 분쟁해결기구가 내린 결정을 이행하지 않는다면, 이는 \"보복 수단\"을 허가할 근거는 되지만, 다른 강제 수단은 존재하지 않는다. 이는 경제적으로 강력한 미국과 같은 국가는 상대적으로 경제가 취약한 국가, 다시 말해 보복 수단을 통해 미국 무역에 손해를 입힐 힘이 없는 국가가 불만을 표시할 때 이를 실질적으로 무시할 수 있다는 것을 의미하다. 예로, 2005년 3월 상고심 판결에서 미국의 목화 보조금이 불법이라고 선언한 DS 276 건을 들 수 있다.\n\n회원국 현황\n\n세계무역기구는 설립당시 76개 회원국을 가지고 있었다. 이후 10년간 73개 회원국이 추가로 가입하였으며, 그중 중화인민공화국과 타이완, 펑후, 진먼, 마쭈 개별관세영역(중화민국)이 2001년 가입하였으며, 2005년 각료회의를 이틀 앞둔 2005년 12월 11일 사우디 아라비아가 가입하였다. 2008년 7월 23일 카보베르데가 153번째로 가입했다. 2011년 12월 16일, 러시아가 18년간의 협상 끝에 가입 승인이 이루어졌다. 현재의 회원국 목록은 여기 보관됨 2012-01-05 - 웨이백 머신에서 찾을 수 있다.\n많은 수의 비회원국이 참관국으로 세계무역기구에 참가하고 있다. 총 30개 국으로,\n안도라, 아제르바이잔, 바하마(2001년 가입 협상 중지), 벨라루스(2022년 가입 협상 중지), 부탄, 보스니아 헤르체고비나, 카보베르데, 적도기니(2007년이전에 회원국 가입을 시작할 것으로 예측), 에티오피아, 바티칸(가입 협상을 고려하지 않고 참관국으로 있도록 예외 적용), 이란, 이라크, 카자흐스탄, 라오스, 레바논, 리비아, 사모아, 세르비아, 몬테네그로, 상투메 프린시페, 세이셸(1998년 이후 협상 중지), 수단, 타지키스탄, 우크라이나, 우즈베키스탄, 바누아투(2001년 참관이 허용되었으나, 바누아투 스스로 인가하지 않았다), 마지막으로 예멘이다. 이중 많은 수가 회원국 가입을 고려하고 있다.\n이란은 세계무역기구에 1996년 처음으로 가입을 신청했다. 하지만, 미국이 국제적 테러에 대한 테헤란의 지원을 비난하면서, 이란의 가입을 22번 저지하였다. 하지만 2005년 3월 미국은 이란의 가입 협상에 거부권을 행사하지 않겠다는 의사를 밝힌바 있다. 이는 미국과의 핵협상의 일환으로 이란의 회원국 가입 의사를 미국이 더 이상 막지 않겠다는 것이다.\n다음 16개국 및 2개령은 아직 세계무역기구와 어떠한 관계도 맺지 않고 있다. 이는 에리트레아, 소말리아, 라이베리아, 시리아, 투르크메니스탄, 조선민주주의인민공화국, 모나코, 산마리노, 동티모르, 코모로, 나우루, 투발루, 팔라우, 키리바시, 미크로네시아, 마셜 제도, 서사하라, 팔레스타인 자치 정부이다.\n\n협정\n세계무역기구는 현재 국제법 지위를 가지는 20개 이상의 협정을 지니고 있다. 회원국은 반드시 모든 협정을 서명/비준하여야 한다. 세계무역기구의 모든 협정의 목록은 여기에서 찾을 수 있다. 몇몇 중요한 협정과 그 내용은 다음과 같다.\n\n농업협정\n농업협정(Agreement on Agriculture, AoA)은 1995년 초, 세계무역기구의 설립과 함께 효력을 발휘하기 시작했다. 이 협정은 개발 도상국에게는 소규모 농가를 보호해주던 무역 보호를 줄이게 하며, 부유한 나라에게는 엄청난 보조금으로 자국의 농민을 지원해 주는 것을 합리화시켜 주는 역할을 한다.\n농업협정은 3개의 중요한 개념을 가지고 있다. 이는 국내보조, 시장접근, 수출경쟁이다.\n\n국내보조\n농업협정체제의 국내보조(보조금)는 녹색상자, 황색상자, 청색상자의 3개 항목으로 나뉜다. 이는 신호등의 색과 같이 녹색상자는 허용, 황색상자는 지원감소이며, 청색상자는 특별한 경우로 조건부 녹색을 의미한다[1].\n\n녹색상자(허용 보조) - 시장을 왜곡하지 않거나 최소한으로 왜곡하는 한 국가 재정으로부터(소비자에게 떠 넘기지 않으며) 상한 없는 지원금을 제공할 수 있다는 것을 의미한다.\n황색상자(감축대상 보조) - 정부가 보조금을 완전히 없애지는 않지만, 줄이기로 합의한 것을 의미한다. \"de minimis\"는 최소허용 보조를 의미하며, 선진국 5%, 개발도상국 10%의 수준이다.\n청색상자(생산제한 아래 허용보조) - 보조금이 생산제한조치에 관련이 있는 한 상한 없이 제공될 수 있다는 것을 의미한다.\n이에 추가로 \"S&D상자\" 즉 개발도상국 특별 우대 조치라는 예외 조항도 존재한다.\n농업협정의 국내보조는 현재 유럽과 미국이 매년 농업 지원금조로 3800억 달러를 사용하도록 허용하고 있다. 이러한 지원금은 소규모농가에게 가지 않고, 거의 대부분이 대규모 사업농가에게 간다. 미국에서는 70%의 지원금이 10%의 농가에게 가며, 유럽에서는 지원금의 절반이 1%의 농가에게 간다[2].",
+        "lang": "ko",
+        "wiki_title": "세계무역기구",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — World Trade Organization",
+        "url": "https://en.wikipedia.org/wiki/World_Trade_Organization",
+        "published": "2026-12-04",
+        "fetched_at": "2026-12-05",
+        "text": "The World Trade Organization (WTO) is an intergovernmental organization that regulates and facilitates international trade. Established on 1 January 1995, pursuant to the 1994 Marrakesh Agreement, it succeeded the General Agreement on Tariffs and Trade (GATT), which was created in 1948. As the world's largest international economic organization, the WTO has 166 members, representing over 98% of global trade and global GDP. It is headquartered in Geneva, Switzerland.\nThe WTO's primary functions are to provide a framework for negotiating trade agreements and to resolve trade disputes among its members. Its agreements, which are negotiated and signed by the majority of the world's trading nations and ratified in their legislatures, cover trade in goods, services, and intellectual property. The organization operates on the principle of non-discrimination—enshrined in the most-favoured-nation and national treatment provisions—but allows for exceptions for environmental protection, national security, and other objectives.\nThe WTO's highest decision-making body is the Ministerial Conference, which convenes biennially and makes decisions by consensus. Day-to-day business is managed by the General Council, composed of representatives from all member states. The organization is administered by a Secretariat led by the Director-General; since 2021, this position has been held by Ngozi Okonjo-Iweala of Nigeria. The WTO's annual budget is approximately 200 million CHF ($263 million USD), contributed by members based on their share of international trade.\nEconomic studies generally find that the WTO has boosted trade and reduced trade barriers. Criticisms of WTO include that the benefits of WTO-facilitated free trade are not shared equally, that its agreements may disadvantage developing countries, and that commercial interests have been prioritised over environmental and labour concerns. The organization has also been central to major trade disputes and stalled negotiations, such as the Doha Development Round and the paralysis of its Appellate Body, which have raised questions about its future efficacy.\n\nHistory\n\nThe WTO precursor, General Agreement on Tariffs and Trade (GATT), was established by a multilateral treaty of 23 countries in 1947 after the end of World War II, in the wake of other new multilateral institutions dedicated to international economic cooperation—such as the World Bank (founded 1944) and the International Monetary Fund (founded 1944–1945). A comparable international institution for trade, named the International Trade Organization (ITO), never started, since the United States and other signatories did not ratify the establishment treaty, and so the GATT slowly became a de facto international organization.\n\nGATT negotiations before Uruguay\n\nSeven rounds of negotiations occurred under the General Agreement on Tariffs and Trade (1949 to 1979). The early GATT trade rounds concentrated on further reducing tariffs. Then the Kennedy Round in the mid-sixties brought about a GATT anti-dumping agreement and a section on development. The Tokyo Round during the seventies represented the first major attempt to tackle trade barriers that do not take the form of tariffs, and to improve the system, adopting a series of agreements on non-tariff barriers, which in some cases interpreted existing GATT rules, and in others broke entirely new ground. Because not all GATT members accepted these plurilateral agreements, they were often informally called \"codes\". (The Uruguay Round amended several of these codes and turned them into multilateral commitments accepted by all WTO members. Only four remained plurilateral (those on government procurement, bovine meat, civil aircraft, and dairy products), but in 1997 WTO members agreed to terminate the bovine meat and dairy agreements, leaving only two.) Despite attempts in the mid-1950s and 1960s to establish some form of institutional mechanism for international trade, the GATT continued to operate for almost half a century as a semi-institutionalized multilateral treaty régime on a provisional basis.\n\nUruguay Round: 1986–1994\n\nWell before GATT's 40th anniversary (due in 1987–1988), GATT members concluded that the GATT system was straining to adapt to a globalizing world economy. In response to problems identified in the 1982 Ministerial Declaration (structural deficiencies, spill-over impacts of certain countries' policies on world trade which GATT could not manage, etc.), a meeting in Punta del Este, Uruguay, launched the eighth GATT round—known as the \"Uruguay Round\"—in September 1986.\nIn the biggest negotiating mandate on trade ever agreed, the Uruguay Round talks aimed to extend the trading system into several new areas, notably trade in services and intellectual property, and to reform trade in the sensitive sectors of agriculture and textiles; all the original GATT articles were up for review. The Final Act concluding the Uruguay Round and officially establishing the WTO regime was signed on 15 April 1994, during the ministerial meeting at Marrakesh, Morocco—hence known as the Marrakesh Agreement.\nThe GATT still exists as the WTO's umbrella treaty for trade in goods, updated as a result of the Uruguay Round negotiations (a distinction is made between GATT 1994, the updated parts of GATT, and GATT 1947, the original agreement which is still the heart of GATT 1994). GATT 1994 is not, however, the only legally binding agreement included via the Final Act at Marrakesh; a long list of about 60 agreements, annexes, decisions, and understandings was adopted. The agreements fall into six main parts:\n\nthe Agreement Establishing the WTO\nthe Multilateral Agreements on Trade in Goods, including the GATT 1994 and the Trade Related Investment Measures (TRIMS)\nthe General Agreement on Trade in Services (GATS)\nthe Agreement on Trade-Related Aspects of Intellectual Property Rights (TRIPS)\ndispute settlement\nreviews of governments' trade policies\nIn terms of the WTO's principle relating to tariff \"ceiling-binding\" (No. 3), the Uruguay Round has been successful in increasing binding commitments by both developed and developing countries, as may be seen in the percentages of tariffs bound before and after the 1986–1994 talks.\n\nMinisterial conferences\n\nThe highest decision-making body of the WTO, the Ministerial Conference, usually meets every two years. It brings together all members of the WTO, all of which are countries or customs unions.",
+        "lang": "en",
+        "wiki_title": "World Trade Organization",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:World Trade Organization Membership.png",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/World_Trade_Organization_Membership.png/1920px-World_Trade_Organization_Membership.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/World_Trade_Organization_Membership.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:World_Trade_Organization_Membership.png",
+        "width": 6460,
+        "height": 3403,
+        "license": "CC0",
+        "artist": "SamuelSThomas",
+        "caption": "A map showing WTO membership broken down by date joined.",
+        "id": "P1"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-05T16:05:15Z"
+  }
+}

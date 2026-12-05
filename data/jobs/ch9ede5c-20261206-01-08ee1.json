@@ -1,0 +1,318 @@
+{
+  "id": "ch9ede5c-20261206-01-08ee1",
+  "channel": "웃짬",
+  "status": "NEEDS_REVIEW",
+  "created_at": "2026-12-05T16:03:11Z",
+  "topic": {
+    "title": "그리스 정부 부채 위기",
+    "wiki_title": "그리스 정부 부채 위기",
+    "category": "국가부채",
+    "source": "seed",
+    "angle": "공식 설명이 말하지 않는 것",
+    "score": 0.7078,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 0.941,
+      "evidence": 0.6,
+      "performance": 0.5,
+      "stimulus": 0.65,
+      "explore": 0.606
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 0.94 · 근거 0.60 · 성과prior 0.50(n=0) · 탐색 0.61 · 자극 0.65",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.7638,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.941,
+        "evidence": 1.0,
+        "performance": 0.5,
+        "stimulus": 0.65,
+        "explore": 0.606
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.94 · 근거 1.00 · 성과prior 0.50(n=0) · 탐색 0.61 · 자극 0.65"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-05T16:03:11Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-05T16:03:11Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-05T16:03:42Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "NEEDS_REVIEW",
+      "at": "2026-12-05T16:05:12Z",
+      "note": "script: LLMValidationError: JSON 응답을 얻지 못했습니다: 근거 자료에 없는 숫자 ['15'] (나레이션: 유로라는 환율 포기 남유럽에 15% 금리 폭탄 안겼습니다) — 자료에 있는 사실로 바꿔라"
+    }
+  ],
+  "attempts": {
+    "script": 1
+  },
+  "error": {
+    "stage": "script",
+    "class": "content_quality",
+    "message": "LLMValidationError: JSON 응답을 얻지 못했습니다: 근거 자료에 없는 숫자 ['15'] (나레이션: 유로라는 환율 포기 남유럽에 15% 금리 폭탄 안겼습니다) — 자료에 있는 사실로 바꿔라",
+    "at": "2026-12-05T16:05:12Z"
+  },
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "hidden_tech",
+      "first_line": "유로라는 '환율 포기'가 남유럽에 15% 금리 폭탄을 안겼습니다",
+      "screen_text": "환율 포기한 대가",
+      "title": "자국 화폐가 없으면 디폴트 막을 도구도 사라집니다",
+      "promise": "환율 주권을 내준 대가로 남유럽이 감당해야 했던 자본 유출과 금리 폭등의 메커니즘을 보여드립니다",
+      "evidence_quote": "The crisis was worsened by the inability of states to resort to devaluation (reductions in the value of the national currency) due to having the euro as a shared currency.",
+      "eval": {
+        "score": 0.9611,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 0.5,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.91,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "hidden_tech",
+        "first_line": "유로라는 '환율 포기'가 남유럽에 15% 금리 폭탄을 안겼습니다",
+        "screen_text": "환율 포기한 대가",
+        "title": "자국 화폐가 없으면 디폴트 막을 도구도 사라집니다",
+        "promise": "환율 주권을 내준 대가로 남유럽이 감당해야 했던 자본 유출과 금리 폭등의 메커니즘을 보여드립니다",
+        "evidence_quote": "The crisis was worsened by the inability of states to resort to devaluation (reductions in the value of the national currency) due to having the euro as a shared currency.",
+        "eval": {
+          "score": 0.9611,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "한국은 835조 원 부채인데, 이탈리아는 2600조 원…인구 비슷해도 3배입니다",
+        "screen_text": "한국 vs 이탈리아 부채",
+        "title": "인구·소득 비슷한 한국과 이탈리아, 국가부채는 왜 3배 차이일까",
+        "promise": "비슷한 경제 규모인데 부채 규모가 3배 벌어지게 된 유로존 금리 구조의 차이를 짚어드립니다",
+        "evidence_quote": "인구 6,000만명에 실질 1인당 GDP 30,000불인 이탈리아의 공적부채가 2,600조원인데 반해, 인구 5,000만명에 실질 1인당 GDP 30,000불인 대한민국의 공적부채는 835조원이다.",
+        "eval": {
+          "score": 0.8762,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 0.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.96,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "그리스와 이탈리아, 1인당 소득 같은데 부채는 3배 차이 납니다",
+        "screen_text": "그리스 vs 이탈리아",
+        "title": "같은 소득, 3배 다른 부채…이탈리아가 더 위험했던 이유",
+        "promise": "유로존 3위 경제대국 이탈리아가 그리스보다 구조적으로 더 큰 위기였던 이유를 숫자로 확인합니다",
+        "evidence_quote": "이탈리아는 부채(1조 5,980억유로)가 유로존 재정안정기금(4,400억유로)의 3배나 되기 때문에, 대처가 더 쉽지 않다.",
+        "eval": {
+          "score": 0.7957,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.96,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "그리스 실업률 27%, 빈곤율 폭등…구제금융 8년 후에도 끝나지 않았습니다",
+        "screen_text": "구제금융의 민낯",
+        "title": "1100억 유로 받았는데 실업률 27%…그리스는 무엇이 달라졌나",
+        "promise": "구제금융이 그리스 경제를 살렸는지, 아니면 채권단만 보호했는지 결과 지표로 따져봅니다",
+        "evidence_quote": "increases in unemployment rates to as high as 27% in Greece and Spain, and increases in poverty levels and income inequality in the affected countries.",
+        "eval": {
+          "score": 0.79,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 0.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "ECB 단일 금리가 독일엔 높고 그리스엔 낮아 '거품 대출'을 불렀습니다",
+        "screen_text": "하나의 금리, 두 결과",
+        "title": "독일엔 높은 금리, 그리스엔 싼 이자…ECB 금리 하나가 만든 불균형",
+        "promise": "하나의 중앙은행 금리가 남유럽엔 과소비 유인, 북유럽엔 과잉 대출 유인으로 작동한 구조적 모순을 설명합니다",
+        "evidence_quote": "the European Central Bank could only adopt one interest rate, choosing one that meant that real interest rates in Germany were high (relative to inflation) and low in Southern eurozone member states.",
+        "eval": {
+          "score": 0.7355,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 0.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "그리스 구제금융 1100억 유로, 그리스가 아니라 프랑스·독일 은행이 건졌습니다",
+        "screen_text": "돈은 어디로 갔나",
+        "title": "그리스에 빌려준 1100억 유로, 실제로는 북유럽 은행 빚 갚아줬다",
+        "promise": "구제금융 자금이 그리스 국민이 아닌 채권국 은행들의 손실을 막는 데 쓰인 구조를 설명합니다",
+        "evidence_quote": "프랑스 은행들이 보유하고 있는 이탈리아 채권은 총 3,890억 유로로 독일의 1,620억 유로의 2.4배에 달한다.",
+        "eval": {
+          "score": 0.7318,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 0.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": null,
+  "claims": [],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-length_bucket-20261118",
+    "variable": "length_bucket",
+    "arm": "medium"
+  },
+  "updated_at": "2026-12-05T16:05:12Z",
+  "pack": {
+    "topic": {
+      "title": "그리스 정부 부채 위기",
+      "wiki_title": "그리스 정부 부채 위기",
+      "category": "국가부채",
+      "source": "seed",
+      "angle": "공식 설명이 말하지 않는 것",
+      "score": 0.7078,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.941,
+        "evidence": 0.6,
+        "performance": 0.5,
+        "stimulus": 0.65,
+        "explore": 0.606
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.94 · 근거 0.60 · 성과prior 0.50(n=0) · 탐색 0.61 · 자극 0.65",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.7638,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 0.941,
+          "evidence": 1.0,
+          "performance": 0.5,
+          "stimulus": 0.65,
+          "explore": 0.606
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 0.94 · 근거 1.00 · 성과prior 0.50(n=0) · 탐색 0.61 · 자극 0.65"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 유럽 국가 부채 위기",
+        "url": "https://ko.wikipedia.org/wiki/%EC%9C%A0%EB%9F%BD_%EA%B5%AD%EA%B0%80_%EB%B6%80%EC%B1%84_%EC%9C%84%EA%B8%B0",
+        "published": "2026-11-26",
+        "fetched_at": "2026-12-05",
+        "text": "유럽 국가부채위기는 유럽 국가들의 연쇄적인 국가부도 위기를 말한다.\n\n관련국 규모 현황\n 독일 인구 8,100만명, 실질 1인당 GDP 35,900달러\n 영국 인구 6,200만명, 실질 1인당 GDP 35,100달러\n 프랑스 인구 6,500만명, 실질 1인당 GDP 33,300달러\n 이탈리아 인구 6,000만명, 실질 1인당 GDP 30,700달러\n 스페인 인구 4,600만명, 실질 1인당 GDP 29,500달러\n 그리스 인구 1,100만명, 실질 1인당 GDP 30,200달러\n 포르투갈 인구 1,000만명, 실질 1인당 GDP 23,000달러\n 아일랜드 인구 450만명, 실질 1인당 GDP 37,600달러\n\n그리스\n\n2010년 4월 23일, 그리스 정부는 EU와 IMF에 구제금융을 요청했다. EU와 IMF가 그리스에 대해 비교적 고금리로 돈을 빌려주게 된다.(링크 깨짐)\n2010년 4월 27일, 그리스 정부가 국가부도(디폴트)를 우려하고 있는 가운데, 스탠다드 앤 푸어스는 그리스의 채권등급을 BB+ (정크본드 수준)으로 하향조정했다.\n유통시장에서 그리스 2년만기 채권수익률이 15.3%까지 올랐다.\n스탠다드 앤 푸어스는 그리스 국가부도가 발생할 경우, 투자자들은 30–50%를 손해 볼 것이라고 예측했다. 전 세계 증권시장들과 유로존은 이러한 발표에 대해 반응하지 않았다.\n5월 1일, 내핍재정 정책들이 발표되었다. 이러한 발표로 마지막까지 반대하던 독일을 설득하는데 도움이 되었다. EU와 IMF는 1,100억 유로(165조 원)를 3년만기에 연리 5% 이자로 그리스에 빌려주었다.\n5월 5일, 재정지출 감소와 세금 인상에 대해, 전국적인 파업이 발생했다. 전국적으로 확산되었으며, 3명이 죽었다.\n2011년 6월 13일, 그리스가 더 강력한 내핍재정 정책을 펴야만 한다는 EU-IMF 양자간의 감사 결과가 나온 이후, 스탠다드 앤 푸어스는 그리스의 채권등급을 CCC로 하향조정했다. 전 세계에서 가장 낮은 등급이다.\n그리스 경제위기의 주요 원인은 공공부문의 비효율성과 뿌리 깊은 부정부패, 과다한 사회보장비 지출과 취약한 제조업 경쟁력 등이었다. 요르요스 파판드레우 그리스 총리는 \"부정부패와 탈세가 그동안 공공부문이 살아온 방식\"이라고 말했다. 미국 경제일간지 월스트리트저널(WSJ)은 그리스의 부정부패가 어떻게 경제위기의 원인이 됐는지를 사례를 들어 소개했다.\n\n이탈리아\n2011년 이탈리아의 디폴트 위기가 다시 고조되었다. 1위 독일 2위 프랑스에 이어 유로존 3위의 경제대국인 이탈리아는, 유럽연합이 그리스 디폴트 위기를 제대로 해소하지 못하자, 그 연쇄효과로 피해를 입게 되었다.\n노무라 증권의 젠스 노르드빅 외환 투자전략가는 \"이탈리아는 구제금융을 하기에는 너무 크다\"고 말했다. 그리스는 인구 1,000만명에 실질 1인당 GDP 30,000불인 반면에, 이탈리아는 인구 6,000만명에 실질 1인당 GDP 30,000불로서, 약 6배 경제규모가 크다. 이탈리아는 부채(1조 5,980억유로)가 유로존 재정안정기금(4,400억유로)의 3배나 되기 때문에, 대처가 더 쉽지 않다.\n이탈리아 중앙은행에 따르면 2011년 4월 말 현재 이탈리아의 공적부채(우체국예금 포함)는 1조 8,900억 유로(미화 2조 6,497억 달러, 한화 2600조 원)나 된다. 인구 6,000만명에 실질 1인당 GDP 30,000불인 이탈리아의 공적부채가 2,600조원인데 반해, 인구 5,000만명에 실질 1인당 GDP 30,000불인 대한민국의 공적부채는 835조원이다.\n\n프랑스\n영국 경제전문지 파이낸셜타임스는 그리스 경제위기가 이탈리아 스페인으로 번지고 있는데, 그 다음은 프랑스가 될 수 있다고 보도했다. 프랑스 은행들이 보유하고 있는 이탈리아 채권은 총 3,890억 유로로 독일의 1,620억 유로의 2.4배에 달한다. 씨티그룹의 마크 스코필드 글로벌 금리전략 부문 대표도 \"투자자들은 프랑스의 위험자산을 팔기 시작했고 아무도 진입하려하지 않는다\"라고 말했다.\n전 세계 24개국 은행들이 모두 8,673억달러(6,260억유로가량)의 이탈리아 채권을 나눠갖고 있으며 프랑스 소유분이 근 절반에 달하는 3,926억달러를 보유하고 있다.\n\n각주\n\n같이 보기\n국가부도\n피그스",
+        "lang": "ko",
+        "wiki_title": "유럽 국가 부채 위기",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Eurozone crisis",
+        "url": "https://en.wikipedia.org/wiki/Eurozone_crisis",
+        "published": "2026-12-03",
+        "fetched_at": "2026-12-05",
+        "text": "The eurozone crisis, also known as the euro area crisis, European debt crisis, or European sovereign debt crisis, was a debt crisis and financial crisis in the European Union (EU) that occurred between 2009 and 2018. \nThe eurozone member states of Greece, Portugal, Ireland, and Cyprus could no longer adequately manage their debt (ie. unable to repay or refinance their government debt) and could not bail out their national banks. Assistance was needed from other eurozone countries, the European Central Bank (ECB), and the International Monetary Fund (IMF) to address the crisis. \nThe crisis included the Greek government-debt crisis, the 2008–2014 Spanish financial crisis, the 2010–2014 Portuguese financial crisis, the post-2008 Irish banking crisis and the post-2008 Irish economic downturn, as well as the 2012–2013 Cypriot financial crisis. The crisis contributed to changes in leadership in Greece, Ireland, France, Italy, Portugal, Spain, Slovenia, Slovakia, Belgium, and the Netherlands as well as in the United Kingdom. It also led to austerity, increases in unemployment rates to as high as 27% in Greece and Spain, and increases in poverty levels and income inequality in the affected countries.\nCauses of the euro area crisis included a weak economy of the European Union after the 2008 financial crisis and the Great Recession, the sudden stop of the flow of foreign capital into countries that had substantial current account deficits and were dependent on foreign lending. The crisis was worsened by the inability of states to resort to devaluation (reductions in the value of the national currency) due to having the euro as a shared currency. Debt accumulation in some eurozone members was in part due to differences in macroeconomics among eurozone member states prior to the adoption of the euro. It also involved a process of cross-border financial contagion. The European Central Bank (ECB) adopted an interest rate that incentivized investors in Northern eurozone members to lend to the South, whereas the South was incentivized to borrow because interest rates were very low. Over time, this led to the accumulation of deficits in the South, primarily by private economic actors. A lack of fiscal policy coordination among eurozone member states contributed to imbalanced capital flows in the eurozone, while a lack of financial regulatory centralization or harmonization among eurozone member states, coupled with a lack of credible commitments to provide bailouts to banks, incentivized risky financial transactions by banks. The detailed causes of the crisis varied from country to country. In several EU countries, private debts arising from real-estate bubbles were transferred to sovereign debt as a result of banking system bailouts and government responses to slowing economies post-bubble. European banks own a significant amount of sovereign debt, such that concerns regarding the solvency of banking systems or sovereigns are negatively reinforcing.\nThe onset of crisis was in late 2009 when the Greek government disclosed that its budget deficits were far higher than previously thought. Greece called for external help in early 2010, receiving an EU–IMF bailout package in May 2010. European nations implemented a series of financial support measures such as the European Financial Stability Facility (EFSF) in early 2010 and the European Stability Mechanism (ESM) in late 2010. The ECB also contributed to solve the crisis by lowering interest rates and providing cheap loans of more than one trillion euros in order to maintain money flows between European banks. On 6 September 2012, the ECB calmed financial markets by announcing free unlimited support for all eurozone countries involved in a sovereign state bailout/precautionary programme from EFSF/ESM, through some yield lowering Outright Monetary Transactions (OMT). Ireland and Portugal received EU-IMF bailouts In November 2010 and May 2011, respectively. In March 2012, Greece received its second bailout. Cyprus also received rescue packages in June 2012.\nReturn to economic growth and improved structural deficits enabled Ireland and Portugal to exit their bailout programmes in July 2014. Greece and Cyprus both managed to partly regain market access in 2014. Spain never officially received a bailout programme. Its rescue package from the ESM was earmarked for a bank recapitalisation fund and did not include financial support for the government itself. In June 2026, 16 years after the start of the crisis, the European Commission officially removed Greece, the country most affected by the Euro area crisis, from the list of countries with macroeconomic imbalances.\n\nCauses\n\nThe eurozone crisis resulted from the structural problem of the eurozone and a combination of complex factors. There is a consensus that the root of the eurozone crisis lay in a balance-of-payments crisis (a sudden stop of foreign capital into countries that were dependent on foreign lending), and that this crisis was worsened by the fact that states could not resort to devaluation (reductions in the value of the national currency to make exports more competitive in foreign markets). Other important factors include the globalisation of finance; easy credit conditions during the 2002–2008 period that encouraged high-risk lending and borrowing practices; the 2008 financial crisis; international trade imbalances; real estate bubbles that have since burst; the Great Recession of 2008–2012; fiscal policy choices related to government revenues and expenses; and approaches used by states to bail out troubled banking industries and private bondholders, assuming private debt burdens or socializing losses.\nMacroeconomic divergence among eurozone member states led to imbalanced capital flows between the member states. Despite different macroeconomic conditions, the European Central Bank could only adopt one interest rate, choosing one that meant that real interest rates in Germany were high (relative to inflation) and low in Southern eurozone member states. This incentivized investors in Germany to lend to the South, whereas the South was incentivized to borrow (because interest rates were very low). Over time, this led to the accumulation of deficits in the South, primarily by private economic actors.\nComparative political economy explains the fundamental roots of the European crisis in varieties of national institutional structures of member countries (north vs.",
+        "lang": "en",
+        "wiki_title": "Eurozone crisis",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:2009 Events montage 16-grid version.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/2009_Events_montage_16-grid_version.jpg/1920px-2009_Events_montage_16-grid_version.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/2009_Events_montage_16-grid_version.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:2009_Events_montage_16-grid_version.jpg",
+        "width": 4096,
+        "height": 3701,
+        "license": "CC BY 4.0",
+        "artist": "From a variety of images credited above.",
+        "caption": "16 major events of 2009. From top to bottom, left to right: Air France Flight 447 US Airways Flight 1549 2009 L'Aquila earthquake 2009 Sumatra earthquakes Europ",
+        "id": "P1"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-05T16:03:11Z"
+  }
+}

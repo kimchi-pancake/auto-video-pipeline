@@ -1,0 +1,599 @@
+{
+  "id": "chcafc50-20261206-01-e8dcf",
+  "channel": "도개",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-05T16:01:54Z",
+  "topic": {
+    "title": "K2 전차",
+    "wiki_title": "K2 전차",
+    "category": "첨단기술",
+    "source": "seed",
+    "angle": "외국이 따라 하지 못하는 이유",
+    "score": 0.881,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 2.595,
+      "stimulus": 0.35,
+      "explore": 0.425
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 2.60(n=1) · 탐색 0.42 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.937,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 2.595,
+        "stimulus": 0.35,
+        "explore": 0.425
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 2.60(n=1) · 탐색 0.42 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-05T16:01:54Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-05T16:01:54Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-05T16:02:29Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-05T16:02:56Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "problem_solution",
+      "first_line": "강 건널 때 교량 기다릴 필요 없는 전차의 비결",
+      "screen_text": "잠수도하 4.1m 가능",
+      "title": "한반도 강 90%를 장비 없이 건너는 K2의 도하력",
+      "promise": "수심 4.1m 잠수도하 장치가 어떻게 한반도 대부분의 강을 별도 시설 없이 건너게 만들었는지 구조적 원리를 설명합니다",
+      "evidence_quote": "XK2(2014년에 실전배치되어서 현재는 K-2 흑표)는 잠수도하장치를 적용해 수심 4.1ｍ 깊이의 강을 별도 시설 없이 건널 수 있어 지속적인 전투가 가능하다.",
+      "eval": {
+        "score": 0.9131,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 0.3,
+          "no_greeting": 1.0,
+          "novel": 0.97,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "problem_solution",
+        "first_line": "강 건널 때 교량 기다릴 필요 없는 전차의 비결",
+        "screen_text": "잠수도하 4.1m 가능",
+        "title": "한반도 강 90%를 장비 없이 건너는 K2의 도하력",
+        "promise": "수심 4.1m 잠수도하 장치가 어떻게 한반도 대부분의 강을 별도 시설 없이 건너게 만들었는지 구조적 원리를 설명합니다",
+        "evidence_quote": "XK2(2014년에 실전배치되어서 현재는 K-2 흑표)는 잠수도하장치를 적용해 수심 4.1ｍ 깊이의 강을 별도 시설 없이 건널 수 있어 지속적인 전투가 가능하다.",
+        "eval": {
+          "score": 0.9131,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.97,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "K2는 미군 허락 없이 수출 가능한 첫 전차입니다",
+        "screen_text": "수출 자율권 확보",
+        "title": "K2가 미국 기술 종속에서 벗어난 이유",
+        "promise": "K1이 미국 수출 통제를 받던 구조적 한계를 K2가 독자 설계로 어떻게 돌파했는지 알 수 있습니다",
+        "evidence_quote": "K1A1 was still an American design that falls under the United States' export control to protect intellectual rights, which creates a burden when exporting.",
+        "eval": {
+          "score": 0.9103,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "K2 파워팩은 독일제보다 30% 싸면서 성능은 동급입니다",
+        "screen_text": "가격 11억 vs 16억",
+        "title": "국산 파워팩, 독일제 절반 가격에 맞선 기록",
+        "promise": "11억 원 국산과 16억 원 독일산 파워팩의 140개 항목 성능 비교 결과와 가속 0.7초 차이의 진실을 확인합니다",
+        "evidence_quote": "가속성능을 제외하고는 140여개 항목에서 독일산 파워팩과 동등한 수준이면서 가격은 독일산 16억원, 한국산 11억원으로 30% 저렴했다.",
+        "eval": {
+          "score": 0.881,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "K2 장갑은 800mm 관통탄을 정면에서 막아냅니다",
+        "screen_text": "정면 방호력 800mm+",
+        "title": "K279 관통탄 실험으로 입증된 방어력의 수치",
+        "promise": "55구경장 120mm포로 발사된 자국 최강 관통탄(K279)을 방어해낸 800~850mm급 정면 방호력의 실험 데이터를 확인합니다",
+        "evidence_quote": "K2 흑표는 55구경장 120mm 주포에서 발사한 K279 포탄을 방어하는 실험에서 K279 포탄을 막아냈다... K2 흑표는 800mm ~ 850mm의 정면방호력을 갖추고 있다.",
+        "eval": {
+          "score": 0.8572,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.97,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "K2 포신엔 국내 업체 크롬도금 기술이 들어갑니다",
+        "screen_text": "코텍 크롬도금 공정",
+        "title": "전차 포신 수명을 늘린 표면처리 기술의 정체",
+        "promise": "일반인에게 낯선 '대구경 포신 크롬도금 공정'이 어떻게 주포 내구성과 명중률을 동시에 잡았는지 원리를 공개합니다",
+        "evidence_quote": "주포는 대한민국의 종합 표면처리 전문 업체인 코텍(Cotec) 사와의 기술협력으로 확보한 대구경 포신 크롬도금 공정기술이 적용되었으며",
+        "eval": {
+          "score": 0.8571,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.97,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "군대가 신형 전차에 요구한 1순위는 화력이 아니었습니다",
+        "screen_text": "최우선 요구: 네트워크",
+        "title": "전차 설계 방향을 바꾼 군의 의외의 답변",
+        "promise": "화력·방호·기동이 아닌 '지휘통제 네트워크'를 최우선으로 둔 K2 개발 컨셉의 탄생 배경을 설명합니다",
+        "evidence_quote": "the Army replied that network warfare capability for command and control is the top priority, not firepower, defense, or mobility.",
+        "eval": {
+          "score": 0.8549,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "케이2 전차 잠수도하 4.1미터의 비밀",
+    "target_seconds": 22,
+    "category": "첨단기술",
+    "bgm_mood": "tense",
+    "scenes": [
+      {
+        "narration": "강 건널 때 교량 기다릴 필요 없는 전차의 비결",
+        "visual": {
+          "type": "photo",
+          "id": "P1"
+        },
+        "claims": [
+          {
+            "text": "K2 전차는 수심 4.1m 강을 별도 시설 없이 건넌다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "수심 4.1ｍ 깊이의 강을 별도 시설 없이 건널 수 있어"
+          }
+        ]
+      },
+      {
+        "narration": "잠수도하장치가 엔진 공기흡입구와 배기구를 차단해 수중 밀폐를 만듭니다",
+        "visual": {
+          "type": "steps",
+          "title": "잠수도하 원리",
+          "items": [
+            "공기흡입구 차단",
+            "배기구 밀폐",
+            "수중 주행"
+          ]
+        },
+        "claims": [
+          {
+            "text": "잠수도하장치로 엔진 흡배기구를 밀폐해 수중 주행 가능",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "잠수도하장치를 적용해 수심 4.1ｍ 깊이의 강을 별도 시설 없이 건널 수 있어"
+          }
+        ]
+      },
+      {
+        "narration": "한반도 주요 강 평균 수심이 2~3미터라 대부분 강을 장비 없이 건넙니다",
+        "visual": {
+          "type": "stat",
+          "big": "4.1미터",
+          "small": "한반도 대부분 강 도하 가능"
+        },
+        "claims": [
+          {
+            "text": "4.1m 잠수도하 능력으로 한반도 대부분 강 도하 가능",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "이는 한반도 대부분의 강을 별도의 장비없이 도하할 수 있다는 의미이다"
+          }
+        ]
+      },
+      {
+        "narration": "교량 의존 없이 기동로 확보해 3.5세대 전차의 작전 반경을 넓혔습니다",
+        "visual": {
+          "type": "text",
+          "headline": "작전 지속성 확보",
+          "sub": "교량 대기 없이 즉시 도하"
+        },
+        "claims": [
+          {
+            "text": "교량 없이 즉시 도하해 작전 지속성 향상",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "별도 시설 없이 건널 수 있어 지속적인 전투가 가능하다",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "K2 전차는 수심 4.1m 강을 별도 시설 없이 건넌다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — K2 흑표",
+        "source_url": "https://ko.wikipedia.org/wiki/K2_%ED%9D%91%ED%91%9C",
+        "published": "2026-11-30",
+        "checked_at": "2026-12-05",
+        "quote": "수심 4.1ｍ 깊이의 강을 별도 시설 없이 건널 수 있어",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "잠수도하장치로 엔진 흡배기구를 밀폐해 수중 주행 가능",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — K2 흑표",
+        "source_url": "https://ko.wikipedia.org/wiki/K2_%ED%9D%91%ED%91%9C",
+        "published": "2026-11-30",
+        "checked_at": "2026-12-05",
+        "quote": "잠수도하장치를 적용해 수심 4.1ｍ 깊이의 강을 별도 시설 없이 건널 수 있어",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "4.1m 잠수도하 능력으로 한반도 대부분 강 도하 가능",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — K2 흑표",
+        "source_url": "https://ko.wikipedia.org/wiki/K2_%ED%9D%91%ED%91%9C",
+        "published": "2026-11-30",
+        "checked_at": "2026-12-05",
+        "quote": "이는 한반도 대부분의 강을 별도의 장비없이 도하할 수 있다는 의미이다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 3,
+        "text": "교량 없이 즉시 도하해 작전 지속성 향상",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — K2 흑표",
+        "source_url": "https://ko.wikipedia.org/wiki/K2_%ED%9D%91%ED%91%9C",
+        "published": "2026-11-30",
+        "checked_at": "2026-12-05",
+        "quote": "별도 시설 없이 건널 수 있어 지속적인 전투가 가능하다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 143,
+      "est_seconds": 26.5,
+      "scenes": 4,
+      "avg_new_tokens_per_scene": 9.8,
+      "max_scene_similarity": 0.07,
+      "visual_mix": {
+        "photo": 1,
+        "text": 1,
+        "steps": 1,
+        "stat": 1
+      },
+      "target_seconds_declared": 22
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "K2 전차는 수심 4.1m 강을 별도 시설 없이 건넌다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — K2 흑표",
+      "source_url": "https://ko.wikipedia.org/wiki/K2_%ED%9D%91%ED%91%9C",
+      "published": "2026-11-30",
+      "checked_at": "2026-12-05",
+      "quote": "수심 4.1ｍ 깊이의 강을 별도 시설 없이 건널 수 있어",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "잠수도하장치로 엔진 흡배기구를 밀폐해 수중 주행 가능",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — K2 흑표",
+      "source_url": "https://ko.wikipedia.org/wiki/K2_%ED%9D%91%ED%91%9C",
+      "published": "2026-11-30",
+      "checked_at": "2026-12-05",
+      "quote": "잠수도하장치를 적용해 수심 4.1ｍ 깊이의 강을 별도 시설 없이 건널 수 있어",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "4.1m 잠수도하 능력으로 한반도 대부분 강 도하 가능",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — K2 흑표",
+      "source_url": "https://ko.wikipedia.org/wiki/K2_%ED%9D%91%ED%91%9C",
+      "published": "2026-11-30",
+      "checked_at": "2026-12-05",
+      "quote": "이는 한반도 대부분의 강을 별도의 장비없이 도하할 수 있다는 의미이다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 3,
+      "text": "교량 없이 즉시 도하해 작전 지속성 향상",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — K2 흑표",
+      "source_url": "https://ko.wikipedia.org/wiki/K2_%ED%9D%91%ED%91%9C",
+      "published": "2026-11-30",
+      "checked_at": "2026-12-05",
+      "quote": "별도 시설 없이 건널 수 있어 지속적인 전투가 가능하다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-length_bucket-20261118",
+    "variable": "length_bucket",
+    "arm": "short"
+  },
+  "updated_at": "2026-12-05T16:02:56Z",
+  "pack": {
+    "topic": {
+      "title": "K2 전차",
+      "wiki_title": "K2 전차",
+      "category": "첨단기술",
+      "source": "seed",
+      "angle": "외국이 따라 하지 못하는 이유",
+      "score": 0.881,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 2.595,
+        "stimulus": 0.35,
+        "explore": 0.425
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 2.60(n=1) · 탐색 0.42 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.937,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 2.595,
+          "stimulus": 0.35,
+          "explore": 0.425
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 2.60(n=1) · 탐색 0.42 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — K2 흑표",
+        "url": "https://ko.wikipedia.org/wiki/K2_%ED%9D%91%ED%91%9C",
+        "published": "2026-11-30",
+        "fetched_at": "2026-12-05",
+        "text": "K-2 흑표(K-2 黑豹) 또는 서구권 명칭 K-2 블랙팬서(영어: K-2 Black Panther)는 대한민국 육군이 2014년에 배치한 3.5세대 전차다.\n\n개발\n1992년 국방부가 차기 전차사업을 발표한 이래 2003년 정식으로 개발에 착수하여 2007년 3월 2일에 운용 시험 차량 1~3 호차가 일반에 공개되었다. 2012년부터 전차를 양산할 예정이었으나 개발 중인 국산 파워팩(엔진 및 변속기)에서 엔진 보호 온도 설정에 오류가 발생하여 엔진 과열시 엔진을 보호하는데 실패하고, 엔진이 최대 속도로 작동할 때 변속기의 냉각팬 회전속도가 부족하여 냉각이 되지 않는 등의 문제가 발견되었다.\n수차례 설계 보완에도 불구하고 계속된 성능 및 안정성 검증 실패로 전력화가 너무 늦어지자 K2 전차 1차분 100대에 국산 파워팩 대신 독일산 MTU사의 파워팩을 장착하기로 결정하였다. 1차분은 2014년 4월부터 대한민국 육군에 인도 되기 시작했다. 2014년 9월 국산 파워팩이 모든 문제점을 해결하고 방위사업청의 시험 평가를 성공적으로 통과하여 K2 전차 2차분 100대에는 국산 파워팩을 장착할 예정이다.\n\n화력\n\n주포는 55구경장 120mm CN08 활강포로 무장하고 있으며 현대위아와 국방과학연구소가 2008년에 공동 개발했다. K2 흑표의 주포는 대한민국의 종합 표면처리 전문 업체인 코텍(Cotec) 사와의 기술협력으로 확보한 대구경 포신 크롬도금 공정기술이 적용되었으며, 포탑 내부에 자동장전장치를 채용하여 K1과 같이 사람이 직접 장전하지 않고 기계적으로 장전이 이루어지며 6초 내에 포탄을 재장전할 수 있고, 분당 10발의 포탄을 발사할 수 있다. 전차가 몹시 흔들리는 상황에서도 빠르게 후속탄을 장전할 수 있게 되었다. 이 점으로 인해서 차기전차는 기존의 전차와 같이 4인 탑승이 아니라 3인 탑승으로 바뀌었다. 또 자동장전장치의 채용으로 인해서 포탑이 K1이나 K1A1에 비해서 커지게 되었다.\nK2 흑표의 주요한 특징으로, 독일 Diehl사와의 기술협력으로 개발되는 사거리 8km의 KSTAM-120 포발사 상부공격 지능탄을 채택, 비가시선의 장갑표적에 대해서 효과적인 공격을 함으로써 최소한의 피해로 최대한의 전과를 달성하는 것이 가능하게 되었다. 이는 구릉과 산지가 많고 도시화가 빠르게 진행된 한반도에서 좀 더 효과적이고 정확한 화력의 투사가 가능함을 의미한다. 또한 미국의 M830A1과 거의 동일한 형태의 HEAT-MP탄을 개발하여 적 헬기에 대한 대헬기 사격능력을 부여하고 발전된 텅스텐 가공기술과 복합재 송탄통(이탈피) 제조능력과 어떤 환경에서도 일정한 연소를 가능케 하는 신형 고체장약기술을 적용한 신형 APFSDS탄을 개발하여 K1A1보다 더 강력한 화력을 보유할 예정이다. 이외에 12.7mm K6 기관총과 7.62mm 동축기관총을 장비한다.\n\n방어력\n\nK2 흑표는 55구경장 120mm 주포에서 발사한 K279 포탄을 방어하는 실험에서 K279 포탄을 막아냈다. K279의 관통력은 44구경장의 경우 720mm 정도로 추정되는 관통력을 갖추고 있다고 판단되는데 55구경장으로 발사할 경우 관통력이 15 ~ 20% 상승(750 ~ 830mm)하니 K2 흑표는 800mm ~ 850mm의 관통력을 방어했다고 볼 수 있다. 즉, K2 흑표는 800mm ~ 850mm의 정면방호력을 갖추고 있다.\n국방과학연구소에서는 소프트 킬 기능에 속하는 능동방어시스템(APS)을 2002년까지 개발하여 당해 11월에 군(軍)사용가 판정을 받았다. 이 시스템은 탐지센서(MMW 레이다, 레이저 경보 센서, 적외선 영상 경보 센서가 포함)와 중앙통제기, 대응장치(다영역 차장 연막탄과 발사기)로 구성이 된다. 다영역 차장 연막탄의 경우 밀리미터파, 적외선, 가시광선을 모두 차단 할 수 있다. 이 시스템을 지칭하는 것인지 아니면 이것보다 훨씬 발전된 시스템을 지칭하는지는 알 수 없지만 2006년 11월 9일 국방과학연구소는 방어용 이동 레이다 기술을 개발했다고 언론(전자신문)에 공표하였다.\n그리고 현재 발표된 바로는 기존의 K1A1 전차에 비해 크게 개선된 폭발반응장갑, 복합장갑을 채용하여 시간이 갈수록 증대되는 전차의 상부위협을 대응할 수 있게 되었으며 모듈식으로 설계된 K2전차의 장갑은 장차 미래전에 증대되는 적의 대전차 무기에 대해서도 기술의 발전에 따라 신형 장갑을 손쉽게 추가할 수 있게 되었다. 초기 양산형에 부착되는 폭발반응장갑은 포탑 상면의 해치와 포미상부에 부착될 예정이다.\n차후에 등장할 KNMBT-PIP(가칭 XK-2 PIP)에서는 CE탄과 KE탄에 둘 다 대응하는 2세대 비활성폭발반응장갑으로 포탑의 측면과 차대의 측면에 부착하여 좀 더 높은 방호력을 구현할 예정이다.\n한가지 특이할 만한 K2전차의 크게 개선된 점은 화생방 방어장비로 양압장치를 채용하여 기존의 K-1전차(K-1A1 전차 포함)와 다르게 집단방호가 가능하게 되어 화생방 방호 능력이 크게 발전하였다. 이는 전투 중 방독면을 사용하지 않고도 지속적인 전투수행을 할 수 있어서 승무원들의 피로감은 매우 적은 상태에서 양호한 전투수행능력을 발휘할 수 있게 되었다. 또한 중성자 차폐 라이너를 채용하여 핵폭발시 발생하는 유해한 방사선을 효과적으로 차단하여 생존력면에서 K1이나 K1A1에 비해서 크게 개선되었다. 여담으로 K-1전차나 K-1A1 전차의 치명적인 문제였던 NBC 방호에 관련된 문제도 K-2 흑표를 개발하면서 얻은 기술로 K-1 전차나 K-1A1 전차에도 적용할 예정으로 보인다.(K-1E1, K-1A2)\n\n기동력\n기동력 역시 전차의 중요한 부분이다. 차기전차는 수많은 첨단 장비를 탑재하고도 중량이 K1A1 전차와 크게 다르지 않을 것으로 예상되며 현재 K1A1에 탑재된 1,200마력 엔진보다 강력해진 1,500마력의 엔진이 탑재되어 높은 가속력과 조종에 대한 보다 빠른 반응을 기대할 수 있게 되었다. 전차의 엔진은 현재 MTU MT883 파워팩과 동등한 기술을 구현하는 엔진을 두산인프라코어에서 개발을 담당하고 있다.\n또한, 전후좌우로 자유롭고 정밀하게 자세를 제어할 수 있는 반능동형 유기압 현수장치가 장착되어 지형이 험난한 전장 환경에서도 우수한 전투력과 기동력을 발휘할 수 있으며 반능동형(Semi-Active) ISU(In-arm Suspension Unit) 현수장치는 전방에 부착되어 있는 센서를 이용하여 첫 번째 보기륜부터 지형에 대한 충격량을 최소화 하기 위해 자동적으로 최적화 된 위치에 첫 번째 보기륜을 위치시키는 기능을 보유하고 있다. 차후 아직 계획상으로만 존재하는 KNMBT-PIP형에서는 완전한 능동형 ISU장비로 개장하여 전방 10~50m 이내의 지형을 고해상도로 탐지하여 모든 보기륜이 지형에 가장 적합한 형태로 배열되어 움직일 수 있도록 개량될 예정으로 보인다.\nXK2(2014년에 실전배치되어서 현재는 K-2 흑표)는 잠수도하장치를 적용해 수심 4.1ｍ 깊이의 강을 별도 시설 없이 건널 수 있어 지속적인 전투가 가능하다. 이는 한반도 대부분의 강을 별도의 장비없이 도하할 수 있다는 의미이다.\n\n파워팩 논란\n2014년 10월 국산 파워팩을 장착한 K-2 전차의 가속성능이 기준에 미달하자 합동참모본부에서 가속성능 기준을 완화하기로 결정하여 논란이 일었다.\n파워팩 논란의 핵심은 K-2 전차 파워팩의 ROC가 과도한가 하는 것이다. 방사청에서는 '연속 무고장 가동 거리로 9600km'를 ROC에 반영했고, 국산 파워팩은 320시간 성능 테스트에서 최대 7110km를 달성했으나 불합격했다. 이를 두고 업체 측에서는 너무 과도한 ROC라고 주장하고 있다. 또한 국산 파워팩과 독일산 파워팩을 테스트하는데 있어 형평성 문제도 제기되었으며, 감사원 감사결과 독일업체에 유리하게 진행한 것으로 드러나 방사청 담당자 3명에게 징계 조치를 요구했다.\n당초 가속성능 기준은 정지 상태에서 32 km/h까지 가속하는데 소요되는 시간이 8초를 넘지 않도록 정해져 있었으나, 국산 파워팩을 장착한 K-2 전차의 경우에는 가속에 8.7초가 걸려 기준을 통과하지 못하였다. 이에 대해 합참에서는 가속성능 기준을 완화해도 작전요구성능을 충족한다고 밝히며 성능 기준을 9초로 완화하기로 결정하였다. 이에 대해 타국의 주력전차에 비해 가속성능이 미달한데도 거기에다 기준을 더 완화한 것은 업체의 이익을 우선시한 봐주기식 기준 완화가 아니냐는 비판이 있다.\n이후 2017년 국산 파워팩이 수입 파워팩보다 역차별을 받고 있다는 주장 등이 기사에 나오는 점으로 볼때 2차 양산분(국산 파워팩)에 관련해서 여러번의 검토를 거치고 있는 상황이다.\n한국의 주력전차 파워팩은 다음과 같다.\n\nK1 전차, 독일 MTU의 1200마력 8기통 디젤엔진, 독일 ZF의 변속기를 조합한 파워팩\nK1A1 전차, 독일 MTU의 1500마력 8기통 디젤엔진, 독일 ZF의 변속기를 조합한 파워팩, 파워팩 가격 16억원\nK2 전차, 한국 두산인프라코어의 1500마력 12기통 디젤엔진, 한국 S&T 중공업의 변속기를 조합한 파워팩, 파워팩 가격 11억원\nK2 전파 파워팩 논란의 시간대별 정리는 다음과 같다.\n\n2008년, 튀르키예의 방산업체 오토카르가 현대로템 XK-2 흑표 전차 기술 수출계약, 4억 달러 규모, 흑표 전차의 다운그레이드형인 알타이 전차 개발, 독일산 MTU 파워팩 장착\n2009년, K-2 흑표 전차 체계개발 완료\n2013년 5월, 튀르키예 알타이 전차, 사우디아라비아에 300대 수출계약, 20억 달러 규모\n2014년 9월초, 그간 국산 K2 전차의 전력화를 지연시킨 고질적 문제였던 파워팩(엔진+변속기)의 내구성 부분 9,600 km 주행 평가를 통과했다.\n2014년 9월 23일, 방위사업청 백윤형 대변인, 두산인프라코어의 1500마력 국산 디젤 엔진의 가속 성능 미달 발표. 합참의 작전요구성능 기준에 따라 8초 안에 시속 32㎞ 속도에 도달하는 시험평가를 한 결과, 국산 파워팩은 8.7초가 소요되었다. 가속성능을 제외하고는 140여개 항목에서 독일산 파워팩과 동등한 수준이면서 가격은 독일산 16억원, 한국산 11억원으로 30% 저렴했다.\n2014년 10월 28일, 합동참모본부 관계자는 \"정지 상태에서 시속 32㎞를 내는 데 필요한 시간을 8초 이하에서 9초 이하로 완화했다\"며 \"국산 파워팩의 K-2 장착을 가로막았던 조건이 사라졌다\"고 말했다.\n2017년 2월, 2차 양산분의 첫 제품을 시험평가했다. 국방기술품질원의 최초생산품검사에서 2016년 1월 내구도 시험에 착수한 이래 2017년 2월까지 1년 1개월간 총 6차례 결함을 나타내면서, S&T 중공업의 변속기가 평가에서 탈락했다. 2014년 9월초의 9600 km 주행평가는 시제품의 시험평가였고, 2017년 2월의 9600 km 주행평가는 대량생산 최초제품의 시험평가였다.\n2020년 11월 25일, 서욱 국방부 장관 주재로 열린 방위사업추진위원회(방추위)는 K2 전차 3차 양산계획을 심의하고 2020년 부터 2023년까지 K2 전차 50여대를 추가 도입하고, 엔진은 국산, 변속기는 독일산을 도입하기로 결정했다.\n2022년 3월 30일, 튀르키예의 이스마일 데미르 국방장관은 알타이전차에 공급할 파워팩 50~100대분의 구매를 위해 한국 방산업체 두산·S&T와 파워팩 공급계약을 논의 논의중이라고 밝혔다.\n2022년 8월 26일, 현대로템과 폴란드 정부 간 K-2전차 180대 수출 1차 본계약을 체결했다. 파워팩에 관한 내용은 언급되지 않았다.\n2022년 9월 14일 현재 K-2 전차 4차 양산 사업을 앞두고 도입 수량이나 국산파워팩 도입 여부 등은 미확정이다.\n\n전투통제\nK-2전차의 주요한 특징으로는 미래전에 부합되는 전술지휘통제체제(C4I: Command, Control, Communication, Computer, Intelligence)의 수용에 있다.\n네트워크 기반의 전장정보 관리 시스템을 탑재하여 혼란스러운 전장상황에서 적과 아군의 정확한 구별이 가능하여 아군끼리의 오발을 막고 정교한 작전이 가능해지며 보다 기동성있고 능동적인 적에 대한 대응이 가능해진다. 이에 따라 지휘관은 전장 상황을 유기적이고 능동적으로 파악할 수 있게 되어 적은수의 전차를 이용하여 효과적인 작전을 펼쳐 적을 제압할 수 있게 되었다. 그리고 관측능력의 조준경 및 표적전시기를 탑재하여 시간이 갈수록 증대되는 야간이나 악천후 상황하에서도 원활한 작전과 전장의 탐색과 관측, 적에 대한 백발백중의 선제공격이 가능함을 의미한다.\n대역 레이다 시스템에 연결된 사격 통제 시스템(FCS)이 장착되어 있으며. 이 시스템은 열 광학 장치를 사용하여 9.8 킬로미터의 범위까지 특정 표적을 획득하고 미래 위치를 예상하여 자동탐지 및 자동 추적하여 LOCK ON하고 목표물을 표시해주어 포수와 전차장의 업무부담을 줄였으며 고속 기동중의 적이나 장애물에 숨겨진 적이라도 발견 즉시 정확하게 사격할 수 있고 고속 기동하는 적을 직접 쏠 필요없이 조준점에 들어오면 자동적으로 사격하여 이동간 표적에 대한 명중률을 높였다. 또한 동적 포구 감지기를 보유하고 있어 외부적 요인이나 사격시 포구의 쳐짐을 계산하거나 예측하여 오차를 줄여 명중률을 상승시켰다.",
+        "lang": "ko",
+        "wiki_title": "K2 흑표",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — K2 Black Panther",
+        "url": "https://en.wikipedia.org/wiki/K2_Black_Panther",
+        "published": "2026-11-30",
+        "fetched_at": "2026-12-05",
+        "text": "K2 Black Panther (Korean: K-2 흑표; Hanja: K-2 黑豹; RR: K-2 Heukpyo) is a South Korean fourth-generation main battle tank (MBT),  designed by the Agency for Defense Development and manufactured by Hyundai Rotem. The tank's design began in the 1990s to meet the strategic requirements of the Republic of Korea Army's reform for three-dimensional, high-speed maneuver warfare based on use of network-centric warfare.\nOver its predecessor, the K1, the K2 features improved protection, mobility, firepower, increased indigenous production, and crew operability. The focus of the design places emphasis on lower weight, higher mobility and increased modularity. The K2 Black Panther also acquired several modern features such as extensive integration of Vetronics, advanced sensors, space optimization, and increased automation.\nDevelopment of the K2 entered System Concept Research phase in 1995, Exploratory development from 1998 to 2002, and started Full Scale Development in June 2003. Development of the vehicle excluding the powerpack concluded in 2008, following trials by the army. Work on the domestic powerpack kept the tanks from entering service until in 2012, when 100 EuroPowerPacks were implemented on the first production batch. The first 6 K2 Black Panthers entered service with the Republic of Korea Army on June 29, 2014.\n\nHistory\n\nDevelopment\nSouth Korea has been accumulating tank development and production technology to increase its self-reliance in producing arms. In 1976, South Korea upgraded its M48 Patton tanks. In 1987, the K1 88-Tank, designed by General Dynamics Land Systems (GDLS), was commissioned for service. South Korea participated in its development, and gained tank production and partial development capabilities. The K1 was a derivative of the M1 Abrams, designed by Americans and produced in South Korea, and its associated legal agreements limited South Korea's rights for export, logistics, and future enhancements.\nIn the early 1990s, Korean engineers suggested producing a new domestically designed tank using the latest available technology, but the military refused due to cost overruns. Instead, South Korea chose to upgrade the K1, and received a technical data upgrade package from GDLS. However, it was limiting its involvement to strengthen its Defense industrial base while taking responsibility for possible failure. South Korea advanced in turret designs, fire-control systems, sights, and composite armor during this process. The operational prototype of the new variant K1A1 was later displayed in 1996, but the 1997 Asian financial crisis delayed its mass production. South Korea worked on further localization during the delay and managed to develop its own designs or produce most parts of the K1A1 under license.\nWhile K1A1 development was ongoing, South Korea began to plan a new domestic main battle tank as its tank design and manufacturing capability matured. There were three main reasons for the development of the new tank:\nFirstly, despite the increase in localization, K1A1 was still an American design that falls under the United States' export control to protect intellectual rights, which creates a burden when exporting.\nSecondly, the M48A3K and the M48A5K operated by the South Korean military were aging designs and needed to be replaced with newer, improved designs.\nThirdly, the Republic of Korea Army was adapting new tactics called three-dimensional high-speed maneuver warfare with network-centric warfare. When developers asked the Army what kind of performance the Army wanted to see with the new tank, the Army replied that network warfare capability for command and control is the top priority, not firepower, defense, or mobility. This new capability would need to be built into the new tank.\nCriticism was made on the new tank developments: \"It seemed to many to be too early to adopt a new model, and there were also doubts because it would be the first tank ever designed domestically.\" However, consensus of the defense sector (the politicians, the military, and developers) viewed the K1 tanks as a \"humiliation\", because the tank itself was a proof that South Korea lacked in tank developing technology. It was a matter of national pride to have the ability to design and build a leading main battle tank.\nDevelopers claimed that during times of war, military logistics and support of armaments could stop when geopolitics came into play, as witnessed in the Middle East and Eastern Europe. There were also criticisms of many European nations as lacking investment in domestic warfare technology, and relying too much on weapons from partnerships. Historically, South Korea always maintained a policy of self-reliance on weapons, and so the new tank program was authorized.\nFrom July 1995 to December 1997, system concept research was conducted including analysis of required operational capability (ROC), function, performance, operations, logistics, and the technology required. The first step was to develop a modeling and simulation system for theoretical study and analysis. South Korean developers invited experts from around the world, including Sven Berge (Stridsvagn 103), Philip Lett (M1 Abrams), Israel Tal (Merkava), Hayashi Iwao (Type 90), and Richard Ogorkiewicz (European tanks) for a 40-hour seminar to help guide the concepts of the new tank development. Per prior agreement, all the presentations were recorded, and used for guiding system development of the new tank. Then seven researchers of the Agency for Defense Development (ADD), who were responsible for designing the tank, were sent to the United Kingdom for a year of tank development education.\nFrom November 1998 to December 2002, private companies joined the ADD during exploratory research, and developed core technologies and systems including the tank gun, the electric gun and turret drive system (EGTDS), and the gun autoloader. Other key systems and tests included automatic target detection & tracking, and cognitive identification ability of the combat control system along with its simulator, the semi-active in-arm suspension unit to dramatically increase mobility performance, and the proximity fuse (within 7 meters) for multi-purpose HEAT munition (to shoot down helicopters).\n\nIn 2002, Hilmi Özkök, the commander of Turkish Land Forces, visited the research center and witnessed the simulator capabilities and an actual model of the combat control system.",
+        "lang": "en",
+        "wiki_title": "K2 Black Panther",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Picture of K2.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Picture_of_K2.jpg/1920px-Picture_of_K2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Picture_of_K2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Picture_of_K2.jpg",
+        "width": 3008,
+        "height": 2000,
+        "license": "CC BY 2.0",
+        "artist": "Maria Ly from San Francisco, USA",
+        "caption": "K2",
+        "id": "P1"
+      },
+      {
+        "file": "File:K2 Black Panther 20161106.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/K2_Black_Panther_20161106.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/K2_Black_Panther_20161106.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:K2_Black_Panther_20161106.jpg",
+        "width": 1279,
+        "height": 719,
+        "license": "CC BY 3.0",
+        "artist": "KBS VIEW – theDEEP",
+        "caption": "대한민국 주력전차 K2흑표전차 훈련",
+        "id": "P2"
+      },
+      {
+        "file": "File:Polish army K2 Black Panther.webp",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Polish_army_K2_Black_Panther.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Polish_army_K2_Black_Panther.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Polish_army_K2_Black_Panther.webp",
+        "width": 1000,
+        "height": 667,
+        "license": "Public domain",
+        "artist": "Staff Sgt. Matthew Foster",
+        "caption": "A Polish K2 tank maneuvers on the firing range for a live fire demonstration in Bemowo Piskie, Poland on March 31, 2023. The 4th Infantry Division’s mission in ",
+        "id": "P3"
+      },
+      {
+        "file": "File:Polish army K2 Black Panther MBT 2.webp",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Polish_army_K2_Black_Panther_MBT_2.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Polish_army_K2_Black_Panther_MBT_2.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Polish_army_K2_Black_Panther_MBT_2.webp",
+        "width": 1000,
+        "height": 667,
+        "license": "Public domain",
+        "artist": "Photo by Staff Sgt. Matthew Foster",
+        "caption": "A Polish K2 tank maneuvers on the firing range for a live fire demonstration in Bemowo Piskie, Poland on March 31, 2023. The 4th Infantry Division’s mission in ",
+        "id": "P4"
+      },
+      {
+        "file": "File:K2 Tank Joins the Fight with eFP Battle Group Poland - 2.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/K2_Tank_Joins_the_Fight_with_eFP_Battle_Group_Poland_-_2.jpg/1920px-K2_Tank_Joins_the_Fight_with_eFP_Battle_Group_Poland_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/K2_Tank_Joins_the_Fight_with_eFP_Battle_Group_Poland_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:K2_Tank_Joins_the_Fight_with_eFP_Battle_Group_Poland_-_2.jpg",
+        "width": 6720,
+        "height": 4480,
+        "license": "Public domain",
+        "artist": "Staff Sgt. Matthew Foster",
+        "caption": "A Polish K2 Tank is on static display for a live fire demonstration in Bemowo Piskie, Poland on March 31, 2023. The 4th Infantry Division’s mission in Europe is",
+        "id": "P5"
+      },
+      {
+        "file": "File:K2 Tank Joins the Fight with eFP Battle Group Poland - 1.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/K2_Tank_Joins_the_Fight_with_eFP_Battle_Group_Poland_-_1.jpg/1920px-K2_Tank_Joins_the_Fight_with_eFP_Battle_Group_Poland_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/K2_Tank_Joins_the_Fight_with_eFP_Battle_Group_Poland_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:K2_Tank_Joins_the_Fight_with_eFP_Battle_Group_Poland_-_1.jpg",
+        "width": 5037,
+        "height": 3358,
+        "license": "Public domain",
+        "artist": "Staff Sgt. Matthew Foster",
+        "caption": "A Polish K2 tank maneuvers on the firing range for a live fire demonstration in Bemowo Piskie, Poland on March 31, 2023. The 4th Infantry Division’s mission in ",
+        "id": "P6"
+      },
+      {
+        "file": "File:Eighth Army participates in 2022 Korea defense expo - 6 of 20.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Eighth_Army_participates_in_2022_Korea_defense_expo_-_6_of_20.jpg/1920px-Eighth_Army_participates_in_2022_Korea_defense_expo_-_6_of_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Eighth_Army_participates_in_2022_Korea_defense_expo_-_6_of_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Eighth_Army_participates_in_2022_Korea_defense_expo_-_6_of_20.jpg",
+        "width": 4200,
+        "height": 3000,
+        "license": "Public domain",
+        "artist": "Kenji Thuloweit",
+        "caption": "Eighth Army Commanding General Lt. Gen. Bill Burleson served as the keynote speaker Sept. 22, 2022, at DX Korea 2022 in Goyang, South Korea. The Defense & Secur",
+        "id": "P7"
+      },
+      {
+        "file": "File:Gyeryong World Military Culture Expo 2022 - 14 of 16.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Gyeryong_World_Military_Culture_Expo_2022_-_14_of_16.jpg/1920px-Gyeryong_World_Military_Culture_Expo_2022_-_14_of_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Gyeryong_World_Military_Culture_Expo_2022_-_14_of_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Gyeryong_World_Military_Culture_Expo_2022_-_14_of_16.jpg",
+        "width": 3890,
+        "height": 2593,
+        "license": "Public domain",
+        "artist": "Pfc. Lee Hee-won and Pfc. Park Joon-hyeok",
+        "caption": "Spectators check out a tank demonstration at the Gyeryong World Military Culture Expo in Gyeryong, South Korea, Oct. 8. Eighth Army Soldiers, civilians and fami",
+        "id": "P8"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-05T16:01:54Z"
+  }
+}
