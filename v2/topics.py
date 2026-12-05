@@ -185,8 +185,13 @@ def discover(profile: ChannelProfile, recent_titles: List[str], rng: Optional[ra
             pass
 
     # 채널 성과가 좋았던 영상의 후속 관점
+    # intelligence.analyze()가 쓰는 winners 항목에는 follow_up이 없다(job_id/title/category/views뿐).
+    # 영상 제목은 위키 문서명이 아니라서 그대로 후보로 쓸 수 없으므로, follow_up이 있는 항목만 쓴다.
     for w in load_insights().get(profile.name, {}).get("winners", [])[:3]:
-        cands.append({"title": w["follow_up"], "wiki_title": w.get("wiki_title", w["follow_up"]), "category": w.get("category", ""),
+        follow = w.get("follow_up") if isinstance(w, dict) else None
+        if not follow:
+            continue
+        cands.append({"title": follow, "wiki_title": w.get("wiki_title", follow), "category": w.get("category", ""),
                       "source": "winner", "angle": w.get("angle", "")})
 
     cat_counts: Dict[str, int] = {}

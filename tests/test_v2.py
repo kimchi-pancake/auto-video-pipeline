@@ -157,3 +157,18 @@ def test_channel_profiles_separate():
     assert p["dogae"].kind != p["ujjjam"].kind
     assert p["dogae"].voice == p["ujjjam"].voice  # 2026-11-19 사용자가 현수 목소리로 통일
     assert set(p["dogae"].categories).isdisjoint(p["ujjjam"].categories)
+
+
+def test_discover_tolerates_winners_without_follow_up(monkeypatch):
+    """intelligence.analyze()가 쓰는 winners 형식(follow_up 없음)으로 discover가 죽으면 안 된다."""
+    from v2 import topics
+    prof = default_profiles()["dogae"]
+    monkeypatch.setattr(topics.trends, "wikipedia_top", lambda: [])
+    monkeypatch.setattr(topics.trends, "google_trends_kr", lambda: [])
+    monkeypatch.setattr(topics, "load_insights", lambda: {prof.name: {"winners": [
+        {"job_id": "x", "title": "측우기, 장영실 혼자 만든 게 아닙니다", "category": "역사유산", "views": 863},
+        {"job_id": "y", "title": "t", "category": "역사유산", "views": 1, "follow_up": "자격루"},
+    ]}})
+    _, cands = topics.discover(prof, [])
+    winners = [c for c in cands if c["source"] == "winner"]
+    assert [c["title"] for c in winners] == ["자격루"]
