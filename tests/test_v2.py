@@ -172,3 +172,18 @@ def test_discover_tolerates_winners_without_follow_up(monkeypatch):
     _, cands = topics.discover(prof, [])
     winners = [c for c in cands if c["source"] == "winner"]
     assert [c["title"] for c in winners] == ["자격루"]
+
+
+def test_pick_free_openrouter_models():
+    from core.ai_script_generator import pick_free_models
+    z = {"prompt": "0", "completion": "0"}
+    models = [
+        {"id": "qwen/qwen3-235b-a22b-2507", "pricing": {"prompt": "0.0000001", "completion": "0.0000006"}, "context_length": 262144},
+        {"id": "someone/tiny:free", "pricing": z, "context_length": 8192},
+        {"id": "zzz/other:free", "pricing": z, "context_length": 200000},
+        {"id": "deepseek/deepseek-v4:free", "pricing": z, "context_length": 128000},
+        {"id": "qwen/qwen3-coder:free", "pricing": z, "context_length": 262144},
+        {"id": "img/maker:free", "pricing": z, "context_length": 64000, "architecture": {"output_modalities": ["image"]}},
+        {"id": "openrouter/auto", "pricing": z, "context_length": 2000000},
+    ]
+    assert pick_free_models(models) == ["qwen/qwen3-coder:free", "deepseek/deepseek-v4:free", "zzz/other:free"]

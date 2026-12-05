@@ -81,7 +81,71 @@ _ENV_PATH = Path(__file__).parent.parent / ".env"
 # 준수와 문장 구체성 모두 양호했음. OpenRouter는 NVIDIA 카탈로그가 아니므로
 # BASE_URL도 함께 바뀝니다(아래 _call_claude 참고).
 BASE_URL = "https://openrouter.ai/api/v1"
-MODEL = "qwen/qwen3-235b-a22b-2507"
+MODEL = "qwen/qwen3-235b-a22b-2507"  # 유료 — 크레딧이 0이라 2026-12-05부터 체인에서 뺐다(아래 참고)
+
+# 2026-12-05: OpenRouter 크레딧이 계속 0원이라 유료 qwen3-235b는 매번 402로 실패만 하고
+# 넘어갔다. 사용자 지시로 OpenRouter는 무료(:free) 모델로 돌린다. 무료 모델은 예고 없이
+# 내려가는 일이 잦아서(2026-09-26 z-ai/glm-5.2:free 404) 고정 id를 박아두지 않고, 호출할 때
+# OpenRouter 모델 목록(/models, 키 없이 조회 가능)에서 지금 살아있는 :free 모델을 골라 쓴다.
+# 아래 선호 목록에 걸리는 것부터(앞쪽일수록 우선), 그다음 컨텍스트 긴 순서로 최대
+# OPENROUTER_FREE_MAX개. 목록 조회가 실패하면 OPENROUTER_FREE_FALLBACK을 그대로 쓴다.
+# 다 실패해도 기존처럼 NVIDIA 직접 호출(NVIDIA_MODELS)로 넘어간다.
+USE_PAID_OPENROUTER = False  # 크레딧을 충전하면 True로 바꾸면 qwen3-235b를 다시 1순위로 쓴다
+OPENROUTER_FREE_PREFERRED = [
+    "qwen/qwen3", "deepseek/deepseek", "moonshotai/kimi", "z-ai/glm", "meta-llama/llama-4",
+    "google/gemma", "openai/gpt-oss", "mistralai/mistral",
+]
+OPENROUTER_FREE_MAX = 3
+OPENROUTER_FREE_MIN_CONTEXT = 32000
+OPENROUTER_FREE_FALLBACK = [
+    "deepseek/deepseek-chat-v3-0324:free",
+    "qwen/qwen3-235b-a22b:free",
+    "meta-llama/llama-4-maverick:free",
+]
+_free_models_cache: list[str] | None = None
+
+
+def _openrouter_free_models() -> list[str]:
+    """지금 OpenRouter에서 쓸 수 있는 무료(:free) 텍스트 모델 id를 우선순위대로 돌려준다."""
+    global _free_models_cache
+    if _free_models_cache is not None:
+        return _free_models_cache
+    try:
+        import urllib.request
+
+        with urllib.request.urlopen(f"{BASE_URL}/models", timeout=20) as resp:
+            models = json.loads(resp.read().decode("utf-8")).get("data", [])
+    except Exception as e:  # noqa: BLE001 — 목록 조회 실패는 고정 목록으로 대체
+        logger.warning("OpenRouter 무료 모델 목록 조회 실패(%s) — 고정 목록을 씁니다.", e)
+        _free_models_cache = list(OPENROUTER_FREE_FALLBACK)
+        return _free_models_cache
+    _free_models_cache = pick_free_models(models)
+    if not _free_models_cache:
+        logger.warning("OpenRouter에 조건에 맞는 무료 모델이 없습니다 — 고정 목록을 씁니다.")
+        _free_models_cache = list(OPENROUTER_FREE_FALLBACK)
+    logger.info("OpenRouter 무료 모델 후보: %s", ", ".join(_free_models_cache))
+    return _free_models_cache
+
+
+def pick_free_models(models: list[dict]) -> list[str]:
+    """/models 응답의 data 배열에서 무료 텍스트 모델을 골라 우선순위대로 정렬한다."""
+    def is_free(m: dict) -> bool:
+        pr = m.get("pricing") or {}
+        return str(m.get("id", "")).endswith(":free") or (
+            str(pr.get("prompt")) in ("0", "0.0") and str(pr.get("completion")) in ("0", "0.0"))
+
+    def text_out(m: dict) -> bool:
+        outs = ((m.get("architecture") or {}).get("output_modalities")) or ["text"]
+        return "text" in outs
+
+    def rank(m: dict) -> tuple:
+        mid = m["id"]
+        pref = next((i for i, p in enumerate(OPENROUTER_FREE_PREFERRED) if mid.startswith(p)), len(OPENROUTER_FREE_PREFERRED))
+        return (pref, -(m.get("context_length") or 0), mid)
+
+    cands = [m for m in models if m.get("id") and m["id"] != "openrouter/auto" and is_free(m) and text_out(m)
+             and (m.get("context_length") or 0) >= OPENROUTER_FREE_MIN_CONTEXT]
+    return [m["id"] for m in sorted(cands, key=rank)[:OPENROUTER_FREE_MAX]]
 
 # 2026-09-28: 대본 품질 불만(형식 붕괴, 문장이 이상하게 끊김, 예시 문구를 그대로
 # 베끼는 등)이 계속돼서 원인을 보니 OpenRouter 크레딧이 9/20부터 계속 0원이라
@@ -397,7 +461,7 @@ def _start_cooldown(model: str) -> None:
 
 
 def _call_openrouter(prompt: str, max_tokens: int = 16000) -> str:
-    """1차로 OpenRouter API(qwen3-235b)를 시도하고, 크레딧 부족(402)이나 그
+    """1차로 OpenRouter 무료 모델(_openrouter_free_models, 2026-12-05부터 — 그 전엔 유료 qwen3-235b)을 시도하고, 크레딧 부족(402)이나 그
     모델이 내려간 경우(404)는 NVIDIA API(NVIDIA_MODELS, NVIDIA_API_KEY로 직접
     호출 — OpenRouter를 거치지 않음)로 넘어갑니다. 429(요청 한도)는 같은
     모델로 몇 번 재시도한 뒤에야 다음으로 넘어갑니다.
@@ -422,7 +486,9 @@ def _call_openrouter(prompt: str, max_tokens: int = 16000) -> str:
     attempts: list[tuple[str, "openai.OpenAI", str]] = []
     if openrouter_key:
         openrouter_client = openai.OpenAI(base_url=BASE_URL, api_key=openrouter_key, timeout=600.0)
-        attempts.append(("OpenRouter", openrouter_client, MODEL))
+        if USE_PAID_OPENROUTER:
+            attempts.append(("OpenRouter", openrouter_client, MODEL))
+        attempts.extend(("OpenRouter", openrouter_client, m) for m in _openrouter_free_models())
     if nvidia_key:
         nvidia_client = openai.OpenAI(base_url=NVIDIA_BASE_URL, api_key=nvidia_key, timeout=420.0)
         attempts.extend(("NVIDIA", nvidia_client, m) for m in NVIDIA_MODELS)
@@ -470,17 +536,19 @@ def _call_openrouter(prompt: str, max_tokens: int = 16000) -> str:
                 # 10분 뒤 504로 끊겨 다음 모델로 안 넘어가고 전체가 실패함)도 같은 취급.
                 # 410=Gone: 2026-11-18 openai/gpt-oss-20b가 서비스 종료되면서 이 코드로 응답했는데
                 # 위 목록에 없어서 다음 모델로 안 넘어가고 전체가 죽을 뻔했다. 404와 같은 취급.
-                if (e.status_code in (402, 404, 410) or e.status_code >= 500) and next_model:
+                # 400/403: 무료 모델마다 지원 파라미터·제공사 정책이 달라서 특정 모델만 거부하는
+                # 경우가 있다(2026-12-05 무료 모델 자동 선택 도입). 다음 모델로 넘긴다.
+                if (e.status_code in (400, 402, 403, 404, 410) or e.status_code >= 500) and next_model:
                     reason = (
-                        "크레딧이 부족합니다" if e.status_code == 402
+                        "요청이 거부됐습니다" if e.status_code in (400, 403)
+                        else "크레딧이 부족합니다" if e.status_code == 402
                         else "이 모델을 더 이상 쓸 수 없습니다" if e.status_code in (404, 410)
                         else "서버 오류가 났습니다"
                     )
                     _start_cooldown(model)
                     logger.warning(
-                        "%s에서 %s(%s) — %s 대신 %s로 넘어갑니다. "
-                        "크레딧 문제라면 openrouter.ai에서 충전하면 자동으로 %s로 되돌아갑니다.",
-                        label, reason, e.status_code, model, next_model, MODEL,
+                        "%s에서 %s(%s) — %s 대신 %s로 넘어갑니다.",
+                        label, reason, e.status_code, model, next_model,
                     )
                     break
                 raise ScriptGenerationError(f"API 오류 (상태코드 {e.status_code}): {e.message}") from e
