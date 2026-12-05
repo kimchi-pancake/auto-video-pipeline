@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20261205-01-98688",
   "channel": "도개",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-05T03:23:25Z",
   "topic": {
     "title": "기생충 (영화)",
@@ -85,6 +85,11 @@
       "status": "SCHEDULED",
       "at": "2026-12-05T03:55:50Z",
       "note": "예약공개 12-05 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-05T20:32:27Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -625,7 +630,7 @@
     "variable": "length_bucket",
     "arm": "medium"
   },
-  "updated_at": "2026-12-05T03:55:50Z",
+  "updated_at": "2026-12-05T20:32:27Z",
   "pack": {
     "topic": {
       "title": "기생충 (영화)",

@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261205-02-04761",
   "channel": "웃짬",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-05T03:44:57Z",
   "topic": {
     "title": "자원의 저주",
@@ -85,6 +85,11 @@
       "status": "SCHEDULED",
       "at": "2026-12-05T03:55:13Z",
       "note": "예약공개 12-05 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-05T20:32:29Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -680,7 +685,7 @@
     "variable": "length_bucket",
     "arm": "short"
   },
-  "updated_at": "2026-12-05T03:55:13Z",
+  "updated_at": "2026-12-05T20:32:29Z",
   "pack": {
     "topic": {
       "title": "자원의 저주",

@@ -1,28 +1,5 @@
 {
- "active": {
-  "웃짬": {
-   "id": "웃짬-length_bucket-20261118",
-   "variable": "length_bucket",
-   "arms": [
-    "short",
-    "medium"
-   ],
-   "desc": "대본 길이(짧게 vs 중간)",
-   "min_n": 6,
-   "started_at": "2026-11-18"
-  },
-  "도개": {
-   "id": "도개-length_bucket-20261118",
-   "variable": "length_bucket",
-   "arms": [
-    "short",
-    "medium"
-   ],
-   "desc": "대본 길이(짧게 vs 중간)",
-   "min_n": 6,
-   "started_at": "2026-11-18"
-  }
- },
+ "active": {},
  "assignments": {
   "ch9ede5c-20261118-02-f3bd6": {
    "exp_id": "웃짬-length_bucket-20261118",
@@ -165,5 +142,36 @@
    "arm": "medium"
   }
  },
- "history": []
+ "history": [
+  {
+   "channel": "도개",
+   "id": "도개-length_bucket-20261118",
+   "result": {
+    "short": {
+     "n": 6,
+     "median_views": 244.0
+    },
+    "medium": {
+     "n": 6,
+     "median_views": 31.0
+    }
+   },
+   "at": "2026-12-05"
+  },
+  {
+   "channel": "웃짬",
+   "id": "웃짬-length_bucket-20261118",
+   "result": {
+    "short": {
+     "n": 6,
+     "median_views": 109.5
+    },
+    "medium": {
+     "n": 6,
+     "median_views": 109.5
+    }
+   },
+   "at": "2026-12-05"
+  }
+ ]
 }
