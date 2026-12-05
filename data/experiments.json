@@ -147,6 +147,14 @@
   "pending-212636": {
    "exp_id": "도개-length_bucket-20261118",
    "arm": "short"
+  },
+  "chcafc50-20261205-01-98688": {
+   "exp_id": "도개-length_bucket-20261118",
+   "arm": "medium"
+  },
+  "ch9ede5c-20261205-02-04761": {
+   "exp_id": "웃짬-length_bucket-20261118",
+   "arm": "short"
   }
  },
  "history": []

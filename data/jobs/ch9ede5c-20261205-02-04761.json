@@ -1,0 +1,613 @@
+{
+  "id": "ch9ede5c-20261205-02-04761",
+  "channel": "웃짬",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-05T03:44:57Z",
+  "topic": {
+    "title": "자원의 저주",
+    "wiki_title": "자원의 저주",
+    "category": "에너지자원",
+    "source": "seed",
+    "angle": "공식 설명이 말하지 않는 것",
+    "score": 0.6796,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.583,
+      "stimulus": 0.35,
+      "explore": 0.421
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.58(n=1) · 탐색 0.42 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.7356,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 0.583,
+        "stimulus": 0.35,
+        "explore": 0.421
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.58(n=1) · 탐색 0.42 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-05T03:44:57Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-05T03:44:57Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-05T03:47:22Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-05T03:52:04Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "comparison",
+      "first_line": "가나와 대만은 자원 없어서 민주화됐습니다",
+      "screen_text": "자원 없던 나라의 선택",
+      "title": "자원 없는 독재자는 왜 민주화했나",
+      "promise": "자원 없는 독재자가 효율을 위해 자유화할 수밖에 없었던 이유를 비교합니다",
+      "evidence_quote": "Bueno de Mesquita cites Ghana and Taiwan as examples of countries where the rulers permitted democratization out of necessity",
+      "eval": {
+        "score": 0.9912,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.91,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "comparison",
+        "first_line": "가나와 대만은 자원 없어서 민주화됐습니다",
+        "screen_text": "자원 없던 나라의 선택",
+        "title": "자원 없는 독재자는 왜 민주화했나",
+        "promise": "자원 없는 독재자가 효율을 위해 자유화할 수밖에 없었던 이유를 비교합니다",
+        "evidence_quote": "Bueno de Mesquita cites Ghana and Taiwan as examples of countries where the rulers permitted democratization out of necessity",
+        "eval": {
+          "score": 0.9912,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "자원이 많을수록 경제성장은 더 낮습니다",
+        "screen_text": "풍요의 역설",
+        "title": "자원 부국이 못 사는 진짜 이유",
+        "promise": "자원 수출이 제조업을 죽이는 네덜란드병 메커니즘을 설명합니다",
+        "evidence_quote": "countries with an abundance of natural resources have lower economic growth",
+        "eval": {
+          "score": 0.9903,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "독재자는 자원 팔아 권력 사고, 국민은 교육·자유 잃습니다",
+        "screen_text": "독재자의 계산법",
+        "title": "자원 수익이 독재를 강화하는 구조",
+        "promise": "자원 수익이 지배층 생존전략이 되어 국민을 배제하는 메커니즘을 밝힙니다",
+        "evidence_quote": "the ruler's optimal strategy for political survival is to use that revenue to buy the loyalty of critical support groups and oppress the rest of the population",
+        "eval": {
+          "score": 0.9059,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "problem_solution",
+        "first_line": "태양광·전기차 핵심 광물에도 '제2의 자원저주'가 옵니다",
+        "screen_text": "리튬·코발트의 저주",
+        "title": "녹색 에너지 시대 새 자원저주 경고",
+        "promise": "재생에너지 핵심 소재 부국에서 반복될 수 있는 저주 조건을 진단합니다",
+        "evidence_quote": "Since 2018, a discussion has emerged concerning the potential for a resource curse related to critical materials for renewable energy",
+        "eval": {
+          "score": 0.8835,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.97,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "1711년에 이미 '자원 많으면 가난하다'는 걸 알았습니다",
+        "screen_text": "300년 전 통찰",
+        "title": "자원의 저주, 300년 전 예언",
+        "promise": "스펙테이터지가 1711년 지적한 풍요 속 빈곤의 역사를 추적합니다",
+        "evidence_quote": "It is generally observed, that in countries of the greatest plenty there is the poorest living",
+        "eval": {
+          "score": 0.8249,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "IMF 지정 자원부국 51개국 중 29개국이 저소득 국가입니다",
+        "screen_text": "자원부국 57%가 저소득",
+        "title": "자원 많은 나라 절반이 가난한 이유",
+        "promise": "자원 의존도가 재정·수출·저축률에 미치는 구체적 수치를 보여줍니다",
+        "evidence_quote": "29 of those countries are low- and lower-middle income",
+        "eval": {
+          "score": 0.823,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "자원 없던 나라의 선택",
+    "target_seconds": 20,
+    "category": "에너지자원",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "가나와 대만은 자원 없어서 민주화됐습니다",
+        "visual": {
+          "type": "stat",
+          "big": "2개국",
+          "small": "자원 없는 독재 국가"
+        },
+        "claims": [
+          {
+            "text": "자원이 적은 독재 국가에서 민주화가 발생한 사례로 가나와 대만이 제시된다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "Bueno de Mesquita cites Ghana and Taiwan as examples of countries where the rulers permitted democratization out of necessity."
+          }
+        ]
+      },
+      {
+        "narration": "자원 부국 독재자는 민중 충성만 사면 되지만 자원 없는 독재자는 경제 효율이 필요했습니다",
+        "visual": {
+          "type": "steps",
+          "title": "두 독재자의 생존 전략",
+          "items": [
+            "자원 부국: 매수·억압",
+            "자원 빈국: 자유화·투자",
+            "결과: 민주화 경로 차이"
+          ]
+        },
+        "claims": [
+          {
+            "text": "자원이 풍부한 독재 정권은 자원 수익으로 핵심 지지층을 매수하고 나머지 탄압이 가능해 자유화 유인이 약하다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "when an autocratic country has lots of natural resources, the ruler's optimal strategy for political survival is to use that revenue to buy the loyalty of critical support groups and oppress the rest"
+          },
+          {
+            "text": "자원이 없는 독재 정권은 경제 효율과 숙련 인력이 필요해 자유화와 교육·인프라 투자를 강요받는다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "in a dictatorship with few natural resources, there may be a necessity for the ruler to liberalize his society somewhat so that the economy can be organized more efficiently, and to invest in education and healthcare"
+          }
+        ]
+      },
+      {
+        "narration": "1711년 스펙테이터도 풍요 속 빈곤을 지적했고 1993년 자원의 저주 용어가 등장했습니다",
+        "visual": {
+          "type": "compare",
+          "title": "역사적 인식 변화",
+          "a": {
+            "label": "1711년",
+            "value": 1711
+          },
+          "b": {
+            "label": "1993년",
+            "value": 1993
+          },
+          "unit": "연도"
+        },
+        "claims": [
+          {
+            "text": "자원 풍요가 오히려 빈곤을 낳는 역설은 1711년 스펙테이터 지에서 이미 지적되었다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "1711년 스펙테이터(Spectator)는 가장 부유한 국가들에서 생활은 가장 가난한 것으로 대체적으로 관찰된다고 썼다"
+          },
+          {
+            "text": "자원의 저주라는 학술 용어는 1993년 리처드 오티에 의해 처음 사용되었다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "\"자원의 저주\"라는 용어는 광물 자원이 풍부한 국가가 어떻게 자국의 경제를 상승시키기 위해 부를 사용하지 못하는지, 또 어떻게 이러한 국가들이 천연 자원이 풍부하지 않은 국가들에 비해 더 낮은 경제 소득을 가졌는가를 기술하기 위해 1993년 리처드 오티에 의해 처음 사용되었다.",
+            "quote_found_by": "code"
+          }
+        ]
+      },
+      {
+        "narration": "자원 자체가 저주가 아니라 독재자가 자유화를 회피할 수 있게 하는 조건이었습니다",
+        "visual": {
+          "type": "text",
+          "headline": "자원은 조건일 뿐",
+          "sub": "제도가 결과를 가른다"
+        },
+        "claims": [
+          {
+            "text": "자원의 저주는 보편적이거나 필연적이지 않고 특정 조건에서 특정 국가에 영향을 미친다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "대부분의 전문가들은 자원의 저주가 보편적이거나 피할 수 없는 것은 아니지만 특정한 조건에서는 특정한 유형의 국가나 지역에 영향을 미친다고 생각한다"
+          },
+          {
+            "text": "자원 수익이 독재자의 자유화 회피 수단이 될 때 민주화와 발전이 지연되는 구조로 해석됩니다",
+            "kind": "interpretation",
+            "source": "S2",
+            "quote": "Since the ruler can obtain sufficient revenue from his country's natural resources, he has no need for a productive populace and therefore does not have to risk liberalization"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "자원이 적은 독재 국가에서 민주화가 발생한 사례로 가나와 대만이 제시된다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Resource curse",
+        "source_url": "https://en.wikipedia.org/wiki/Resource_curse",
+        "published": "2026-12-04",
+        "checked_at": "2026-12-05",
+        "quote": "Bueno de Mesquita cites Ghana and Taiwan as examples of countries where the rulers permitted democratization out of necessity.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "자원이 풍부한 독재 정권은 자원 수익으로 핵심 지지층을 매수하고 나머지 탄압이 가능해 자유화 유인이 약하다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Resource curse",
+        "source_url": "https://en.wikipedia.org/wiki/Resource_curse",
+        "published": "2026-12-04",
+        "checked_at": "2026-12-05",
+        "quote": "when an autocratic country has lots of natural resources, the ruler's optimal strategy for political survival is to use that revenue to buy the loyalty of critical support groups and oppress the rest",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 1,
+        "text": "자원이 없는 독재 정권은 경제 효율과 숙련 인력이 필요해 자유화와 교육·인프라 투자를 강요받는다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Resource curse",
+        "source_url": "https://en.wikipedia.org/wiki/Resource_curse",
+        "published": "2026-12-04",
+        "checked_at": "2026-12-05",
+        "quote": "in a dictatorship with few natural resources, there may be a necessity for the ruler to liberalize his society somewhat so that the economy can be organized more efficiently, and to invest in education and healthcare",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 2,
+        "text": "자원 풍요가 오히려 빈곤을 낳는 역설은 1711년 스펙테이터 지에서 이미 지적되었다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 자원의 저주",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9E%90%EC%9B%90%EC%9D%98_%EC%A0%80%EC%A3%BC",
+        "published": "2026-11-03",
+        "checked_at": "2026-12-05",
+        "quote": "1711년 스펙테이터(Spectator)는 가장 부유한 국가들에서 생활은 가장 가난한 것으로 대체적으로 관찰된다고 썼다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 2,
+        "text": "자원의 저주라는 학술 용어는 1993년 리처드 오티에 의해 처음 사용되었다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 자원의 저주",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9E%90%EC%9B%90%EC%9D%98_%EC%A0%80%EC%A3%BC",
+        "published": "2026-11-03",
+        "checked_at": "2026-12-05",
+        "quote": "\"자원의 저주\"라는 용어는 광물 자원이 풍부한 국가가 어떻게 자국의 경제를 상승시키기 위해 부를 사용하지 못하는지, 또 어떻게 이러한 국가들이 천연 자원이 풍부하지 않은 국가들에 비해 더 낮은 경제 소득을 가졌는가를 기술하기 위해 1993년 리처드 오티에 의해 처음 사용되었다.",
+        "verified": true,
+        "note": "출처 본문에서 코드가 근거 문장을 찾아 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 3,
+        "text": "자원의 저주는 보편적이거나 필연적이지 않고 특정 조건에서 특정 국가에 영향을 미친다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 자원의 저주",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9E%90%EC%9B%90%EC%9D%98_%EC%A0%80%EC%A3%BC",
+        "published": "2026-11-03",
+        "checked_at": "2026-12-05",
+        "quote": "대부분의 전문가들은 자원의 저주가 보편적이거나 피할 수 없는 것은 아니지만 특정한 조건에서는 특정한 유형의 국가나 지역에 영향을 미친다고 생각한다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C7",
+        "scene": 3,
+        "text": "자원 수익이 독재자의 자유화 회피 수단이 될 때 민주화와 발전이 지연되는 구조로 해석됩니다",
+        "kind": "interpretation",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Resource curse",
+        "source_url": "https://en.wikipedia.org/wiki/Resource_curse",
+        "published": "2026-12-04",
+        "checked_at": "2026-12-05",
+        "quote": "Since the ruler can obtain sufficient revenue from his country's natural resources, he has no need for a productive populace and therefore does not have to risk liberalization",
+        "verified": true,
+        "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+      }
+    ],
+    "eval": {
+      "chars": 165,
+      "est_seconds": 30.6,
+      "scenes": 4,
+      "avg_new_tokens_per_scene": 9.0,
+      "max_scene_similarity": 0.09,
+      "visual_mix": {
+        "compare": 1,
+        "text": 1,
+        "stat": 1,
+        "steps": 1
+      },
+      "target_seconds_declared": 20
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "자원이 적은 독재 국가에서 민주화가 발생한 사례로 가나와 대만이 제시된다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Resource curse",
+      "source_url": "https://en.wikipedia.org/wiki/Resource_curse",
+      "published": "2026-12-04",
+      "checked_at": "2026-12-05",
+      "quote": "Bueno de Mesquita cites Ghana and Taiwan as examples of countries where the rulers permitted democratization out of necessity.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "자원이 풍부한 독재 정권은 자원 수익으로 핵심 지지층을 매수하고 나머지 탄압이 가능해 자유화 유인이 약하다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Resource curse",
+      "source_url": "https://en.wikipedia.org/wiki/Resource_curse",
+      "published": "2026-12-04",
+      "checked_at": "2026-12-05",
+      "quote": "when an autocratic country has lots of natural resources, the ruler's optimal strategy for political survival is to use that revenue to buy the loyalty of critical support groups and oppress the rest",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 1,
+      "text": "자원이 없는 독재 정권은 경제 효율과 숙련 인력이 필요해 자유화와 교육·인프라 투자를 강요받는다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Resource curse",
+      "source_url": "https://en.wikipedia.org/wiki/Resource_curse",
+      "published": "2026-12-04",
+      "checked_at": "2026-12-05",
+      "quote": "in a dictatorship with few natural resources, there may be a necessity for the ruler to liberalize his society somewhat so that the economy can be organized more efficiently, and to invest in education and healthcare",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 2,
+      "text": "자원 풍요가 오히려 빈곤을 낳는 역설은 1711년 스펙테이터 지에서 이미 지적되었다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 자원의 저주",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9E%90%EC%9B%90%EC%9D%98_%EC%A0%80%EC%A3%BC",
+      "published": "2026-11-03",
+      "checked_at": "2026-12-05",
+      "quote": "1711년 스펙테이터(Spectator)는 가장 부유한 국가들에서 생활은 가장 가난한 것으로 대체적으로 관찰된다고 썼다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 2,
+      "text": "자원의 저주라는 학술 용어는 1993년 리처드 오티에 의해 처음 사용되었다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 자원의 저주",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9E%90%EC%9B%90%EC%9D%98_%EC%A0%80%EC%A3%BC",
+      "published": "2026-11-03",
+      "checked_at": "2026-12-05",
+      "quote": "\"자원의 저주\"라는 용어는 광물 자원이 풍부한 국가가 어떻게 자국의 경제를 상승시키기 위해 부를 사용하지 못하는지, 또 어떻게 이러한 국가들이 천연 자원이 풍부하지 않은 국가들에 비해 더 낮은 경제 소득을 가졌는가를 기술하기 위해 1993년 리처드 오티에 의해 처음 사용되었다.",
+      "verified": true,
+      "note": "출처 본문에서 코드가 근거 문장을 찾아 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 3,
+      "text": "자원의 저주는 보편적이거나 필연적이지 않고 특정 조건에서 특정 국가에 영향을 미친다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 자원의 저주",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9E%90%EC%9B%90%EC%9D%98_%EC%A0%80%EC%A3%BC",
+      "published": "2026-11-03",
+      "checked_at": "2026-12-05",
+      "quote": "대부분의 전문가들은 자원의 저주가 보편적이거나 피할 수 없는 것은 아니지만 특정한 조건에서는 특정한 유형의 국가나 지역에 영향을 미친다고 생각한다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C7",
+      "scene": 3,
+      "text": "자원 수익이 독재자의 자유화 회피 수단이 될 때 민주화와 발전이 지연되는 구조로 해석됩니다",
+      "kind": "interpretation",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Resource curse",
+      "source_url": "https://en.wikipedia.org/wiki/Resource_curse",
+      "published": "2026-12-04",
+      "checked_at": "2026-12-05",
+      "quote": "Since the ruler can obtain sufficient revenue from his country's natural resources, he has no need for a productive populace and therefore does not have to risk liberalization",
+      "verified": true,
+      "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-length_bucket-20261118",
+    "variable": "length_bucket",
+    "arm": "short"
+  },
+  "updated_at": "2026-12-05T03:52:04Z",
+  "pack": {
+    "topic": {
+      "title": "자원의 저주",
+      "wiki_title": "자원의 저주",
+      "category": "에너지자원",
+      "source": "seed",
+      "angle": "공식 설명이 말하지 않는 것",
+      "score": 0.6796,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.583,
+        "stimulus": 0.35,
+        "explore": 0.421
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.58(n=1) · 탐색 0.42 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.7356,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 0.583,
+          "stimulus": 0.35,
+          "explore": 0.421
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.58(n=1) · 탐색 0.42 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 자원의 저주",
+        "url": "https://ko.wikipedia.org/wiki/%EC%9E%90%EC%9B%90%EC%9D%98_%EC%A0%80%EC%A3%BC",
+        "published": "2026-11-03",
+        "fetched_at": "2026-12-05",
+        "text": "자원의 저주(resource curse) 또는 풍요의 역설(paradox of plenty) 혹은 풍요속의 빈곤은 천연 자원(화석 연료와 특정 광물 등)이 풍부한 국가가 천연 자원이 더 적은 국가들보다 낮은 수준의 경제 성장, 낮은 수준의 민주주의, 그리고 악화된 발전 산출을 가지는 역설을 가리킨다. 이유, 예측, 부정적인 결과에 관한 학술적 논의와 이론이 다수 있다. 대부분의 전문가들은 자원의 저주가 보편적이거나 피할 수 없는 것은 아니지만 특정한 조건에서는 특정한 유형의 국가나 지역에 영향을 미친다고 생각한다.\n\n자원의 저주 이론\n자원은 축복보다는 경제적 저주라는 개념은 저중소득 국가의 경제 문제와 관련하여 1950년대~1960년대에 여러 토론에서 등장하기 시작했다. 그러나 1711년 스펙테이터(Spectator)는 \"가장 부유한 국가들에서 생활은 가장 가난한 것으로 대체적으로 관찰된다\"고 썼다. 그러므로 이는 완전히 새로운 관찰은 아니었다. \"자원의 저주\"라는 용어는 광물 자원이 풍부한 국가가 어떻게 자국의 경제를 상승시키기 위해 부를 사용하지 못하는지, 또 어떻게 이러한 국가들이 천연 자원이 풍부하지 않은 국가들에 비해 더 낮은 경제 소득을 가졌는가를 기술하기 위해 1993년 리처드 오티에 의해 처음 사용되었다. 제프리 삭스, 앤드루 워너의 영향력있는 연구에 따르면 천연 자원의 풍부함과 낮은 경제성장 간의 큰 상관관계가 발견되었다. 수백 건의 연구들이 현재 다양한 경제적 결과에 대해 자원의 부의 영향을 평가하고 있으며 어떻게, 왜, 그리고 언제 자원의 저주가 발생할 가능성이 있는지 수많은 예측을 내놓았다. 비유적으로 복권이 가치가 있으나 단점도 있는 것처럼, 수많은 관찰자들은 자원의 저주를 새로 발견된 부의 복잡한 부정적 영향의 관리에 고군분투하는 복권 당첨자의 어려움에 비유했다.\n\n같이 보기\n바나나 공화국\n지대추구\n정치 부패\n뇌물\n공공선택론\n\n각주\n\n외부 링크\nVuong, Quan Hoang; Napier, Nancy K (2014). “Resource curse or destructive creation in transition: evidence from Vietnam's corporate sector”. 《Management Research Review》 37 (7): 642–657. doi:10.1108/mrr-12-2012-0265.",
+        "lang": "ko",
+        "wiki_title": "자원의 저주",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Resource curse",
+        "url": "https://en.wikipedia.org/wiki/Resource_curse",
+        "published": "2026-12-04",
+        "fetched_at": "2026-12-05",
+        "text": "The resource curse, also known as the paradox of plenty or the poverty paradox, is the hypothesis that countries with an abundance of natural resources (such as fossil fuels and certain minerals) have lower economic growth, lower rates of democracy, or poorer development outcomes than countries with fewer natural resources. There are many theories and much academic debate about the reasons for and exceptions to the adverse outcomes. Most experts believe the resource curse is not universal or inevitable but affects certain types of countries or regions under certain conditions. As of at least 2023, there is no academic consensus on the effect of resource abundance on economic development.\n\nHistory\nThe idea that resources might be more of an economic curse than a blessing first emerged as early as 1711, with English publication The Spectator noting, \"It is generally observed, that in countries of the greatest plenty there is the poorest living.\" The idea gained further traction during debates in the 1950s and the 1960s about the economic problems of low- and middle-income countries. In 1993, Richard Auty first used the term resource curse to describe how countries rich in mineral resources were unable to use that wealth to boost their economies and how, counterintuitively, these countries had lower economic growth than countries without an abundance of natural resources. An influential 1995 study by Jeffrey Sachs and Andrew Warner found a strong correlation between natural resource abundance and poor economic growth. As of 2016, hundreds of studies have evaluated the effects of resource wealth on a wide range of economic outcomes, and offered many explanations for how, why, and when a resource curse is likely to occur. While \"the lottery analogy has value but also has shortcomings\", many observers have likened the resource curse to the difficulties that befall lottery winners who struggle to manage the complex side effects of newfound wealth.\nAs of 2009, scholarship on the resource curse has increasingly shifted towards explaining why some resource-rich countries succeed and why others do not, as opposed to just investigating the average economic effects of resources. Research suggests that the manner in which resource income is spent, the system of government, institutional quality, type of resources, and early versus late industrialization all have been used to explain successes and failures.\nSince 2018, a discussion has emerged concerning the potential for a resource curse related to critical materials for renewable energy. This could concern either countries with abundant renewable energy resources, such as sunshine, or critical materials for renewable energy technologies, such as neodymium, cobalt, or lithium.\nBruce Bueno de Mesquita, who developed selectorate theory, explains that when an autocratic country has lots of natural resources, the ruler's optimal strategy for political survival is to use that revenue to buy the loyalty of critical support groups and oppress the rest of the population by denying them civil liberties and underfunding education and infrastructure. Education, liberty, and infrastructure can make the people more productive, but they also make it easier for them to organize opposition movements. Since the ruler can obtain sufficient revenue from his country's natural resources, he has no need for a productive populace and therefore does not have to risk liberalization. By contrast, in a dictatorship with few natural resources, there may be a necessity for the ruler to liberalize his society somewhat so that the economy can be organized more efficiently, and to invest in education and healthcare to create a skilled and healthy workforce. Bueno de Mesquita cites Ghana and Taiwan as examples of countries where the rulers permitted democratization out of necessity.\n\nEconomic effects\nThe International Monetary Fund classifies 51 countries as \"resource-rich,\" which are defined as countries that derive at least 20% of exports or 20% of fiscal revenue from nonrenewable natural resources; 29 of those countries are low- and lower-middle income. Common characteristics of the 29 countries include (i) extreme dependence on resource wealth for fiscal revenues, export sales, or both; (ii) low saving rates; (iii) poor growth performance; and (iv) highly volatile resource revenues.\nThere is no consensus view on the effect of natural resource abundance on economic development. Publishing in 2022, academic Jing Vivian Zhan observes that different studies, all with supporting empirical evidence, show contradictory findings on this point, as well as whether the effects vary across different historical time periods. Whether studies look at short-term or long-term economic effects of resource abundance may also result in different conclusions.\nA 2016 meta-study found weak support for the thesis that resource richness adversely affects long-term economic growth. The authors noted that \"approximately 40% of empirical papers finding a negative effect, 40% finding no effect, and 20% finding a positive effect\" but \"overall support for the resource curse hypothesis is weak when potential publication bias and method heterogeneity are taken into account.\" \nA 2021 meta-analysis of 46 natural experiments found that price increases in oil and lootable minerals increased the likelihood of conflict.  A 2011 study in the journal Comparative Political Studies found that \"natural resource wealth can be either a \"curse\" or a \"blessing\" and that the distinction is conditioned by domestic and international factors, both amenable to change through public policy, namely, human capital formation and economic openness.\"\n\nDutch disease\n\nDutch disease, defined as the relationship between the increase in the economic development of a specific sector (for example natural resources) and a decline in other sectors, first became apparent after the Dutch discovered a huge natural gas field in Groningen in 1959. The Netherlands sought to tap this resource in an attempt to export the gas for profit. However, when the gas began to flow out of the country, its ability to compete against other countries' exports declined. With the Netherlands focusing primarily on the new gas exports, the Dutch currency began to appreciate, which harmed the country's ability to export other products. With the growing gas market and the shrinking export economy, the Netherlands began to experience a recession. \n",
+        "lang": "en",
+        "wiki_title": "Resource curse",
+        "id": "S2"
+      }
+    ],
+    "photos": [],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-05T03:44:57Z"
+  }
+}
