@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20261207-01-2dacd",
   "channel": "도개",
-  "status": "SCRIPT_READY",
+  "status": "SCHEDULED",
   "created_at": "2026-12-06T16:02:16Z",
   "topic": {
     "title": "인스타그램",
@@ -57,6 +57,36 @@
       "status": "SCRIPT_READY",
       "at": "2026-12-06T16:05:29Z",
       "note": "대본·주장 검증 완료"
+    },
+    {
+      "status": "ASSETS_READY",
+      "at": "2026-12-06T16:14:38Z",
+      "note": "장면 자료 5개 확보"
+    },
+    {
+      "status": "RENDERING",
+      "at": "2026-12-06T16:14:38Z",
+      "note": "합성 시작"
+    },
+    {
+      "status": "QUALITY_CHECK",
+      "at": "2026-12-06T16:15:03Z",
+      "note": "합성 완료"
+    },
+    {
+      "status": "READY_TO_UPLOAD",
+      "at": "2026-12-06T16:15:05Z",
+      "note": "품질 검사 통과"
+    },
+    {
+      "status": "UPLOADING",
+      "at": "2026-12-06T16:15:56Z",
+      "note": "업로드 시작"
+    },
+    {
+      "status": "SCHEDULED",
+      "at": "2026-12-06T16:16:31Z",
+      "note": "예약공개 12-07 20:00"
     }
   ],
   "attempts": {},
@@ -584,20 +614,127 @@
       "note": "출처 본문에서 인용 확인"
     }
   ],
-  "assets": null,
-  "files": {},
-  "qc": null,
+  "assets": [
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "compare"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    }
+  ],
+  "files": {
+    "video": "/tmp/v2_work/chcafc50-20261207-01-2dacd/out/video.mp4",
+    "thumbnail": "/tmp/v2_work/chcafc50-20261207-01-2dacd/out/thumbnail_shorts.jpg",
+    "ass": "/tmp/v2_work/chcafc50-20261207-01-2dacd/out/subtitles.ass",
+    "bgm": "simple.mp3",
+    "voice": "ko-KR-HyunsuMultilingualNeural"
+  },
+  "qc": {
+    "passed": true,
+    "failed": [],
+    "checks": [
+      {
+        "name": "claims_verified",
+        "ok": true,
+        "detail": "8개 중 미검증 0개"
+      },
+      {
+        "name": "photo_licenses",
+        "ok": true,
+        "detail": "사진 0장, 라이선스 기록 누락 0장"
+      },
+      {
+        "name": "not_duplicate",
+        "ok": true,
+        "detail": "최근 제목과 최대 유사도 0.00"
+      },
+      {
+        "name": "visual_fallbacks",
+        "ok": true,
+        "detail": "대체된 장면 0개"
+      },
+      {
+        "name": "playable",
+        "ok": true,
+        "detail": "28.7s"
+      },
+      {
+        "name": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "name": "duration",
+        "ok": true,
+        "detail": "28.7s (허용 8~75초)"
+      },
+      {
+        "name": "audio_stream",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "first_frame",
+        "ok": true,
+        "detail": "밝기 35/편차 23; 밝기 38/편차 33"
+      },
+      {
+        "name": "last_frame",
+        "ok": true,
+        "detail": "밝기 38/편차 32"
+      },
+      {
+        "name": "no_long_silence",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "audible",
+        "ok": true,
+        "detail": "평균 -18.0dB"
+      },
+      {
+        "name": "subtitle_sync",
+        "ok": true,
+        "detail": "자막 12개, 마지막 28.2s / 영상 28.7s"
+      }
+    ]
+  },
   "youtube": {
-    "video_id": null,
-    "scheduled_at": null,
-    "privacy": null
+    "video_id": "tP5rFROww8c",
+    "scheduled_at": "2026-12-07T20:00:00+09:00",
+    "privacy": "private"
   },
   "experiment": {
     "id": "도개-hook_pref-20261206",
     "variable": "hook_pref",
     "arm": "result_first"
   },
-  "updated_at": "2026-12-06T16:05:29Z",
+  "updated_at": "2026-12-06T16:16:31Z",
   "pack": {
     "topic": {
       "title": "인스타그램",
