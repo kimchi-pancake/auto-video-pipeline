@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261206-02-440f1",
   "channel": "웃짬",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-05T16:05:15Z",
   "topic": {
     "title": "세계무역기구",
@@ -85,6 +85,11 @@
       "status": "SCHEDULED",
       "at": "2026-12-05T16:11:00Z",
       "note": "예약공개 12-06 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-06T20:34:28Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -636,7 +641,7 @@
     "variable": "length_bucket",
     "arm": "medium"
   },
-  "updated_at": "2026-12-05T16:11:00Z",
+  "updated_at": "2026-12-06T20:34:28Z",
   "pack": {
     "topic": {
       "title": "세계무역기구",

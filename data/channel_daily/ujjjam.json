@@ -294,15 +294,21 @@
   "views": 114
  },
  "2026-12-02": {
-  "engagedViews": 514,
-  "estimatedMinutesWatched": 268,
+  "engagedViews": 513,
+  "estimatedMinutesWatched": 267,
   "subscribersGained": 0,
-  "views": 1072
+  "views": 1067
  },
  "2026-12-03": {
   "engagedViews": 1,
   "estimatedMinutesWatched": 0,
   "subscribersGained": 0,
   "views": 2
+ },
+ "2026-12-04": {
+  "engagedViews": 0,
+  "estimatedMinutesWatched": 0,
+  "subscribersGained": 0,
+  "views": 0
  }
 }
