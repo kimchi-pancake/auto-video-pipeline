@@ -1,0 +1,651 @@
+{
+  "id": "ch9ede5c-20261207-02-7d275",
+  "channel": "웃짬",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-06T16:09:59Z",
+  "topic": {
+    "title": "플랜테이션 경제",
+    "wiki_title": "플랜테이션 경제",
+    "category": "경제사",
+    "source": "seed",
+    "angle": "그때 국민이 실제로 잃은 것",
+    "score": 0.7988,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 0.875,
+      "evidence": 0.6,
+      "performance": 2.04,
+      "stimulus": 0.35,
+      "explore": 0.355
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 0.88 · 근거 0.60 · 성과prior 2.04(n=1) · 탐색 0.36 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.8548,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.875,
+        "evidence": 1.0,
+        "performance": 2.04,
+        "stimulus": 0.35,
+        "explore": 0.355
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.88 · 근거 1.00 · 성과prior 2.04(n=1) · 탐색 0.36 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-06T16:09:59Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-06T16:09:59Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-06T16:10:36Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-06T16:12:57Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "contrary_result",
+      "first_line": "대농장이 소농보다 효율적이라는 건 착각이었습니다",
+      "screen_text": "플랜테이션 비효율",
+      "title": "감독 비용 탓에 소작농보다 비효율적이었던 대농장의 비밀",
+      "promise": "규모의 경제라던 플랜테이션이 실제론 '노동 감독의 어려움' 때문에 소농만 못했음을 원문 근거로 확인하세요",
+      "evidence_quote": "Under normal circumstances, plantation economies are not as efficient as small farm holdings, since there is immense difficulty in proper supervision of labour over a large land area.",
+      "eval": {
+        "score": 0.9026,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 0.5,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.89,
+          "type_variety": 0.3
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "contrary_result",
+        "first_line": "대농장이 소농보다 효율적이라는 건 착각이었습니다",
+        "screen_text": "플랜테이션 비효율",
+        "title": "감독 비용 탓에 소작농보다 비효율적이었던 대농장의 비밀",
+        "promise": "규모의 경제라던 플랜테이션이 실제론 '노동 감독의 어려움' 때문에 소농만 못했음을 원문 근거로 확인하세요",
+        "evidence_quote": "Under normal circumstances, plantation economies are not as efficient as small farm holdings, since there is immense difficulty in proper supervision of labour over a large land area.",
+        "eval": {
+          "score": 0.9026,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "사탕수수는 베자마자 썩어서 공장이 농장 옆에 있어야 했습니다",
+        "screen_text": "즉시 가공 필수 작물",
+        "title": "운송비 아끼려 공장까지 농장에 붙인 작물들의 정체",
+        "promise": "왜 설탕·차·팜유만 플랜테이션에 맞았는지, '수확 직후 가공'이라는 기술적 제약이 경제 지도를 어떻게 그렸는지 설명합니다",
+        "evidence_quote": "Plantation crops usually need processing immediately after harvesting. Sugarcane, tea, sisal, and palm oil are most suited to plantations",
+        "eval": {
+          "score": 0.8783,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "인디고 염료 하나로 인도가 영국의 법을 바꿨습니다",
+        "screen_text": "간디가 바꾼 인디고법",
+        "title": "푸른 염료 뒤 숨은 착취, 간디가 조사해 법까지 고친 이야기",
+        "promise": "플랜테이션 작물 '인디고'가 어떻게 인도 농민을 쥐어짰고, 간디의 조사 한 번이 식민지 법을 바꿨는지 추적합니다",
+        "evidence_quote": "Mahatma Gandhi's investigation of indigo workers' claims of exploitation led to the passage of the Champaran Agrarian Bill in 1917 by the British colonial government.",
+        "eval": {
+          "score": 0.8759,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 0.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "노예주 3.8%가 남부 전체 부의 대부분을 쥐고 있었습니다",
+        "screen_text": "노예주 단 3.8%",
+        "title": "남부 백인의 96%는 노예 한 명도 없었다",
+        "promise": "플랜테이션 체제가 대다수 백인에게 남긴 건 '가난한 백인'이라는 계급뿐이었음을 숫자로 확인하세요",
+        "evidence_quote": "The total number of slave owners was 385,000... amounting to approximately 3.8% of the Southern and Border states population.",
+        "eval": {
+          "score": 0.8755,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "유럽 공장은 면화로 옷 만들어 다시 비싸게 팔았습니다",
+        "screen_text": "유럽만 이득 본 구조",
+        "title": "노예·땅·노동 다 남부가 댔는데 돈은 유럽이 벌었다",
+        "promise": "누가 착취하고 누가 착취당했는지, 플랜테이션 경제의 진짜 승자 유럽 상인의 이익 구조를 짚어드립니다",
+        "evidence_quote": "Manufactured goods, of higher value, were then sold both to Africa and the New World. The system was largely run by European merchants.",
+        "eval": {
+          "score": 0.8521,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "북부는 옥수수로 위스키를, 남부는 면화만 유럽에 넘겼습니다",
+        "screen_text": "가공 vs 원자재 수출",
+        "title": "같은 땅 다른 길, 북부는 공장 남부는 농장만 남은 이유",
+        "promise": "산업화의 갈림길에서 '원자재 수출'을 고른 남부가 전쟁 때 군대 먹일 식량도 못 만든 구조적 이유를 봅니다",
+        "evidence_quote": "The Northern states processed the output of their farms and mines into intermediate or finished goods... whereas the South relied to a much larger extent on exporting raw goods to either the North or Europe",
+        "eval": {
+          "score": 0.8451,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "플랜테이션 비효율의 진실",
+    "target_seconds": 50,
+    "category": "경제사",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "대농장이 소농보다 효율적이라는 건 착각이었습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P4"
+        },
+        "claims": [
+          {
+            "text": "플랜테이션 경제는 소규모 자작농보다 효율적이지 않았다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "일반적인 상황에서 플랜테이션 경제는 넓은 토지에 걸쳐 노동력을 적절하게 감독하는 데 막대한 어려움이 있기 때문에 소규모 자작농보다 효율적이지는 않다"
+          }
+        ]
+      },
+      {
+        "narration": "넓은 땅에서 노동자를 감시하는 비용이 너무 컸기 때문입니다.",
+        "visual": {
+          "type": "stat",
+          "big": "감독의 어려움",
+          "small": "대규모 토지 노동 감시 비용"
+        },
+        "claims": [
+          {
+            "text": "노동 감독의 어려움이 주된 비효율 원인이다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "넓은 토지에 걸쳐 노동력을 적절하게 감독하는 데 막대한 어려움이 있기 때문에"
+          }
+        ]
+      },
+      {
+        "narration": "시장까지 거리가 멀 때만 가공으로 부피를 줄여 운송비를 아낄 수 있었습니다.",
+        "visual": {
+          "type": "steps",
+          "title": "플랜테이션 성립 조건",
+          "items": [
+            "먼 시장 거리",
+            "현지 가공 필요",
+            "운송비 절감"
+          ]
+        },
+        "claims": [
+          {
+            "text": "시장과 거리가 멀 때 가공으로 운송비를 낮출 수 있다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "플랜테이션과 시장 사이에 거리가 멀 경우, 가공을 통해 작물의 부피를 줄여 운송 비용을 낮출 수 있다"
+          }
+        ]
+      },
+      {
+        "narration": "연중 수확되는 사탕수수나 차 같은 작물에서만 기계 가공의 규모의 경제가 가능했습니다.",
+        "visual": {
+          "type": "compare",
+          "title": "규모의 경제 작물 비교",
+          "a": {
+            "label": "연중 수확 작물",
+            "value": 1
+          },
+          "b": {
+            "label": "계절 수확 작물",
+            "value": 0
+          },
+          "unit": "가동률"
+        },
+        "claims": [
+          {
+            "text": "연중 수확 작물에서만 가공 기계 완전 가동이 가능하다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "1년 내내 지속적으로 수확되어 가공 기계를 완전히 활용할 수 있는 열대 작물에서 가장 잘 달성된다"
+          }
+        ]
+      },
+      {
+        "narration": "결국 플랜테이션은 감독 비용과 작물 특성이 맞을 때만 소농을 이길 수 있었습니다.",
+        "visual": {
+          "type": "text",
+          "headline": "구조적 한계 확인",
+          "sub": "감독 비용과 작물 조건이 핵심"
+        },
+        "claims": [
+          {
+            "text": "플랜테이션 효율성은 감독 비용과 작물 조건에 달렸다",
+            "kind": "interpretation",
+            "source": "S1",
+            "quote": "일반적인 상황에서 플랜테이션 경제는 소규모 자작농보다 효율적이지는 않다"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "플랜테이션 경제는 소규모 자작농보다 효율적이지 않았다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 플랜테이션 경제",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%94%8C%EB%9E%9C%ED%85%8C%EC%9D%B4%EC%85%98_%EA%B2%BD%EC%A0%9C",
+        "published": "2026-11-03",
+        "checked_at": "2026-12-06",
+        "quote": "일반적인 상황에서 플랜테이션 경제는 넓은 토지에 걸쳐 노동력을 적절하게 감독하는 데 막대한 어려움이 있기 때문에 소규모 자작농보다 효율적이지는 않다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "노동 감독의 어려움이 주된 비효율 원인이다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 플랜테이션 경제",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%94%8C%EB%9E%9C%ED%85%8C%EC%9D%B4%EC%85%98_%EA%B2%BD%EC%A0%9C",
+        "published": "2026-11-03",
+        "checked_at": "2026-12-06",
+        "quote": "넓은 토지에 걸쳐 노동력을 적절하게 감독하는 데 막대한 어려움이 있기 때문에",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "시장과 거리가 멀 때 가공으로 운송비를 낮출 수 있다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 플랜테이션 경제",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%94%8C%EB%9E%9C%ED%85%8C%EC%9D%B4%EC%85%98_%EA%B2%BD%EC%A0%9C",
+        "published": "2026-11-03",
+        "checked_at": "2026-12-06",
+        "quote": "플랜테이션과 시장 사이에 거리가 멀 경우, 가공을 통해 작물의 부피를 줄여 운송 비용을 낮출 수 있다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 3,
+        "text": "연중 수확 작물에서만 가공 기계 완전 가동이 가능하다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 플랜테이션 경제",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%94%8C%EB%9E%9C%ED%85%8C%EC%9D%B4%EC%85%98_%EA%B2%BD%EC%A0%9C",
+        "published": "2026-11-03",
+        "checked_at": "2026-12-06",
+        "quote": "1년 내내 지속적으로 수확되어 가공 기계를 완전히 활용할 수 있는 열대 작물에서 가장 잘 달성된다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 4,
+        "text": "플랜테이션 효율성은 감독 비용과 작물 조건에 달렸다",
+        "kind": "interpretation",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 플랜테이션 경제",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%94%8C%EB%9E%9C%ED%85%8C%EC%9D%B4%EC%85%98_%EA%B2%BD%EC%A0%9C",
+        "published": "2026-11-03",
+        "checked_at": "2026-12-06",
+        "quote": "일반적인 상황에서 플랜테이션 경제는 소규모 자작농보다 효율적이지는 않다",
+        "verified": true,
+        "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+      }
+    ],
+    "eval": {
+      "chars": 194,
+      "est_seconds": 35.9,
+      "scenes": 5,
+      "avg_new_tokens_per_scene": 8.4,
+      "max_scene_similarity": 0.12,
+      "visual_mix": {
+        "photo": 1,
+        "steps": 1,
+        "compare": 1,
+        "stat": 1,
+        "text": 1
+      },
+      "target_seconds_declared": 50
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "플랜테이션 경제는 소규모 자작농보다 효율적이지 않았다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 플랜테이션 경제",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%94%8C%EB%9E%9C%ED%85%8C%EC%9D%B4%EC%85%98_%EA%B2%BD%EC%A0%9C",
+      "published": "2026-11-03",
+      "checked_at": "2026-12-06",
+      "quote": "일반적인 상황에서 플랜테이션 경제는 넓은 토지에 걸쳐 노동력을 적절하게 감독하는 데 막대한 어려움이 있기 때문에 소규모 자작농보다 효율적이지는 않다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "노동 감독의 어려움이 주된 비효율 원인이다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 플랜테이션 경제",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%94%8C%EB%9E%9C%ED%85%8C%EC%9D%B4%EC%85%98_%EA%B2%BD%EC%A0%9C",
+      "published": "2026-11-03",
+      "checked_at": "2026-12-06",
+      "quote": "넓은 토지에 걸쳐 노동력을 적절하게 감독하는 데 막대한 어려움이 있기 때문에",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "시장과 거리가 멀 때 가공으로 운송비를 낮출 수 있다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 플랜테이션 경제",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%94%8C%EB%9E%9C%ED%85%8C%EC%9D%B4%EC%85%98_%EA%B2%BD%EC%A0%9C",
+      "published": "2026-11-03",
+      "checked_at": "2026-12-06",
+      "quote": "플랜테이션과 시장 사이에 거리가 멀 경우, 가공을 통해 작물의 부피를 줄여 운송 비용을 낮출 수 있다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 3,
+      "text": "연중 수확 작물에서만 가공 기계 완전 가동이 가능하다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 플랜테이션 경제",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%94%8C%EB%9E%9C%ED%85%8C%EC%9D%B4%EC%85%98_%EA%B2%BD%EC%A0%9C",
+      "published": "2026-11-03",
+      "checked_at": "2026-12-06",
+      "quote": "1년 내내 지속적으로 수확되어 가공 기계를 완전히 활용할 수 있는 열대 작물에서 가장 잘 달성된다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 4,
+      "text": "플랜테이션 효율성은 감독 비용과 작물 조건에 달렸다",
+      "kind": "interpretation",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 플랜테이션 경제",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%94%8C%EB%9E%9C%ED%85%8C%EC%9D%B4%EC%85%98_%EA%B2%BD%EC%A0%9C",
+      "published": "2026-11-03",
+      "checked_at": "2026-12-06",
+      "quote": "일반적인 상황에서 플랜테이션 경제는 소규모 자작농보다 효율적이지는 않다",
+      "verified": true,
+      "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "result_first"
+  },
+  "updated_at": "2026-12-06T16:12:57Z",
+  "pack": {
+    "topic": {
+      "title": "플랜테이션 경제",
+      "wiki_title": "플랜테이션 경제",
+      "category": "경제사",
+      "source": "seed",
+      "angle": "그때 국민이 실제로 잃은 것",
+      "score": 0.7988,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.875,
+        "evidence": 0.6,
+        "performance": 2.04,
+        "stimulus": 0.35,
+        "explore": 0.355
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.88 · 근거 0.60 · 성과prior 2.04(n=1) · 탐색 0.36 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.8548,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 0.875,
+          "evidence": 1.0,
+          "performance": 2.04,
+          "stimulus": 0.35,
+          "explore": 0.355
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 0.88 · 근거 1.00 · 성과prior 2.04(n=1) · 탐색 0.36 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 플랜테이션 경제",
+        "url": "https://ko.wikipedia.org/wiki/%ED%94%8C%EB%9E%9C%ED%85%8C%EC%9D%B4%EC%85%98_%EA%B2%BD%EC%A0%9C",
+        "published": "2026-11-03",
+        "fetched_at": "2026-12-06",
+        "text": "플랜테이션 경제(영어: Plantation economy)는 농업적 대량생산, 주로 소수의 상품 작물을 노동자나 노예가 일하는 대규모 농장에서 재배하는 것에 기반을 둔 경제 체제이다. 이러한 소유지를 플랜테이션이라고 부른다. 플랜테이션 경제는 소득의 원천으로 현금작물의 수출에 의존한다. 주요 작물로는 면섬유, 고무, 사탕수수, 담배, 무화과, 쌀, 카포크, 사이잘, 적단향, 그리고 인디고 염료를 생산하는 데 사용되는 인디고페라 속 식물 등이 있다.\n작물의 수확 기간이 길수록 플랜테이션은 더욱 효율적이 된다. 또한 시장까지의 거리가 멀 때 규모의 경제가 달성된다. 플랜테이션 작물은 일반적으로 수확 직후에 가공이 필요하다. 사탕수수, 차, 사이잘, 팜유는 플랜테이션에 가장 적합하며, 코코넛, 고무, 면섬유는 그보다 적합도가 낮다.\n\n형성 조건\n플랜테이션 경제는 공장과 유사하게 산업화되고 중앙 집중화된 형태의 농업으로, 대기업이나 부유한 소유주가 소유한다. 일반적인 상황에서 플랜테이션 경제는 넓은 토지에 걸쳐 노동력을 적절하게 감독하는 데 막대한 어려움이 있기 때문에 소규모 자작농보다 효율적이지는 않다. 플랜테이션과 시장 사이에 거리가 멀 경우, 가공을 통해 작물의 부피를 줄여 운송 비용을 낮출 수 있다.\n대량의 상품을 생산하는 대규모 플랜테이션은 비싼 가공 기계에 대해 규모의 경제를 달성할 수 있는데, 이는 단위당 가공 비용이 크게 감소하기 때문이다. 이러한 규모의 경제는 1년 내내 지속적으로 수확되어 가공 기계를 완전히 활용할 수 있는 열대 작물에서 가장 잘 달성된다. 가공하기에 적합한 작물의 예로는 설탕, 사이잘, 팜유, 차가 있다.\n\n미국의 플랜테이션\n\n13개 식민지에서 플랜테이션은 남부에 집중되어 있었다. 이 식민지들에는 메릴랜드, 버지니아, 노스캐롤라이나, 사우스캐롤라이나, 조지아가 포함되었다. 이곳은 쌀이나 담배와 같은 작물에 이상적인 좋은 토양과 긴 생장기를 갖추고 있었다. 이 지역에 많은 수로가 존재하여 운송이 용이했다. 각 식민지는 한두 가지 작물을 전문으로 생산했으며, 버지니아는 담배 생산으로 두드러졌다. 한편 북부는 옥수수와 같은 식량 작물에 더 집중했고 제조업 외에도 자작농 구조를 갖추고 있었다. 남북 전쟁 당시 이러한 구조적 차이는 연방 정부를 지지하는 주들에게 산업 생산량 면에서 상당한 이점을 제공했고 군대에 식량을 공급하는 것을 더 쉽게 만들었다. 대조적으로 반란군 측 주들의 추출적인 현금작물 경제는 봉쇄와 근시안적인 킹 코튼 외교로 인해 방해를 받았다. 북부 주들은 농장과 광산의 생산물을 중간재나 완제품(옥수수를 위스키로, 철광석과 석탄을 강철 등으로)으로 가공한 반면, 남부는 생산된 원자재를 북부나 유럽으로 수출하는 데 훨씬 더 크게 의존했다(예: 대부분의 면화는 생산지인 남부가 아닌 유럽이나 북부에서 실과 옷감으로 방적되었다). 결과적으로 북부는 높은 보호무역 관세를 선호했고 남부는 자유 무역을 옹호했다.\n\n노예제\n\n농장주들은 주로 계약 노동이 비싸졌기 때문에 노예 사용을 받아들였다. 일부 계약 노동자들은 토지를 쉽게 구할 수 있었기에 자신의 농장을 시작하기 위해 떠나기도 했다. 식민지 개척자들은 미국 원주민을 노동력으로 사용하려 했으나, 그들은 유럽의 질병에 취약하여 대규모로 사망했다. 이후 플랜테이션 소유주들은 노동력을 위해 노예화된 아프리카인들에게 눈을 돌렸다. 1665년 버지니아의 아프리카인은 500명 미만이었으나 1750년에는 버지니아를 포함한 남부 식민지에 살던 23만 5천 명의 노예 중 85퍼센트가 거주하게 되었다. 아프리카인은 남부 인구의 40퍼센트를 차지했다.\n1840년 미국 인구 조사에 따르면, 버지니아의 네 가구 중 한 가구가 노예를 소유했다. 100명 이상의 노예를 소유한 플랜테이션 소유주는 100명이 넘었다. 15개 주에 거주하는 노예의 수는 총인구 1,240만 명 중 400만 명에 약간 못 미쳤으며, 이는 전체 인구의 32%에 해당했다.\n\n남북 전쟁 이전 노예제가 정점에 달했을 때, 남부 백인 가족 중 노예를 소유한 비율은 3분의 1 미만이었다. 미시시피주와 사우스캐롤라이나주에서는 그 수치가 거의 절반에 육박했다. 전체 노예 소유주 수는 38만 5천 명(루이지애나주의 일부 자유 아프리카계 미국인 포함)으로, 남부 및 경계주 인구의 약 3.8%에 해당했다.\n\n유럽의 산업 혁명\n\n서유럽은 플랜테이션 생산품의 최종 목적지였다. 당시 유럽은 산업화를 시작하고 있었으며 상품 제조를 위해 많은 재료가 필요했다. 당시 세계의 권력 중심지였던 유럽은 산업화를 위해 신대륙과 아프리카를 착취했다. 아프리카는 플랜테이션을 위한 노예를 공급했고, 신대륙은 유럽 산업을 위한 원재료를 생산했다. 더 높은 가치를 지닌 제조품은 아프리카와 신대륙 모두에 판매되었다. 이 체제는 주로 유럽 상인들에 의해 운영되었다.\n\n인디고 플랜테이션\n인디고페라는 18세기에 베네수엘라, 과테말라에서 재배된 주요 작물이었으며, 아이티에서는 노예들이 일으킨 프랑스에 대한 반란 이후 유럽에 의해 금수조치를 당하기 전까지 재배되었다. 19~20세기에는 인도에서도 재배되었다. 인디고 작물은 산업화 이전 시대에 푸른색 인디고 염료를 만들기 위해 재배되었다.\n마하트마 간디가 인디고 노동자들의 착취 주장을 조사한 결과, 1917년 영국 식민지 정부에 의해 참파란 농업 법안이 통과되었다.\n\n동남아시아\n동남아시아에서 영국과 네덜란드의 식민지들은 차, 후추 및 기타 향신료, 팜유, 커피, 고무를 포함한 농업 상품을 생산하기 위해 플랜테이션을 설립했다. 대규모 농업 생산은 많은 지역에서 계속되고 있다.\n\n같이 보기\n바나나 공화국\n미국의 상업용 담배 역사\n설탕의 역사\n킹 코튼\n라티푼디움\n카리브해의 설탕 플랜테이션\n열대 농업\n\n각주",
+        "lang": "ko",
+        "wiki_title": "플랜테이션 경제",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Plantation economy",
+        "url": "https://en.wikipedia.org/wiki/Plantation_economy",
+        "published": "2026-11-30",
+        "fetched_at": "2026-12-06",
+        "text": "A plantation economy is an economy based on agricultural mass production, usually of a few commodity crops, grown on large farms worked by laborers or slaves. The properties are called plantations. Plantation economies rely on the export of cash crops as a source of income. Prominent crops included cotton, rubber, sugar cane, tobacco, figs, rice, kapok, sisal, Red Sandalwood, and species in the genus Indigofera, used to produce indigo dye.\nThe longer a crop's harvest period, the more efficient plantations become. Economies of scale are also achieved when the distance to market is long. Plantation crops usually need processing immediately after harvesting. Sugarcane, tea, sisal, and palm oil are most suited to plantations, while coconuts, rubber, and cotton are suitable to a lesser extent.\n\nConditions for formation\nPlantation economies are factory-like, industrialised and centralised forms of agriculture, owned by large corporations or affluent owners. Under normal circumstances, plantation economies are not as efficient as small farm holdings, since there is immense difficulty in proper supervision of labour over a large land area. When there are large distances between the plantations and their markets, processing can reduce the bulk of the crop and lower shipping costs.\nLarge plantations producing large quantities of a good are able to achieve economies of scale for expensive processing machinery, as the per unit cost of processing is greatly diminished. This economy of scale can be achieved best with tropical crops that are harvested continuously through the year, fully utilising the processing machinery. Examples of crops that are suitable to be processed are sugar, sisal, palm oil, and tea.\n\nAmerican plantations\n\nIn the Thirteen Colonies, plantations were concentrated in the South. These colonies included Maryland, Virginia, North Carolina, South Carolina, and Georgia. They had good soil and long growing seasons, ideal for crops such as rice and tobacco. The existence of many waterways in the region made transportation easier. Each colony specialized in one or two crops, with Virginia standing out in tobacco production. The North meanwhile focused more on food crops like corn and had a structure of yeoman farmers in addition to manufacturing. By the time of the American Civil War this structural difference provided the loyal states with a significant advantage in industrial output and a greater ease of feeding their armies. By contrast the extractive cash crop economy of the rebel states was hampered by the blockade and shortsighted King Cotton diplomacy. The Northern states processed the output of their farms and mines into intermediate or finished goods (corn into whiskey, iron ore and coal into steel etc.) whereas the South relied to a much larger extent on exporting raw goods to either the North or Europe (e.g. most cotton was spun into yarn and cloth in Europe or the North, not the South where it was produced). Consequently the North favored high protective tariffs whereas the South advocated for free trade.\n\nSlavery\n\nPlanters embraced the use of slaves mainly because indentured labor became expensive. Some indentured servants were also leaving to start their own farms as land was widely available. Colonists tried to use Native Americans for labor, but they were susceptible to European diseases and died in large numbers. The plantation owners then turned to enslaved Africans for labor. In 1665, there were fewer than 500 Africans in Virginia but by 1750, 85 percent of the 235,000 slaves lived in the Southern colonies, Virginia included. Africans made up 40 percent of the South's population.\nAccording to the 1840 United States census, one out of every four families in Virginia owned slaves. There were over 100 plantation owners who owned over 100 slaves. The number of slaves in the 15 States was just shy of 4 million in a total population of 12.4 million, and the percentage was 32% of the population.\n\nFewer than one-third of white Southern families owned slaves at the peak of slavery prior to the Civil War. In Mississippi and South Carolina the figure approached one half. The total number of slave owners was 385,000 (including, in Louisiana, some free African Americans), amounting to approximately 3.8% of the Southern and Border states population.\n\nIndustrial Revolution in Europe\n\nWestern Europe was the final destination for the plantation produce. At this time, Europe was starting to industrialize, and it needed a lot of materials to manufacture goods. Being the power center of the world at the time, they exploited the New World and Africa to industrialize. Africa supplied slaves for the plantations; the New World produced raw material for industries in Europe. Manufactured goods, of higher value, were then sold both to Africa and the New World. The system was largely run by European merchants.\n\nIndigo plantations\nIndigofera was a major crop cultivated during the 18th century, in Venezuela, Guatemala—and Haiti until the slave rebellion against France that left them embargoed by Europe and India in the 19th and 20th centuries. The indigo crop was grown for making blue indigo dye in the pre-industrial age.\nMahatma Gandhi's investigation of indigo workers' claims of exploitation led to the passage of the Champaran Agrarian Bill in 1917 by the British colonial government.\n\nSoutheast Asia\nIn Southeast Asia British and Dutch colonies established plantations to produce agricultural commodity products including tea, pepper and other spices, palm oil, coffee, and rubber. Large scale agricultural production continues in many areas.\n\nSee also\nBanana republic\nHistory of commercial tobacco in the United States\nHistory of sugar\nKing Cotton\nLatifundium\nSugar plantations in the Caribbean\nTropical agriculture\n\nReferences",
+        "lang": "en",
+        "wiki_title": "Plantation economy",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:View of Saint Thomas in America with the Citadel Fort Christian WDL11256.png",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/View_of_Saint_Thomas_in_America_with_the_Citadel_Fort_Christian_WDL11256.png/1920px-View_of_Saint_Thomas_in_America_with_the_Citadel_Fort_Christian_WDL11256.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/View_of_Saint_Thomas_in_America_with_the_Citadel_Fort_Christian_WDL11256.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:View_of_Saint_Thomas_in_America_with_the_Citadel_Fort_Christian_WDL11256.png",
+        "width": 4285,
+        "height": 1024,
+        "license": "Public domain",
+        "artist": "http://dl.wdl.org/11256.png Gallery: http://www.wdl.org/en/item/11256/",
+        "caption": "This colored drawing by an anonymous artist is a view of the Danish settlement on the island of Saint Thomas (present-day U.S. Virgin Islands) as it appeared in",
+        "id": "P1"
+      },
+      {
+        "file": "File:Slaves cutting the sugar cane - Ten Views in the Island of Antigua (1823), plate IV - BL.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Slaves_cutting_the_sugar_cane_-_Ten_Views_in_the_Island_of_Antigua_%281823%29%2C_plate_IV_-_BL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Slaves_cutting_the_sugar_cane_-_Ten_Views_in_the_Island_of_Antigua_%281823%29%2C_plate_IV_-_BL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Slaves_cutting_the_sugar_cane_-_Ten_Views_in_the_Island_of_Antigua_(1823),_plate_IV_-_BL.jpg",
+        "width": 1854,
+        "height": 1290,
+        "license": "CC0",
+        "artist": "William Clark",
+        "caption": "Slaves cutting the sugar cane in the british colony of Antigua. Image taken from Ten Views in the Island of Antigua, by William Clark, originally published in L",
+        "id": "P2"
+      },
+      {
+        "file": "File:Map of the Port of Mauritius WDL480.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Map_of_the_Port_of_Mauritius_WDL480.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Map_of_the_Port_of_Mauritius_WDL480.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Map_of_the_Port_of_Mauritius_WDL480.png",
+        "width": 1411,
+        "height": 1024,
+        "license": "Public domain",
+        "artist": "http://dl.wdl.org/480.png Gallery: http://www.wdl.org/en/item/480/",
+        "caption": "This late-18th century Spanish manuscript map depicts Port Louis and vicinity on the island of Mauritius in the Indian Ocean. The map is oriented with southeast",
+        "id": "P3"
+      },
+      {
+        "file": "File:Cotton plantation on the Mississippi, 1884.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Cotton_plantation_on_the_Mississippi%2C_1884.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Cotton_plantation_on_the_Mississippi%2C_1884.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Cotton_plantation_on_the_Mississippi,_1884.jpg",
+        "width": 1024,
+        "height": 718,
+        "license": "Public domain",
+        "artist": "Currier & Ives",
+        "caption": "A cotton plantation on the Mississippi, 1884.",
+        "id": "P4"
+      },
+      {
+        "file": "File:The Old Plantation title page.png",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/The_Old_Plantation_title_page.png/1920px-The_Old_Plantation_title_page.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/The_Old_Plantation_title_page.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Old_Plantation_title_page.png",
+        "width": 1946,
+        "height": 3333,
+        "license": "Public domain",
+        "artist": "James Battle Avirett (1835-1912)",
+        "caption": "Frontispiece of The Old Plantation: How We Lived in Great House and Cabin Before the War by James Battle Avirett (1835-1912), published by F. Tennyson Neely Co.",
+        "id": "P5"
+      },
+      {
+        "file": "File:-Three Planters- MET DP338158.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/-Three_Planters-_MET_DP338158.jpg/1920px--Three_Planters-_MET_DP338158.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/-Three_Planters-_MET_DP338158.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:-Three_Planters-_MET_DP338158.jpg",
+        "width": 3488,
+        "height": 4000,
+        "license": "CC0",
+        "artist": "Unknown authorUnknown author",
+        "caption": "Photograph; Photographs",
+        "id": "P6"
+      },
+      {
+        "file": "File:Aloe farm shade house - Panorama (Poly Haven).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Aloe_farm_shade_house_-_Panorama_%28Poly_Haven%29.jpg/1920px-Aloe_farm_shade_house_-_Panorama_%28Poly_Haven%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Aloe_farm_shade_house_-_Panorama_%28Poly_Haven%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Aloe_farm_shade_house_-_Panorama_(Poly_Haven).jpg",
+        "width": 8192,
+        "height": 4096,
+        "license": "CC0",
+        "artist": "Dimitrios Savva (Photography), https://polyhaven.com/all?a=Dimitrios%20Savva, https://web.archive.org/web/20230623201912",
+        "caption": "View of a plantation. The plantation has a translucent roof. The sun is shining, but there are also clouds in the sky. The panorama was made with 24 EVs and a w",
+        "id": "P7"
+      },
+      {
+        "file": "File:Girmitiyas, Indentured labour.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Girmitiyas%2C_Indentured_labour.jpg/1920px-Girmitiyas%2C_Indentured_labour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Girmitiyas%2C_Indentured_labour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Girmitiyas,_Indentured_labour.jpg",
+        "width": 7612,
+        "height": 10425,
+        "license": "CC BY 4.0",
+        "artist": "Upendra Bhojani",
+        "caption": "The Girmityas were indentured labourers, mostly from India, who were transported to European colonies such as Fiji, Mauritius, the Caribbean, and Africa between",
+        "id": "P8"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-06T16:09:59Z"
+  }
+}

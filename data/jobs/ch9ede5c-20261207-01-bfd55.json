@@ -1,0 +1,403 @@
+{
+  "id": "ch9ede5c-20261207-01-bfd55",
+  "channel": "웃짬",
+  "status": "NEEDS_REVIEW",
+  "created_at": "2026-12-06T16:05:54Z",
+  "topic": {
+    "title": "남해 회사 거품 사건",
+    "wiki_title": "남해 회사 거품 사건",
+    "category": "금융위기",
+    "source": "seed",
+    "angle": "그때 국민이 실제로 잃은 것",
+    "score": 0.6789,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 0.947,
+      "evidence": 0.6,
+      "performance": 0.399,
+      "stimulus": 0.65,
+      "explore": 0.275
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 0.95 · 근거 0.60 · 성과prior 0.40(n=3) · 탐색 0.28 · 자극 0.65",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.7349,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.947,
+        "evidence": 1.0,
+        "performance": 0.399,
+        "stimulus": 0.65,
+        "explore": 0.275
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.95 · 근거 1.00 · 성과prior 0.40(n=3) · 탐색 0.28 · 자극 0.65"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-06T16:05:54Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-06T16:05:54Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-06T16:06:17Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "NEEDS_REVIEW",
+      "at": "2026-12-06T16:09:56Z",
+      "note": "script: LLMValidationError: JSON 응답을 얻지 못했습니다: 장면 7: 이 주장을 뒷받침하는 문장을 근거 자료에서 찾지 못함 → '스탄호프 정권 붕괴와 장관 급사로 정치 위기로 번졌다'. 자료에 실제로 있는"
+    }
+  ],
+  "attempts": {
+    "script": 1
+  },
+  "error": {
+    "stage": "script",
+    "class": "content_quality",
+    "message": "LLMValidationError: JSON 응답을 얻지 못했습니다: 장면 7: 이 주장을 뒷받침하는 문장을 근거 자료에서 찾지 못함 → '스탄호프 정권 붕괴와 장관 급사로 정치 위기로 번졌다'. 자료에 실제로 있는 사실만 쓰거나, 해석이면 kind를 interpretation으로 하고 '~로 해석됩니다'를 써라",
+    "at": "2026-12-06T16:09:56Z"
+  },
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "contrary_result",
+      "first_line": "노예 무역으로 돈 번다더니, 실제론 국채 돌려막기로 주가 10배 띄웠습니다",
+      "screen_text": "본업은 적자, 주가는 10배",
+      "title": "무역 적자인데 주가만 뛴 기묘한 회사의 비밀",
+      "promise": "실제 사업은 실패했는데 주가만 100파운드에서 1050파운드로 폭등한 금융 공학의 정체를 설명합니다",
+      "evidence_quote": "본업인 무역 활동은 지지부진했지만, 남해 회사는 부채 인수 회사로 성장하여 몇 개월 동안 주가가 10배나 상승했다",
+      "eval": {
+        "score": 0.9335,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 0.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.93,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "contrary_result",
+        "first_line": "노예 무역으로 돈 번다더니, 실제론 국채 돌려막기로 주가 10배 띄웠습니다",
+        "screen_text": "본업은 적자, 주가는 10배",
+        "title": "무역 적자인데 주가만 뛴 기묘한 회사의 비밀",
+        "promise": "실제 사업은 실패했는데 주가만 100파운드에서 1050파운드로 폭등한 금융 공학의 정체를 설명합니다",
+        "evidence_quote": "본업인 무역 활동은 지지부진했지만, 남해 회사는 부채 인수 회사로 성장하여 몇 개월 동안 주가가 10배나 상승했다",
+        "eval": {
+          "score": 0.9335,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "아이작 뉴턴도 2만 파운드 잃은 거품, 그 정체는 노예 무역 회사였습니다",
+        "screen_text": "천재도 당한 거품",
+        "title": "아이작 뉴턴도 당한 남해회사 거품의 진실",
+        "promise": "과학자 뉴턴이 2만 파운드를 잃고 '천체의 움직임은 계산해도 인간의 광기는 계산 못 한다'고 한 이유를 알 수 있습니다",
+        "evidence_quote": "과학자 아이작 뉴턴은 남해 회사 주식으로 7,000 파운드를 벌었지만, 이후의 폭락으로 20,000 파운드의 손해를 봤다",
+        "eval": {
+          "score": 0.9332,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "국민 수천 명이 파산할 때, 정치인과 이사는 뇌물 챙기고 월폴이 덮어줬습니다",
+        "screen_text": "누가 이익 보고 누가 손해 봤나",
+        "title": "거품 붕괴 뒤, 처벌받은 건 아무도 없었습니다",
+        "promise": "투기 광풍으로 중산층이 몰락했는데, 뇌물 받은 장관들과 회사 이사들을 월폴이 어떻게 조용히 넘겼는지 구조적으로 보여줍니다",
+        "evidence_quote": "투자자들의 분노는 남해 주식회사의 이사와 남해 주식회사의 주식을 뇌물로 받았던 정치가에게 집중되었다... 월폴은 일관되게 뇌물을 받은 장관과 남해 회사 이사들을 감싸는 발언을 반복했다",
+        "eval": {
+          "score": 0.8747,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "1월 100파운드 → 6월 1050파운드 → 몇 달 뒤 원상복귀, 10배 폭등과 폭락의 6개월",
+        "screen_text": "6개월 만에 10배 올랐다 0배",
+        "title": "주가 1050파운드 찍고 제자리, 6개월의 광기",
+        "promise": "1720년 단 6개월간 100에서 1050까지 치솟았다가 제자리로 돌아온 주가 그래프가 당시 중산층 가계를 어떻게 삼켰는지 숫자로 짚어드립니다",
+        "evidence_quote": "1주당 가격은 1720년 1월 100 파운드였던 것이 5월에는 700 파운드가 되었고, 6월 24일에는 최고치인 1,050 파운드로 치솟았다... 불과 몇 개월 만에 주가는 제자리로 돌아왔고",
+        "eval": {
+          "score": 0.852,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.96,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "세계 최초 회계감사 제도는, 이 거품 사건 수습하다 탄생했습니다",
+        "screen_text": "회계감사의 기원, 남해버블",
+        "title": "대참사 수습하다 생긴 '회계감사'라는 안전장치",
+        "promise": "수만 명 파산시킨 버블 붕괴 뒤, 의회 조사 과정에서 '브리지 상회 장부 소견'이라는 최초의 감사 보고서가 어떻게 나왔는지 확인하세요",
+        "evidence_quote": "이것이 세계 최초의 회계 감사 보고서가 되었다... 주식회사 제도의 발달은 '남해 버블'이라는 위기로 표면화되었고... 공인회계사 제도와 회계감사 제도를 탄생시킨다",
+        "eval": {
+          "score": 0.3935,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 0.4,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "헨델은 음악 학교 세웠고, 뉴턴은 2만 파운드 날렸습니다. 차이는 '언제 팔았나'입니다",
+        "screen_text": "헨델 성공 vs 뉴턴 실패",
+        "title": "같은 주식, 헨델은 성공하고 뉴턴은 실패한 이유",
+        "promise": "작곡가 헨델은 이익으로 왕립음악아카데미를 세웠고, 뉴턴은 폭락장에 물려 거액을 잃은 결정적 타이밍 차이를 알려드립니다",
+        "evidence_quote": "작곡가 게오르크 프리드리히 헨델은 남해 주식 매매로 얻은 이익을 바탕으로 왕립 음악 아카데미를 설립하여... 아이작 뉴턴은... 20,000 파운드의 손해를 봤다",
+        "eval": {
+          "score": 0.2672,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": null,
+  "claims": [],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "result_first"
+  },
+  "updated_at": "2026-12-06T16:09:56Z",
+  "pack": {
+    "topic": {
+      "title": "남해 회사 거품 사건",
+      "wiki_title": "남해 회사 거품 사건",
+      "category": "금융위기",
+      "source": "seed",
+      "angle": "그때 국민이 실제로 잃은 것",
+      "score": 0.6789,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.947,
+        "evidence": 0.6,
+        "performance": 0.399,
+        "stimulus": 0.65,
+        "explore": 0.275
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.95 · 근거 0.60 · 성과prior 0.40(n=3) · 탐색 0.28 · 자극 0.65",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.7349,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 0.947,
+          "evidence": 1.0,
+          "performance": 0.399,
+          "stimulus": 0.65,
+          "explore": 0.275
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 0.95 · 근거 1.00 · 성과prior 0.40(n=3) · 탐색 0.28 · 자극 0.65"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 남해회사",
+        "url": "https://ko.wikipedia.org/wiki/%EB%82%A8%ED%95%B4%ED%9A%8C%EC%82%AC",
+        "published": "2026-11-26",
+        "fetched_at": "2026-12-06",
+        "text": "남해회사(南海會社, 영어: South Sea Company, The Governor and Company of the merchants of Great Britain, trading to the South Seas and other parts of America, and for the encouragement of the Fishery)는 근세에서 근대 유럽에서 만들어진 특권 회사의 하나이다. 아프리카의 노예를 스페인령 서인도 제도에 수송하고 이익을 얻는 것을 주된 목적으로 1711년 영국에서 설립된 특권 회사를 말한다. 이후 금융 회사로 변신을 하여 1720년에 남해회사 거품사태를 일으키게 된다.\n\n개요\n남해회사는 당시 위기에 빠진 영국 재정을 살리고자 설립되었다. 영국의 재정 상황은 그 지출 중 채무상환이자 지급과 군사비가 9% 이상을 차지할 정도로 압박했다. 이것을 우려한 당국이 공공 부채 정리를 위해 1711년 설립했다. 부실 상태에 있던 많은 채권과 증권의 일부를 강제로 남해회사 주식으로 전환시켜 국고 지원과 남해 무역을 통해 이윤을 창출하고 이자지급 등을 해서 이를 통해 채무를 정리하는 것이 그 목적이었다. 남해회사가 만들어낸 이윤에 의해 채권을 정리한다는 착상이 누구에 의한 것인지는 정설이 없다. 일부에서는 소설 ' 《로빈슨 크루소》의 저자 대니얼 디포의 아이디어라는 설도 제기되고 있다.\n\n금융회사로 변신\n남해 무역은 스페인과의 협상을 통해 얻은 아시엔토 무역권, 즉 아프리카 - 스페인 서인도 간의 노예무역의 권리를 행사하며 이윤을 창출 하자는 것이었다. 그러나 이 무역은 생각처럼 잘되지 않았고, 시험적으로 도입했던 복권 채권이 성공을 거두자 남해 회사는 금융 회사의 성격을 짙게 가지게 된다. 노예무역이 이뤄지지 않았던 것은 스페인이 인정한 무역량이 영국이 필요한 량만큼을 충족하지 못했기 때문이었다. 또한 1718년에는 스페인과 전쟁이 시작되어 무역이 이루어지지 않았던 것 등이 주된 이유이다.\n\n남해회사 거품사태\n\n남해회사(The South Sea Company)는 1711년 토리당의 로버트 나이트에 의해 설립되었다. 영국의 재정 위기를 타개하기 위해, 부채의 일부를 남해 회사로 넘기고, 무역을 통해 얻는 이윤이므로 부채를 갚아나갈 목적으로 만들어졌다. 스페인과 아시엔토 조약으로 스페인령 서인도 제도와 노예무역을 목적으로 설립되었지만, 밀무역을 통해 스페인과의 관계 악화, 해난 사고 등으로 본업은 지지부진해졌으며, 국채를 탕진하여 남해 회사의 경영 자체가 위태로워지고 있었다.\n\n남해회사의 계획\n궁지에 몰린 남해회사는 1718년 발행한 복권이 큰 성공을 거두자 금융 기관으로 변신을 꾀하게 된다. 1719년 거액의 채권 인수 대가로 액면가에 해당하는 남해 회사 주식을 발행하는 권한을 은행과 치열한 입찰 경쟁 끝에 얻어냈다. 이것이 남해 계획이다.\n그러나 남해 계획은 처음부터 파탄이 예정되어 있었다. 은행과의 경쟁 속에서 쌓아 올렸던 750만 파운드의 상납금이라는 무거운 부담은 남해 회사에 고위험의 단판 승부 밖에 남아 있지 않다는 것을 시사하고 있었다. 그래서 남해 회사는 다음의 계획을 통해 이윤을 창출하려고 했다.\n\n주식과 국채 교환은 시가로 한다. 즉, 남해 회사의 주가가 액면가 100 파운드 당 시장 가격 200 파운드의 경우, 200 파운드의 부채 1개와 남해 회사 주식 100 파운드 분을 등가교환한다.\n그러나 발행 허용 수량은 교환 금액에 따라 하기 (200 파운드로 교환) 때문에 액면 200 파운드 분의 주식을 발행할 수 있다. 즉 교체해도 수중에 100 파운드 분, 시가 200 파운드 분은 남게 된다.\n이것을 매물로 내놓으면, 매출 200 파운드는 그대로 남해 회사의 이익이 된다.\n위의 방법으로 남해 회사의 이익이 올라가면 당연히 주가가 상승한다.\n1로 돌아가기.\n이러한 단계를 반복하면 주가는 무한 상승하고, 남해 회사는 이익을 올리고 주식 보유자는 순식간에 부자가 되는 것이 남해 계획이었다.\n\n투기 열풍\n당시 영국 중산층은 투자처를 찾고 있는 상태여서 시장에 자금이 출렁일 정도였다. 남해 회사의 주가는 빠르게 성장을 했다. 본업인 무역 활동은 지지부진했지만, 남해 회사는 부채 인수 회사로 성장하여 몇 개월 동안 주가가 10배나 상승했다. 귀족, 부르주아, 서민 계층을 불문하고 주식에 대한 충분한 지식도 없는 사람들이 너나할 것 없이 투기열풍에 휩쓸려 전무후무한 투기 광풍이 일어났다.\n이것에 편승하여 당시 허가제였던 주식회사 설립도 무허가로 만들어졌다. 이른바 암거래 회사의 주가도 단번에 튀었다. 그 대부분은 진지하게 사업을 일으키려고 하는 기업가들이었으며, 그 사업 내용도 런던에 석탄을 공급하는 사업이나 비누를 제조하는 기술 개량 사업 등, 전 산업혁명기 영국 산업의 발전의 정도를 엿볼 수 있었던 회사들이었다. 그렇다고는 해도, 이러한 성실한 사업을 위한 투자모금 뿐만이 아니었던 것도 확실하다.\n\n주가 요동\n1주당 가격은 1720년 1월 100 파운드였던 것이 5월에는 700 파운드가 되었고, 6월 24일에는 최고치인 1,050 파운드로 치솟았다. 이런 상승기조에 편승하여 은행과 영국 동인도 회사 등의 주가도 덩달아 상승하기 시작했다. 정부의 허가 없이 이런 회사를 만드는 것이 금지되어 있었지만, 무단으로 설립한 회사가 난립하는 상황에 이르자 정부도 규제에 나섰다. 6월 24일에 〈거품 회사 규제법〉, 8월 24일에 고지 영장을 발급하면서 시장은 진정국면으로 접어들었다. 그러나 사태는 진정에 그치지 않고 모든 주가가 폭락하는 위기에 빠졌다.\n\n버블 붕괴\n주가 폭락도 전례없는 속도였다. 불과 몇 개월 만에 주가는 제자리로 돌아왔고, 많은 사람이 파산으로 인해 자살을 했다. 과학자 아이작 뉴턴은 남해 회사 주식으로 7,000 파운드를 벌었지만, 이후의 폭락으로 20,000 파운드의 손해를 봤다. 한편, 작곡가 게오르크 프리드리히 헨델은 남해 주식 매매로 얻은 이익을 바탕으로 왕립 음악 아카데미를 설립하여, 자신의 음악 활동의 거점으로 삼았다.\n버블에 놀아난 투자자에게도 책임이 있지만, 투자자들의 분노는 남해 주식회사의 이사와 남해 주식회사의 주식을 뇌물로 받았던 정치가에게 집중되었다. 또한 당시의 스탄호프 정권은 붕괴되었고, 스탄호프 본인은 급사한다. 경제 위기뿐만 아니라 정치도 파국을 맞았다.\n\n월폴의 등장\n책임 추궁을 당하자, 정부, 왕실 인사들이 관여되었다는 결정적인 증거가 된 \"녹색 장부\"와 중요한 증인인 남해 회사 회계 과장 로버트 나이트가 잠적하였다. 이들을 놓치는 것은 진상을 밝혀줄 단서를 잃는 것을 의미했기 때문이다. 나이트의 잠적 소식에 의회는 분노했고, 나이트의 수색이 즉시 시작되었다. 곧 나이트는 벨기에에서 체포되었지만, 왠지 영국으로 송환되지 않았다. 나이트가 송환되어 증언대에 서게 되면 장관뿐만 아니라 왕실에까지 영향을 미칠 것은 분명했으며, 국왕과 그 왕비에 의한 외교적 압력이 송환을 막은 것이라고 소문이 났다.\n이러한 혼란 속에서, 사태 수습을 한 것은 재정 전문가로 이름을 알리고 있었던 로버트 월폴이었다. 1721년까지 이 남해 거품 사건의 처리 방침을 확정했고, 다시 경제가 회복 궤도에 올랐다. 한편, 정치적으로 책임을 져야할 사람에 대해서는 느슨한 조사를 했고, 이 사건을 애매하게 마무리를 했다. 사후 처리 및 책임 추궁에 대해 월폴은 일관되게 뇌물을 받은 장관과 남해 회사 이사들을 감싸는 발언을 반복했다. 이것은 현 정부가 뒤집히면 토리당에게 정권이 넘어갈 것이라는 생각 때문이며, 로버트 월폴 자신의 미래를 위해서도 엄격한 추궁은 하지 못했다. 이러한 업무 처리는 당시의 국왕 조지 1세의 큰 신뢰를 얻게 되었다. 월폴은 이후 제1 경제 수장으로 1742년까지 정권을 잡았고, 영국의 의원 내각제의 기초를 쌓아올리게 된다.\n\n회계감사 제도의 등장\n존 브란트와 남해회사 이사의 책임 추궁을 위한 위원회가 의회에 설치되어 조사가 진행되었다. 여기서 찰리 스넬은 남해회사의 회계 기록을 자세히 알고 있는 간부 중 한 명이었던 야곱 E. 브리지가 경영하는 브리지 상회의 장부를 조사하게 된다. 그리고 그 결과를 〈브리지 상회의 장부에 대한 소견〉이라는 보고서로 정리하여 보고서가 공식적으로 인정받는데, 이것이 세계 최초의 회계 감사 보고서가 되었다. 따라서 동인도 회사의 성립에서 시작하여 주식회사 제도의 발달은 \"남해 버블\"이라는 위기로 표면화되었고, 일반 대중에게 자금 조달을 하는 사업 형태는 정당한 제3자에 의한 회계 기록의 평가가 필수적이라는 것을 보여주었고, 공인회계사 제도와 회계감사 제도를 탄생시킨다.\n\n각주\n\n외부 링크\n 위키미디어 공용에 남해회사 관련 미디어 분류가 있습니다.\n\n같이 보기\n거품 경제\n튤립 파동",
+        "lang": "ko",
+        "wiki_title": "남해회사",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — South Sea Company",
+        "url": "https://en.wikipedia.org/wiki/South_Sea_Company",
+        "published": "2026-12-04",
+        "fetched_at": "2026-12-06",
+        "text": "The South Sea Company was a British joint-stock company founded in January 1711, created as a public-private partnership to consolidate and reduce the cost of the national debt. To generate income, in 1713 the company was granted a monopoly (the Asiento de Negros) to supply enslaved Africans to the islands in the \"South Seas\" and South America, which led to it transporting over 34,000 people across the Atlantic during its operations. When the company was created, Britain was involved in the War of the Spanish Succession and Spain and Portugal controlled most of South America. There was thus no realistic prospect that trade would take place, and as it turned out, the Company never realised any significant profit from its monopoly. However, Company stock rose greatly in value as it expanded its operations dealing in government debt, and peaked in 1720 before suddenly collapsing to little above its original flotation price. The notorious economic bubble this created, which ruined thousands of investors, became known as the South Sea Bubble.\nThe Bubble Act 1720 (6 Geo. 1 c. 18), which forbade the creation of joint-stock companies without royal charter, was promoted by the South Sea Company itself before its collapse.\nIn Great Britain, many investors were ruined by the share-price collapse, and as a result, the national economy diminished substantially. The founders of the scheme engaged in insider trading, by using their advance knowledge of the timings of national debt consolidations to make large profits from purchasing debt in advance. Huge bribes were given to politicians to support the acts of Parliament necessary for the scheme. Company money was used to deal in its own shares, and selected individuals purchasing shares were given cash loans backed by those same shares to spend on purchasing more shares. The expectation of profits from trade with South America was talked up to encourage the public to purchase shares, but the bubble prices reached far beyond what the actual profits of the business (namely the slave trade) could justify.\nA parliamentary inquiry was held after the bursting of the bubble to discover its causes. A number of politicians were disgraced, and people found to have profited unlawfully from the company had personal assets confiscated proportionate to their gains (most had already been rich and remained so). Finally, the company was restructured and continued to operate for more than a century after the Bubble. The headquarters were in Threadneedle Street at the centre of the City of London, the financial district of the capital. At the time of these events, the Bank of England was also a private company dealing in national debt, and the crash of its rival confirmed its position as banker to the British government.\n\nFoundation\nWhen in August 1710 Robert Harley was appointed Chancellor of the Exchequer, the government had already become reliant on the Bank of England, a privately owned company chartered 16 years previously, which had obtained a monopoly as the lender to the government. The government had become dissatisfied with the service it was receiving and Harley was actively seeking new ways to improve the national finances.\nA new parliament met in November 1710 resolved to attend to the national finances, which were suffering from the pressures of two simultaneous wars: the War of the Spanish Succession with France, which ended in 1713, and the Great Northern War, which was not to end until 1721. Harley came prepared, with detailed accounts describing the situation of the national debt, which was customarily a piecemeal arrangement, with each government department borrowing independently as the need arose. He released the information steadily, continually adding new reports of debts incurred and scandalous expenditure, until in January 1711 the House of Commons agreed to appoint a committee to investigate the entire debt. The committee included Harley himself, the two Auditors of the Imprests (whose task was to investigate government spending), Edward Harley (the Chancellor's brother), Paul Foley (the Chancellor's brother-in-law), the Secretary of the Treasury, William Lowndes (who had had significant responsibility for reminting the entire debased British coinage in 1696) and John Aislabie (who represented the October Club, a group of about 200 MPs who had agreed to vote together).\nHarley's first concern was to find £300,000 for the next quarter's payroll for the British army operating on the Continent under the Duke of Marlborough. This funding was provided by a private consortium of Edward Gibbon (grandfather of the historian), George Caswall, and Hoare's Bank. The Bank of England had been operating a lottery on behalf of the government, but in 1710 this had produced less revenue than expected and another begun in 1711 was also performing poorly; Harley granted the authority to sell tickets to John Blunt, a director of the Hollow Sword Blade Company, which despite its name was an unofficial bank. Sales commenced on 3 March 1711 and tickets had completely sold out by 7 March, making it the first truly successful English state lottery.\nThe success was shortly followed by another larger lottery, \"The Two Million Adventure\" or \"The Classis\", with tickets costing £100, with a top prize of £20,000 and every ticket winning a prize of at least £10. Although prizes were advertised by their total value, they were in fact paid out by instalments in the form of a fixed annuity over a period of years, so that the government effectively held the prize money as borrowings until the whole value had been paid out to the winners. Marketing was handled by members of the Sword Blade syndicate, Gibbon selling £200,000 of tickets and earning £4,500 commission, and Blunt selling £993,000. Charles Blunt (a relative) was made Paymaster of the lottery with expenses of £5,000.\n\nConception of the company\nThe national debt investigation concluded that a total of £9 million was owed by the government, with no specifically allocated income to pay it off. Robert Harley and John Blunt had jointly devised a scheme to consolidate this debt in much the same way that the Bank of England had consolidated previous debts, although the Bank still held the monopoly for operating as a bank.",
+        "lang": "en",
+        "wiki_title": "South Sea Company",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Annuities advance notice printed form by the South Sea Company 30 April 1730.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Annuities_advance_notice_printed_form_by_the_South_Sea_Company_30_April_1730.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Annuities_advance_notice_printed_form_by_the_South_Sea_Company_30_April_1730.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Annuities_advance_notice_printed_form_by_the_South_Sea_Company_30_April_1730.jpg",
+        "width": 1536,
+        "height": 1259,
+        "license": "Public domain",
+        "artist": "South Sea Company",
+        "caption": "Annuities advance notice, printed form, addressed to John Bardin, Jr., completed in manuscript, and signed by J. Anderson and W. Dams. Issued by the South Sea C",
+        "id": "P1"
+      },
+      {
+        "file": "File:South Sea Company. George Pitt (NYPL b11868620-5404486).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/South_Sea_Company._George_Pitt_%28NYPL_b11868620-5404486%29.jpg/1920px-South_Sea_Company._George_Pitt_%28NYPL_b11868620-5404486%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/South_Sea_Company._George_Pitt_%28NYPL_b11868620-5404486%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:South_Sea_Company._George_Pitt_(NYPL_b11868620-5404486).jpg",
+        "width": 6234,
+        "height": 4710,
+        "license": "Public domain",
+        "artist": "Scan by NYPL",
+        "caption": "* Digitization was made possible by a lead gift from The Polonsky Foundation.",
+        "id": "P2"
+      },
+      {
+        "file": "File:South Sea Company. Gabriel Lopez (NYPL b11868620-5404489).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/South_Sea_Company._Gabriel_Lopez_%28NYPL_b11868620-5404489%29.jpg/1920px-South_Sea_Company._Gabriel_Lopez_%28NYPL_b11868620-5404489%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/South_Sea_Company._Gabriel_Lopez_%28NYPL_b11868620-5404489%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:South_Sea_Company._Gabriel_Lopez_(NYPL_b11868620-5404489).jpg",
+        "width": 4212,
+        "height": 6192,
+        "license": "Public domain",
+        "artist": "Scan by NYPL",
+        "caption": "* Digitization was made possible by a lead gift from The Polonsky Foundation.",
+        "id": "P3"
+      },
+      {
+        "file": "File:South Sea Company. Dupplin (NYPL b11868620-5404490).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/South_Sea_Company._Dupplin_%28NYPL_b11868620-5404490%29.jpg/1920px-South_Sea_Company._Dupplin_%28NYPL_b11868620-5404490%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/South_Sea_Company._Dupplin_%28NYPL_b11868620-5404490%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:South_Sea_Company._Dupplin_(NYPL_b11868620-5404490).jpg",
+        "width": 4825,
+        "height": 3656,
+        "license": "Public domain",
+        "artist": "Scan by NYPL",
+        "caption": "* Digitization was made possible by a lead gift from The Polonsky Foundation.",
+        "id": "P4"
+      },
+      {
+        "file": "File:South Sea Company. Dupplin (NYPL b11868620-5404491).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/South_Sea_Company._Dupplin_%28NYPL_b11868620-5404491%29.jpg/1920px-South_Sea_Company._Dupplin_%28NYPL_b11868620-5404491%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/South_Sea_Company._Dupplin_%28NYPL_b11868620-5404491%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:South_Sea_Company._Dupplin_(NYPL_b11868620-5404491).jpg",
+        "width": 4812,
+        "height": 3664,
+        "license": "Public domain",
+        "artist": "Scan by NYPL",
+        "caption": "* Digitization was made possible by a lead gift from The Polonsky Foundation.",
+        "id": "P5"
+      },
+      {
+        "file": "File:South Sea Company. De Loraine (NYPL b11868620-5404492).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/South_Sea_Company._De_Loraine_%28NYPL_b11868620-5404492%29.jpg/1920px-South_Sea_Company._De_Loraine_%28NYPL_b11868620-5404492%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/South_Sea_Company._De_Loraine_%28NYPL_b11868620-5404492%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:South_Sea_Company._De_Loraine_(NYPL_b11868620-5404492).jpg",
+        "width": 4788,
+        "height": 3324,
+        "license": "Public domain",
+        "artist": "Scan by NYPL",
+        "caption": "* Digitization was made possible by a lead gift from The Polonsky Foundation.",
+        "id": "P6"
+      },
+      {
+        "file": "File:South Sea Company. De Loraine (NYPL b11868620-5404493).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/South_Sea_Company._De_Loraine_%28NYPL_b11868620-5404493%29.jpg/1920px-South_Sea_Company._De_Loraine_%28NYPL_b11868620-5404493%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/South_Sea_Company._De_Loraine_%28NYPL_b11868620-5404493%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:South_Sea_Company._De_Loraine_(NYPL_b11868620-5404493).jpg",
+        "width": 4776,
+        "height": 3336,
+        "license": "Public domain",
+        "artist": "Scan by NYPL",
+        "caption": "* Digitization was made possible by a lead gift from The Polonsky Foundation.",
+        "id": "P7"
+      },
+      {
+        "file": "File:South Sea Company 1720.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/South_Sea_Company_1720.jpg/1920px-South_Sea_Company_1720.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/South_Sea_Company_1720.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:South_Sea_Company_1720.jpg",
+        "width": 3176,
+        "height": 1682,
+        "license": "CC0",
+        "artist": "Julie Ceccaldi",
+        "caption": "Stock certificate of the South Sea Company (officially The Governor and Company of the merchants of Great Britain, trading to the South Seas and other parts of ",
+        "id": "P8"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-06T16:05:54Z"
+  }
+}

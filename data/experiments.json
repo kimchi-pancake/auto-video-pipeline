@@ -163,6 +163,14 @@
   "ch9ede5c-20261206-02-440f1": {
    "exp_id": "웃짬-length_bucket-20261118",
    "arm": "medium"
+  },
+  "chcafc50-20261207-01-2dacd": {
+   "exp_id": "도개-hook_pref-20261206",
+   "arm": "result_first"
+  },
+  "ch9ede5c-20261207-02-7d275": {
+   "exp_id": "웃짬-hook_pref-20261206",
+   "arm": "result_first"
   }
  },
  "history": [

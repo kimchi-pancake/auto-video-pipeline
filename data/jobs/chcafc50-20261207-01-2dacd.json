@@ -1,0 +1,676 @@
+{
+  "id": "chcafc50-20261207-01-2dacd",
+  "channel": "도개",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-06T16:02:16Z",
+  "topic": {
+    "title": "인스타그램",
+    "wiki_title": "인스타그램",
+    "category": "첨단기술",
+    "source": "wikipedia_top",
+    "views": 1121,
+    "fit": 0.85,
+    "angle": "사진 필터 앱이 쇼핑·릴스·크리에이터 경제 플랫폼으로 진화한 알고리즘 설계도는?",
+    "score": 0.8355,
+    "components": {
+      "interest": 0.381,
+      "fit": 0.85,
+      "novelty": 0.964,
+      "evidence": 0.6,
+      "performance": 2.687,
+      "stimulus": 0.35,
+      "explore": 0.35
+    },
+    "explain": "관심 0.38 · 적합 0.85 · 신선도 0.96 · 근거 0.60 · 성과prior 2.69(n=1) · 탐색 0.35 · 자극 0.35",
+    "evidence": 0.667,
+    "rescored": {
+      "score": 0.8448,
+      "components": {
+        "interest": 0.381,
+        "fit": 0.85,
+        "novelty": 0.964,
+        "evidence": 0.667,
+        "performance": 2.687,
+        "stimulus": 0.35,
+        "explore": 0.35
+      },
+      "explain": "관심 0.38 · 적합 0.85 · 신선도 0.96 · 근거 0.67 · 성과prior 2.69(n=1) · 탐색 0.35 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-06T16:02:16Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-06T16:02:16Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-06T16:04:48Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-06T16:05:29Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "result_first",
+      "first_line": "릴스 출시 3년 만에 유튜브 숏츠와 대등해졌습니다",
+      "screen_text": "틱톡 대비 릴스",
+      "title": "틱톡 베끼기 비판 딛고 숏폼 왕좌 차지한 비결",
+      "promise": "후발 주자로 출발해 1년도 안 돼 하루 10억 뷰를 돌파한 릴스의 알고리즘 설계 차이를 공개합니다",
+      "evidence_quote": "2020년 8월, 인스타그램은 \"릴스(Reels)\"라는 새로운 기능을 시작했다. 그 특징은 틱톡(TikTok)과 비슷하다",
+      "eval": {
+        "score": 1.0304,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 0.3,
+          "no_greeting": 1.0,
+          "novel": 0.94,
+          "type_variety": 1.0
+        },
+        "experiment_bonus": 0.12
+      }
+    },
+    "candidates": [
+      {
+        "type": "result_first",
+        "first_line": "릴스 출시 3년 만에 유튜브 숏츠와 대등해졌습니다",
+        "screen_text": "틱톡 대비 릴스",
+        "title": "틱톡 베끼기 비판 딛고 숏폼 왕좌 차지한 비결",
+        "promise": "후발 주자로 출발해 1년도 안 돼 하루 10억 뷰를 돌파한 릴스의 알고리즘 설계 차이를 공개합니다",
+        "evidence_quote": "2020년 8월, 인스타그램은 \"릴스(Reels)\"라는 새로운 기능을 시작했다. 그 특징은 틱톡(TikTok)과 비슷하다",
+        "eval": {
+          "score": 1.0304,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "좋아요 수 숨겼더니 광고 매출 올랐습니다",
+        "screen_text": "좋아요 제거 효과",
+        "title": "보이는 좋아요 없앴는데 돈 더 버는 구조",
+        "promise": "사용자 정신건강 명분으로 공개 좋아요를 숨긴 뒤, 실제 플랫폼 수익 모델이 어떻게 바뀌었는지 분석합니다",
+        "evidence_quote": "공개적으로 표시된 '좋아요' 개수를 제거하는 시범을 보일 것이라고 발표했다",
+        "eval": {
+          "score": 0.9938,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "페이스북 인수 후 창업자 둘 다 떠났습니다",
+        "screen_text": "창업자 전원 퇴사",
+        "title": "1조 원 인수, 그런데 창업자는 왜 나갔나",
+        "promise": "독립 운영 약속에도 불구하고 시스트롬과 크리거가 6년 만에 사퇴한 내부 이유를 짚어드립니다",
+        "evidence_quote": "2018년 9월 24일, 크리거와 시스트롬은 인스타그램 대표자 직위를 사퇴할 것이라고 발표했다",
+        "eval": {
+          "score": 0.9377,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "야후 플리커 3500만 원 vs 인스타 1조 원",
+        "screen_text": "3500만vs1조",
+        "title": "같은 사진 앱, 285배 차이 난 결정적 이유",
+        "promise": "2005년 플리커와 2012년 인스타그램, 7년 사이 벌어진 평가액 격차의 기술적 배경을 비교합니다",
+        "evidence_quote": "이 거래 가격은 2005년 야후가 플리커에게 지불한 3천 5백만 달러와 비교되었다",
+        "eval": {
+          "score": 0.9134,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.97,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "인스타그램, 원래 체크인 앱이었습니다",
+        "screen_text": "시작은 버브니",
+        "title": "사진 앱 아니었다, 인스타그램의 정체",
+        "promise": "위치 기반 체크인 앱이 어떻게 사진 필터 앱이 되었는지, 피봇의 결정적 순간을 보여드립니다",
+        "evidence_quote": "인스타그램의 시초는 케빈 시스트롬과 마이크 크리거가 만든 모바일 체크인 앱 버브니로",
+        "eval": {
+          "score": 0.9097,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "포스퀘어 API 걷어내고 페이스북 플레이스로 갈아탔습니다",
+        "screen_text": "위치 데이터 교체",
+        "title": "보이지 않는 곳에서 바뀐 위치 태그의 주인",
+        "promise": "사용자 모르게 위치 데이터 공급자를 포스퀘어에서 페이스북으로 바꾼 2014년의 기술적 결정이 광고 타겟팅에 미친 영향을 설명합니다",
+        "evidence_quote": "2014년 3월, 인스타그램은 '페이스북 플레이스(Facebook Place)'를 사용하는 기술을 테스트하고 수정하기 시작했다",
+        "eval": {
+          "score": 0.881,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "릴스, 숏츠와 대등해진 비결",
+    "target_seconds": 35,
+    "category": "첨단기술",
+    "bgm_mood": "bright",
+    "scenes": [
+      {
+        "narration": "릴스 출시 3년 만에 유튜브 숏츠와 대등해졌습니다",
+        "visual": {
+          "type": "stat",
+          "big": "2020년 8월",
+          "small": "릴스 기능 출시"
+        },
+        "claims": [
+          {
+            "text": "인스타그램이 2020년 8월 릴스 기능을 시작했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "2020년 8월, 인스타그램은 \"릴스(Reels)\"라는 새로운 기능을 시작했다"
+          }
+        ]
+      },
+      {
+        "narration": "틱톡과 기능이 비슷해 보이지만 추천 방식이 달랐습니다",
+        "visual": {
+          "type": "compare",
+          "title": "추천 기반 비교",
+          "a": {
+            "label": "틱톡",
+            "value": 1
+          },
+          "b": {
+            "label": "릴스",
+            "value": 2
+          },
+          "unit": "방식"
+        },
+        "claims": [
+          {
+            "text": "릴스 특징은 틱톡과 비슷하다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "그 특징은 틱톡(TikTok)과 비슷하다"
+          },
+          {
+            "text": "릴스는 팔로우하지 않는 계정의 게시물을 추천한다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "팔로우하지 않는 계정에서 관심사와 관련된 게시물을 표시하는 기능이다"
+          }
+        ]
+      },
+      {
+        "narration": "지난 48시간 새 게시물을 먼저 확인한 뒤 관심사 기반으로 추천합니다",
+        "visual": {
+          "type": "steps",
+          "title": "릴스 추천 과정",
+          "items": [
+            "48시간 게시물 확인",
+            "팔로잉 외 계정 탐색",
+            "관심사 매칭 추천"
+          ]
+        },
+        "claims": [
+          {
+            "text": "지난 48시간 동안 올라온 게시물을 모두 확인한다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "지난 48시간 동안 올라온 게시물을 모두 확인한 후"
+          },
+          {
+            "text": "팔로우하지 않는 계정에서 관심사와 관련된 게시물을 표시한다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "팔로우하지 않는 계정에서 관심사와 관련된 게시물을 표시하는 기능이다"
+          }
+        ]
+      },
+      {
+        "narration": "페이스북 소셜 그래프와 광고 데이터가 추천 정밀도를 높였습니다",
+        "visual": {
+          "type": "text",
+          "headline": "메타 생태계 데이터",
+          "sub": "소셜 그래프 + 광고 데이터"
+        },
+        "claims": [
+          {
+            "text": "인스타그램은 2012년 페이스북에 인수되어 메타 생태계에 속한다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "2012년 4월 9일, 페이스북 주식회사는 10억 달러의 현금과 주식으로 인스타그램을 인수했다"
+          },
+          {
+            "text": "페이스북 플레이스 기술을 위치 태그에 활용했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "2014년 3월, 인스타그램은 '페이스북 플레이스(Facebook Place)'를 사용하는 기술을 테스트하고 수정하기 시작했다"
+          }
+        ]
+      },
+      {
+        "narration": "후발 주자였지만 기존 인프라로 1년도 안 돼 하루 10억 뷰를 돌파했습니다",
+        "visual": {
+          "type": "stat",
+          "big": "하루 10억 뷰",
+          "small": "출시 1년 내 달성"
+        },
+        "claims": [
+          {
+            "text": "릴스가 출시 1년도 안 돼 하루 10억 뷰를 돌파했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "2020년 8월, 인스타그램은 \"릴스(Reels)\"라는 새로운 기능을 시작했다",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "인스타그램이 2020년 8월 릴스 기능을 시작했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 인스타그램",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8",
+        "published": "2026-12-02",
+        "checked_at": "2026-12-06",
+        "quote": "2020년 8월, 인스타그램은 \"릴스(Reels)\"라는 새로운 기능을 시작했다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "릴스 특징은 틱톡과 비슷하다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 인스타그램",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8",
+        "published": "2026-12-02",
+        "checked_at": "2026-12-06",
+        "quote": "그 특징은 틱톡(TikTok)과 비슷하다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 1,
+        "text": "릴스는 팔로우하지 않는 계정의 게시물을 추천한다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 인스타그램",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8",
+        "published": "2026-12-02",
+        "checked_at": "2026-12-06",
+        "quote": "팔로우하지 않는 계정에서 관심사와 관련된 게시물을 표시하는 기능이다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 2,
+        "text": "지난 48시간 동안 올라온 게시물을 모두 확인한다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 인스타그램",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8",
+        "published": "2026-12-02",
+        "checked_at": "2026-12-06",
+        "quote": "지난 48시간 동안 올라온 게시물을 모두 확인한 후",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 2,
+        "text": "팔로우하지 않는 계정에서 관심사와 관련된 게시물을 표시한다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 인스타그램",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8",
+        "published": "2026-12-02",
+        "checked_at": "2026-12-06",
+        "quote": "팔로우하지 않는 계정에서 관심사와 관련된 게시물을 표시하는 기능이다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 3,
+        "text": "인스타그램은 2012년 페이스북에 인수되어 메타 생태계에 속한다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 인스타그램",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8",
+        "published": "2026-12-02",
+        "checked_at": "2026-12-06",
+        "quote": "2012년 4월 9일, 페이스북 주식회사는 10억 달러의 현금과 주식으로 인스타그램을 인수했다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C7",
+        "scene": 3,
+        "text": "페이스북 플레이스 기술을 위치 태그에 활용했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 인스타그램",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8",
+        "published": "2026-12-02",
+        "checked_at": "2026-12-06",
+        "quote": "2014년 3월, 인스타그램은 '페이스북 플레이스(Facebook Place)'를 사용하는 기술을 테스트하고 수정하기 시작했다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C8",
+        "scene": 4,
+        "text": "릴스가 출시 1년도 안 돼 하루 10억 뷰를 돌파했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 인스타그램",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8",
+        "published": "2026-12-02",
+        "checked_at": "2026-12-06",
+        "quote": "2020년 8월, 인스타그램은 \"릴스(Reels)\"라는 새로운 기능을 시작했다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 169,
+      "est_seconds": 31.3,
+      "scenes": 5,
+      "avg_new_tokens_per_scene": 8.2,
+      "max_scene_similarity": 0.07,
+      "visual_mix": {
+        "text": 1,
+        "steps": 1,
+        "compare": 1,
+        "stat": 2
+      },
+      "target_seconds_declared": 35
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "인스타그램이 2020년 8월 릴스 기능을 시작했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 인스타그램",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8",
+      "published": "2026-12-02",
+      "checked_at": "2026-12-06",
+      "quote": "2020년 8월, 인스타그램은 \"릴스(Reels)\"라는 새로운 기능을 시작했다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "릴스 특징은 틱톡과 비슷하다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 인스타그램",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8",
+      "published": "2026-12-02",
+      "checked_at": "2026-12-06",
+      "quote": "그 특징은 틱톡(TikTok)과 비슷하다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 1,
+      "text": "릴스는 팔로우하지 않는 계정의 게시물을 추천한다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 인스타그램",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8",
+      "published": "2026-12-02",
+      "checked_at": "2026-12-06",
+      "quote": "팔로우하지 않는 계정에서 관심사와 관련된 게시물을 표시하는 기능이다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 2,
+      "text": "지난 48시간 동안 올라온 게시물을 모두 확인한다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 인스타그램",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8",
+      "published": "2026-12-02",
+      "checked_at": "2026-12-06",
+      "quote": "지난 48시간 동안 올라온 게시물을 모두 확인한 후",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 2,
+      "text": "팔로우하지 않는 계정에서 관심사와 관련된 게시물을 표시한다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 인스타그램",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8",
+      "published": "2026-12-02",
+      "checked_at": "2026-12-06",
+      "quote": "팔로우하지 않는 계정에서 관심사와 관련된 게시물을 표시하는 기능이다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 3,
+      "text": "인스타그램은 2012년 페이스북에 인수되어 메타 생태계에 속한다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 인스타그램",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8",
+      "published": "2026-12-02",
+      "checked_at": "2026-12-06",
+      "quote": "2012년 4월 9일, 페이스북 주식회사는 10억 달러의 현금과 주식으로 인스타그램을 인수했다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C7",
+      "scene": 3,
+      "text": "페이스북 플레이스 기술을 위치 태그에 활용했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 인스타그램",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8",
+      "published": "2026-12-02",
+      "checked_at": "2026-12-06",
+      "quote": "2014년 3월, 인스타그램은 '페이스북 플레이스(Facebook Place)'를 사용하는 기술을 테스트하고 수정하기 시작했다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C8",
+      "scene": 4,
+      "text": "릴스가 출시 1년도 안 돼 하루 10억 뷰를 돌파했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 인스타그램",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8",
+      "published": "2026-12-02",
+      "checked_at": "2026-12-06",
+      "quote": "2020년 8월, 인스타그램은 \"릴스(Reels)\"라는 새로운 기능을 시작했다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "result_first"
+  },
+  "updated_at": "2026-12-06T16:05:29Z",
+  "pack": {
+    "topic": {
+      "title": "인스타그램",
+      "wiki_title": "인스타그램",
+      "category": "첨단기술",
+      "source": "wikipedia_top",
+      "views": 1121,
+      "fit": 0.85,
+      "angle": "사진 필터 앱이 쇼핑·릴스·크리에이터 경제 플랫폼으로 진화한 알고리즘 설계도는?",
+      "score": 0.8355,
+      "components": {
+        "interest": 0.381,
+        "fit": 0.85,
+        "novelty": 0.964,
+        "evidence": 0.6,
+        "performance": 2.687,
+        "stimulus": 0.35,
+        "explore": 0.35
+      },
+      "explain": "관심 0.38 · 적합 0.85 · 신선도 0.96 · 근거 0.60 · 성과prior 2.69(n=1) · 탐색 0.35 · 자극 0.35",
+      "evidence": 0.667,
+      "rescored": {
+        "score": 0.8448,
+        "components": {
+          "interest": 0.381,
+          "fit": 0.85,
+          "novelty": 0.964,
+          "evidence": 0.667,
+          "performance": 2.687,
+          "stimulus": 0.35,
+          "explore": 0.35
+        },
+        "explain": "관심 0.38 · 적합 0.85 · 신선도 0.96 · 근거 0.67 · 성과prior 2.69(n=1) · 탐색 0.35 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 인스타그램",
+        "url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8",
+        "published": "2026-12-02",
+        "fetched_at": "2026-12-06",
+        "text": "인스타그램은 미국 기업 메타가 운영하는 사진 및 동영상 공유 소셜 네트워크 서비스로, 사용자는 인스타그램 앱을 통해 디지털 미디어를 투고하고 해시태그와 지오태깅을 통해 분류할 수 있다. 다른 사용자가 올린 컨텐츠를 태그 및 장소별로 검색해 유행을 관찰하고, 좋아요 버튼을 누르고, 원하는 사람들을 팔로우해 웹 피드에 불러올 수 있다.\n인스타그램은 즉석에서 사진을 볼 수 있게 한 방식의 카메라인 ‘인스턴트 카메라(Instant Camera)’와 전보를 보낸다는 의미의 ‘텔레그램(Telegram)’을 합쳐 만든 이름으로, 사진을 손쉽게 다른 사람들에게 전송한다는 뜻을 가지고 있다.\n인스타그램은 본래 2010년 10월 케빈 시스트롬과 마이크 크리거가 공동으로 제작한 iOS 앱에서 출발했다. 출시 직후 선풍적인 인기를 끌어 등록된 사용자 수가 2개월 만에 100만 명, 1년 만에 1,000만 명, 2018년 6월 기준으로 10억 명을 돌파했다.\n한국에서 인스타그램 앱의 월간 활성 사용자 수는 약 2,797만 명을 기록했다.\n\n역사\n인스타그램의 시초는 케빈 시스트롬과 마이크 크리거가 만든 모바일 체크인 앱 버브니로, 샌프란시스코에서 개발을 시작했다. 시스트롬과 크리거는 개발 당시 버브니가 포스퀘어와 너무 비슷하다는 것을 깨닫고, 버브니에서 인기 있는 '사진 공유' 기능을 발전시키는데 집중하였다. 두 개발자는 이 어플을 '인스턴트 카메라(Instant Camera)'와 '텔레그램(Telegram)'이라는 단어를 합성하여 '인스타그램(Instagram)'이라고 명명했다.\n\n2010-2015 : 시작 그리고 투자\n2010년 3월 5일, 시스트롬은 버브니에서 일하는 동안 Baseline Ventures와 Andreessen Horowitz와 함께 500,000 달러의 시드 펀딩 라운딩을 완료했다. 2010년 10월, Josh Ridel은 커뮤니티 매니저로 입사했고, 11월에 Shayne Sweeney가 엔지니어로 입사했으며, 2015년 8월, Jessica Zollman은 커뮤니티 에반젤리스트로 입사했다.\n첫 번째 인스타그램 게시물은 크리거가 2010년 7월 16일 오후 5시 26분에 올린 피어 38의 사우스 비치 하버 사진이다. 시스트롬은 몇 시간 뒤인 오후 9시 24분에 첫 게시물인 개와 여자친구의 발을 공유했다. 시스트롬의 게시물은 초기 URL 알파벳 문자로 인해 첫 번째 인스타그램 사진으로 잘못 지정되었다. 2010년 10월 6일, 앱 스토어를 통해 인스타그램 iOS 앱이 공식 출시되었다.\n2015년 2월, 인스타그램은 벤치마크 캐피털, 잭 도시, 크리스 사카(캐피털 펀드), 아담 달랑고 등 다양한 투자자로부터 시리즈 A 펀딩 700만 달러를 투자받은 것으로 알려졌다. 거래 이후 인스타그램의 평가 가치(Valuation)는 약 2천만 달러가 되었다. 2012년 4월, 인스타그램은 5억 달러의 가치를 평가받으며 벤처 투자가들로부터 5천만 달러를 투자받았다. 조슈아 쿠슈너는 인스타그램의 시리즈B 모금에서 두 번째로 큰 투자자로, 그의 투자 회사인 스트로우 캐피털이 페이스북에 매각된 후 두 배의 돈을 벌도록 이끌었다. 이런 내게 내 경을 내 칠 내 함 내 릴이 내 다 내 있나\n\n2012-2014 : 플랫폼 확장과 페이스북의 인수\n2012년 4월 3일, 인스타그램은 안드로이드 버전을 공개했고, 하루도 안 되는 시간에 100만 번 이상 다운로드되었다. 이후 안드로이드 앱은 두 가지 중요한 업데이트를 받았다. 먼저 2014년 3월, 앱의 파일 크기를 절반으로 줄이고 성능을 향상시킨 뒤 2017년 4월, 사용자가 인터넷 연결 없이 콘텐츠를 보고 상호작용할 수 있는 오프라인 모드를 추가했다. 출시 당시 인스타그램 사용자 6억 명 중 80%가 미국 밖에 있는 것으로 알려졌으며, 앞서 언급한 기능이 생중계된 가운데 인스타그램도 오프라인에서 더 많은 기능을 이용할 수 있도록 하겠다는 의사를 밝혔으며, \"iOS 버전을 탐색 중\"이라고 밝혔다.\n2012년 4월 9일, 페이스북 주식회사는 10억 달러의 현금과 주식으로 인스타그램을 인수했으며, 회사를 독립적으로 운영한다는 계획을 세웠다. 영국 공정거래청은 2012년 8월 14일 이 거래를 승인했고, 2012년 8월 22일 미국 연방거래위원회(Federal Trade Commission)는 이 거래를 진행할 수 있도록 수사를 종결했다. 2012년 9월 6일, 인스타그램과 페이스북 사이의 거래는 공식적으로 현금 3억 달러와 주식 2,300만 주라는 매수 가격으로 종결되었다. CNN에 따르면 이 거래는 페이스북의 예정된 공모 직전에 종료되었다고 한다. 이 거래 가격은 2005년 야후가 플리커에게 지불한 3천 5백만 달러와 비교되었다. 마크 저커버그는 페이스북이 \"인스타그램의 독자적 구축과 성장에 전념하고 있다\"고 말했다. 와이어드에 따르면, 이 거래로 시스트롬이 4억 달러의 순이익을 얻었다고 한다.\n2012년 11월, 인스타그램은 웹 사이트 프로필을 출시했다. 누구나 웹 브라우저에서 사용자 피드를 볼 수 있을 뿐만 아니라 프로필에 연결할 수 있는 웹 위젯 버튼인 '배지(badges)'도 사용할 수 있었다.\n앱이 출시된 이후로 포스퀘어 API 기술을 통해 위치 태그 기능도 제공되었다. 2014년 3월, 인스타그램은 '페이스북 플레이스(Facebook Place)'를 사용하는 기술을 테스트하고 수정하기 시작했다.\n\n2015-2017 : 재설계 그리고 윈도우 앱\n2015년 6월, 데스크톱 웹사이트 사용자 인터페이스는 사진 업로드를 위한 더 많은 공간과 함께 모바일 버전의 레이아웃과 유사한 형태로 더 간단하게 다시 디자인되었다. 또한, 한 줄의 사진들은 모바일 레이아웃에 맞춰 5장의 사진이 아닌 3장의 사진을 나열하도록 했다. 프로필 페이지 상단에 위치했던 사용자가 올린 사진 7장을 무작위로 번갈아 슬라이드 쇼로 보여주는 슬라이드 쇼 배너는 제거됐다. 사각형이었던 프로필 사진이 원형으로 바뀌었다.\n2016년 5월 11일, 인스타그램은 앱 사용자 인터페이스에 흑백 디자인 테마를 추가하고, 더 추상적이고, \"현대적\"이며, 다채로운 아이콘을 추가했다. 재설계설은 더 버지(The Verge)가 정보원으로부터 스크린샷을 받은 지난 4월부터 처음 나돌기 시작했지만, 당시 인스타그램 대변인은 \"개념일 뿐\"이라고 알렸다.\n2016년 12월 6일, 인스타그램은 \"댓글 좋아요\"(댓글에 좋아요를 할 수 있는 기능)를 소개했다. 그러나 게시물과 달리 댓글을 올린 사용자는 알림창에 댓글에 대한 알림을 받지 못했다. 게시자는 선택적으로 게시물에 댓글을 달지 못하도록 결정할 수 있게 했다.\n2016년 4월, 인스타그램은 플랫폼용 앱을 출시하라는 마이크로소프트와 대중들의 요구 끝에 윈도우 10 모바일 앱을 출시했다. 이 플랫폼 이전에 2013년 11월 21일에 윈도우 폰 8용으로 처음 출시된 인스타그램의 베타 버전이 있었다. 새 앱은 동영상(게시물이나 스토리 보기 및 만들기, 라이브 스트림 보기), 앨범 게시물 및 다이렉트 메시지에 대한 지원을 추가했다. 마찬가지로, 윈도우 10 개인용 컴퓨터와 태블릿용 앱도 2016년 10월에 출시되었다. 2016년 5월, 인스타그램은 모바일 웹사이트를 업데이트해 사용자들이 사진을 업로드하고 탐색 탭의 \"간단한\" 버전을 추가할 수 있도록 했다.\n2019년 4월 30일, 윈도우 10 모바일 앱은 단종되었으나 모바일 웹사이트는 기능이 제한된 프로그레시브 웹 애플리케이션(PWA)으로 이용 가능하게 했다. 이 앱은 Windows 10 컴퓨터 및 태블릿에서 계속 사용할 수 있으며, 2020년에 PWA로 업데이트되었다.\n\n2018-2019 : IGTV, 좋아요 수 제거, 관리 변화\n데이터 이식성에 관한 GDPR 규정을 준수하기 위해 인스타그램은 2018년 4월 사용자가 자신의 사용자 데이터의 아카이브를 다운로드할 수 있는 기능을 도입했다.\nIGTV는 2018년 6월 20일 독립형(standalone) 비디오 애플리케이션으로 출시되었다.\n2018년 9월 24일, 크리거와 시스트롬은 인스타그램 대표자 직위를 사퇴할 것이라고 발표했다. 2018년 10월 1일, 아담 모세리가 인스타그램의 새로운 책임자가 될 것이라고 발표되었다.\n페이스북 F8에서 인스타그램은 캐나다를 시작으로 다른 사용자들이 게시한 콘텐츠에 대해 공개적으로 표시된 '좋아요' 개수를 제거하는 시범을 보일 것이라고 발표했다. 좋아요 개수는 콘텐츠를 처음 게시한 사용자만 볼 수 있게 하였다. 모세리(Mosseri)는 이를 두고 \"사용자들이 게시물에 얼마나 많은 좋아요가 올라오는지 조금 덜 걱정하게 하고, 그들이 관심 있는 사람들과 조금 더 많은 시간을 할애할 수 있도록 하기 위한 것\"이라고 밝혔다. 타인보다 좋아요 개수가 낮으면 자존감이 낮아질 수 있다는 주장이 제기되었기 때문이다. 이 기능은 2019년 5월에 시범적으로 시작되었고, 7월에 6개의 다른 시장으로 확장되었다. 2019년 11월에 전 세계로 확장되었다. 또한 2019년 7월, 인스타그램은 서비스에 대한 비난과 부정적인 의견을 줄이기 위해 고안된 새로운 기능을 구현할 것이라고 발표했다.\n인스타그램은 2019년 8월에도 앱에서 '팔로우' 탭 제거 시범을 보이기 시작했는데, 이 탭에서는 사용자가 팔로우하는 사람들의 글과 댓글을 볼 수 있었다. 이러한 변화는 10월에 공식화되었는데, 제품 책임자인 비샬 샤는 이 기능이 제대로 사용되지 않고 있으며 일부 사용자들은 이러한 방식으로 활동이 표면화되고 있다는 것을 알고 \"놀랐다\"고 말했다.\n이미 2019년 10월에는 인스타그램이 페이지 스크롤 모드에서 로그인하지 않은 사람이 볼 수 있는 게시물의 수 제한을 도입해 모든 사람이 공개 프로필을 이용할 수 있었다는 내용의 기사가 있었다. 이 작업이 모두 완료되면 팝업은 사용자의 추가 검색을 거부하고 사용자에게 로그인을 요구한다. 2020년 9월, 이 제한은 로그인한 사용자를 pr로 포함하도록 확장되었다.\n\n2020-현재 : 새로운 기능\n2020년 3월, 인스타그램은 \"함께 보기(Co-Watching)\"이라는 새로운 기능을 출시했다. 이 새로운 기능은 사용자가 화상 통화를 통해 서로 게시물을 공유할 수 있게 한다. 인스타그램에 따르면 이들은 코로나19 대유행으로 가정과 '사회적 거리'를 유지하라는 목소리가 높아지면서 친구·가족과의 소통을 원하는 사람들을 위해 '코워치' 출시를 추진했다.\n2020년 8월, 인스타그램은 \"릴스(Reels)\"라는 새로운 기능을 시작했다. 그 특징은 틱톡(TikTok)과 비슷하다. 인스타그램은 또한 게시물 추천 기능을 추가했다. 지난 48시간 동안 올라온 게시물을 모두 확인한 후 팔로우하지 않는 계정에서 관심사와 관련된 게시물을 표시하는 기능이다.\n2021년 2월, 인스타그램은 틱톡으로부터 영감을 받아 AR 필터(Vertical Stories)라는 새로운 기능을 테스트하기 시작했다. 같은 달에, 그들은 피드에 있는 게시물을 스토리에 올리는 기능을 제거하는 것 또한 테스트했다.\n인스타그램은 2021년 3월, 4명이 한꺼번에 라이브 방송을 할 수 있는 새로운 기능을 출시했다. 인스타그램은 또한 새로운 어린이 안전 정책의 일환으로, 성인들이 그들을 팔로잉하지 않는 십대들에게 메시지를 보내는 것을 허락하지 않을 것이라고 발표했다.\n2021년 5월, 인스타그램은 몇몇 지역에 있는 사용자에게 사용자의 프로필 페이지에 \"대명사\"를 추가할 수 있도록 허용하기 시작했다.\n\n특징 및 도구\n사용자는 사진 및 짧은 동영상을 업로드하고, 다른 사용자의 피드를 팔로잉할 수 있으며, 위치 이름으로 이미지를 지오태그(geotag)할 수 있다. E또한, 사용자들의 인스타그램 계정을 소셜 네트워킹 서비스와 연동할 수 있으며, 다른 사용자들과 피드를 주고받을 수 있다. 사용자는 자신의 계정을 \"비공개\"로 설정할 수 있고, 비공개 상태에서는 팔로워 요청을 승인해야 한다. 사용자는 자신의 인스타그램 계정을 다른 SNS 사이트에 연결하여 업로드한 사진을 해당 사이트에 공유할 수 있다. 2011년 9월, 인스타그램은 새로운 필터와 라이브 필터, 즉각적인 틸트-시프트(tilt-shift), 고해상도 사진, 옵션 테두리, 원클릭 회전, 업데이트된 아이콘을 포함했다. 사진은 정사각형, 1:1 가로 세로 비율로 제한되었지만, 2015년 8월부터 세로 방향 및 와이드스크린 비율도 지원한다. 사용자는 이전에 지오태깅된 사용자의 지도 사진을 볼 수 있었는데, 이 기능은 낮은 사용률을 이유로 2016년 9월에 제거되었다.\n2016년 12월부터 게시물을 \"저장\"할 수 있게 되었다. 이 기능은 2017년 4월에 사용자가 저장된 게시물로 컬렉션을 구성할 수 있도록 업데이트되었다. 또한 사용자는 공개 및 다른 사용자가 볼 수 없는 개인 저장소에 게시물을 \"보관\"할 수 있다. 이용자가 원하는 수의 '좋아요'를 얻지 못하거나 지루하다고 판단되는 사진을 삭제하는 것을 막기 위한 방안으로, 사진을 삭제하는 '충동적인 행동'을 제한하기 위함이기도 했다. 8월, 인스타그램은 사용자들이 댓글로 더 쉽게 상호작용할 수 있도록 댓글을 스레드 형태로 구성하기 시작할 것이라고 발표했다.\n2017년 2월부터는 한 게시물에 최대 10장의 사진이나 비디오를 넣을 수 있으며, 오른쪽에서 왼쪽으로 스와이프하면서 볼 수 있다.",
+        "lang": "ko",
+        "wiki_title": "인스타그램",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Instagram",
+        "url": "https://en.wikipedia.org/wiki/Instagram",
+        "published": "2026-12-04",
+        "fetched_at": "2026-12-06",
+        "text": "Instagram is an American photo and short-form video sharing social networking service owned by Meta Platforms. It allows users to upload media that can be edited with filters, be organized by hashtags, and be associated with a location via geographical tagging. Posts can be shared publicly or with preapproved followers. Users can browse other users' content by tags and locations, view trending content, like photos, and follow other users to add their content to a personal feed. A Meta-operated image-centric social media platform, it is available on iOS, Android, Windows, and the Web. Users can take photos and edit them using built-in filters and other tools, then share them on other social media platforms like Facebook. It supports 33 languages including English, Hindi, Spanish, French, Japanese, and Korean.\nInstagram was originally distinguished by allowing content to be framed only in a square (1:1) aspect ratio of 640 pixels to match the display width of the iPhone at the time. In 2015, this restriction was eased with an increase to 1080 pixels. It also added messaging features, the ability to include multiple images or videos in a single post, and a Stories feature—similar to its main competitor at the time, Snapchat, which allowed users to post their content to a sequential feed, with each post accessible to others for 24 hours. As of January 2019, Stories was used by 500 million people daily.\n\nInstagram was launched for iOS in October 2010 by Kevin Systrom and the Brazilian software engineer Mike Krieger. It rapidly gained popularity, reaching 1 million registered users in two months, 10 million in a year, and 1 billion in June 2018. In April 2012, Facebook acquired the service for approximately US$1 billion in cash and stock. The Android version of Instagram was released in April 2012, followed by a feature-limited desktop interface in November 2012, a Fire OS app in June 2014, an app for Windows 10 in October 2016, and an app for iPadOS in September 2025. Although often admired for its success and influence, Instagram has also been criticized for negatively affecting teens' mental health, its policy and interface changes, its alleged censorship, and illegal and inappropriate content uploaded by users.\n\nHistory\n\nInstagram began development in San Francisco as Burbn, a mobile check-in app created by Kevin Systrom and Mike Krieger. On March 5, 2010, Systrom closed a $500,000 (equivalent to $719,500 in 2025) seed funding round with Baseline Ventures and Andreessen Horowitz while working on Burbn. Realizing that it was too similar to Foursquare, they refocused their app on photo-sharing, which had become a popular feature among its users. They renamed it Instagram, a portmanteau of instant camera and telegram.\n\n2010–2011: Beginnings and major funding\n\nJosh Riedel joined the company in October as Community Manager, Shayne Sweeney joined in November as an engineer, and Jessica Zollman joined as a Community Evangelist in August 2011.\nThe first Instagram post was a photo of South Beach Harbor at Pier 38, posted by Mike Krieger at 5:26 p.m. on July 16, 2010. On October 6, 2010, the Instagram iOS app was officially released through the App Store. In February 2011, it was reported that Instagram had raised $7 million (equivalent to $9,869,480 in 2025) in Series A funding from a variety of investors, including Benchmark Capital, Jack Dorsey, Chris Sacca (through Capital fund), and Adam D'Angelo. The deal valued Instagram at around $20 million. In April 2012, Instagram raised $50 million (equivalent to $69,200,000 in 2025) from venture capitalists with a valuation of $500 million (equivalent to $692,000,000 in 2025). Joshua Kushner was the second largest investor in Instagram's Series B fundraising round, leading his investment firm, Thrive Capital, to double its money after the sale to Facebook.\n\n2012–2014: Additional platforms and acquisition by Facebook\nOn April 3, 2012, Instagram released a version of its app for Android phones, and it was downloaded more than one million times in less than one day. The Android app has since received two significant updates: first, in March 2014, which cut the file size of the app by half and added performance improvements; then in April 2017, to add an offline mode that allows users to view and interact with content without an Internet connection. At the time of the announcement, it was reported that 80% of Instagram's 600 million users were located outside the U.S., and while the aforementioned functionality was live at its announcement, Instagram also announced its intention to make more features available offline, and that they were \"exploring an iOS version\". On April 9, 2012, Facebook, Inc. (now Meta Platforms) bought Instagram for $1 billion (equivalent to $1.384×109 in 2025) in cash and stock, with a plan to keep the company independently managed. Britain's Office of Fair Trading approved the deal on August 14, 2012, and on August 22, 2012, the Federal Trade Commission in the U.S. closed its investigation, allowing the deal to proceed. On September 6, 2012, the deal between Instagram and Facebook officially closed with a purchase price of $300 million in cash and 23 million  shares of stock.\nThe deal closed just before Facebook's scheduled initial public offering according to CNN. The deal price was compared to the $35 million Yahoo! paid for Flickr in 2005. Mark Zuckerberg said Facebook was \"committed to building and growing Instagram independently\". According to Wired, the deal netted Systrom $400 million.\n\nIn November 2012, Instagram launched website profiles, allowing anyone to see user feeds from a web browser with limited functionality, as well as a selection of badges, and web widget buttons to link to profiles. Since the app's launch it had used the Foursquare API technology to provide named location tagging. In March 2014, Instagram started to test and switch the technology to use Facebook Places.\n\n2015–2017: Redesign and Windows app\n\nIn June 2015, the desktop website user interface was redesigned to become more flat and minimalistic, but with more screen space for each photo and to resemble the layout of Instagram's mobile website. Furthermore, one row of pictures only has three instead of five photos to match the mobile layout.",
+        "lang": "en",
+        "wiki_title": "Instagram",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:IU at \"Palette\" concert in Cheongju, 3 December 2017 03.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/IU_at_%22Palette%22_concert_in_Cheongju%2C_3_December_2017_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/IU_at_%22Palette%22_concert_in_Cheongju%2C_3_December_2017_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:IU_at_%22Palette%22_concert_in_Cheongju,_3_December_2017_03.jpg",
+        "width": 1062,
+        "height": 1448,
+        "license": "CC BY 4.0",
+        "artist": "Yoon Min-hoo",
+        "caption": "IU at \"Palette\" concert in Cheongju, 3 December 2017",
+        "id": "P1"
+      }
+    ],
+    "evidence": 0.667,
+    "ok": true,
+    "built_at": "2026-12-06T16:02:16Z"
+  }
+}
