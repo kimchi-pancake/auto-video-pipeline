@@ -1,5 +1,28 @@
 {
- "active": {},
+ "active": {
+  "도개": {
+   "id": "도개-hook_pref-20261206",
+   "variable": "hook_pref",
+   "arms": [
+    "result_first",
+    "surprising_fact"
+   ],
+   "desc": "훅 유형 선호",
+   "min_n": 6,
+   "started_at": "2026-12-06"
+  },
+  "웃짬": {
+   "id": "웃짬-hook_pref-20261206",
+   "variable": "hook_pref",
+   "arms": [
+    "result_first",
+    "surprising_fact"
+   ],
+   "desc": "훅 유형 선호",
+   "min_n": 6,
+   "started_at": "2026-12-06"
+  }
+ },
  "assignments": {
   "ch9ede5c-20261118-02-f3bd6": {
    "exp_id": "웃짬-length_bucket-20261118",
