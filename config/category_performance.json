@@ -1,6 +1,6 @@
 {
   "웃짬": {
-    "computed_at": "2026-11-30T03:14:15+00:00",
+    "computed_at": "2026-12-07T03:10:29+00:00",
     "long": [],
     "shorts": [
       {
@@ -12,38 +12,14 @@
       {
         "category": "산업패권",
         "count": 1,
-        "avg_views": 352.0,
-        "avg_retention": 67.03
+        "avg_views": 354.0,
+        "avg_retention": 66.64
       },
       {
         "category": "국가부채",
         "count": 1,
         "avg_views": 15.0,
         "avg_retention": 47.94
-      },
-      {
-        "category": "위험식품",
-        "count": 1,
-        "avg_views": 2.0,
-        "avg_retention": 17.35
-      },
-      {
-        "category": "가족관계",
-        "count": 1,
-        "avg_views": 1.0,
-        "avg_retention": 9.62
-      },
-      {
-        "category": "직장생활",
-        "count": 2,
-        "avg_views": 1.5,
-        "avg_retention": 0.0
-      },
-      {
-        "category": "이웃분쟁",
-        "count": 1,
-        "avg_views": 1.0,
-        "avg_retention": 0.0
       },
       {
         "category": "국제기구",
@@ -54,7 +30,7 @@
     ]
   },
   "도개": {
-    "computed_at": "2026-11-30T03:14:15+00:00",
+    "computed_at": "2026-12-07T03:10:29+00:00",
     "long": [
       {
         "category": "손주문제",
@@ -69,13 +45,13 @@
         "avg_retention": 0.0
       },
       {
-        "category": "연애감정",
+        "category": "이웃분쟁",
         "count": 1,
         "avg_views": 1.0,
         "avg_retention": 0.0
       },
       {
-        "category": "고부갈등",
+        "category": "직장생활",
         "count": 1,
         "avg_views": 1.0,
         "avg_retention": 0.0
@@ -107,22 +83,10 @@
         "avg_retention": 40.995
       },
       {
-        "category": "직장생활",
-        "count": 2,
-        "avg_views": 22.5,
-        "avg_retention": 27.575
-      },
-      {
         "category": "이웃분쟁",
         "count": 1,
-        "avg_views": 2.0,
+        "avg_views": 1.0,
         "avg_retention": 23.67
-      },
-      {
-        "category": "복수사이다",
-        "count": 1,
-        "avg_views": 65.0,
-        "avg_retention": 21.69
       },
       {
         "category": "생활편의",
@@ -137,19 +101,13 @@
         "avg_retention": 6.59
       },
       {
+        "category": "직장생활",
+        "count": 1,
+        "avg_views": 2.0,
+        "avg_retention": 0.0
+      },
+      {
         "category": "층간소음",
-        "count": 1,
-        "avg_views": 1.0,
-        "avg_retention": 0.0
-      },
-      {
-        "category": "갑질사건",
-        "count": 1,
-        "avg_views": 0.0,
-        "avg_retention": 0.0
-      },
-      {
-        "category": "고부갈등",
         "count": 1,
         "avg_views": 1.0,
         "avg_retention": 0.0
