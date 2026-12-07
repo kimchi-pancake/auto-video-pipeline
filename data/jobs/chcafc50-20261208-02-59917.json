@@ -1,0 +1,630 @@
+{
+  "id": "chcafc50-20261208-02-59917",
+  "channel": "도개",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-07T16:11:57Z",
+  "topic": {
+    "title": "온돌",
+    "wiki_title": "온돌",
+    "category": "생활편의",
+    "source": "seed",
+    "angle": "알고 보면 한국이 처음인 것",
+    "score": 0.9143,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 2.971,
+      "stimulus": 0.35,
+      "explore": 0.353
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 2.97(n=2) · 탐색 0.35 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.9703,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 2.971,
+        "stimulus": 0.35,
+        "explore": 0.353
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 2.97(n=2) · 탐색 0.35 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-07T16:11:57Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-07T16:11:57Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-07T16:12:11Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-07T16:12:53Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "surprising_fact",
+      "first_line": "세계적 건축가 라이트가 \"난방이 아니라 기후다\"라 극찬한 한국 기술",
+      "screen_text": "라이트가 베낀 온돌",
+      "title": "프랭크 로이드 라이트가 베낀 한국 바닥난방의 정체",
+      "promise": "미국 현대건축의 거장이 1910년대 일본에서 경험한 온돌을 자택과 호텔에 적용한 이유를 알 수 있습니다.",
+      "evidence_quote": "그는 한국 방의 난방에 대해 “기후가 바뀐 것 같았다. 그것은 전혀 난방이 아니었고 기후였다” 라고 평했다.",
+      "eval": {
+        "score": 0.9477,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 0.5,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 0.3,
+          "no_greeting": 1.0,
+          "novel": 0.98,
+          "type_variety": 0.3
+        },
+        "experiment_bonus": 0.12
+      }
+    },
+    "candidates": [
+      {
+        "type": "surprising_fact",
+        "first_line": "세계적 건축가 라이트가 \"난방이 아니라 기후다\"라 극찬한 한국 기술",
+        "screen_text": "라이트가 베낀 온돌",
+        "title": "프랭크 로이드 라이트가 베낀 한국 바닥난방의 정체",
+        "promise": "미국 현대건축의 거장이 1910년대 일본에서 경험한 온돌을 자택과 호텔에 적용한 이유를 알 수 있습니다.",
+        "evidence_quote": "그는 한국 방의 난방에 대해 “기후가 바뀐 것 같았다. 그것은 전혀 난방이 아니었고 기후였다” 라고 평했다.",
+        "eval": {
+          "score": 0.9477,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.98,
+            "type_variety": 0.3
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "온돌 한 채 데우려 소나무 숲이 사라졌습니다, 땔감 전쟁의 승자와 패자",
+        "screen_text": "땔감 때문에 산이 벗겨졌다",
+        "title": "조선 후기 온돌 보급이 불러온 전국적 벌목과 연료 위기",
+        "promise": "16~17세기 소빙기·온돌 확산기, 땔감 확보를 위해 산림과 백성이 치른 비용을 수치로 따집니다.",
+        "evidence_quote": "전통적인 온돌은 땔감으로 나무를 너무 많이 소모하였으며 환경을 파괴하는 원인이 되기도 하였다.",
+        "eval": {
+          "score": 0.9033,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "벽난로·이로리는 불을 직접 쬐지만 온돌은 '돌이 품은 열'로 삽니다",
+        "screen_text": "직접열 vs 간접복사열",
+        "title": "서양 벽난로·일본 이로리와 온돌, 열 전달 방식이 갈린다",
+        "promise": "불꽃을 직접 대하는 난방과 연기를 눕혀 돌을 데우는 온돌의 근본 차이, 잔열 지속력의 비밀을 비교합니다.",
+        "evidence_quote": "서양의 벽난로나 일본의 이로리 등은 열원을 직접 이용하는 난방 장치에 비해, 온돌은 열기로 구들장과 구들장 아래의 고래를 데워 발생하는 '간접 복사열'을 난방에 사용한다는 특징이 있다.",
+        "eval": {
+          "score": 0.8536,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.98,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "온돌이 서민 집마다 깔린 건 겨우 400년 전, 그 전엔 귀족 전유물이었습니다",
+        "screen_text": "온돌은 원래 사치품",
+        "title": "조선시대 온돌방, 16세기까지는 '특권층 전용'이었다",
+        "promise": "성균관 유생도 아플 때만 쓰던 온돌이 어떻게 전국 민초의 필수품이 됐는지 그 계기를 확인합니다.",
+        "evidence_quote": "고려 말부터는 온돌이 방으로 만들어진 통구들의 형태로 나타나기 시작했다. 주로 부유층에서 사용했으며 병자나 노인의 방에 주로 사용되었다.",
+        "eval": {
+          "score": 0.8204,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "구들장 밑에 '운모'를 깐 이유, 열전도율 0에 가까운 천연 단열재였습니다",
+        "screen_text": "구들장의 비밀 재료 운모",
+        "title": "조상들이 구들장 돌로 '백운모'를 고집한 과학적 이유",
+        "promise": "열 보존 시간 길고 전기도 안 통하는 운모의 물성이 5000년 전부터 이어진 온돌 기술에 어떻게 쓰였는지 드러냅니다.",
+        "evidence_quote": "구들장에 쓰이는 다른 암석들에도 주로 운모라는 광물이 대부분 함유되어 있다. 그 중 백운모를 사용하였는데 백운모가 열 보존 시간이 크고, 절연체였기 때문이다.",
+        "eval": {
+          "score": 0.8197,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "problem_solution",
+        "first_line": "연탄 보일러 탓에 일산화탄소 중독 속출, 1962년 '온수 파이프'로 막았습니다",
+        "screen_text": "연탄가스 막은 온수관",
+        "title": "1962년 온수 보일러 발명, 연탄가스 사망 사고를 어떻게 잡았나",
+        "promise": "불완전 연소 연탄가스가 일으킨 비극을, 온돌 원리 그대로 물을 돌리는 방식으로 해결한 전환점을 짚습니다.",
+        "evidence_quote": "1962년부터 일산화 탄소 중독의 피해를 줄임과 동시에 열효율의 문제를 해결하기 위해, 온돌의 형식을 참고하여 온수 보일러의 동관을 바닥에 매설하는 방식이 전통적인 방식을 대체하여 현재까지 가정 난방시스템의 주력이 되었다.",
+        "eval": {
+          "score": 0.736,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 0.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.96,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "라이트가 베낀 온돌, 기후 같은 난방",
+    "target_seconds": 55,
+    "category": "생활편의",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "세계적 건축가 라이트가 “난방이 아니라 기후다”라 극찬한 온돌, 그 이유를 찾아갑니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P6"
+        },
+        "claims": [
+          {
+            "text": "라이트가 온돌을 ‘기후’라고 평했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "그는 한국 방의 난방에 대해 “기후가 바뀐 것 같았다. 그것은 전혀 난방이 아니었고 기후였다” 라고 평했다."
+          }
+        ]
+      },
+      {
+        "narration": "1910년대 일본 오쿠라 저택 한국 방을 본 라이트는 1923년 데이코쿠 호텔 욕실, 1937년 제이콥스 하우스에 온돌을 적용했습니다.",
+        "visual": {
+          "type": "stat",
+          "big": "1923",
+          "small": "데이코쿠 호텔 욕실 적용"
+        },
+        "claims": [
+          {
+            "text": "라이트가 온돌을 호텔과 자택에 적용했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "프랭크 로이드 라이트는 일본의 후원자 오쿠라 기하치로의 도쿄 저택에 있는 ‘한국 방(Korean room)’의 바닥난방에 감명받아 이를 데이코쿠 호텔의 욕실(1923)과 제이콥스 하우스(1937)에 적용했다."
+          }
+        ]
+      },
+      {
+        "narration": "아궁이 열기가 30센티미터 구들장 아래 고래를 지나며 간접 복사열로 방을 덥히는 원리입니다.",
+        "visual": {
+          "type": "compare",
+          "title": "1980년 난방 방식 비중",
+          "a": {
+            "label": "재래식 아궁이",
+            "value": 37.9
+          },
+          "b": {
+            "label": "연탄아궁이",
+            "value": 42.5
+          },
+          "unit": "%"
+        },
+        "claims": [
+          {
+            "text": "구들장 깊이는 약 30cm로 열을 저장한다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "너비가 구들장 1개 돌판보다 작고 깊이는 고래 바닥에서 약 30cm 정도의 깊이지만 그 너비와 깊이는 지역의 기온과 기타 설계에 따라 차이가 있다.",
+            "quote_found_by": "code"
+          }
+        ]
+      },
+      {
+        "narration": "1962년 연탄 중독 문제를 해결하려 온돌형 온수 보일러가 도입돼 현재 주택 난방 주력이 됐습니다.",
+        "visual": {
+          "type": "steps",
+          "title": "온수 보일러 도입 과정",
+          "items": [
+            "연탄 불완전 연소",
+            "온돌형 온수 보일러 도입",
+            "일산화탄소 중독 감소"
+          ]
+        },
+        "claims": [
+          {
+            "text": "1962년 온돌형 온수 보일러가 도입됐다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "1962년부터 일산화 탄소 중독의 피해를 줄임과 동시에 열효율의 문제를 해결하기 위해, 온돌의 형식을 참고하여 온수 보일러의 동관을 바닥에 매설하는 방식이 전통적인 방식을 대체하여 현재까지 가정 난방시스템의 주력이 되었고"
+          }
+        ]
+      },
+      {
+        "narration": "2018년 온돌문화가 국가무형문화재 제135호로 지정되며, 라이트가 느낀 기후 같은 난방이 이어집니다.",
+        "visual": {
+          "type": "text",
+          "headline": "국가무형문화재 제135호",
+          "sub": ""
+        },
+        "claims": [
+          {
+            "text": "온돌문화가 2018년 무형문화재로 지정됐다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "한반도 지역의 온돌문화(溫突文化)는 2018년 4월 30일 대한민국의 국가무형문화재 제135호로 지정되었다."
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "라이트가 온돌을 ‘기후’라고 평했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 온돌",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%98%A8%EB%8F%8C",
+        "published": "2026-12-05",
+        "checked_at": "2026-12-07",
+        "quote": "그는 한국 방의 난방에 대해 “기후가 바뀐 것 같았다. 그것은 전혀 난방이 아니었고 기후였다” 라고 평했다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "라이트가 온돌을 호텔과 자택에 적용했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 온돌",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%98%A8%EB%8F%8C",
+        "published": "2026-12-05",
+        "checked_at": "2026-12-07",
+        "quote": "프랭크 로이드 라이트는 일본의 후원자 오쿠라 기하치로의 도쿄 저택에 있는 ‘한국 방(Korean room)’의 바닥난방에 감명받아 이를 데이코쿠 호텔의 욕실(1923)과 제이콥스 하우스(1937)에 적용했다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "구들장 깊이는 약 30cm로 열을 저장한다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 온돌",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%98%A8%EB%8F%8C",
+        "published": "2026-12-05",
+        "checked_at": "2026-12-07",
+        "quote": "너비가 구들장 1개 돌판보다 작고 깊이는 고래 바닥에서 약 30cm 정도의 깊이지만 그 너비와 깊이는 지역의 기온과 기타 설계에 따라 차이가 있다.",
+        "verified": true,
+        "note": "출처 본문에서 코드가 근거 문장을 찾아 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 3,
+        "text": "1962년 온돌형 온수 보일러가 도입됐다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 온돌",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%98%A8%EB%8F%8C",
+        "published": "2026-12-05",
+        "checked_at": "2026-12-07",
+        "quote": "1962년부터 일산화 탄소 중독의 피해를 줄임과 동시에 열효율의 문제를 해결하기 위해, 온돌의 형식을 참고하여 온수 보일러의 동관을 바닥에 매설하는 방식이 전통적인 방식을 대체하여 현재까지 가정 난방시스템의 주력이 되었고",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 4,
+        "text": "온돌문화가 2018년 무형문화재로 지정됐다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 온돌",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%98%A8%EB%8F%8C",
+        "published": "2026-12-05",
+        "checked_at": "2026-12-07",
+        "quote": "한반도 지역의 온돌문화(溫突文化)는 2018년 4월 30일 대한민국의 국가무형문화재 제135호로 지정되었다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 286,
+      "est_seconds": 53.0,
+      "scenes": 5,
+      "avg_new_tokens_per_scene": 13.2,
+      "max_scene_similarity": 0.12,
+      "visual_mix": {
+        "compare": 1,
+        "steps": 1,
+        "stat": 1,
+        "text": 1,
+        "photo": 1
+      },
+      "target_seconds_declared": 55
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "라이트가 온돌을 ‘기후’라고 평했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 온돌",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%98%A8%EB%8F%8C",
+      "published": "2026-12-05",
+      "checked_at": "2026-12-07",
+      "quote": "그는 한국 방의 난방에 대해 “기후가 바뀐 것 같았다. 그것은 전혀 난방이 아니었고 기후였다” 라고 평했다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "라이트가 온돌을 호텔과 자택에 적용했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 온돌",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%98%A8%EB%8F%8C",
+      "published": "2026-12-05",
+      "checked_at": "2026-12-07",
+      "quote": "프랭크 로이드 라이트는 일본의 후원자 오쿠라 기하치로의 도쿄 저택에 있는 ‘한국 방(Korean room)’의 바닥난방에 감명받아 이를 데이코쿠 호텔의 욕실(1923)과 제이콥스 하우스(1937)에 적용했다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "구들장 깊이는 약 30cm로 열을 저장한다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 온돌",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%98%A8%EB%8F%8C",
+      "published": "2026-12-05",
+      "checked_at": "2026-12-07",
+      "quote": "너비가 구들장 1개 돌판보다 작고 깊이는 고래 바닥에서 약 30cm 정도의 깊이지만 그 너비와 깊이는 지역의 기온과 기타 설계에 따라 차이가 있다.",
+      "verified": true,
+      "note": "출처 본문에서 코드가 근거 문장을 찾아 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 3,
+      "text": "1962년 온돌형 온수 보일러가 도입됐다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 온돌",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%98%A8%EB%8F%8C",
+      "published": "2026-12-05",
+      "checked_at": "2026-12-07",
+      "quote": "1962년부터 일산화 탄소 중독의 피해를 줄임과 동시에 열효율의 문제를 해결하기 위해, 온돌의 형식을 참고하여 온수 보일러의 동관을 바닥에 매설하는 방식이 전통적인 방식을 대체하여 현재까지 가정 난방시스템의 주력이 되었고",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 4,
+      "text": "온돌문화가 2018년 무형문화재로 지정됐다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 온돌",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%98%A8%EB%8F%8C",
+      "published": "2026-12-05",
+      "checked_at": "2026-12-07",
+      "quote": "한반도 지역의 온돌문화(溫突文化)는 2018년 4월 30일 대한민국의 국가무형문화재 제135호로 지정되었다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "surprising_fact"
+  },
+  "updated_at": "2026-12-07T16:12:53Z",
+  "pack": {
+    "topic": {
+      "title": "온돌",
+      "wiki_title": "온돌",
+      "category": "생활편의",
+      "source": "seed",
+      "angle": "알고 보면 한국이 처음인 것",
+      "score": 0.9143,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 2.971,
+        "stimulus": 0.35,
+        "explore": 0.353
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 2.97(n=2) · 탐색 0.35 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.9703,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 2.971,
+          "stimulus": 0.35,
+          "explore": 0.353
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 2.97(n=2) · 탐색 0.35 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 온돌",
+        "url": "https://ko.wikipedia.org/wiki/%EC%98%A8%EB%8F%8C",
+        "published": "2026-12-05",
+        "fetched_at": "2026-12-07",
+        "text": "온돌(溫突/溫堗, 영어: Ondol) 또는 구들(영어: gudeul), 방구들, 장갱(長坑), 화갱(火坑), 난돌(暖突), 연돌(烟突)은 방 바닥을 따뜻하게 하는 한국의 전통적인 바닥난방시스템이다. 한옥의 아궁이에서 불을 피우고, 아궁이에서 생성된 열기를 머금은 뜨거운 연기가 방바닥에 깔린 구들장 밑을 지나면서 난방이 되고, 그 연기는 구들장 끝 굴뚝으로 빠져나가는 방식의 난방시스템이다.\n\n장점과 단점\n서양의 벽난로나 일본의 이로리 등은 열원을 직접 이용하는 난방 장치에 비해, 온돌은 열기로 구들장과 구들장 아래의 고래를 데워 발생하는 '간접 복사열'을 난방에 사용한다는 특징이 있다. 때문에 잘 만든 구들장이라면, 아궁이에서 직접적인 열원을 제거한 이후에도 구들장의 열기가 비교적 장시간 지속된다. 좋은 구들의 조건은 이 '잔류 온기'가 얼마나 오래 가는가에 달려 있다.\n단점은 구들과 방바닥이 갈라지거나 깨지면 연기가 올라와서 일산화 탄소 중독을 일으킬 수 있다는 점이다. 열효율의 문제도 들 수 있는데, 자기 전 불을 지펴서 그 잔류 온기로 온 밤을 지내기 위해서는 필요 이상 과하게 열을 가하게 된다. 또 다른 단점은 온돌의 구조상 아랫목과 윗목에 온도차가 발생한다는 점이다.\n\n구조\n시대와 지방에 따라서 온돌 설계 구조에 약간씩의 차이를 보이고 있다. 가장 기본적인 요건만을 맞추어 온돌을 만든다면, 방 밖에 있는 아궁이에서 불을 피우고 그 아궁이의 열기가 구들장 아래에 있는 고래를 타고 밖에 만들어둔 굴뚝으로 빠져나가는 구조를 가지고 있다. 온돌은 열의 전도, 복사와 대류를 적절하게 이용한 장치다.\n불기를 머금은 연기가 지나가는 순서는 다음과 같다.\n\n아궁이\n\n부뚜막의 아이: 불을 피워 열기를 발생시키는 장소로 방 밖에 있다.\n\n방이 작은 경우에는 한 아궁이 (또는 두 아궁이)에 외방 구들이 연결된다.\n방의 크기나 집의 구조 등에 따라서 여러 개의 아궁이가 붙어서 하나의 구들로 연결되기도 하고, 하나의 아궁이에 여러 개의 구들이 연결되기도 한다.\n작은 집은 부엌의 부뚜막과 하나로 되어 있고, 큰 집에는 각 방 또는 건물마다 따로 난방용 아궁이를 놓기도 한다.\n\n불목\n불목(불고개, 부넘기 또는 부넹기)은 아궁이에서 발생한 열기가 방의 바닥 (구들)으로 들어가게 만드는 곳이다.\n\n솥을 거는 부뚜막 벽면에서 시작해서 구들장 밑의 고래로 연결되는 열기의 통로다.\n아궁이 뒷부분 (후렁이)을 통해서 들어온 열기를 구들개자리와 고래로 넘겨주는 턱진 공간이다. 아궁의의 세찬 화력이 제대로 빨려 들어올 수 있도록 그 넓이와 높이를 잘 조절하여서 만들어야 한다.\n불목 위로 돌을 고여서, 이것으로 불목의 넓이를 조정함으로 열기의 유입량을 조절할 수 있다.\n한반도 북쪽(북한)이나 만주 등의 혹한지역에서는 많은 열기를 받아들일 수 있도록, 불목의 모양이 둔덕에 가까운 넓고 큰 구조로 되어있다.\n후렁이와 불목이 너무 좁으면 열기가 제대로 빨려 들어오지 않는다.\n후렁이와 불목이 너무 넓으면 화기가 없을 때 차가운 바깥 부엌의 공기가 그대로 흘러들어 오므로 구들이 빨리 식어 버린다.\n불목은 불을 피울 때의 연료량과 불이 꺼진 후 구들 전체의 '잔류 온기' 등의 열효율에 큰 영향을 준다.\n\n구들개자리\n구들개자리는 방의 첫 부분에 해당하며 이 윗부분이 아랫목이다.\n\n고래가 시작되기 전에 있으며, 고래보다 깊게 파여 있는 공기와 열기의 혼합 장소이다.\n불목에서 넘어온 열기의 속도를 떨어뜨리고 열기가 구들 내부의 비교적 차가운 공기와 섞여 퍼지면서 난방의 효과를 내는 실제적 첫 도입부이다.\n이 부분(아랫목)의 구들장은 윗목의 구들장보다 두껍게 깐다.\n너비가 구들장 1개 돌판보다 작고 깊이는 고래 바닥에서 약 30cm 정도의 깊이지만 그 너비와 깊이는 지역의 기온과 기타 설계에 따라 차이가 있다.\n혹한 지방은 얕은 구들개자리와 큰 불목으로 설계한다.\n\n고래\n고래는 방고래라고도 하며 아궁이에서 땐 강한 불이 탈 때 생기는 열과 연기가 나가는 방 구들장 밑으로 나 있는 길이다.\n\n구들장\n구들장은 고래를 덮은 얇고 넓은 돌로 방바닥을 이루는 구조로, 한국의 조상들은 구주로 운모를 사용하였다. 그 중 백운모를 사용하였는데 백운모가 열 보존 시간이 크고, 절연체였기 때문이다. 구들장에 쓰이는 다른 암석들에도 주로 운모라는 광물이 대부분 함유되어 있다.\n\n방바닥\n방바닥은 구들장 위에 흙을 발라서 만드는데 보통 두껍고 질긴 종이에 기름을 먹인 유지 장판을 깔아 마감했다. 그 밖에도 광목에 기름을 먹여 쓰거나 솔방울·은행잎 등을 짓찧어 얇게 펴 바르는 등 오래가고 물이 스미지 않도록 다양한 방식으로 방바닥을 만들기도 했다.\n\n역사\n원래 최초의 온돌은 가정과 요리를 위한 난방을 제공하는 용도로 시작된 것으로 추정된다. 저녁 식사를 준비하고, 밥을 짓기 위해 용광로에 불을 붙였을 때 연도 입구가 용광로 옆에 있었기 때문에 불꽃이 수평으로 확장되었으며, 이 배열은 연기가 위쪽으로 이동하여 불꽃이 너무 빨리 꺼지는 것을 허용하지 않는 게 필수적이었기 때문이다. 이때 화염이 연도 입구를 통과할 때 연기가 있는 통로를 통해 흐르며, 온돌 바닥의 방을 만들기 위해 전체 방을 용광로 굴뚝 위에 지은 것이 분명하다. 지금까지 널리 알려진 온돌은 본래 한반도의 추운 북쪽 지방에서 발달한 방식으로 겨울을 지낼 수 있도록 만들어진 것인데 이런 방식이 한반도의 모든 지역에서 널리 전파되어 사용되었다고 한다. 온돌은 특히 한국인의 생활 습관에도 큰 영향을 주었는데, 방바닥을 달구는 방식이다 보니 온돌은 한국인들이 바닥에 앉아서 생활하게 만든 중요한 원인이 되었다. 한국인들은 온돌 덕분에 무슨 일을 하든 방바닥에 직접 앉아서 하는 데에 익숙하게 되었다. 이것은 모든 실내 가구에도 영향을 미쳐 가구의 크기나 가구에 달린 문과 손잡이의 위치도 앉아서 생활하는 데 알맞게 만들어졌다.\n\n구석기 ~ 신석기 시대\n과거 오래전부터 온돌을 사용한 흔적이 처음 발견되었다고 알려진 유적은 기원전 5000년 경 구석기 시대의 것으로 추정되는 북한 함경북도 회령시의 회령오동 유적, 그리고 함경북도 웅기군에서 발굴된 기원전 5000년 경 신석기 시대의 주거지(움집)로 추정되는 서포항 굴포리 유적 등이다. 당시 그곳에서 발견된 온돌의 흔적이 뚜렷하게 남아 있다고 한다.\n\n청동기 시대\n이후 청동기 시대부터 삼국 시대의 방식과 비슷한 부뚜막식 화덕과 연도가 설치된 원시적인 형태의 난방방식에서 기원한 것으로 추정되고 기원전 3세기~1세기 경의 유적으로 추정되는 원시적인 온돌 유적들이 한반도 전역에서 발견된 점들로 미루어 보아 한반도에서 온돌은 약 2천년이상 전승되었다고 추정할 수 있다.\n\n삼국 시대\n4세기경의 황해도 안악 3호분의 고구려 고분 벽화에도 온돌이 그려져 있으며, 이는 고구려에서도 온돌을 사용한 것이 분명하다는 증거였다.\n\n고려 ~ 조선 시대\n고려 말부터는 온돌이 방으로 만들어진 통구들의 형태로 나타나기 시작했다. 주로 부유층에서 사용했으며 병자나 노인의 방에 주로 사용되었다. 만드는 어려움이나 관리, 그리고 연료의 소모로 볼 때 고급스러운 난방시스템으로 여겨졌다.\n조선 시대에서 온돌은 유학의 생활화로 방 안에 아궁이와 가까운 지점인 아랫목을 상좌로 하여 방 안에서도 자리의 위계 질서를 세우기위해 사용되었다. 태종 17년 (1417년) 5월 14일의 조선왕조실록에서는 당시 설립한 지 얼마 안된 성균관의 유생들 중 병을 앓는 이들을 위해 온돌방 하나를 만들도록 한 기록이 있다. 이로 볼 때 전면적으로 온돌방을 사용한 것은 아님을 알 수 있다. 이후 세종 7년(1425년)에는 성균관의 온돌을 5간으로 늘리도록 하였으며 16세기가 돼서야 전부 온돌방이 되었다.\n일반적으로는 모두 침상을 사용하였으며 나무마룻바닥이었다. 명종 18년(1563년) 2월 4일에 임금의 침실에서 화재사고가 있었는데 이때의 정황 설명 중에서는 임금의 침상에 작은 온돌구조를 만들어 자리를 덥혔는데 이때 부주의로 돌을 잘못 놓아 불기가 침상에 닿아 불이 나는 사고가 있었다고 한다.\n인조 2년(1624년) 3월 5일의 조선왕조실록 기사에서는 광해군 때에 이미 사대부의 종들이 사는 방조차 모두 온돌인데 나인들이 판방에서 지내는 것이 좋지 않다 하여 나인들의 방도 온돌방으로 바꾸었다는 대목이 나와 궁궐에 온돌의 보급이 완료되었음을 알 수 있다.\n기후가 유난히 추워서 소빙하기라고도 불리는 16세기, 17세기를 거치면서 온돌은 점점 많이 보급되었으며 조선 후기에는 보통 백성의 초가집에도 온돌이 널리 사용되었다.\n\n근현대\n20세기에는 전기나 열관을 바닥에 묻어서 난방을 하는 방식이 서양에서 개발되었다. 1910년대에 미국의 건축가 프랭크 로이드 라이트는 일본의 후원자 오쿠라 기하치로의 도쿄 저택에 있는 ‘한국 방(Korean room)’의 바닥난방에 감명받아 이를 데이코쿠 호텔의 욕실(1923)과 제이콥스 하우스(1937)에 적용했다. 그는 한국 방의 난방에 대해 “기후가 바뀐 것 같았다. 그것은 전혀 난방이 아니었고 기후였다” 라고 평했다. 라이트는 자신이 한국 방을 경험한 것이 1914년이라고 적고 있지만, 건축사학자 김현섭은 그가 실제로 그 해에 일본을 방문한 적이 없었다는 점 등을 들어 라이트가 체험한 것이 1916년 약탈당해 오쿠라 저택으로 이전된 경복궁 자선당의 온돌인 것으로 추정하였다고 한다.\n1962년부터 일산화 탄소 중독의 피해를 줄임과 동시에 열효율의 문제를 해결하기 위해, 온돌의 형식을 참고하여 온수 보일러의 동관을 바닥에 매설하는 방식이 전통적인 방식을 대체하여 현재까지 가정 난방시스템의 주력이 되었고, 현재까지 광범위하게 사용되고 있다.\n\n온돌의 연료\n전통적인 온돌은 아궁이의 연료로 주로 짚, 또는 나무를 사용했다. 숙종 때의 김덕기는 동래에서 말똥으로 만든 땔감을 만들기도 하였으며 숯이 이용되기도 했다. 그러나 전통적인 온돌은 땔감으로 나무를 너무 많이 소모하였으며 환경을 파괴하는 원인이 되기도 하였다.[1] 조선시대에 땔감은 면포와 쌀과 함께 가장 중요한 생활용품이었다. 궁궐에서는 시목을 공물로 제공하는 기인(其人)이 땔감과 숯을 공급하였으며 민간에서는 보통 사내아이들이 나무꾼 노릇을 많이 하였다.\n오늘날, 현대에서는 도시 지역 등의 온돌용 연료 수급이 어려운 지역에서는 전통 온돌을 보기 힘들며, 그 대신 온수 보일러, 온돌 마루, 심야 전력을 이용한 전기 온돌 등의 다양한 방법이 사용되고 있다. 이는 편의성, 전통적 연료의 공급 문제, 가스 중독 등의 안전성의 이유와, 설치와 관리의 용이함 때문이다. 현재의 온수 보일러는 연탄, 석탄, 석유, 전기 등, 다양한 에너지를 사용하며, 경우에 따라서는 여러 종류의 연료를 혼용할 수 있거나, 연탄이나 석탄 연료의 반자동 교체, 심야 전력의 사용 등 열효율과 편의성을 고려한 비용 절감형의 새로운 설계가 계속 연구 개발되고 있다.\n온돌용 연료 구입에 큰 장애를 받지 않는 지역에서는 오늘날에도 전통 온돌이 시공되고는 있지만, 연료와 가스 중독 문제 때문에 사람이 거주하는 건물 등은 관계 법령에 따라서 엄격한 시공 규격과 시공 감독 사항이 적용된다. 사람이 사는 집 외에도, 축사와 온실의 난방법으로 농가에서 비교적 쉽게 구할 수 있는 연료 (짚과 나무 혹은 연탄)를 사용하는 전통 설계 형식의 온돌이 사용되기도 한다. 또한 온수 파이프의 동파나 관리상의 이유 등으로 온수 보일러의 설치가 적당치 못하고, 석탄, 석유, 가스 등의 지속적인 공급이 어려운 오지, 산지 고지대, 도서지역 등에서는 아직도 전통 온돌이 빈번하게 시공되어서 사용되고 있다. 최근에는 미국 알래스카의 언알래스카섬에서도 발견되어 더욱 연구가 필요하게 되었다.\n1980년에 대한주택공사에서 조사한 난방방식은 연탄아궁이 42.5 %, 연탄보일러 13.9 %, 단독기름보일러 2.3 %, 중앙난방 보일러 3.0 %, 재래식 아궁이 37.9 %, 기타 0.4 %다.\n1960년대 이후로는 주연료가 연탄으로 대체되었으며 현재는 석유, 가스를 사용하는 보일러가 많이 보급되었다.\n\n국가무형문화재 지정 사유\n\n한반도 지역의 온돌문화(溫突文化)는 2018년 4월 30일 대한민국의 국가무형문화재 제135호로 지정되었다.\n한국의 온돌은 서양 벽난로와 다르게 연기를 높은 굴뚝으로 바로 내보내지 않고 불을 눕혀 기어가게 만들어서, 불의 윗부분을 깔고 앉아 사용하는 탈화좌식(脫靴坐式) 바닥난방이 특징으로 방내부에 연기를 발생시키지 않고 오래 난방할 수 있는 장점이 있다.\n온돌문화는 한국의 총체적인 주거문화로 바닥난방 및 생태환경 활용 기술뿐만 아니라 한국인의 생활관습과 규범이 포함되어 있음. 이러한 생활양식은 주택, 실내건축, 가구의 형식뿐만 아니라 대중문화에도 영향을 주어 한국을 대표하는 ‘온돌방’ 문화로 대중화되었다.\n여름철의 기후환경에 대응한 마루방과 겨울철의 기후환경에 대처할 수 있는 온돌방은 한국을 대표하는 주거 요소들로, 현재 온돌방은 중국 및 만주지방의 바닥난방 방식과는 분명히 구별되는 한민족의 고유한 주거기술 및 주생활 문화유산이다.\n그리고 온돌문화는 기술적 발전과 주요 주거공간의 형식적 변화, 생활방식의 변화를 겪으면서도 그 원형인 바닥 난방 방식은 지속되고 있다.\n",
+        "lang": "ko",
+        "wiki_title": "온돌",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Ondol",
+        "url": "https://en.wikipedia.org/wiki/Ondol",
+        "published": "2026-12-07",
+        "fetched_at": "2026-12-07",
+        "text": "Ondol (ON-dol; , Korean: 온돌; Hanja: 溫突/溫堗; Korean pronunciation: [on.dol]) or gudeul (구들; [ku.dɯl]) in Korean traditional architecture is underfloor heating that uses direct heat transfer from wood smoke to heat the underside of a thick masonry floor. In modern usage, it refers to any type of underfloor heating, or to a hotel or a sleeping room in Korean (as opposed to Western) style.\nThe main components of the traditional ondol are an agungi (아궁이; [a.guŋ.i]), a firebox or stove, accessible from an adjoining room (typically kitchen or master bedroom), a raised masonry floor underlain by horizontal smoke passages, and a vertical, freestanding chimney on the opposite exterior wall providing a draft. The heated floor, supported by stone piers or baffles to distribute the smoke, is covered by stone slabs, clay and an impervious layer such as oiled paper.\n\nEtymology\nThe term gudeul is a native Korean word. According to Korean folkloric historian Son Jin-tae(孫晋泰) (1900 – missing during the 1950–53 Korean War), gudeul originated from guun-dol (Korean), which means \"heated stone\", and its pronunciation has changed into gudol or gudul, and again into gudeul.\nThe term ondol is Sino-Korean and was introduced around the end of the 19th century. Alternate names include janggaeng (장갱; 長坑), hwagaeng (화갱; 火坑), nandol (난돌; 暖突), and yeondol (연돌; 烟突).\n\nHistory\n\nOrigin\nOndol, may date to approximately 1000 BC, possible evidence has been found at site at Unggi, Hamgyeongbuk-do, in present-day North Korea. The oldest known ondol is dated to the 13th century AD, and the historic record offers evidence for their existence in the 12 century AD. A Neolithic Age archaeological site, circa 5000 BC, discovered in Sonbong, Rason, in present-day North Korea, shows a clear vestige of gudeul in the excavated dwelling (움집).\nEarly ondols began as gudeul that provided the heating for a home and for cooking. When a fire was lit in the furnace to cook rice for dinner, the flame would extend horizontally because the flue entry was beside the furnace. This arrangement was essential, as it would not allow the smoke to travel upward, which would cause the flame to go out too soon. As the flame would pass through the flue entrance, it would be guided through the network of passages with the smoke. Entire rooms would be built on the furnace flue to create ondol floored rooms.\n\nPaleolithic to Neolithic Age\nThe ruins that are said to have been first discovered using the ondol for a long time include the Hoeryong Odong ruins of Hoeryong in Hoeryong, North Hamgyong Province, North Korea, and the remains of Gulpo Port, which are believed to be a Neolithic residence (house) around 5000 BC in Unggi County, North Hamgyong Province. It is said that there are clear traces of the ondol found there at the time.\n\nThe Bronze Age\nSince then, it is estimated that the ondol has been handed down for more than 2,000 years in the Korean Peninsula, considering that it originated from a primitive heating method with a fireplace and a year similar to the method of the Three Kingdoms from the Bronze Age.\n\nThe Three Kingdoms period\n\nThe ondol was also depicted on a 4th-century mural in the eastern chamber of Anak Tomb No. 3, of the Goguryeo kingdom, in present day Hwanghae-do, North Korea.\n\nGoryeo to Joseon\nFrom the end of the Goryeo dynasty, the ondol began to appear in the form of canisters made of rooms. It was mainly used by the wealthy and mostly used in rooms for the sick and the elderly. It was considered a luxurious heating system in terms of difficulty in making, management, and fuel consumption.\nIn the Joseon dynasty, the ondol was used to establish a hierarchical order of seats in the room with the lower neck, a point close to the furnace, as the upper seat. In the Annals of the Joseon Dynasty on May 14, the 17th year of King Taejong's reign (1417), there is a record of making an ondol room for the sick among the students of Seonggyungwan, who were just established at the time. From this, it can be seen that the ondol room was not entirely used. After that, in the 7th year of King Sejong (1425), the ondol of Seonggyungwan was increased to 5 steps, and it was not until the 16th century that all of them became ondol rooms.\nIn general, all beds were used and wooden floors were used. On February 4, 1563, there was a fire accident in the king's bedroom. Among the explanations of the circumstances at this time, a small ondol structure was made on the king's bed to heat the seat, and at this time, the stone was inadvertently placed incorrectly, and the fire broke out when the fire touched the bed. The article in the Annals of the Joseon Dynasty on March 5, 1624, shows that the Nine's room was also changed to an Ondol room because the Nine's room was not good for the Nine to stay in Panbang, although all the seawalls where the servants of the Four Godfathers lived were ondol during the Gwanghaegun period.\nThe climate was exceptionally cold, so through the 16th and 17th centuries, which is also called the Little Ice Age, ondol became more and more common, and in the late Joseon dynasty, ondol was widely used in thatched houses of ordinary people. This led to extensive deforestation and environmental damage as a result of increased demand for firewood.\n\n1800s to 1900s\nTraditional ondol systems provide long-lasting warmth after heating but consume significant fuel, requiring large amounts of firewood. This heavy demand for fuel contributed to deforestation on the Korean Peninsula from the late Joseon Dynasty through the 1950s and 1960s. Starting in the 1960s, firewood was replaced by coal briquettes (yeontan) while retaining the stone slab structure (gudeuljang). However, the incomplete combustion of coal briquettes led to numerous carbon monoxide poisoning incidents. In 1962, to address these issues and improve efficiency, hot-water boilers utilizing the ondol system were developed, reducing both fuel consumption and the risk of poisoning.\n\nUse\nOndol had traditionally been used as a living space for sitting, eating, sleeping and other pastimes in most Korean homes before the 1960s. Koreans are accustomed to sitting and sleeping on the floor, and working and eating at low tables instead of raised tables with chairs. The furnace burned mainly rice paddy straws, agricultural crop waste, biomass or any kind of dried firewood.",
+        "lang": "en",
+        "wiki_title": "Ondol",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Baekje Ondol site.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Baekje_Ondol_site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Baekje_Ondol_site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Baekje_Ondol_site.jpg",
+        "width": 1600,
+        "height": 1200,
+        "license": "Public domain",
+        "artist": "Puzzlet Chung",
+        "caption": "A (reconstructed) Baekje Ondol site (underground heating system from the Baekje era) from Gyeonggi Provincial Museum, Yongin, Gyeongi-do, South Korea",
+        "id": "P1"
+      },
+      {
+        "file": "File:Korea-Gangneung-Seongyojang-02.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Korea-Gangneung-Seongyojang-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Korea-Gangneung-Seongyojang-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Korea-Gangneung-Seongyojang-02.jpg",
+        "width": 1504,
+        "height": 2272,
+        "license": "Public domain",
+        "artist": "Klaus314 at English Wikipedia",
+        "caption": "The picture was taken by Klaus314. Seongyojang, a country house of a prominent yangban family of Gangneung. Built in 19th century.",
+        "id": "P2"
+      },
+      {
+        "file": "File:Korea-Unhyeongung-03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Korea-Unhyeongung-03.jpg/1920px-Korea-Unhyeongung-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Korea-Unhyeongung-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Korea-Unhyeongung-03.jpg",
+        "width": 2048,
+        "height": 1536,
+        "license": "Public domain",
+        "artist": "Klaus314 at English Wikipedia",
+        "caption": "I created this image.",
+        "id": "P3"
+      },
+      {
+        "file": "File:Korea-Unhyeongung-06.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Korea-Unhyeongung-06.jpg/1920px-Korea-Unhyeongung-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Korea-Unhyeongung-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Korea-Unhyeongung-06.jpg",
+        "width": 2048,
+        "height": 1536,
+        "license": "Public domain",
+        "artist": "Klaus314 at English Wikipedia",
+        "caption": "Unhyeongung, Seoul South Korea",
+        "id": "P4"
+      },
+      {
+        "file": "File:Korea-Seoul-Namsangol-03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Korea-Seoul-Namsangol-03.jpg/1920px-Korea-Seoul-Namsangol-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Korea-Seoul-Namsangol-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Korea-Seoul-Namsangol-03.jpg",
+        "width": 2048,
+        "height": 1536,
+        "license": "Public domain",
+        "artist": "Original uploader was Klaus314 at en.wikipedia",
+        "caption": "Namsangol village, Seoul, South Korea",
+        "id": "P5"
+      },
+      {
+        "file": "File:Anakkitchen.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Anakkitchen.jpg/1920px-Anakkitchen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Anakkitchen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Anakkitchen.jpg",
+        "width": 2000,
+        "height": 975,
+        "license": "Public domain",
+        "artist": "Unknown authorUnknown author",
+        "caption": "Anak Tomb 3 Kitchen Mural",
+        "id": "P6"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-07T16:11:57Z"
+  }
+}

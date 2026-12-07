@@ -1,0 +1,805 @@
+{
+  "id": "ch9ede5c-20261208-01-d2d0d",
+  "channel": "웃짬",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-07T16:13:16Z",
+  "topic": {
+    "title": "튤립 파동",
+    "wiki_title": "튤립 파동",
+    "category": "경제사",
+    "source": "seed",
+    "angle": "숫자로 보면 얼마나 심각했나",
+    "score": 0.6647,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 0.875,
+      "evidence": 0.6,
+      "performance": 0.399,
+      "stimulus": 0.65,
+      "explore": 0.255
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 0.88 · 근거 0.60 · 성과prior 0.40(n=3) · 탐색 0.25 · 자극 0.65",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.7207,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.875,
+        "evidence": 1.0,
+        "performance": 0.399,
+        "stimulus": 0.65,
+        "explore": 0.255
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.88 · 근거 1.00 · 성과prior 0.40(n=3) · 탐색 0.25 · 자극 0.65"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-07T16:13:16Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-07T16:13:16Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-07T16:13:32Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-07T16:13:44Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "surprising_fact",
+      "first_line": "튤립 버블이 터졌는데 네덜란드 경제는 멀쩡했습니다.",
+      "screen_text": "버블 붕괴 후 경제 무영향",
+      "title": "튤립 버블, 터졌는데 왜 나라가 안 망했나",
+      "promise": "3000명 부도에도 경제가 흔들리지 않았던 구조적 이유",
+      "evidence_quote": "튤립 버블은 네덜란드 경제와 그 역사에 거의 영향을 남기지 않았다.",
+      "eval": {
+        "score": 1.11,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.9,
+          "type_variety": 1.0
+        },
+        "experiment_bonus": 0.12
+      }
+    },
+    "candidates": [
+      {
+        "type": "surprising_fact",
+        "first_line": "튤립 버블이 터졌는데 네덜란드 경제는 멀쩡했습니다.",
+        "screen_text": "버블 붕괴 후 경제 무영향",
+        "title": "튤립 버블, 터졌는데 왜 나라가 안 망했나",
+        "promise": "3000명 부도에도 경제가 흔들리지 않았던 구조적 이유",
+        "evidence_quote": "튤립 버블은 네덜란드 경제와 그 역사에 거의 영향을 남기지 않았다.",
+        "eval": {
+          "score": 1.11,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 1.0
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "튤립 한 뿌리가 장인 10년 치 월급이었습니다.",
+        "screen_text": "튤립 1개 = 집 한 채",
+        "title": "집 한 채 값 튤립, 누가 샀고 누가 팔았나",
+        "promise": "장인 10년 연봉과 맞먹던 튤립 가격의 실체",
+        "evidence_quote": "숙련된 장인이 버는 연간 소득의 10배보다 더 높은 값으로 팔렸다",
+        "eval": {
+          "score": 0.9861,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.86,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "최초의 거품 경제가 나라를 망하게 하지 않았습니다.",
+        "screen_text": "거품 붕괴 ≠ 경제 위기",
+        "title": "튤립 버블, 정말 네덜란드를 망쳤을까?",
+        "promise": "교과서에 없는 버블의 진짜 경제적 결말",
+        "evidence_quote": "It had no critical influence on the prosperity of the Dutch Republic",
+        "eval": {
+          "score": 0.9337,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "3000명이 빚쟁이 됐는데 파산자는 거의 없었습니다.",
+        "screen_text": "채무 3000명, 파산 소수",
+        "title": "튤립 버블, 진짜 돈 잃은 사람은 누구인가",
+        "promise": "정부가 계약을 무효화하자 손익이 뒤바뀐 이유",
+        "evidence_quote": "계약서에 의한 계약은 일괄 무효가 되었고, 소수의 파산자와 벼락 부자를 남긴 채",
+        "eval": {
+          "score": 0.9322,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.88,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "튤립 선물 거래는 증권사가 아닌 술집에서 했습니다.",
+        "screen_text": "술집 선물거래, 증거금은 가구",
+        "title": "튤립 버블, 술집에서 가구 맡기고 한 선물거래",
+        "promise": "현물 없이 장부로만 돌던 투기 시스템의 작동 원리",
+        "evidence_quote": "이러한 거래는 정식 증권거래소가 아닌 술집에서 열렸다... 가축과 가구와 같은 환금을 할 수 있는 것은 무엇이든 통용되었다",
+        "eval": {
+          "score": 0.3227,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "1637년 2월 3일, 튤립 값이 하루아침에 0원이 됐습니다.",
+        "screen_text": "2월 3일, 구매자 제로",
+        "title": "튤립 값이 0원이 된 하루, 그 후 벌어진 일",
+        "promise": "폭락 직후 정부가 모든 계약을 없애버린 과정",
+        "evidence_quote": "1637년 2월 3일 튤립 거래가가 갑자기 폭락했다... 구매자가 전혀 없는 상태였다",
+        "eval": {
+          "score": 0.3082,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "튤립 버블 붕괴 yet 네덜란드 경제 무사",
+    "target_seconds": 45,
+    "category": "경제사",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "튤립 버블이 터졌는데 네덜란드 경제는 멀쩡했습니다. 1637년 2월, 3000명이 부도를 냈지만 실물 경제는 흔들리지 않았습니다.",
+        "visual": {
+          "type": "stat",
+          "big": "3000명",
+          "small": "부도 발생 인원"
+        },
+        "claims": [
+          {
+            "text": "1637년 튤립 버블 붕괴 시 3000명 부도 발생",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "지불을 할 수 없는 채무를 가진 사람이 3000명 정도였다고 했다"
+          },
+          {
+            "text": "버블 붕괴에도 네덜란드 실물 경제 영향 거의 없음",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "튤립 버블은 네덜란드 경제와 그 역사에 거의 영향을 남기지 않았다"
+          }
+        ]
+      },
+      {
+        "narration": "이유는 거래 구조에 있었습니다. 선물 계약은 술집에서 현물 없이 종이만으로 이뤄졌고, 의회가 계약을 일괄 무효화했습니다.",
+        "visual": {
+          "type": "steps",
+          "title": "버블 해소 과정",
+          "items": [
+            "선물 계약 폭증",
+            "구매자 사라짐",
+            "의회 계약 무효화"
+          ]
+        },
+        "claims": [
+          {
+            "text": "튤립 선물거래는 정식 거래소 아닌 술집에서 현물 없이 진행",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "이러한 거래는 정식 증권거래소가 아닌 술집에서 열렸다"
+          },
+          {
+            "text": "의회 결정으로 계약 일괄 무효화 후 소수 파산자만 남김",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "계약서에 의한 계약은 일괄 무효가 되었고, 소수의 파산자와 벼락 부자를 남긴 채 튤립 마니아의 시대는 막을 내렸다"
+          }
+        ]
+      },
+      {
+        "narration": "네덜란드는 당시 동인도 무역으로 항해당 400% 이익을 내며 1인당 소득 세계 1위를 지키고 있었습니다.",
+        "visual": {
+          "type": "stat",
+          "big": "400%",
+          "small": "동인도 무역 수익률"
+        },
+        "claims": [
+          {
+            "text": "네덜란드 황금기 동인도 무역 항해당 400% 고수익 기록",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "one voyage could yield profits of 400%"
+          },
+          {
+            "text": "1600~1720년 세계 1인당 소득 1위 국가 유지",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "highest per capita income in the world from circa 1600 to 1720"
+          }
+        ]
+      },
+      {
+        "narration": "최근 연구는 군중 광기만이 아닌, 가격 변동성이 당연했던 시대적 맥락을 지적합니다.",
+        "visual": {
+          "type": "text",
+          "headline": "군중 광기 아닌 구조적 요인",
+          "sub": "2002년 톰슨·트라자드 연구"
+        },
+        "claims": [
+          {
+            "text": "대중 광기 설명은 잘못이며 당시 물가 불안정이 상존했다는 분석",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "톰슨과 J. 트라자드(2002)는 튤립뿐만 아니라 당시 물가는 항상 불안정했고, 대중의 광기로 사건을 설명하는 것은 잘못된 것이라고 주장했다",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      },
+      {
+        "narration": "버블은 투기층에 한정됐고, 실물 경제 기반이 튼튼하면 금융 충격을 흡수할 수 있음을 보여줍니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P10"
+        },
+        "claims": [
+          {
+            "text": "투기 거품이 실물 경제와 분리돼 있으면 파급 효과 제한적이라는 교훈",
+            "kind": "interpretation",
+            "source": "S1",
+            "quote": "다른 산업이 타격을 받았다는 사료도 발견되지 않았다"
+          },
+          {
+            "text": "견고한 실물 경제 기반이 금융 충격 완충 역할 수행 가능",
+            "kind": "interpretation",
+            "source": "S2",
+            "quote": "It had no critical influence on the prosperity of the Dutch Republic"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "1637년 튤립 버블 붕괴 시 3000명 부도 발생",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 튤립파동",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%8A%A4%EB%A6%BD%ED%8C%8C%EB%8F%99",
+        "published": "2026-11-26",
+        "checked_at": "2026-12-07",
+        "quote": "지불을 할 수 없는 채무를 가진 사람이 3000명 정도였다고 했다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 0,
+        "text": "버블 붕괴에도 네덜란드 실물 경제 영향 거의 없음",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 튤립파동",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%8A%A4%EB%A6%BD%ED%8C%8C%EB%8F%99",
+        "published": "2026-11-26",
+        "checked_at": "2026-12-07",
+        "quote": "튤립 버블은 네덜란드 경제와 그 역사에 거의 영향을 남기지 않았다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 1,
+        "text": "튤립 선물거래는 정식 거래소 아닌 술집에서 현물 없이 진행",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 튤립파동",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%8A%A4%EB%A6%BD%ED%8C%8C%EB%8F%99",
+        "published": "2026-11-26",
+        "checked_at": "2026-12-07",
+        "quote": "이러한 거래는 정식 증권거래소가 아닌 술집에서 열렸다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 1,
+        "text": "의회 결정으로 계약 일괄 무효화 후 소수 파산자만 남김",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 튤립파동",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%8A%A4%EB%A6%BD%ED%8C%8C%EB%8F%99",
+        "published": "2026-11-26",
+        "checked_at": "2026-12-07",
+        "quote": "계약서에 의한 계약은 일괄 무효가 되었고, 소수의 파산자와 벼락 부자를 남긴 채 튤립 마니아의 시대는 막을 내렸다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 2,
+        "text": "네덜란드 황금기 동인도 무역 항해당 400% 고수익 기록",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Tulip mania",
+        "source_url": "https://en.wikipedia.org/wiki/Tulip_mania",
+        "published": "2026-12-07",
+        "checked_at": "2026-12-07",
+        "quote": "one voyage could yield profits of 400%",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 2,
+        "text": "1600~1720년 세계 1인당 소득 1위 국가 유지",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Tulip mania",
+        "source_url": "https://en.wikipedia.org/wiki/Tulip_mania",
+        "published": "2026-12-07",
+        "checked_at": "2026-12-07",
+        "quote": "highest per capita income in the world from circa 1600 to 1720",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C7",
+        "scene": 3,
+        "text": "대중 광기 설명은 잘못이며 당시 물가 불안정이 상존했다는 분석",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 튤립파동",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%8A%A4%EB%A6%BD%ED%8C%8C%EB%8F%99",
+        "published": "2026-11-26",
+        "checked_at": "2026-12-07",
+        "quote": "톰슨과 J. 트라자드(2002)는 튤립뿐만 아니라 당시 물가는 항상 불안정했고, 대중의 광기로 사건을 설명하는 것은 잘못된 것이라고 주장했다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C8",
+        "scene": 4,
+        "text": "투기 거품이 실물 경제와 분리돼 있으면 파급 효과 제한적이라는 교훈",
+        "kind": "interpretation",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 튤립파동",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%8A%A4%EB%A6%BD%ED%8C%8C%EB%8F%99",
+        "published": "2026-11-26",
+        "checked_at": "2026-12-07",
+        "quote": "다른 산업이 타격을 받았다는 사료도 발견되지 않았다",
+        "verified": true,
+        "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+      },
+      {
+        "id": "C9",
+        "scene": 4,
+        "text": "견고한 실물 경제 기반이 금융 충격 완충 역할 수행 가능",
+        "kind": "interpretation",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Tulip mania",
+        "source_url": "https://en.wikipedia.org/wiki/Tulip_mania",
+        "published": "2026-12-07",
+        "checked_at": "2026-12-07",
+        "quote": "It had no critical influence on the prosperity of the Dutch Republic",
+        "verified": true,
+        "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+      }
+    ],
+    "eval": {
+      "chars": 296,
+      "est_seconds": 54.8,
+      "scenes": 5,
+      "avg_new_tokens_per_scene": 13.6,
+      "max_scene_similarity": 0.08,
+      "visual_mix": {
+        "text": 1,
+        "photo": 1,
+        "steps": 1,
+        "stat": 2
+      },
+      "target_seconds_declared": 45
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "1637년 튤립 버블 붕괴 시 3000명 부도 발생",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 튤립파동",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%8A%A4%EB%A6%BD%ED%8C%8C%EB%8F%99",
+      "published": "2026-11-26",
+      "checked_at": "2026-12-07",
+      "quote": "지불을 할 수 없는 채무를 가진 사람이 3000명 정도였다고 했다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 0,
+      "text": "버블 붕괴에도 네덜란드 실물 경제 영향 거의 없음",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 튤립파동",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%8A%A4%EB%A6%BD%ED%8C%8C%EB%8F%99",
+      "published": "2026-11-26",
+      "checked_at": "2026-12-07",
+      "quote": "튤립 버블은 네덜란드 경제와 그 역사에 거의 영향을 남기지 않았다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 1,
+      "text": "튤립 선물거래는 정식 거래소 아닌 술집에서 현물 없이 진행",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 튤립파동",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%8A%A4%EB%A6%BD%ED%8C%8C%EB%8F%99",
+      "published": "2026-11-26",
+      "checked_at": "2026-12-07",
+      "quote": "이러한 거래는 정식 증권거래소가 아닌 술집에서 열렸다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 1,
+      "text": "의회 결정으로 계약 일괄 무효화 후 소수 파산자만 남김",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 튤립파동",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%8A%A4%EB%A6%BD%ED%8C%8C%EB%8F%99",
+      "published": "2026-11-26",
+      "checked_at": "2026-12-07",
+      "quote": "계약서에 의한 계약은 일괄 무효가 되었고, 소수의 파산자와 벼락 부자를 남긴 채 튤립 마니아의 시대는 막을 내렸다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 2,
+      "text": "네덜란드 황금기 동인도 무역 항해당 400% 고수익 기록",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Tulip mania",
+      "source_url": "https://en.wikipedia.org/wiki/Tulip_mania",
+      "published": "2026-12-07",
+      "checked_at": "2026-12-07",
+      "quote": "one voyage could yield profits of 400%",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 2,
+      "text": "1600~1720년 세계 1인당 소득 1위 국가 유지",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Tulip mania",
+      "source_url": "https://en.wikipedia.org/wiki/Tulip_mania",
+      "published": "2026-12-07",
+      "checked_at": "2026-12-07",
+      "quote": "highest per capita income in the world from circa 1600 to 1720",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C7",
+      "scene": 3,
+      "text": "대중 광기 설명은 잘못이며 당시 물가 불안정이 상존했다는 분석",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 튤립파동",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%8A%A4%EB%A6%BD%ED%8C%8C%EB%8F%99",
+      "published": "2026-11-26",
+      "checked_at": "2026-12-07",
+      "quote": "톰슨과 J. 트라자드(2002)는 튤립뿐만 아니라 당시 물가는 항상 불안정했고, 대중의 광기로 사건을 설명하는 것은 잘못된 것이라고 주장했다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C8",
+      "scene": 4,
+      "text": "투기 거품이 실물 경제와 분리돼 있으면 파급 효과 제한적이라는 교훈",
+      "kind": "interpretation",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 튤립파동",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%8A%A4%EB%A6%BD%ED%8C%8C%EB%8F%99",
+      "published": "2026-11-26",
+      "checked_at": "2026-12-07",
+      "quote": "다른 산업이 타격을 받았다는 사료도 발견되지 않았다",
+      "verified": true,
+      "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+    },
+    {
+      "id": "C9",
+      "scene": 4,
+      "text": "견고한 실물 경제 기반이 금융 충격 완충 역할 수행 가능",
+      "kind": "interpretation",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Tulip mania",
+      "source_url": "https://en.wikipedia.org/wiki/Tulip_mania",
+      "published": "2026-12-07",
+      "checked_at": "2026-12-07",
+      "quote": "It had no critical influence on the prosperity of the Dutch Republic",
+      "verified": true,
+      "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "surprising_fact"
+  },
+  "updated_at": "2026-12-07T16:13:44Z",
+  "pack": {
+    "topic": {
+      "title": "튤립 파동",
+      "wiki_title": "튤립 파동",
+      "category": "경제사",
+      "source": "seed",
+      "angle": "숫자로 보면 얼마나 심각했나",
+      "score": 0.6647,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.875,
+        "evidence": 0.6,
+        "performance": 0.399,
+        "stimulus": 0.65,
+        "explore": 0.255
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.88 · 근거 0.60 · 성과prior 0.40(n=3) · 탐색 0.25 · 자극 0.65",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.7207,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 0.875,
+          "evidence": 1.0,
+          "performance": 0.399,
+          "stimulus": 0.65,
+          "explore": 0.255
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 0.88 · 근거 1.00 · 성과prior 0.40(n=3) · 탐색 0.25 · 자극 0.65"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 튤립파동",
+        "url": "https://ko.wikipedia.org/wiki/%ED%8A%A4%EB%A6%BD%ED%8C%8C%EB%8F%99",
+        "published": "2026-11-26",
+        "fetched_at": "2026-12-07",
+        "text": "튤립파동(tulip mania)은 17세기 네덜란드에서 벌어진 과열 투기현상으로, 사실상 최초의 거품 경제 현상으로 인정되고 있다. 당시는 네덜란드 황금 시대였고, 네덜란드에 새롭게 소개되었던 튤립 구근이 너무 높은 계약 가격으로 팔리다가 급락했다. 튤립 파동의 정점은 1637년 2월이었다. 튤립은 숙련된 장인이 버는 연간 소득의 10배보다 더 높은 값으로 팔렸다. 튤립 파동은 역사상 기록된 최초의 투기로 인한 거품이었다. \"튤립 파동\" 이란 용어는 이제 거대한 경제적인 거품(자산 가격이 내재적인 가치에서 벗어날 때)을 가리키는 은유로 자주 사용된다.\n1630년대 네덜란드에서는 수입된 지 얼마 안 되는 터키 원산의 원예식물인 튤립이 큰 인기를 끌었고, 튤립에 대한 사재기 현상까지 벌어졌다. 꽃이 피지 않았는데 미래 어느 시점을 정해 특정한 가격에 매매한다는 계약을 사고파는 선물거래까지 등장했다. 1630년대 중반에는 뿌리 하나가 8만7000유로(약 1억6000만원)까지 치솟았다. 그러나 어느 순간 가격이 하락세로 반전되면서 팔겠다는 사람만 넘쳐났으므로 거품이 터졌다. 상인들은 빈털터리가 되었고 튤립에 투자했던 귀족들은 영지를 담보로 잡혀야만 했다. 이러한 파동은 네덜란드가 영국에게 경제대국의 자리를 넘겨주게 되는 한 요인이었다.\n튤립 버블은 남해 거품 사건(잉글랜드)과 미시시피 계획(프랑스)과 함께 근대 유럽의 삼대 버블로 꼽힌다.\n\n역사\n\n튤립의 역사는 중앙아시아의 톈산산맥인 것으로 알려졌다. 오스만 제국은 세력을 넓히는 가운데 튤립과 만나 순식간에 매료되었다. 곧 콘스탄티노플(이스탄불)을 함락시키면서 터키인들은 장엄한 궁전을 세웠다. 그래서 몇 종의 튤립을 재배하여 품종이 개량되면서 옷의 문양이나 그림에 등장했다. 16세기가 되면서 상인에 의해 유럽 각지에 전해졌다.\n튤립은 16세기 중반에 오스만 제국에서 유럽으로 건너 왔으며, 네덜란드(당시 네덜란드 공화국)에서 매우 큰 인기를 끌어 모았다. 네덜란드 공화국에서 튤립 농사는 플랑드르의 식물학자인 샤를 드 레클루제(Charles de l'Écluse)가 레이던 대학교에 소포로 튤립을 보낸 뒤 1593년 무렵에 시작된 것으로 보인다.\n프랑크푸르트에서 세들과 구근 식물을 연구하고 있었던 레클루제는 1593년, 레이던 대학에 초빙되었다. 레클루제는 튤립 구근과 함께 레이던으로 옮겨 갔으며, 그곳에서 튤립 연구 및 재배를 진행했다. 이것이 네덜란드에 튤립을 전달하게 되었다. 레클루제가 발견한 것 중에는 나중에 '브레이크'라고 불리는 돌연변이가 있다. 브레이킹을 일으킨 구근은 아름다운 점박이 꽃을 달고 있었다. 이것은 바이러스에 감염된 구근이 모자이크로 발병했기 때문이었지만, 그 구조가 해명된 것은 20세기가 되고 나서이다.\n튤립은 단기간에 늘리기 어려운 종류이며, 결국 그것이 품귀 현상을 일으키고 가격을 인상시키는 요인이 되었다. 튤립은 씨앗에서 육성하는 방법과 모근에서 복제를 통해, 자근을 육성하는 방법이 있다. 씨앗에서 성장하는 교잡에서 신종이 태어날 가능성이 있지만, 꽃을 피우기까지 3 ~ 7년이 소요된다. 모근으로 육성하면 그 해에 바로 꽃이 피기 때문에, 모근에서 생성한 자근은 2 ~ 3 개 정도가 모근으로 성장하고, 또한 발아하지 않는 종근도 적지 않았다. 이런 사정 때문에 급격한 수요 증가를 생산이 따라잡지 못했다.\n\n튤립 과열\n\n1610년대, 최초로 튤립의 아름다움에 마음을 빼앗긴 것은 여유 있는 식물 애호가들이었다. 아름다운 튤립 뿌리는 처음부터 고가로 거래되었다. 또한 원예 애호가들은 독자적인 품종개량 및 재배를 통해 다양한 이름의 튤립이 태어났으며\n\n리프킨 제독(Admiral Liefken)\n폰 데르 아이크 제독(Admiral Von der Eyk)\n피세로이(부왕, Viceroy)\n제네라리시모(장군, Generalissimo)\n등이 대표적인 고급 품종이다. 특히 애호가들이 환호했던 품종은 브레이킹을 일으킨 보라색과 흰색 줄무늬 꽃을 가진 〈센페이 아우구스투스〉(영원한 황제, Semper Augustus)였다. 단색 유형은 싸게 판매되었고, 이런 아름다운 꽃의 구근은 적어도 1000 플로린의 값이 매겨져 있었다. 그리고 튤립의 인기가 높아짐에 따라 점점 상승하게 되었다.\n투기자들이 튤립의 인기에 주목한 것은 1634년 무렵으로 추정된다. 그들은 튤립을 재배하거나 꽃의 아름다움에 관심을 가진 것이 아니라 가격 상승을 목적으로 시장에 진입하였다. 튤립 논란이 레이던에서 암스테르담, 하를럼 등 다른 도시에 전해졌고, 수요 증가로 구근 판매가 활성화되었다. 그 중에는 일확천금을 이루는 사람도 나왔다. 고급 품종 구근 하나로 집이 바뀌는 일도 있게 되었다.\n비싼 구근은 에이스(aas 1 에이스 = 0.05g) 단위로 값이 올랐다. 그렇지 않은 품종은 개수로 판매되었고, 싼 것은 부대 단위로 정량 판매되었다. 이때까지 튤립 거래는 구근이 현물로 거래되고 있었다. 또한 현물 거래를 위해 튤립 매매가 이뤄지는 겨울 동안에 그쳤다. 그러나 과열된 튤립 인기는 계절을 불문하고 거래할 수 있는 구조를 원하고 있었다.\n튤립으로 단기간에 막대한 부를 얻을 수 있다는 소문이 장인과 농민 등에게도 퍼졌고, 그들도 서서히 시장에 참가했다. 밑천이 없는 서민들은 우선 자신도 살 수 있을 정도의 구근에서 시작했다. 그 정도의 품종도 값은 상승하였고, 전매 이익을 얻는 자가 속출했다. 이에 따라 시장에 큰 변화가 일어났다. 연중 거래와 그에 따른 선물 거래 제도가 도입된 것이다.\n\n튤립 버블의 시작\n이러한 거래는 정식 증권거래소가 아닌 술집에서 열렸다. 거래에서 현금이나 현물 구근은 필요 없었다. \"내년 4월에 지불한다\", \"그때 구근을 배달한다\"는 계약서로 끝낼 수 있고 경미한 중도금으로 판매할 수 있었다. 중도금이라고 해도 현금만을 뜻하는 것은 아니며, 가축과 가구와 같은 환금을 할 수 있는 것은 무엇이든 통용되었다. 그 계산서가 거래를 반복하는 가운데 몇 사람을 통해 알고 있고 채권자와 채무자가 어디의 누구인지도 모르는 상황이 되고 있었다. 이 선물 거래 시스템을 통해 자본이 없는 사람도 투기에 참여했다. 빵굽는 사람이나 농민같은 일반인들까지 튤립 시장에 참여하면서 수요가 팽창하여 싼 품종도 급등했다. 그러나 가격 상승에 따라 본래의 구매자인 식물애호가들은 구매를 하지 않게 된다. 특히 서민들이 거래하고 있었던 싼 구근을 애호가들은 거들떠 보지도 않았다.\n당시의 일화가 몇 가지 남아있다.\n\n영국에서 온 식물애호가가 네덜란드의 친구집을 찾아갔다. 그 애호가는 보기 드문 양파 같은 것을 발견하고 그 껍질을 벗겨 속을 열어 보았다. 친구가 돌아오자 \"이것이 무슨 양파죠?\"라고 물었다. \"데르 아이크 제독이라고 하는 겁니다\", \"감사합니다\" 애호가는 노트에 필기까지 해가며 계속 물었다. \"이게 네덜란드에 흔한 건가요?\" 그러자 친구는 애호가의 목덜미를 잡고 \"함께 행정관에게 가보면 압니다\"라고 대답했다. 애호가는 금화 2000개의 배상금을 지불할 때까지 채무자의 감옥에 갇히게 되었다.\n\n튤립 버블의 붕괴\n1637년 2월 3일 튤립 거래가가 갑자기 폭락했다. 가격이 떨어졌다기보다는 구매자가 전혀 없는 상태였다. 어음은 부도가 났으며, 지불을 할 수 없는 채무를 가진 사람이 3000명 정도였다고 했다. 네덜란드 각 도시는 혼란의 구렁텅이에 빠졌고, 여기저기에서 지불을 하지 못한 채무자와 지불을 하지 않은 채무자들의 말다툼과 도주가 이어졌다. 이제 각 채권자가 동시에 채무자가 되어 갔다. 채무이행을 요구하며, 소송을 건 자들도 있었지만, 채무자에게 이행 능력은 없었고, 사태 해결에 효과적인 수단도 되지 못했다.\n이런 혼란 사태에 직면하자 의회와 시당국이 드디어 움직이기 시작했다. 채무자와 채권자의 강렬한 로비 전쟁 끝에 \"조사가 끝날 때까지 튤립 거래는 보류한다\"라는 결정이 내려졌다. 그러나 이것은 일괄 해결로 치달았다. 계약서에 의한 계약은 일괄 무효가 되었고, 소수의 파산자와 벼락 부자를 남긴 채 튤립 마니아의 시대는 막을 내렸다.\n\n버블의 영향\n\n튤립 버블은 네덜란드 경제와 그 역사에 거의 영향을 남기지 않았다. 식물 애호가들은 비싼 튤립을 계속 요구했고, 다른 산업이 타격을 받았다는 사료도 발견되지 않았다. 예외적으로 간파할 수 있는 것은 정신 문화에 미친 영향이다. 절제, 금욕을 취지로 하는 칼빈주의적 미덕관이 부활하였고, 튤립 시장에 참가한 사람을 노골적으로 비판하는 소책자가 발간되었다. 튤립을 로마 신화의 여신 플로라에 비유하여 \"욕심많은 플로라에게 바치는 바보들\"이라고 비판했다. 이후 네덜란드는 일시적으로 튤립을 싫어하게 되었고, 네덜란드 사람 사이에서 교훈으로서 구전되었다.\n튤립 버블은 이후 알렉산드르 뒤마의 소설 《검은 튤립》이나 회화에 소재로 그려졌을 뿐, 역사학적 관점에서 연구한 것은 거의 없었다. 스코틀랜드인 찰스 맥케이가 쓴 이야기를 통해 1841년 세계에 알려졌고, 이 사건은 일약 각광을 받게 된다. 그 중, 튤립 버블은 스캔들로 대중의 광기에 의한 것으로 그려졌다. 최근까지 맥케이의 거품론이 받아들여 제대로 된 연구 대상이 되지 못했다. 그러나 E. A. 톰슨과 J. 트라자드(2002)는 튤립뿐만 아니라 당시 물가는 항상 불안정했고, 대중의 광기로 사건을 설명하는 것은 잘못된 것이라고 주장했다. 이것을 계기로 최근 연구가 활발해지고 있으며, 튤립 버블의 개요와 역사적 위상에 대한 논의가 활발하게 진행되고 있다.\n\n같이 보기\n오스만 제국의 튤립 시대\n남해 거품 사건 - 또 다른 과열 투기 현상\n미시시피 계획\n거품 경제\n\n각주\n\n참고자료\n\n외부 링크\n\nEarly Speculative Bubbles and Increases in the Supply of Money, a book by economist Douglas French detailing the Dutch crisis\nWageningen Tulip Portal 보관됨 2011-04-30 - 웨이백 머신, an extensive collection of historical resources, including scanned images of 17th-century Dutch tulip books and pamphlets, from Wageningen UR Library\nCharles McKay's Account of Tulipomania in Modern English 보관됨 2008-10-06 - 웨이백 머신\nCharles Mackay's The Madness of Crowds is available from Project Gutenberg\nTulipomania, part of the Encyclopædia Romana by James Grout.",
+        "lang": "ko",
+        "wiki_title": "튤립파동",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Tulip mania",
+        "url": "https://en.wikipedia.org/wiki/Tulip_mania",
+        "published": "2026-12-07",
+        "fetched_at": "2026-12-07",
+        "text": "Tulip mania (Dutch: tulpenmanie) was a period during the Dutch Golden Age when contract prices for some bulbs of the recently introduced and fashionable tulip reached extraordinarily high levels. The major acceleration started in 1634 and then dramatically collapsed in February 1637. It is generally considered to have been the first recorded speculative bubble or asset bubble in history.\nIn many ways, the tulip mania was more of a socio-economic phenomenon than a significant economic crisis. It had no critical influence on the prosperity of the Dutch Republic (now the Netherlands), which was one of the world's leading economic and financial powers in the 17th century, with the highest per capita income in the world from circa 1600 to 1720.\nThe term tulip mania is now often used metaphorically to refer to any large economic bubble when asset prices deviate from intrinsic values.\nForward markets appeared in the Dutch Republic during the 17th century. Among the most notable was one centred on the tulip market. At the peak of tulip mania in February 1637, certain tulip bulbs sold for more than 10 times the annual income of a skilled artisan. The Semper Augustus was the most expensive tulip during the mania, which at its peak sold for ƒ10,000 (in guilders; equivalent to approximately €135,000 in 2026). Research is difficult because of the limited economic data from the 1630s, much of which comes from biased and speculative sources. Some modern economists have proposed rational explanations rather than a speculative mania for the rise and fall in prices. For example, other flowers such as the hyacinth also had high initial prices at the time of their introduction, which then fell as the plants were propagated. The high prices may also have been driven by expectations of a parliamentary decree that contracts could be voided for a small cost, thus lowering the risk to buyers.\nThe 1637 event gained attention in 1841 with the publication of the book Extraordinary Popular Delusions and the Madness of Crowds, written by Scottish journalist Charles Mackay, who writes that at one point 5 hectares (12 acres) of land were offered for a Semper Augustus bulb. Mackay claims that many investors were ruined by the fall in prices and that Dutch commerce suffered a severe shock. Although Mackay's book is often referenced, his account is contested. Many modern scholars believe that the mania was not as destructive as he describes.\n\nBackground and history\n\nDutch tulip business\nThe introduction of the tulip to Europe is often attributed to Ogier de Busbecq—the ambassador of Charles V, Holy Roman Emperor, to Sultan Suleiman the Magnificent—who sent the first tulip bulbs and seeds to Vienna in 1554 from the Ottoman Empire. These bulbs were soon distributed from Vienna to Augsburg, Antwerp, and Amsterdam.\nSouthern Netherlandish botanist Carolus Clusius is largely responsible for the spread of tulip bulbs in the final years of the 16th century; he planted tulips at the Vienna Imperial Botanical Gardens in 1573. He finished the first major work on tulips in 1592, in which he notes the colour variations. Their popularity and cultivation in the Dutch Republic started in earnest around 1593 after Clusius had taken up a post at Leiden University in the newly established Hortus Botanicus. He planted his collection of tulip bulbs in a teaching garden and his private garden in late 1593 and found that they were able to tolerate the harsher conditions of the Low Countries. Shortly thereafter, the tulip grew in popularity. \nThe spring of 1594 is considered the tulip's first flowering in the Netherlands, despite reports of the cultivation of tulips in private gardens in Antwerp and Amsterdam two or three decades earlier. These tulips at Leiden eventually led to both the tulip mania and the tulip industry in the Netherlands. Over two raids, in 1596 and in 1598, more than one hundred bulbs were stolen from his garden.\nThe tulip was different from other flowers known to Europe at that time because of its intense saturated petal colour. The appearance of the nonpareil tulip as a status symbol coincides with the rise of the Dutch Republic's trade fortunes. No longer under Spanish reign, its economic resources could be channelled into commerce, and the Netherlands embarked on its Golden Age. Amsterdam merchants were at the centre of the lucrative East Indies trade, where one voyage could yield profits of 400%. Around this time, the ceramic tulipiere was devised for the display of cut flowers stem by stem. Vases and bouquets, usually including tulips, often appeared in Dutch still-life painting.\nAs a result, tulips rapidly became a coveted luxury item, and a profusion of varieties followed. They were classified in groups: the single-hued tulips of red, yellow, or white were known as Couleren; the multicoloured Rosen (white streaks on a red or pink background); Violetten (white streaks on a purple or lilac background); and the rarest of all, the Bizarden ('Bizarres') (yellow or white streaks on a red, brown, or purple background). \nThe multicolour effects of intricate lines and flame-like streaks on the petals were vivid and spectacular, making the bulbs that produced these even more exotic-looking plants highly sought after. It is now known that this effect is produced when the bulbs are infected with a type of tulip-specific mosaic virus known as the \"tulip breaking virus\", so called because it \"breaks\" the one petal colour into two or more. Less conspicuously, the virus also progressively impairs the tulip's production of daughter bulbs.\nThe Semper Augustus was the most expensive tulip during the tulip mania; during the peak this tulip was sold for ƒ10.000 (~€130.000 in 2024). After seeing the tulip in the garden of Dr. Adriaan Pauw, a director of the Dutch East India Company, Nicolas van Wassenaer wrote in 1624 \"The colour is white, with carmine on a blue base, and with an unbroken flame right to the top\". Semper Augustus was actually not a tulip variety but rather a tulip affected by the tulip mosaic virus. With limited specimens in existence at the time and most owned by Pauw, his refusal to sell any flowers despite wildly escalating offers is believed by some to have sparked the mania.",
+        "lang": "en",
+        "wiki_title": "Tulip mania",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Jan Brueghel the Younger, Satire on Tulip Mania, c. 1640.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Jan_Brueghel_the_Younger%2C_Satire_on_Tulip_Mania%2C_c._1640.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Jan_Brueghel_the_Younger%2C_Satire_on_Tulip_Mania%2C_c._1640.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Jan_Brueghel_the_Younger,_Satire_on_Tulip_Mania,_c._1640.jpg",
+        "width": 1200,
+        "height": 767,
+        "license": "Public domain",
+        "artist": "Jan Brueghel the Younger",
+        "caption": "Monkeys in contemporary 17th century Dutch dress are shown dealing in tulips. A satirical commentary on speculators during the time of \"Tulip Mania\", an economi",
+        "id": "P1"
+      },
+      {
+        "file": "File:Tulip (Dover, Ohio, USA) 1 (27161384625).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Tulip_%28Dover%2C_Ohio%2C_USA%29_1_%2827161384625%29.jpg/1920px-Tulip_%28Dover%2C_Ohio%2C_USA%29_1_%2827161384625%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Tulip_%28Dover%2C_Ohio%2C_USA%29_1_%2827161384625%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Tulip_(Dover,_Ohio,_USA)_1_(27161384625).jpg",
+        "width": 3594,
+        "height": 2729,
+        "license": "CC BY 2.0",
+        "artist": "James St. John",
+        "caption": "Tulipa sp. - tulip flower (cultivar) in Ohio, USA. (9 May 2016) Plants are multicellular, photosynthesizing eucaryotes. Most species occupy terrestrial environm",
+        "id": "P2"
+      },
+      {
+        "file": "File:Tulip (Dover, Ohio, USA) 2 (27128053076).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Tulip_%28Dover%2C_Ohio%2C_USA%29_2_%2827128053076%29.jpg/1920px-Tulip_%28Dover%2C_Ohio%2C_USA%29_2_%2827128053076%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Tulip_%28Dover%2C_Ohio%2C_USA%29_2_%2827128053076%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Tulip_(Dover,_Ohio,_USA)_2_(27128053076).jpg",
+        "width": 2514,
+        "height": 2769,
+        "license": "CC BY 2.0",
+        "artist": "James St. John",
+        "caption": "Tulipa sp. - tulip flower (cultivar) in Ohio, USA. (9 May 2016) Plants are multicellular, photosynthesizing eucaryotes. Most species occupy terrestrial environm",
+        "id": "P3"
+      },
+      {
+        "file": "File:Tulip (Dover, Ohio, USA) 3 (27128043586).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Tulip_%28Dover%2C_Ohio%2C_USA%29_3_%2827128043586%29.jpg/1920px-Tulip_%28Dover%2C_Ohio%2C_USA%29_3_%2827128043586%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Tulip_%28Dover%2C_Ohio%2C_USA%29_3_%2827128043586%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Tulip_(Dover,_Ohio,_USA)_3_(27128043586).jpg",
+        "width": 3257,
+        "height": 2827,
+        "license": "CC BY 2.0",
+        "artist": "James St. John",
+        "caption": "Tulipa sp. - tulip flower (cultivar) in Ohio, USA. (9 May 2016) Plants are multicellular, photosynthesizing eucaryotes. Most species occupy terrestrial environm",
+        "id": "P4"
+      },
+      {
+        "file": "File:Tulip (Dover, Ohio, USA) 4 (27092884471).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Tulip_%28Dover%2C_Ohio%2C_USA%29_4_%2827092884471%29.jpg/1920px-Tulip_%28Dover%2C_Ohio%2C_USA%29_4_%2827092884471%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Tulip_%28Dover%2C_Ohio%2C_USA%29_4_%2827092884471%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Tulip_(Dover,_Ohio,_USA)_4_(27092884471).jpg",
+        "width": 2804,
+        "height": 2730,
+        "license": "CC BY 2.0",
+        "artist": "James St. John",
+        "caption": "Tulipa sp. - tulip flower (cultivar) in Ohio, USA. (9 May 2016) Plants are multicellular, photosynthesizing eucaryotes. Most species occupy terrestrial environm",
+        "id": "P5"
+      },
+      {
+        "file": "File:Tulip (Dover, Ohio, USA) 5 (26887025350).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Tulip_%28Dover%2C_Ohio%2C_USA%29_5_%2826887025350%29.jpg/1920px-Tulip_%28Dover%2C_Ohio%2C_USA%29_5_%2826887025350%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Tulip_%28Dover%2C_Ohio%2C_USA%29_5_%2826887025350%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Tulip_(Dover,_Ohio,_USA)_5_(26887025350).jpg",
+        "width": 2283,
+        "height": 2714,
+        "license": "CC BY 2.0",
+        "artist": "James St. John",
+        "caption": "Tulipa sp. - tulip flower (cultivar) in Ohio, USA. (9 May 2016) Plants are multicellular, photosynthesizing eucaryotes. Most species occupy terrestrial environm",
+        "id": "P6"
+      },
+      {
+        "file": "File:Tulip (Dover, Ohio, USA) 6 (27066251672).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Tulip_%28Dover%2C_Ohio%2C_USA%29_6_%2827066251672%29.jpg/1920px-Tulip_%28Dover%2C_Ohio%2C_USA%29_6_%2827066251672%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Tulip_%28Dover%2C_Ohio%2C_USA%29_6_%2827066251672%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Tulip_(Dover,_Ohio,_USA)_6_(27066251672).jpg",
+        "width": 2528,
+        "height": 2643,
+        "license": "CC BY 2.0",
+        "artist": "James St. John",
+        "caption": "Tulipa sp. - tulip flower (cultivar) in Ohio, USA. (9 May 2016) Plants are multicellular, photosynthesizing eucaryotes. Most species occupy terrestrial environm",
+        "id": "P7"
+      },
+      {
+        "file": "File:Tulip (Dover, Ohio, USA) 7 (27161346745).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Tulip_%28Dover%2C_Ohio%2C_USA%29_7_%2827161346745%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Tulip_%28Dover%2C_Ohio%2C_USA%29_7_%2827161346745%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Tulip_(Dover,_Ohio,_USA)_7_(27161346745).jpg",
+        "width": 1756,
+        "height": 2450,
+        "license": "CC BY 2.0",
+        "artist": "James St. John",
+        "caption": "Tulipa sp. - tulip flower (cultivar) in Ohio, USA. (9 May 2016) Plants are multicellular, photosynthesizing eucaryotes. Most species occupy terrestrial environm",
+        "id": "P8"
+      },
+      {
+        "file": "File:Tulip (Dover, Ohio, USA) 8 (26555382654).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Tulip_%28Dover%2C_Ohio%2C_USA%29_8_%2826555382654%29.jpg/1920px-Tulip_%28Dover%2C_Ohio%2C_USA%29_8_%2826555382654%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Tulip_%28Dover%2C_Ohio%2C_USA%29_8_%2826555382654%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Tulip_(Dover,_Ohio,_USA)_8_(26555382654).jpg",
+        "width": 2011,
+        "height": 2465,
+        "license": "CC BY 2.0",
+        "artist": "James St. John",
+        "caption": "Tulipa sp. - tulip flower (cultivar) in Ohio, USA. (9 May 2016) Plants are multicellular, photosynthesizing eucaryotes. Most species occupy terrestrial environm",
+        "id": "P9"
+      },
+      {
+        "file": "File:Allegory of Tulip Mania by Jan Brueghel II.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Allegory_of_Tulip_Mania_by_Jan_Brueghel_II.jpg/1920px-Allegory_of_Tulip_Mania_by_Jan_Brueghel_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Allegory_of_Tulip_Mania_by_Jan_Brueghel_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Allegory_of_Tulip_Mania_by_Jan_Brueghel_II.jpg",
+        "width": 3639,
+        "height": 2508,
+        "license": "Public domain",
+        "artist": "Jan Brueghel the Younger",
+        "caption": "Allegory of Tulipomanialabel QS:Len,\"Allegory of Tulipomania\"",
+        "id": "P10"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-07T16:13:16Z"
+  }
+}

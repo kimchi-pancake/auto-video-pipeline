@@ -1,0 +1,416 @@
+{
+  "id": "chcafc50-20261208-01-58ad0",
+  "channel": "도개",
+  "status": "NEEDS_REVIEW",
+  "created_at": "2026-12-07T16:08:48Z",
+  "topic": {
+    "title": "택배",
+    "wiki_title": "택배",
+    "category": "생활편의",
+    "source": "seed",
+    "angle": "돈으로 환산하면 얼마나 큰 일인가",
+    "score": 0.9014,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 0.929,
+      "evidence": 0.6,
+      "performance": 2.971,
+      "stimulus": 0.35,
+      "explore": 0.353
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 0.93 · 근거 0.60 · 성과prior 2.97(n=2) · 탐색 0.35 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.9574,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.929,
+        "evidence": 1.0,
+        "performance": 2.971,
+        "stimulus": 0.35,
+        "explore": 0.353
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.93 · 근거 1.00 · 성과prior 2.97(n=2) · 탐색 0.35 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-07T16:08:48Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-07T16:08:48Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-07T16:10:30Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "NEEDS_REVIEW",
+      "at": "2026-12-07T16:11:55Z",
+      "note": "script: LLMValidationError: JSON 응답을 얻지 못했습니다: 근거 자료에 없는 숫자 ['800', '6400'] (나레이션: 중국은 2024년 상반기에만 800억 개를 처리했습니다. 매출은 6400) — 자"
+    }
+  ],
+  "attempts": {
+    "script": 1
+  },
+  "error": {
+    "stage": "script",
+    "class": "content_quality",
+    "message": "LLMValidationError: JSON 응답을 얻지 못했습니다: 근거 자료에 없는 숫자 ['800', '6400'] (나레이션: 중국은 2024년 상반기에만 800억 개를 처리했습니다. 매출은 6400) — 자료에 있는 사실로 바꿔라",
+    "at": "2026-12-07T16:11:55Z"
+  },
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "surprising_fact",
+      "first_line": "세계 택배 1등이 중국·미국·일본입니다",
+      "screen_text": "세계 1~3위 국가",
+      "title": "한국 없는 세계 택배 1~3위 정체",
+      "promise": "2019년 기준 택배 물량 기준 세계 상위 3개국이 어디인지 알 수 있습니다.",
+      "evidence_quote": "In 2019, for example, China, the United States, and Japan were the top countries in terms of package delivery volume",
+      "eval": {
+        "score": 1.1103,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.9,
+          "type_variety": 1.0
+        },
+        "experiment_bonus": 0.12
+      }
+    },
+    "candidates": [
+      {
+        "type": "surprising_fact",
+        "first_line": "세계 택배 1등이 중국·미국·일본입니다",
+        "screen_text": "세계 1~3위 국가",
+        "title": "한국 없는 세계 택배 1~3위 정체",
+        "promise": "2019년 기준 택배 물량 기준 세계 상위 3개국이 어디인지 알 수 있습니다.",
+        "evidence_quote": "In 2019, for example, China, the United States, and Japan were the top countries in terms of package delivery volume",
+        "eval": {
+          "score": 1.1103,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 1.0
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "중국 7500개 업체, 한국은 주요 20여 개",
+        "screen_text": "업체 수 차이 300배",
+        "title": "중국 7500개 vs 한국 20개 택배 업체 수",
+        "promise": "중국과 한국의 택배 업체 수 차이가 얼마나 나는지 비교해 드립니다.",
+        "evidence_quote": "In China, there are about 7,500 companies with permission to give the parcel delivery services",
+        "eval": {
+          "score": 0.9131,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.97,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "1861년 영국에 이미 다음 날 배송 있었다",
+        "screen_text": "1861년 익일배송",
+        "title": "160년 전 영국 철도 다음 날 배송 비결",
+        "promise": "인터넷 쇼핑몰 이전 시대에 어떻게 다음 날 배송이 가능했는지 원리를 알려드립니다.",
+        "evidence_quote": "Pryce-Jones pioneered the concept of next-day delivery across large parts of the United Kingdom, a revolutionary idea at the time.",
+        "eval": {
+          "score": 0.9103,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "KTX 특송 폐업, 민간이 살렸습니다",
+        "screen_text": "KTX 특송 부활",
+        "title": "폐업한 KTX 특송 민간이 되살린 이유",
+        "promise": "공기업이 접은 KTX 특송을 민간 업체가 인수해 다시 운영하게 된 사연을 다룹니다.",
+        "evidence_quote": "KTX특송 (2022년 12월31일 서비스 종료)(폐업) 2023년 3월 민간업체인 (주) 짐캐리 회사로 넘어가면서 다시오픈을 시작했다.",
+        "eval": {
+          "score": 0.9095,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "택배라는 말, 일본어에서 왔습니다",
+        "screen_text": "택배 어원 일본어",
+        "title": "택배 어원은 일본어 '타쿠하이'였다",
+        "promise": "우리가 쓰는 택배라는 단어가 어디서 유래했는지 역사적 배경을 설명합니다.",
+        "evidence_quote": "택배는 '집까지 배달해 준다'라는 뜻의 일본어에서 유래하였다.",
+        "eval": {
+          "score": 0.9063,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "중국 반년 택배 800억 개, 매출 88조",
+        "screen_text": "반년 800억 개",
+        "title": "중국 반년 택배 800억 개 88조 원 매출",
+        "promise": "2024년 상반기 중국 택배 물량과 매출 규모가 어느 정도인지 확인합니다.",
+        "evidence_quote": "in 2024, more than 80 billion parcels were handled from January to June, with the express delivery revenue expected to exceed 640 billion yuan ($88.22 billion)",
+        "eval": {
+          "score": 0.8571,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.97,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": null,
+  "claims": [],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "surprising_fact"
+  },
+  "updated_at": "2026-12-07T16:11:55Z",
+  "pack": {
+    "topic": {
+      "title": "택배",
+      "wiki_title": "택배",
+      "category": "생활편의",
+      "source": "seed",
+      "angle": "돈으로 환산하면 얼마나 큰 일인가",
+      "score": 0.9014,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.929,
+        "evidence": 0.6,
+        "performance": 2.971,
+        "stimulus": 0.35,
+        "explore": 0.353
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.93 · 근거 0.60 · 성과prior 2.97(n=2) · 탐색 0.35 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.9574,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 0.929,
+          "evidence": 1.0,
+          "performance": 2.971,
+          "stimulus": 0.35,
+          "explore": 0.353
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 0.93 · 근거 1.00 · 성과prior 2.97(n=2) · 탐색 0.35 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 택배",
+        "url": "https://ko.wikipedia.org/wiki/%ED%83%9D%EB%B0%B0",
+        "published": "2026-10-03",
+        "fetched_at": "2026-12-07",
+        "text": "택배(宅配, 영어: package delivery or parcel delivery,  문화어: 송달봉사; 送達奉仕)는 사람과 업체가 포장된 상품과 물품을 요구하는 장소까지 직접 운송해 주는 것이다. 대개 나라 안으로 한정되지만, 국제 물류 회사는 국제 택배를 취급하는 경우도 있다. 바로 택배를 부치는 것은 직배송(直配送)이라고 한다.\n\n역사\n택배는 '집까지 배달해 준다'라는 뜻의 일본어에서 유래하였다. 일본에서는 음식 등 집까지 가져다 주는 서비스를 말하지만, 한국에서는 우편을 통해 소포를 집까지 배송해주는 것을 주로 의미한다.\n\n요금\n택배 요금은 물건을 보낼 때 요금을 지불하는 선불과 물건을 받으면서 받는 사람이 내는 착불로 나눌 수 있다. 또한 택배 요금은 무게에 따라서 달라지며, 배송 거리에 따라서 달라지기도 한다.\n\n주요 업체\n\n대한민국\nCJ대한통운 (CJ택배에서 대한통운택배 인수 후 개명)  (SC로지스택배)인수\n롯데택배: 현대그룹에서 일본(오릭스펀드)에 매각되어 (현대로지스틱스)으로 사명을 변경해 운영해 오다가, 2016년 12월 롯데그룹에 인수매각되면서 롯데글로벌로지스로 사명을 변경해, 택배명이 2017년 1월 1일부터 현대택배에서 롯데택배로 바뀌게 되었다.\n한진택배: 항공택배는 대한항공 화물기로 운송한다.\n우체국택배\n로젠택배\n경동,합동택배(TNT 제휴)\n건영택배\n고려택배 (약품 운송 전문)\n드림택배 (동부택배.KG엘로우캡.KGB택배.KT로지스택배,KG로지스,KGB택배)인수 2018년 1월 1일부터 사명변경\n일양택배\n용마로지스\n대신택배\n코레일네트웍스(주)  KTX특송 (2022년 12월31일 서비스 종료)(폐업) 2023년 3월 민간업체인 (주) 짐캐리 회사로 넘어가면서 다시오픈을\n시작했다. 회사만 민간업체에서 운영할뿐\n택배보네는 방식은 기존방식 그대로 동일하다.\n\nCVSNET.GS편의점택배(대한통운 위탁)\nGTX로지스\n천일택배\n(주)우리한방\n한의사랑택배\n한덱스\n범한판토스 (해운, 항공, 국내외운송)\nKGL네트웍스\n굿투럭\n호남택배\n쿠팡(영어: Coupang)\n하나로퀵물류(빠른택배)\n\n국제 물류 업체\nUPS      (i-Parcel)\nDHL    (DHL Global Mail)\n코닌클리예크 TNT 포스트   (TNT익스프레스)\nEMS(국제우편배송)\nUSPS\n에어보이익스프레스\nGSMNtoN\nAPEX(ECMS Express)\nFedex\nFedex Express\n\n택배를 소재로 한 작품\n\n영화\n 메신저 (1999년 영화)\n 캐스트 어웨이\n\n만화\n 덴마 (SF)\n\n같이 보기\n퀵서비스\n이륜택배\n자전거 메신저",
+        "lang": "ko",
+        "wiki_title": "택배",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Package delivery",
+        "url": "https://en.wikipedia.org/wiki/Package_delivery",
+        "published": "2026-12-07",
+        "fetched_at": "2026-12-07",
+        "text": "Package delivery, or parcel delivery, is a multifaceted logistics business, catering to several small and medium-sized clients that engage in sending or receiving shipments. Parcel delivery, or courier services, entails the transportation and delivery of small, lightweight parcels by an employee utilizing either a motorized vehicle (such as a delivery van, truck, car, or motorcycle) or a non-motorized vehicle (such as a conventional bicycle or cargo bike), encompassing door-to-door and expedited delivery options (e.g., on-demand pick-up or scheduled delivery). The parcels are often single-use containers that may contain hazardous or delicate items. Small package shipping contrasts with freight shipping since the former involves smaller and lighter packages, facilitating easier transportation.\nThe service is provided by most postal systems, express mail, private courier companies, and less-than-truckload shipping carriers. Package delivery differs by country due to varying shipping costs and population size. In 2019, for example, China, the United States, and Japan were the top countries in terms of package delivery volume while Latvia, Macau, and Iceland ranked at the bottom. This can be explained in part by the population of the bottom three nations totaling 2 million while the top three represent a population of almost 2 billion.\n\nPackage delivery by country\n\nPackage delivery in China\nIn China, there are about 7,500 companies with permission to give the parcel delivery services at the end of 2011, most of which are small and medium-sized enterprises and work as franchisees. In most cases, these truck operators are not given the job directly from shippers and consumers, but rather they are given the operation of collection and distribution from their franchisers. In these franchise systems, though they have an advantage in low transportation charges, their low service quality due to a lack of stable education and training is considered to be a big problem.\nThere used to be only state enterprises such as EMS (China Post), China Air Express (CAE), China Rail Express (CRE), and Sinotrans Air (SINOAIR), with a nationwide network in the Chinese parcel delivery market. However, recently, the appearance of private companies with national networks such as Shentong Express, YTO Express, ZTO Express, Best Express (HTKY), and Yunda Express can be observed. Foreign express companies such as FedEx and UPS have also expanded their national networks as well as international services. They expanded their network by themselves or by organizing operators in rural areas as their franchisees. The state enterprises used to play a dominant role in the parcel delivery market, but private companies, including foreign companies, have grown rapidly.\nWith this, in 2024, more than 80 billion parcels were handled from January to June, with the express delivery revenue expected to exceed 640 billion yuan ($88.22 billion), representing a year-on-year increase of around 23 percent and 14.2 percent, respectively. \nSF Express is one example of logistics providers in China. It is China’s largest private carrier by market value (Wang and Glamann 2018). In 2017, SF handled a total of 3.05 billion shipments, an 18% increase compared to 2016. All its shipments are distributed by its full-time employees to customers’ doorsteps via self-operated trucks and airplanes, or high-speed trains, which helps SF achieve speedy, reliable, and professional pickup and delivery services.\nCainiao Network, the logistics affiliate of Alibaba Group, is another example. In 2017 CN claims it delivered this year’s record volume of 812 million orders from the 11.11 online shopping festival faster than ever, including 100 million parcels within just three days, thanks to technology, investments, and collaboration.\nIn 2017, Alibaba achieved a GMV of CNY ¥3.8 trillion (USD $547 billion), three times as large as its US counterpart, Amazon. With these numbers, Cainiao Smart Logistics Network Limited (Cainiao) is able to assist with the handling of inventory and parcel deliveries, opened up this service to all merchants on the platform. The logistics platform organized the shipping of 23% more packages than last year. In addition to the record volume of delivery orders, Cainiao also set records for delivery times. The first package arrived to a customer in Shanghai within 12 minutes of kick-off, beating the previous year's record of 13 minutes. At the three-day mark, the first 100 million shipments had reached their destination, half a day faster than in 2016 and six days faster than in 2013.\nZTO Express is another Chinese package delivery comany. In the first 10 months of 2017, the Chinese express delivery company handled over 12.9 billion parcels, reaching more than 96 percent of townships in China. Shipments of agricultural products from rural to urban markets rose by 21.5 percent year on year.\nChina's postal service introduced international express-mail service in 1980 and domestic express-mail service in 1984.\n\nMail order and next-day delivery in the United Kingdom\nWelsh entrepreneur Pryce Pryce-Jones formed the first mail order company in 1861. He distributed catalogues of Welsh flannel across the United Kingdom, with customers able to order by mail for the first time—this following the Uniform Penny Post in 1840 and the invention of the postage stamp (Penny Black) where there was a charge of one penny for carriage and delivery between any two places in the United Kingdom irrespective of distance—and the goods were delivered throughout the UK via the newly created railway system. Notably, Pryce-Jones pioneered the concept of next-day delivery across large parts of the United Kingdom, a revolutionary idea at the time.\n\nPackage delivery in the United States\nIn 1852, Wells Fargo, one of the earliest companies to offer combined banking and express services, was formed. These functions were closely linked, as the handling of California gold and other financial assets required secure methods of transportation across the country. This placed Wells Fargo firmly in the stagecoach business and led to its participation in the Pony Express venture.\nWells Fargo was preceded by other companies, including the Butterfield Overland Stage; however, the latter's failure left much of the overland business in Wells Fargo's control and resulted in a de facto monopoly on overland traffic until 1869, when the transcontinental railroad was completed.",
+        "lang": "en",
+        "wiki_title": "Package delivery",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Railways delivery van(GN12146).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Railways_delivery_van%28GN12146%29.jpg/1920px-Railways_delivery_van%28GN12146%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Railways_delivery_van%28GN12146%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Railways_delivery_van(GN12146).jpg",
+        "width": 3264,
+        "height": 2448,
+        "license": "CC0",
+        "artist": "State Government Photographer",
+        "caption": "Railways delivery van",
+        "id": "P1"
+      },
+      {
+        "file": "File:Chinese food delivery service Shanghai Express doing Amazon Prime deliveries in Hiroo.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Chinese_food_delivery_service_Shanghai_Express_doing_Amazon_Prime_deliveries_in_Hiroo.jpg/1920px-Chinese_food_delivery_service_Shanghai_Express_doing_Amazon_Prime_deliveries_in_Hiroo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Chinese_food_delivery_service_Shanghai_Express_doing_Amazon_Prime_deliveries_in_Hiroo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Chinese_food_delivery_service_Shanghai_Express_doing_Amazon_Prime_deliveries_in_Hiroo.jpg",
+        "width": 4032,
+        "height": 3024,
+        "license": "CC0",
+        "artist": "Syced",
+        "caption": "Chinese food delivery service Shanghai Express doing Amazon Prime deliveries in Hiroo",
+        "id": "P2"
+      },
+      {
+        "file": "File:Bicycle delivery, including cold goods delivery.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Bicycle_delivery%2C_including_cold_goods_delivery.jpg/1920px-Bicycle_delivery%2C_including_cold_goods_delivery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Bicycle_delivery%2C_including_cold_goods_delivery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Bicycle_delivery,_including_cold_goods_delivery.jpg",
+        "width": 4080,
+        "height": 3072,
+        "license": "CC0",
+        "artist": "Syced",
+        "caption": "Bicycle delivery, including cold goods delivery",
+        "id": "P3"
+      },
+      {
+        "file": "File:Local Amazon delivery hub in Ebisu.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Local_Amazon_delivery_hub_in_Ebisu.jpg/1920px-Local_Amazon_delivery_hub_in_Ebisu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Local_Amazon_delivery_hub_in_Ebisu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Local_Amazon_delivery_hub_in_Ebisu.jpg",
+        "width": 4080,
+        "height": 3072,
+        "license": "CC0",
+        "artist": "Syced",
+        "caption": "Local Amazon delivery hub in Ebisu",
+        "id": "P4"
+      },
+      {
+        "file": "File:Zomato delivery partner on a Yulu bike.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Zomato_delivery_partner_on_a_Yulu_bike.jpg/1920px-Zomato_delivery_partner_on_a_Yulu_bike.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Zomato_delivery_partner_on_a_Yulu_bike.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Zomato_delivery_partner_on_a_Yulu_bike.jpg",
+        "width": 4032,
+        "height": 2268,
+        "license": "CC0",
+        "artist": "SerChevalerie",
+        "caption": "Zomato delivery partner on a Yulu bike, Bengaluru",
+        "id": "P5"
+      },
+      {
+        "file": "File:Porter delivery partner.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Porter_delivery_partner.jpg/1920px-Porter_delivery_partner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Porter_delivery_partner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Porter_delivery_partner.jpg",
+        "width": 4019,
+        "height": 2260,
+        "license": "CC0",
+        "artist": "SerChevalerie",
+        "caption": "Porter delivery partner, Bengaluru",
+        "id": "P6"
+      },
+      {
+        "file": "File:Swiggy delivery partner.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Swiggy_delivery_partner.jpg/1920px-Swiggy_delivery_partner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Swiggy_delivery_partner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Swiggy_delivery_partner.jpg",
+        "width": 4007,
+        "height": 2254,
+        "license": "CC0",
+        "artist": "SerChevalerie",
+        "caption": "Swiggy delivery partner, Bengaluru",
+        "id": "P7"
+      },
+      {
+        "file": "File:Comparatively eco-friendly delivery methods, EV kei-truck and bicycle.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Comparatively_eco-friendly_delivery_methods%2C_EV_kei-truck_and_bicycle.jpg/1920px-Comparatively_eco-friendly_delivery_methods%2C_EV_kei-truck_and_bicycle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Comparatively_eco-friendly_delivery_methods%2C_EV_kei-truck_and_bicycle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Comparatively_eco-friendly_delivery_methods,_EV_kei-truck_and_bicycle.jpg",
+        "width": 4000,
+        "height": 3000,
+        "license": "CC0",
+        "artist": "Syced",
+        "caption": "Comparatively eco-friendly delivery methods, EV kei-truck and bicycle",
+        "id": "P8"
+      },
+      {
+        "file": "File:郵便 and Smari and Amazon delivery lockers inside convenience store.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/%E9%83%B5%E4%BE%BF_and_Smari_and_Amazon_delivery_lockers_inside_convenience_store.jpg/1920px-%E9%83%B5%E4%BE%BF_and_Smari_and_Amazon_delivery_lockers_inside_convenience_store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/%E9%83%B5%E4%BE%BF_and_Smari_and_Amazon_delivery_lockers_inside_convenience_store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:%E9%83%B5%E4%BE%BF_and_Smari_and_Amazon_delivery_lockers_inside_convenience_store.jpg",
+        "width": 3000,
+        "height": 4000,
+        "license": "CC0",
+        "artist": "Syced",
+        "caption": "ローソン代々木一丁目店内のアマゾンロッカー",
+        "id": "P9"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-07T16:08:48Z"
+  }
+}
