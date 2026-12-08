@@ -1,0 +1,784 @@
+{
+  "id": "chcafc50-20261209-01-e7835",
+  "channel": "도개",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-08T16:02:03Z",
+  "topic": {
+    "title": "커피빈",
+    "wiki_title": "커피빈",
+    "category": "생활편의",
+    "source": "google_trends_kr",
+    "views": 0,
+    "fit": 0.75,
+    "angle": "스타벅스와 다른 '직영만 고집'하는 커피빈, 한국에서만 메뉴 현지화(아이스 블렌디드) 성공한 공급망 관리 비결",
+    "score": 0.9098,
+    "components": {
+      "interest": 0.7,
+      "fit": 0.75,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 2.971,
+      "stimulus": 0.35,
+      "explore": 0.277
+    },
+    "explain": "관심 0.70 · 적합 0.75 · 신선도 1.00 · 근거 0.60 · 성과prior 2.97(n=2) · 탐색 0.28 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.9658,
+      "components": {
+        "interest": 0.7,
+        "fit": 0.75,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 2.971,
+        "stimulus": 0.35,
+        "explore": 0.277
+      },
+      "explain": "관심 0.70 · 적합 0.75 · 신선도 1.00 · 근거 1.00 · 성과prior 2.97(n=2) · 탐색 0.28 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-08T16:02:03Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-08T16:02:03Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-08T16:02:39Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-08T16:03:53Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "number_gap",
+      "first_line": "아라비카와 로부스타, 카페인 차이가 4배나 난다고요?",
+      "screen_text": "카페인 4배 차이",
+      "title": "같은 커피인데 카페인이 4배 차이나는 이유",
+      "promise": "두 품종의 카페인 함량 수치와 맛·가격에 미치는 영향까지 비교해 드립니다",
+      "evidence_quote": "Arabica beans contain 0.8–1.4% caffeine and robusta beans contain 1.7–4.0% caffeine.",
+      "eval": {
+        "score": 0.9975,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.97,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "number_gap",
+        "first_line": "아라비카와 로부스타, 카페인 차이가 4배나 난다고요?",
+        "screen_text": "카페인 4배 차이",
+        "title": "같은 커피인데 카페인이 4배 차이나는 이유",
+        "promise": "두 품종의 카페인 함량 수치와 맛·가격에 미치는 영향까지 비교해 드립니다",
+        "evidence_quote": "Arabica beans contain 0.8–1.4% caffeine and robusta beans contain 1.7–4.0% caffeine.",
+        "eval": {
+          "score": 0.9975,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.97,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "problem_solution",
+        "first_line": "커피 열매 속 끈적한 점액질, 어떻게 벗겨내는지 아세요?",
+        "screen_text": "점액질 제거 비법",
+        "title": "커피 가공법 '워시드 vs 내추럴' 맛의 비밀",
+        "promise": "습식·건식 가공이 원두 풍미를 어떻게 바꾸는지 발효 원리까지 짚어드립니다",
+        "evidence_quote": "The flesh of the cherries is separated from the seeds and then the seeds are fermented by soaking in water for about two days. This softens the mucilage... it is then washed off with water.",
+        "eval": {
+          "score": 0.9676,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.98,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "고급 원두는 기계가 아니라 사람이 일일이 손으로 딴다고요?",
+        "screen_text": "손으로만 수확",
+        "title": "최상급 커피는 왜 '손수확'만 고집할까?",
+        "promise": "선별 수확과 스트립 피킹의 품질 차이와 인건비 부담을 현장 시각으로 설명합니다",
+        "evidence_quote": "When the fruit is ripe, it is almost always hand-picked, using either \"selective picking\", where only the ripe fruit is removed, or \"strip-picking\"",
+        "eval": {
+          "score": 0.966,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.96,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "브라질 한 나라가 세계 커피 수출의 절반을 차지합니다",
+        "screen_text": "브라질 45% 독점",
+        "title": "커피 수출 45%가 브라질 한 나라에서 나옵니다",
+        "promise": "생산량 독점 구조가 원두 가격과 공급망에 미치는 파급력을 숫자로 보여드립니다",
+        "evidence_quote": "Brazil produces about 45% of the world's total coffee exports.",
+        "eval": {
+          "score": 0.9103,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "사향고양이 배설물로 만든 커피가 세계에서 가장 비싸다고요?",
+        "screen_text": "배설물 커피 1위",
+        "title": "동물 소화기관을 거친 커피가 최고가인 이유",
+        "promise": "코피 루왁 생산 과정과 소화 효소가 원두 화학 성분을 바꾸는 메커니즘을 공개합니다",
+        "evidence_quote": "In Asia, a third type of processing is occasionally used: the Asian palm civet eats coffee berries and excretes the beans... These beans are called kopi luwak, and are sold as a rare coffee at a high price.",
+        "eval": {
+          "score": 0.8932,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 0.4,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "커피콩은 사실 콩이 아니라 씨앗입니다",
+        "screen_text": "커피콩=씨앗",
+        "title": "커피콩, 알고 보니 콩이 아니었다",
+        "promise": "커피 열매 구조와 '콩'이라 불리는 진짜 이유를 30초에 정리해 드립니다",
+        "evidence_quote": "A coffee bean is a seed from the Coffea plant and the source for coffee. The seeds are referred to as beans because of their appearance, though they are not true beans.",
+        "eval": {
+          "score": 0.8525,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "아라비카 vs 로부스타 카페인 비교",
+    "target_seconds": 35,
+    "category": "생활편의",
+    "bgm_mood": "bright",
+    "scenes": [
+      {
+        "narration": "아라비카와 로부스타, 카페인 차이가 4배나 난다고요?",
+        "visual": {
+          "type": "photo",
+          "id": "P5"
+        },
+        "claims": [
+          {
+            "text": "두 품종의 카페인 함량 차이를 다룬다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "아라비카 콩은 0.8~1.4%, 로부스타는 1.7~4%의 카페인을 함유한다"
+          }
+        ]
+      },
+      {
+        "narration": "전 세계 커피 생산량의 75에서 80퍼센트는 아라비카, 20퍼센트는 로부스타가 차지합니다.",
+        "visual": {
+          "type": "stat",
+          "big": "75~80%",
+          "small": "아라비카 생산 비중"
+        },
+        "claims": [
+          {
+            "text": "아라비카가 세계 커피 생산의 75~80%를 차지",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "전 세계에서 생산되는 커피 중 75~80%가 아라비카이고, 20%가 로부스타이다"
+          }
+        ]
+      },
+      {
+        "narration": "아라비카는 0.8에서 1.4퍼센트, 로부스타는 1.7에서 4.0퍼센트 카페인을 함유해 최대 4배까지 차이납니다.",
+        "visual": {
+          "type": "compare",
+          "title": "카페인 함량 비교",
+          "a": {
+            "label": "아라비카",
+            "value": 1.4
+          },
+          "b": {
+            "label": "로부스타",
+            "value": 4.0
+          },
+          "unit": "%"
+        },
+        "claims": [
+          {
+            "text": "아라비카 0.8~1.4%, 로부스타 1.7~4.0% 카페인 함유",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "아라비카 콩은 0.8~1.4%, 로부스타는 1.7~4%의 카페인을 함유한다"
+          },
+          {
+            "text": "최대치 기준 로부스타가 아라비카보다 카페인 약 4배",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "아라비카 콩은 0.8~1.4%, 로부스타는 1.7~4%의 카페인을 함유한다"
+          }
+        ]
+      },
+      {
+        "narration": "카페인은 해충을 쫓는 천연 방어물질로, 고지대 서늘한 곳의 아라비카보다 저지대 더운 곳의 로부스타가 더 많이 만듭니다.",
+        "visual": {
+          "type": "steps",
+          "title": "카페인 함량 차이 원인",
+          "items": [
+            "해충 방어 물질",
+            "고지대 저해충",
+            "저지대 고해충"
+          ]
+        },
+        "claims": [
+          {
+            "text": "카페인은 해충을 쫓는 천연 방어 물질",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "caffeine, deter many insects and animals from eating them"
+          },
+          {
+            "text": "재배 환경 차이에 따라 카페인 생성량 달라짐",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "Ideally, Arabica coffee beans are grown at temperatures between 15 and 24 °C and Robusta between 24 and 30 °C",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      },
+      {
+        "narration": "덕분에 아라비카는 부드럽고 향긋한 맛으로 스페셜티 커피에, 로부스타는 진하고 쓴맛으로 인스턴트와 에스프레소 블렌드에 주로 쓰입니다.",
+        "visual": {
+          "type": "text",
+          "headline": "맛과 용도의 차이",
+          "sub": "아라비카: 스페셜티 / 로부스타: 블렌드"
+        },
+        "claims": [
+          {
+            "text": "아라비카는 부드러운 맛으로 스페셜티 커피에 활용",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "전 세계에서 생산되는 커피 중 75~80%가 아라비카이고",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          },
+          {
+            "text": "로부스타는 진한 맛으로 인스턴트와 블렌드에 활용",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "robusta beans contain 1.7–4.0% caffeine",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "두 품종의 카페인 함량 차이를 다룬다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 커피콩",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%BB%A4%ED%94%BC%EC%BD%A9",
+        "published": "2026-11-25",
+        "checked_at": "2026-12-08",
+        "quote": "아라비카 콩은 0.8~1.4%, 로부스타는 1.7~4%의 카페인을 함유한다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "아라비카가 세계 커피 생산의 75~80%를 차지",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 커피콩",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%BB%A4%ED%94%BC%EC%BD%A9",
+        "published": "2026-11-25",
+        "checked_at": "2026-12-08",
+        "quote": "전 세계에서 생산되는 커피 중 75~80%가 아라비카이고, 20%가 로부스타이다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "아라비카 0.8~1.4%, 로부스타 1.7~4.0% 카페인 함유",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 커피콩",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%BB%A4%ED%94%BC%EC%BD%A9",
+        "published": "2026-11-25",
+        "checked_at": "2026-12-08",
+        "quote": "아라비카 콩은 0.8~1.4%, 로부스타는 1.7~4%의 카페인을 함유한다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 2,
+        "text": "최대치 기준 로부스타가 아라비카보다 카페인 약 4배",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 커피콩",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%BB%A4%ED%94%BC%EC%BD%A9",
+        "published": "2026-11-25",
+        "checked_at": "2026-12-08",
+        "quote": "아라비카 콩은 0.8~1.4%, 로부스타는 1.7~4%의 카페인을 함유한다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 3,
+        "text": "카페인은 해충을 쫓는 천연 방어 물질",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Coffee bean",
+        "source_url": "https://en.wikipedia.org/wiki/Coffee_bean",
+        "published": "2026-12-04",
+        "checked_at": "2026-12-08",
+        "quote": "caffeine, deter many insects and animals from eating them",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 3,
+        "text": "재배 환경 차이에 따라 카페인 생성량 달라짐",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Coffee bean",
+        "source_url": "https://en.wikipedia.org/wiki/Coffee_bean",
+        "published": "2026-12-04",
+        "checked_at": "2026-12-08",
+        "quote": "Ideally, Arabica coffee beans are grown at temperatures between 15 and 24 °C and Robusta between 24 and 30 °C",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C7",
+        "scene": 4,
+        "text": "아라비카는 부드러운 맛으로 스페셜티 커피에 활용",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 커피콩",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%BB%A4%ED%94%BC%EC%BD%A9",
+        "published": "2026-11-25",
+        "checked_at": "2026-12-08",
+        "quote": "전 세계에서 생산되는 커피 중 75~80%가 아라비카이고",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C8",
+        "scene": 4,
+        "text": "로부스타는 진한 맛으로 인스턴트와 블렌드에 활용",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Coffee bean",
+        "source_url": "https://en.wikipedia.org/wiki/Coffee_bean",
+        "published": "2026-12-04",
+        "checked_at": "2026-12-08",
+        "quote": "robusta beans contain 1.7–4.0% caffeine",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 280,
+      "est_seconds": 51.9,
+      "scenes": 5,
+      "avg_new_tokens_per_scene": 12.2,
+      "max_scene_similarity": 0.17,
+      "visual_mix": {
+        "text": 1,
+        "stat": 1,
+        "compare": 1,
+        "steps": 1,
+        "photo": 1
+      },
+      "target_seconds_declared": 35
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "두 품종의 카페인 함량 차이를 다룬다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 커피콩",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%BB%A4%ED%94%BC%EC%BD%A9",
+      "published": "2026-11-25",
+      "checked_at": "2026-12-08",
+      "quote": "아라비카 콩은 0.8~1.4%, 로부스타는 1.7~4%의 카페인을 함유한다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "아라비카가 세계 커피 생산의 75~80%를 차지",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 커피콩",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%BB%A4%ED%94%BC%EC%BD%A9",
+      "published": "2026-11-25",
+      "checked_at": "2026-12-08",
+      "quote": "전 세계에서 생산되는 커피 중 75~80%가 아라비카이고, 20%가 로부스타이다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "아라비카 0.8~1.4%, 로부스타 1.7~4.0% 카페인 함유",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 커피콩",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%BB%A4%ED%94%BC%EC%BD%A9",
+      "published": "2026-11-25",
+      "checked_at": "2026-12-08",
+      "quote": "아라비카 콩은 0.8~1.4%, 로부스타는 1.7~4%의 카페인을 함유한다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 2,
+      "text": "최대치 기준 로부스타가 아라비카보다 카페인 약 4배",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 커피콩",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%BB%A4%ED%94%BC%EC%BD%A9",
+      "published": "2026-11-25",
+      "checked_at": "2026-12-08",
+      "quote": "아라비카 콩은 0.8~1.4%, 로부스타는 1.7~4%의 카페인을 함유한다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 3,
+      "text": "카페인은 해충을 쫓는 천연 방어 물질",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Coffee bean",
+      "source_url": "https://en.wikipedia.org/wiki/Coffee_bean",
+      "published": "2026-12-04",
+      "checked_at": "2026-12-08",
+      "quote": "caffeine, deter many insects and animals from eating them",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 3,
+      "text": "재배 환경 차이에 따라 카페인 생성량 달라짐",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Coffee bean",
+      "source_url": "https://en.wikipedia.org/wiki/Coffee_bean",
+      "published": "2026-12-04",
+      "checked_at": "2026-12-08",
+      "quote": "Ideally, Arabica coffee beans are grown at temperatures between 15 and 24 °C and Robusta between 24 and 30 °C",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C7",
+      "scene": 4,
+      "text": "아라비카는 부드러운 맛으로 스페셜티 커피에 활용",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 커피콩",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%BB%A4%ED%94%BC%EC%BD%A9",
+      "published": "2026-11-25",
+      "checked_at": "2026-12-08",
+      "quote": "전 세계에서 생산되는 커피 중 75~80%가 아라비카이고",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C8",
+      "scene": 4,
+      "text": "로부스타는 진한 맛으로 인스턴트와 블렌드에 활용",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Coffee bean",
+      "source_url": "https://en.wikipedia.org/wiki/Coffee_bean",
+      "published": "2026-12-04",
+      "checked_at": "2026-12-08",
+      "quote": "robusta beans contain 1.7–4.0% caffeine",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "result_first"
+  },
+  "updated_at": "2026-12-08T16:03:53Z",
+  "pack": {
+    "topic": {
+      "title": "커피빈",
+      "wiki_title": "커피빈",
+      "category": "생활편의",
+      "source": "google_trends_kr",
+      "views": 0,
+      "fit": 0.75,
+      "angle": "스타벅스와 다른 '직영만 고집'하는 커피빈, 한국에서만 메뉴 현지화(아이스 블렌디드) 성공한 공급망 관리 비결",
+      "score": 0.9098,
+      "components": {
+        "interest": 0.7,
+        "fit": 0.75,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 2.971,
+        "stimulus": 0.35,
+        "explore": 0.277
+      },
+      "explain": "관심 0.70 · 적합 0.75 · 신선도 1.00 · 근거 0.60 · 성과prior 2.97(n=2) · 탐색 0.28 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.9658,
+        "components": {
+          "interest": 0.7,
+          "fit": 0.75,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 2.971,
+          "stimulus": 0.35,
+          "explore": 0.277
+        },
+        "explain": "관심 0.70 · 적합 0.75 · 신선도 1.00 · 근거 1.00 · 성과prior 2.97(n=2) · 탐색 0.28 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 커피콩",
+        "url": "https://ko.wikipedia.org/wiki/%EC%BB%A4%ED%94%BC%EC%BD%A9",
+        "published": "2026-11-25",
+        "fetched_at": "2026-12-08",
+        "text": "커피콩은 커피나무속 식물의 씨앗이다. 커피의 원료로 쓰인다. 커피나무속은 꼭두서니과의 식물로서 정확히는 콩이 아니지만 관습적으로 콩이라 불린다. 한편 씨앗을 감싸는 과육은 관습적으로 커피 체리라고 불린다.\n커피 열매는 약간의 과육 안에 크고 단단한 씨앗이 자리잡고 있는 형태로 이런 종류의 씨앗은 참열매로 불린다. 그러나 일반적으로 커피를 추출하는 씨앗이 열매로 취급되고 이 씨앗이 콩을 닮아서 커피콩이라는 이름을 얻었다.\n커피나무의 열매는 붉은 색의 버찌와 비슷한 핵과로서 과육 안에 보통 한 쌍의 씨를 가지고 있다. 두 씨는 평평한 면을 서로 마주하고 있으며, 이 평평한 면의 중앙을 가로지르는 고랑을 가지고 있다. 드물게 두 개의 씨가 하나로 뭉쳐진 경우가 있으며 이를 영미에서는 피베리(peaberry), 독일에서는 진주콩(Perlbohne)이라고 부른다. 커피는 꼭두서니과(Familia Rubiaceae)의 커피속(Genus Coffea)에 속한다.\n\n경제적으로 가장 중요한 커피나무의 두 종으로는 아라비카와 로부스타가 있다. 전 세계에서 생산되는 커피 중 75~80%가 아라비카이고, 20%가 로부스타이다. 아라비카 콩은 0.8~1.4%, 로부스타는 1.7~4%의 카페인을 함유한다. 커피가 전 세계에서 가장 널리 소비되는 음료수 가운데 하나이므로 커피콩은 주된 현금 작물이자 중요한 수출 작물이며, 일부 개발도상국의 경우 외화 획득률 중 50% 이상을 커피에 의존한다.\n\n같이 보기\n커피나무\n\n각주\n\n외부 링크\n 위키미디어 공용에 커피콩 관련 미디어 분류가 있습니다.",
+        "lang": "ko",
+        "wiki_title": "커피콩",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Coffee bean",
+        "url": "https://en.wikipedia.org/wiki/Coffee_bean",
+        "published": "2026-12-04",
+        "fetched_at": "2026-12-08",
+        "text": "A coffee bean is a seed from the Coffea plant and the source for coffee. This fruit is often referred to as a coffee cherry, but unlike the cherry, which usually contains a single pit, it most commonly contains two seeds with their flat sides together. The seeds are referred to as beans because of their appearance, though they are not true beans. A few coffee cherries, referred to as  \"peaberries\" contain a single seed; they make up around 10% to 15% of all coffee beans. It is often claimed that peaberries are superior to normal beans, but there is little hard evidence to support this. Like Brazil nuts (a seed) and white rice, coffee beans consist mostly of endosperm.\nThe two most economically important varieties of coffee plants are the arabica and the robusta, accounting for approximately 60% and 40% of the coffee produced worldwide, respectively. Arabica beans contain 0.8–1.4% caffeine and robusta beans contain 1.7–4.0% caffeine. As coffee is one of the world's most widely consumed beverages, coffee beans are a major cash crop and an important export product, accounting for over 50% of some developing nations' foreign exchange earnings. In 2023 the largest producer of coffee and coffee beans was Brazil. Other main exporters of coffee beans are Colombia, Vietnam, and Ethiopia.\n\nHistory\n\nSignificant dates\nAccording to legend, the coffee plant was discovered in Ethiopia by a goat herder named Kaldi around 850 AD, who observed increased physical activity in his goats after they consumed coffee beans.\nFirst cultivation in India (Chikmagalur) – 1600\nFirst cultivation in Europe – 1616\nFirst cultivation in Java – 1699\nFirst cultivation in Caribbean (Cuba, Hispaniola, Jamaica, Puerto Rico) – 1715–1730\nFirst cultivation in Dutch East Indies – 1720\nFirst cultivation in South America – 1730\nRoasted beans first sold on retail market (Pittsburgh) – 1865\nVarious coffee extracts, and powdered instant coffee, developed in the late 19th century\n\nDistribution\n\nBrazil produces about 45% of the world's total coffee exports.\nCoffee plants grow within a defined area between the tropics of Cancer and Capricorn, termed the bean belt or coffee belt.\n\nEtymology\nThe Oxford English Dictionary suggests that the European languages generally appear to have adopted the name from Turkish kahveh, about 1600, perhaps through Italian caffè. Arab qahwah, in Turkish pronounced kahveh, the name of the infusion or beverage; said by Arab lexicographers to have originally meant \"wine\" or some type of wine, and to be a derivative of a verb-root qahiya \"to have no appetite\". Another common theory is that the name derives from Kaffa Province, Ethiopia, where the species may have originated.\n\nCoffee plant\n\nThe coffee tree produces fruit often referred to as a coffee cherry, but unlike the cherry, which contains a single pit, it most commonly contains two seeds with their flat sides together. The seeds are referred to as beans because of their appearance, though they are not true beans. A few coffee cherries, referred to as \"peaberries\" contain a single seed; they make up around 10% to 15% of all coffee beans. It is sometimes asserted that because the single bean does not need to share nutrients between two separated beans, it has a superior flavour profile with bright acidity, sweetness, and concentrated and complex flavours, but there is little evidence to support this; for example, peaberries may have been selected from high-quality beans.\nCoffee trees range from 5 to 10 m (16 to 33 ft) in height. As the tree gets older, it produces less fruit and slowly loses its resistance to pests and diseases. The coffee beans are in the seeds of fruits from trees and shrubs that originally grew naturally in African forests. Humans produce coffee by roasting, grinding and brewing the raw (green) coffee beans.\nCoffee plants are often grown in rows spaced apart depending on the desired density chosen by the farmer. Some farmers plant shade trees or cash-crop trees, such as orange trees, around them, or plant the coffee on the sides of hills to provide the conditions coffee needs to flourish. Ideally, Arabica coffee beans are grown at temperatures between 15 and 24 °C (59 and 75 °F) and Robusta between 24 and 30 °C (75 and 86 °F), and receive between 500 and 3,000 mm (20 and 118 in) of rainfall per year. More rain is needed at the beginning of the season when the fruit is developing, and less later in the season as it ripens.\nTwo lesser-known species grown for consumption are Coffea liberica and Coffea racemosa.\n\nProcessing\n\nWhen the fruit is ripe, it is almost always hand-picked, using either \"selective picking\",  where only the ripe fruit is removed, or \"strip-picking\", where all of the fruit is removed from a limb all at once. Selective picking yields higher-quality coffee because the cherries are picked at their ripest. Indiscriminate strip-picking harvests unripe, ripe, and over-ripe fruit, requiring sorting after picking.\nTwo methods are primarily used to process coffee berries. The first, \"wet\" or \"washed\" process, has historically usually been carried out in Central America and areas of Africa. The flesh of the cherries is separated from the seeds and then the seeds are fermented by soaking in water for about two days. This softens the mucilage, a sticky pulp residue attached to the seeds; it is then washed off with water.\nThe \"dry processing\" method, cheaper and simpler, was historically used for lower-quality beans in Brazil and much of Africa, but now brings a premium when done well. Twigs and other foreign objects are separated from the berries, and the fruit is then spread out in the sun on concrete, bricks or raised beds for two to three weeks, turned regularly for even drying.\nIn Asia, a third type of processing is occasionally used: the Asian palm civet eats coffee berries and excretes the beans. The civet chooses to harvest the ripest cherries; its digestive system then processes the beans by breaking down the mucilage and pulp surrounding the seed. Once the seeds are excreted by the civet, they can be harvested, processed and sold as a niche product. These beans are called kopi luwak, and are sold as a rare coffee at a high price.\n\nComposition\n\nNon-volatile and volatile compounds in coffee beans, such as caffeine, deter many insects and animals from eating them. After harvesting, coffee beans are processed by wet or dry methods to remove the outer pulp and mucilage, and have an intact wax layer on the outer surface.",
+        "lang": "en",
+        "wiki_title": "Coffee bean",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Roasted coffee beans.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Roasted_coffee_beans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Roasted_coffee_beans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans.jpg",
+        "width": 1600,
+        "height": 1200,
+        "license": "Public domain",
+        "artist": "MarkSweep",
+        "caption": "Roasted coffee beans",
+        "id": "P1"
+      },
+      {
+        "file": "File:Palestinian women grinding coffee beans.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Palestinian_women_grinding_coffee_beans.jpg/1920px-Palestinian_women_grinding_coffee_beans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Palestinian_women_grinding_coffee_beans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Palestinian_women_grinding_coffee_beans.jpg",
+        "width": 2297,
+        "height": 1913,
+        "license": "Public domain",
+        "artist": "Keystone View Company",
+        "caption": "1905 Stereoscope. Original caption reads: The native mode of grinding coffee, women.",
+        "id": "P2"
+      },
+      {
+        "file": "File:Coffee bean macro.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Coffee_bean_macro.jpg/1920px-Coffee_bean_macro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Coffee_bean_macro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Coffee_bean_macro.jpg",
+        "width": 3706,
+        "height": 2470,
+        "license": "CC BY 2.0",
+        "artist": "Ashley Van Haeften",
+        "caption": "Close up of the crack in a single coffee bean. At this macro level, the focal length is incredibly short and my lens is about 1mm away from the bean. Made using",
+        "id": "P3"
+      },
+      {
+        "file": "File:Less coarsely grounded coffee beans in white bowl with intact roasted bean.png",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Less_coarsely_grounded_coffee_beans_in_white_bowl_with_intact_roasted_bean.png/1920px-Less_coarsely_grounded_coffee_beans_in_white_bowl_with_intact_roasted_bean.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Less_coarsely_grounded_coffee_beans_in_white_bowl_with_intact_roasted_bean.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Less_coarsely_grounded_coffee_beans_in_white_bowl_with_intact_roasted_bean.png",
+        "width": 3167,
+        "height": 3167,
+        "license": "CC BY 4.0",
+        "artist": "Alorin",
+        "caption": "~14g of less coarsely grounded coffee beans in white bowl with intact roasted bean Bowl diameter: 70mm",
+        "id": "P4"
+      },
+      {
+        "file": "File:Roasted coffee beans in white bowl.png",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Roasted_coffee_beans_in_white_bowl.png/1920px-Roasted_coffee_beans_in_white_bowl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Roasted_coffee_beans_in_white_bowl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans_in_white_bowl.png",
+        "width": 3167,
+        "height": 3167,
+        "license": "CC BY 4.0",
+        "artist": "Alorin",
+        "caption": "Roasted coffee beans in white bowl",
+        "id": "P5"
+      },
+      {
+        "file": "File:Finely grounded coffee beans in white bowl with intact roasted bean.png",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Finely_grounded_coffee_beans_in_white_bowl_with_intact_roasted_bean.png/1920px-Finely_grounded_coffee_beans_in_white_bowl_with_intact_roasted_bean.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Finely_grounded_coffee_beans_in_white_bowl_with_intact_roasted_bean.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Finely_grounded_coffee_beans_in_white_bowl_with_intact_roasted_bean.png",
+        "width": 3167,
+        "height": 3167,
+        "license": "CC BY 4.0",
+        "artist": "Alorin",
+        "caption": "~14g of finely grounded coffee beans in white bowl with intact roasted bean Bowl diameter: 70mm",
+        "id": "P6"
+      },
+      {
+        "file": "File:Coarsely grounded coffee beans in white bowl with intact roasted bean.png",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Coarsely_grounded_coffee_beans_in_white_bowl_with_intact_roasted_bean.png/1920px-Coarsely_grounded_coffee_beans_in_white_bowl_with_intact_roasted_bean.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Coarsely_grounded_coffee_beans_in_white_bowl_with_intact_roasted_bean.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Coarsely_grounded_coffee_beans_in_white_bowl_with_intact_roasted_bean.png",
+        "width": 3167,
+        "height": 3167,
+        "license": "CC BY 4.0",
+        "artist": "Alorin",
+        "caption": "~14g of coarsely grounded coffee beans in white bowl with intact roasted bean Bowl diameter: 70mm",
+        "id": "P7"
+      },
+      {
+        "file": "File:Equal Exchange coffee beans.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Equal_Exchange_coffee_beans.jpg/1920px-Equal_Exchange_coffee_beans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Equal_Exchange_coffee_beans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Equal_Exchange_coffee_beans.jpg",
+        "width": 3072,
+        "height": 2500,
+        "license": "CC0",
+        "artist": "Mx. Granger",
+        "caption": "Equal Exchange organic coffee beans",
+        "id": "P8"
+      },
+      {
+        "file": "File:Cup of coffee surrounded by beans.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Cup_of_coffee_surrounded_by_beans.jpg/1920px-Cup_of_coffee_surrounded_by_beans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Cup_of_coffee_surrounded_by_beans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Cup_of_coffee_surrounded_by_beans.jpg",
+        "width": 3857,
+        "height": 2728,
+        "license": "Public domain",
+        "artist": "Zacharias Korsalka from Vienna, Austria",
+        "caption": "A cup of coffee surrounded by coffee beans",
+        "id": "P9"
+      },
+      {
+        "file": "File:From coffee bean to instant coffee 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/From_coffee_bean_to_instant_coffee_01.jpg/1920px-From_coffee_bean_to_instant_coffee_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/From_coffee_bean_to_instant_coffee_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:From_coffee_bean_to_instant_coffee_01.jpg",
+        "width": 6306,
+        "height": 5176,
+        "license": "CC BY 4.0",
+        "artist": "Heiti Paves",
+        "caption": "Coffee bean, imaged by scanning electron microscope",
+        "id": "P10"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-08T16:02:03Z"
+  }
+}

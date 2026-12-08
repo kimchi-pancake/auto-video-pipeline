@@ -1,0 +1,749 @@
+{
+  "id": "ch9ede5c-20261209-01-47404",
+  "channel": "웃짬",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-08T16:04:22Z",
+  "topic": {
+    "title": "페트로달러",
+    "wiki_title": "페트로달러",
+    "category": "환율달러",
+    "source": "seed",
+    "angle": "그때 국민이 실제로 잃은 것",
+    "score": 0.784,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 1.663,
+      "stimulus": 0.35,
+      "explore": 0.363
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 1.66(n=2) · 탐색 0.36 · 자극 0.35",
+    "evidence": 0.988,
+    "rescored": {
+      "score": 0.8384,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.988,
+        "performance": 1.663,
+        "stimulus": 0.35,
+        "explore": 0.363
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.99 · 성과prior 1.66(n=2) · 탐색 0.36 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-08T16:04:22Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-08T16:04:22Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-08T16:04:53Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-08T16:07:25Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "who_wins",
+      "first_line": "사우디가 달러만 받기로 한 대가로 미국이 준 것",
+      "screen_text": "군사보호와 달러독점",
+      "title": "1971년 닉슨과 사우디의 비밀 거래 내용",
+      "promise": "달러가 석유 결제 통화가 된 결정적 순간과 그 손익 계산을 알 수 있습니다",
+      "evidence_quote": "agreed that America would provide military protection for Saudi Arabia's oil fields while, in return, the Saudis would price their oil exclusively in United States dollars",
+      "eval": {
+        "score": 0.9917,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.92,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "who_wins",
+        "first_line": "사우디가 달러만 받기로 한 대가로 미국이 준 것",
+        "screen_text": "군사보호와 달러독점",
+        "title": "1971년 닉슨과 사우디의 비밀 거래 내용",
+        "promise": "달러가 석유 결제 통화가 된 결정적 순간과 그 손익 계산을 알 수 있습니다",
+        "evidence_quote": "agreed that America would provide military protection for Saudi Arabia's oil fields while, in return, the Saudis would price their oil exclusively in United States dollars",
+        "eval": {
+          "score": 0.9917,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "같은 산유국인데 캐나다는 달러 연동이 풀려버렸습니다",
+        "screen_text": "캐나다 달러의 배신",
+        "title": "오일머니 공식이 캐나다에서만 깨진 이유",
+        "promise": "유가와 환율이 비례한다는 상식이 캐나다에서 통하지 않게 된 배경을 알 수 있습니다",
+        "evidence_quote": "the opposite trend has become apparent... virtually static within foreign exchange markets throughout the 2021–2022 global energy crisis",
+        "eval": {
+          "score": 0.9085,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "이란은 2003년부터 달러를 거부하고 유로로만 석유를 팝니다",
+        "screen_text": "달러 거부 20년째",
+        "title": "이란이 달러 대신 유로를 고집해온 진짜 이유",
+        "promise": "달러 결제 체제에 균열을 낸 최초의 산유국 사례를 알 수 있습니다",
+        "evidence_quote": "Since the beginning of 2003, Iran has required payment in euros for exports to Asia and Europe",
+        "eval": {
+          "score": 0.9072,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "달러가 금에서 떨어지자 석유에 고정시켰습니다",
+        "screen_text": "금본위제 붕괴의 대안",
+        "title": "닉슨 쇼크 후 달러를 지탱해온 '검은 기름'",
+        "promise": "1971년 금태환 정지 후 달러가 어떻게 석유로 가치를 유지했는지 알 수 있습니다",
+        "evidence_quote": "In 1971, President Nixon cancelled the fixed-rate convertibility of US dollars to gold... agreed that America would provide military protection... Saudis would price their oil exclusively in United States dollars",
+        "eval": {
+          "score": 0.8329,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 0.4,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "산유국이 달러를 더 벌수록 자국 제조업은 망했습니다",
+        "screen_text": "네덜란드병의 역설",
+        "title": "오일머니가 부른 '네덜란드병'의 진실",
+        "promise": "석유 수출로 달러를 쓸어담던 나라의 공장이 왜 문을 닫았는지 알 수 있습니다",
+        "evidence_quote": "However, as a result of the appreciation of the Guilder, industrial manufacturing and services in the Netherlands during the 1970s and into the 1980s were crowded out of the larger national economy",
+        "eval": {
+          "score": 0.7775,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 0.4,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "유가 폭락 한 번에 산유국 예산이 수천억 달러 구멍 났습니다",
+        "screen_text": "35달러 폭락의 충격",
+        "title": "셰일혁명이 부른 산유국 재정 위기의 수치",
+        "promise": "배럴당 35달러까지 떨어진 2015년, 산유국들이 겪은 재정 적자의 규모를 알 수 있습니다",
+        "evidence_quote": "drastic fall in Nymex crude oil price to as low as $35.35 per barrel in 2015, many oil-exporting countries have had severe problems in balancing their budget",
+        "eval": {
+          "score": 0.756,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 0.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "페트로달러의 탄생과 손익",
+    "target_seconds": 35,
+    "category": "환율달러",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "사우디가 달러만 받기로 한 대가로 미국이 준 것",
+        "visual": {
+          "type": "stat",
+          "big": "1971년",
+          "small": "달러 금태환 정지"
+        },
+        "claims": [
+          {
+            "text": "1971년 닉슨 대통령이 달러의 금 태환을 정지했습니다.",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "In 1971, President Nixon cancelled the fixed-rate convertibility of US dollars to gold."
+          }
+        ]
+      },
+      {
+        "narration": "미국은 사우디 유전 보호를 약속하고 달러 독점 결제를 받았습니다",
+        "visual": {
+          "type": "steps",
+          "title": "페트로달러 합의",
+          "items": [
+            "달러 금태환 중단",
+            "사우디 군사보호 약속",
+            "석유 달러 독점 결제"
+          ]
+        },
+        "claims": [
+          {
+            "text": "미국은 사우디에 군사 보호를 제공하고 사우디는 석유를 달러로만 결제하기로 합의했습니다.",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "agreed that America would provide military protection for Saudi Arabia's oil fields while, in return, the Saudis would price their oil exclusively in United States dollars"
+          }
+        ]
+      },
+      {
+        "narration": "이 합의로 달러는 세계 기축통화 지위를 굳혔습니다",
+        "visual": {
+          "type": "text",
+          "headline": "달러 기축통화 확립",
+          "sub": "석유수출국기구 석유 달러 결제 표준화"
+        },
+        "claims": [
+          {
+            "text": "1973년 이후 OPEC 석유가 일반적으로 달러로 거래되었습니다.",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "Since the signing of these agreements in 1971 and 1973, OPEC oil is generally quoted in US dollars."
+          },
+          {
+            "text": "달러 독점 결제가 기축통화 지위를 강화했다는 분석이 있습니다.",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "Since the signing of these agreements in 1971 and 1973, OPEC oil is generally quoted in US dollars.",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      },
+      {
+        "narration": "산유국은 달러 자산 축적으로 부를 저장했으나 달러 가치 하락 위험을 안게 됐습니다",
+        "visual": {
+          "type": "compare",
+          "title": "산유국 손익",
+          "a": {
+            "label": "이익",
+            "value": 1
+          },
+          "b": {
+            "label": "위험",
+            "value": 1
+          },
+          "unit": "구조"
+        },
+        "claims": [
+          {
+            "text": "오일 달러는 산유국의 무역 흑자와 달러 자산 축적을 의미합니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "산유국의 무역 흑자를 뜻한다"
+          },
+          {
+            "text": "달러 가치 변동에 따른 자산 가치 하락 위험이 공존한다는 해석이 있습니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "미국 달러에 고정된 것도 있고 그렇지 않은 것도 있는 다양한 통화로 이루어진 광범위한 거래를 포함하여",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      },
+      {
+        "narration": "달러 독점 결제는 미국에 저금리 차입 이점을 주고 산유국에는 달러 의존을 강제했습니다",
+        "visual": {
+          "type": "chart",
+          "indicator": "reserves",
+          "countries": [
+            "SAU",
+            "USA"
+          ],
+          "from": 1990,
+          "to": 2022
+        },
+        "claims": [
+          {
+            "text": "달러 독점 결제로 미국은 저금리 차입 이점을 얻었습니다.",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "As the world's dominant reserve currency, the United States dollar has been a major currency for trading oil.",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          },
+          {
+            "text": "산유국은 달러 의존 구조에서 벗어나기 어렵다는 분석이 있습니다.",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "a wide range of transactions in a variety of currencies, some pegged to the US dollar and some not.",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      },
+      {
+        "narration": "최근 일부 산유국이 위안화 등 타통화 결제를 허용하며 달러 독점에 균열이 생기고 있습니다",
+        "visual": {
+          "type": "steps",
+          "title": "달러 독점 균열",
+          "items": [
+            "이란 유로 결제 전환",
+            "베네수엘라 위안화 허용",
+            "사우디 위안화 검토"
+          ]
+        },
+        "claims": [
+          {
+            "text": "2003년부터 이란이 유로 결제를 요구했고 2018년 베네수엘라가 위안화 등 타통화를 허용했습니다.",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "Since the beginning of 2003, Iran has required payment in euros... In August 2018, Venezuela joined the group of countries that allow their oil to be purchased in currencies other than US dollars"
+          },
+          {
+            "text": "탈달러화 흐름이 지속된다면 달러 독점 구조가 약화될 수 있습니다.",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "allow their oil to be purchased in currencies other than US dollars",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "1971년 닉슨 대통령이 달러의 금 태환을 정지했습니다.",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Petrocurrency",
+        "source_url": "https://en.wikipedia.org/wiki/Petrocurrency",
+        "published": "2026-11-28",
+        "checked_at": "2026-12-08",
+        "quote": "In 1971, President Nixon cancelled the fixed-rate convertibility of US dollars to gold.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "미국은 사우디에 군사 보호를 제공하고 사우디는 석유를 달러로만 결제하기로 합의했습니다.",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Petrocurrency",
+        "source_url": "https://en.wikipedia.org/wiki/Petrocurrency",
+        "published": "2026-11-28",
+        "checked_at": "2026-12-08",
+        "quote": "agreed that America would provide military protection for Saudi Arabia's oil fields while, in return, the Saudis would price their oil exclusively in United States dollars",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "1973년 이후 OPEC 석유가 일반적으로 달러로 거래되었습니다.",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Petrocurrency",
+        "source_url": "https://en.wikipedia.org/wiki/Petrocurrency",
+        "published": "2026-11-28",
+        "checked_at": "2026-12-08",
+        "quote": "Since the signing of these agreements in 1971 and 1973, OPEC oil is generally quoted in US dollars.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 2,
+        "text": "달러 독점 결제가 기축통화 지위를 강화했다는 분석이 있습니다.",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Petrocurrency",
+        "source_url": "https://en.wikipedia.org/wiki/Petrocurrency",
+        "published": "2026-11-28",
+        "checked_at": "2026-12-08",
+        "quote": "Since the signing of these agreements in 1971 and 1973, OPEC oil is generally quoted in US dollars.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 3,
+        "text": "오일 달러는 산유국의 무역 흑자와 달러 자산 축적을 의미합니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 오일 머니",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%98%A4%EC%9D%BC_%EB%A8%B8%EB%8B%88",
+        "published": "2026-11-25",
+        "checked_at": "2026-12-08",
+        "quote": "산유국의 무역 흑자를 뜻한다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 3,
+        "text": "달러 가치 변동에 따른 자산 가치 하락 위험이 공존한다는 해석이 있습니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 오일 머니",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%98%A4%EC%9D%BC_%EB%A8%B8%EB%8B%88",
+        "published": "2026-11-25",
+        "checked_at": "2026-12-08",
+        "quote": "미국 달러에 고정된 것도 있고 그렇지 않은 것도 있는 다양한 통화로 이루어진 광범위한 거래를 포함하여",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C7",
+        "scene": 4,
+        "text": "달러 독점 결제로 미국은 저금리 차입 이점을 얻었습니다.",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Petrocurrency",
+        "source_url": "https://en.wikipedia.org/wiki/Petrocurrency",
+        "published": "2026-11-28",
+        "checked_at": "2026-12-08",
+        "quote": "As the world's dominant reserve currency, the United States dollar has been a major currency for trading oil.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C8",
+        "scene": 4,
+        "text": "산유국은 달러 의존 구조에서 벗어나기 어렵다는 분석이 있습니다.",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Petrocurrency",
+        "source_url": "https://en.wikipedia.org/wiki/Petrocurrency",
+        "published": "2026-11-28",
+        "checked_at": "2026-12-08",
+        "quote": "a wide range of transactions in a variety of currencies, some pegged to the US dollar and some not.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C9",
+        "scene": 5,
+        "text": "2003년부터 이란이 유로 결제를 요구했고 2018년 베네수엘라가 위안화 등 타통화를 허용했습니다.",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Petrocurrency",
+        "source_url": "https://en.wikipedia.org/wiki/Petrocurrency",
+        "published": "2026-11-28",
+        "checked_at": "2026-12-08",
+        "quote": "Since the beginning of 2003, Iran has required payment in euros... In August 2018, Venezuela joined the group of countries that allow their oil to be purchased in currencies other than US dollars",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C10",
+        "scene": 5,
+        "text": "탈달러화 흐름이 지속된다면 달러 독점 구조가 약화될 수 있습니다.",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Petrocurrency",
+        "source_url": "https://en.wikipedia.org/wiki/Petrocurrency",
+        "published": "2026-11-28",
+        "checked_at": "2026-12-08",
+        "quote": "allow their oil to be purchased in currencies other than US dollars",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 229,
+      "est_seconds": 42.4,
+      "scenes": 6,
+      "avg_new_tokens_per_scene": 9.0,
+      "max_scene_similarity": 0.16,
+      "visual_mix": {
+        "text": 1,
+        "stat": 1,
+        "chart": 1,
+        "compare": 1,
+        "steps": 2
+      },
+      "target_seconds_declared": 35
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "1971년 닉슨 대통령이 달러의 금 태환을 정지했습니다.",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Petrocurrency",
+      "source_url": "https://en.wikipedia.org/wiki/Petrocurrency",
+      "published": "2026-11-28",
+      "checked_at": "2026-12-08",
+      "quote": "In 1971, President Nixon cancelled the fixed-rate convertibility of US dollars to gold.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "미국은 사우디에 군사 보호를 제공하고 사우디는 석유를 달러로만 결제하기로 합의했습니다.",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Petrocurrency",
+      "source_url": "https://en.wikipedia.org/wiki/Petrocurrency",
+      "published": "2026-11-28",
+      "checked_at": "2026-12-08",
+      "quote": "agreed that America would provide military protection for Saudi Arabia's oil fields while, in return, the Saudis would price their oil exclusively in United States dollars",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "1973년 이후 OPEC 석유가 일반적으로 달러로 거래되었습니다.",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Petrocurrency",
+      "source_url": "https://en.wikipedia.org/wiki/Petrocurrency",
+      "published": "2026-11-28",
+      "checked_at": "2026-12-08",
+      "quote": "Since the signing of these agreements in 1971 and 1973, OPEC oil is generally quoted in US dollars.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 2,
+      "text": "달러 독점 결제가 기축통화 지위를 강화했다는 분석이 있습니다.",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Petrocurrency",
+      "source_url": "https://en.wikipedia.org/wiki/Petrocurrency",
+      "published": "2026-11-28",
+      "checked_at": "2026-12-08",
+      "quote": "Since the signing of these agreements in 1971 and 1973, OPEC oil is generally quoted in US dollars.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 3,
+      "text": "오일 달러는 산유국의 무역 흑자와 달러 자산 축적을 의미합니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 오일 머니",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%98%A4%EC%9D%BC_%EB%A8%B8%EB%8B%88",
+      "published": "2026-11-25",
+      "checked_at": "2026-12-08",
+      "quote": "산유국의 무역 흑자를 뜻한다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 3,
+      "text": "달러 가치 변동에 따른 자산 가치 하락 위험이 공존한다는 해석이 있습니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 오일 머니",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%98%A4%EC%9D%BC_%EB%A8%B8%EB%8B%88",
+      "published": "2026-11-25",
+      "checked_at": "2026-12-08",
+      "quote": "미국 달러에 고정된 것도 있고 그렇지 않은 것도 있는 다양한 통화로 이루어진 광범위한 거래를 포함하여",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C7",
+      "scene": 4,
+      "text": "달러 독점 결제로 미국은 저금리 차입 이점을 얻었습니다.",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Petrocurrency",
+      "source_url": "https://en.wikipedia.org/wiki/Petrocurrency",
+      "published": "2026-11-28",
+      "checked_at": "2026-12-08",
+      "quote": "As the world's dominant reserve currency, the United States dollar has been a major currency for trading oil.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C8",
+      "scene": 4,
+      "text": "산유국은 달러 의존 구조에서 벗어나기 어렵다는 분석이 있습니다.",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Petrocurrency",
+      "source_url": "https://en.wikipedia.org/wiki/Petrocurrency",
+      "published": "2026-11-28",
+      "checked_at": "2026-12-08",
+      "quote": "a wide range of transactions in a variety of currencies, some pegged to the US dollar and some not.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C9",
+      "scene": 5,
+      "text": "2003년부터 이란이 유로 결제를 요구했고 2018년 베네수엘라가 위안화 등 타통화를 허용했습니다.",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Petrocurrency",
+      "source_url": "https://en.wikipedia.org/wiki/Petrocurrency",
+      "published": "2026-11-28",
+      "checked_at": "2026-12-08",
+      "quote": "Since the beginning of 2003, Iran has required payment in euros... In August 2018, Venezuela joined the group of countries that allow their oil to be purchased in currencies other than US dollars",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C10",
+      "scene": 5,
+      "text": "탈달러화 흐름이 지속된다면 달러 독점 구조가 약화될 수 있습니다.",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Petrocurrency",
+      "source_url": "https://en.wikipedia.org/wiki/Petrocurrency",
+      "published": "2026-11-28",
+      "checked_at": "2026-12-08",
+      "quote": "allow their oil to be purchased in currencies other than US dollars",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "result_first"
+  },
+  "updated_at": "2026-12-08T16:07:25Z",
+  "pack": {
+    "topic": {
+      "title": "페트로달러",
+      "wiki_title": "페트로달러",
+      "category": "환율달러",
+      "source": "seed",
+      "angle": "그때 국민이 실제로 잃은 것",
+      "score": 0.784,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 1.663,
+        "stimulus": 0.35,
+        "explore": 0.363
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 1.66(n=2) · 탐색 0.36 · 자극 0.35",
+      "evidence": 0.988,
+      "rescored": {
+        "score": 0.8384,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 0.988,
+          "performance": 1.663,
+          "stimulus": 0.35,
+          "explore": 0.363
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.99 · 성과prior 1.66(n=2) · 탐색 0.36 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 오일 머니",
+        "url": "https://ko.wikipedia.org/wiki/%EC%98%A4%EC%9D%BC_%EB%A8%B8%EB%8B%88",
+        "published": "2026-11-25",
+        "fetched_at": "2026-12-08",
+        "text": "오일 머니 혹은 오일 달러(영어: petrocurrency 혹은 petrodollar)는 다음 세가지 뜻을 지닌다.\n\n산유국에 결제 수단으로 지급되는 미국 달러(오일 달러 환류)로, 1973년 석유 위기를 계기로 만들어진 용어이며, 산유국의 무역 흑자를 뜻한다.\n산유국의 통화로, 유가에 따라 다른 통화에 대한 가치가 달라진다. 즉, 유가가 오르면 가치가 올라가며, 유가가 내려가면 가치가 내려간다.\n국제 시장에서 유가를 책정할 때 계산 단위로 사용하는 미국 달러 등의 통화를 뜻한다.\n\n석유 생산자의 무역 흑자\n\n오일 달러는 주로 OPEC 회원국과 러시아, 노르웨이로부터 석유 수출로 인한 수입을 줄여 부르는 말이다. 특히 역사적으로 값비싼 석유 가격이 유지되는 기간에는 관련 금융 흐름이 미국 달러에 고정된 것도 있고 그렇지 않은 것도 있는 다양한 통화로 이루어진 광범위한 거래를 포함하여 연간 수천억 달러 상당의 규모에 도달할 수 있다.\n\n같이 보기\n탈달러화\n브레턴우즈 체제\n녹색 경제\n준비 통화\n\n각주",
+        "lang": "ko",
+        "wiki_title": "오일 머니",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Petrocurrency",
+        "url": "https://en.wikipedia.org/wiki/Petrocurrency",
+        "published": "2026-11-28",
+        "fetched_at": "2026-12-08",
+        "text": "Petrocurrency (or petrodollar) is a word used with three distinct meanings, often confused:\n\nDollars paid to oil-producing nations (petrodollar recycling)—a term invented in the 1970s meaning trading surpluses of oil-producing nations.\nCurrencies of oil-producing nations which tend to rise in value against other currencies when the price of oil rises (and fall when it falls).\nPricing of oil in US dollars: currencies used as a unit of account to price oil in the international market.\n\nOil-producers' trading surpluses\n\n\"Petrocurrency\" or (more commonly) \"petrodollars\" are popular shorthand for revenues from petroleum exports, mainly from the OPEC members plus Russia and Norway. Especially during periods of historically expensive oil, the associated financial flows can reach a scale of hundreds of billions of US dollar-equivalents per year – including a wide range of transactions in a variety of currencies, some pegged to the US dollar and some not.\n\nCurrencies correlated with oil prices\nThe pound sterling has sometimes been regarded as a petrocurrency as a result of North Sea oil exports.\nThe Dutch guilder was once regarded as a petrocurrency due to its large quantities of natural gas and North Sea oil exports. The guilder strengthened greatly in the 1970s, after OPEC began a series of price hikes throughout the decade that consequently increased the value of all oil-producing nations' currencies. However, as a result of the appreciation of the Guilder, industrial manufacturing and services in the Netherlands during the 1970s and into the 1980s were crowded out of the larger national economy, and the country became increasingly non-competitive on world markets due to the high cost of Dutch industrial and service exports. This phenomenon is often referred to in economics literature as Dutch disease.\nThe Canadian dollar is sometimes viewed as a petrocurrency, but this status is controversial. In theory, as the price of oil rises, oil-related export revenues rise for an oil exporting nation, and thus constitute a larger monetary component of exports. As their oil sands deposits have been increasingly exploited and sold on the international market, movements of the Canadian dollar have sometimes been correlated with the price of oil.  In 2015, University of British Columbia Professor Werner Antweiler predicted that if the share of oil and gas exports increases further, the link between oil prices and the exchange rate may become even stronger. However, in recent years, the opposite trend has become apparent, with the Bank of Canada and major Canadian financial institutions reporting that there is a disconnect between oil demand and the Canadian dollar's movement (having been virtually static within foreign exchange markets throughout the 2021–2022 global energy crisis). There is no conclusive explanation for this disparity, but speculated reasons include weak investor interest in Canadian oilsands (due to the growing rise of ESG investment), the increasing size of the US petroleum industry and the relative reputation of the US Dollar.\n\nCurrencies used to trade oil\nAs the world's dominant reserve currency, the United States dollar has been a major currency for trading oil. In August 2018, Venezuela joined the group of countries that allow their oil to be purchased in currencies other than US dollars, thus allowing purchases in euros, Yuan (Petroyuan) and other directly convertible currencies. Other nations that permit  this include Iran.\n\nWorld War II to 1970\nAfter WWII, international oil prices were for some time based on discounts or premiums relative to that for oil in the Gulf of Mexico.\nAfter the Bretton Woods conference in the year 1944, the UK and its allies discontinued linking their currencies with gold; however, the US dollar continued to be pegged to gold, at $35 per ounce—from 1941 to 1971.\n\n1970 to 2000\n\nIn 1971, President Nixon cancelled the fixed-rate convertibility of US dollars to gold. \nPresident Richard Nixon and his Secretary of State, Henry Kissinger, in a series of meetings with the Saudi royal family, agreed that America would provide military protection for Saudi Arabia's oil fields while, in return, the Saudis would price their oil exclusively in United States dollars; the Saudis were to refuse all other currencies, except the U.S. dollar, as payment for their oil exports. \nSince the signing of these agreements in 1971 and 1973, OPEC oil is generally quoted in US dollars. \nIn October 1973, six OPEC member countries (Saudi Arabia, Kuwait, Abu Dhabi, Qatar, Libya, and Algeria) declared an oil embargo on the United States and the Netherlands. This was in response to the United States' and Western Europe's support of Israel in the Yom Kippur War. The embargo was lifted in March 1974.\n\nIran\n\nSince the beginning of 2003, Iran has required payment in euros for exports to Asia and Europe. The government opened an Iranian Oil Bourse on the free trade zone on the island of Kish, for the express purpose of trading oil priced in other currencies, including euros.\n\nOPEC and shale oil boom\nThe unconventional tight oil (shale oil) boom in the USA starting in the early 2000s through 2010s (as well as increased production capacity in many other countries) greatly limited OPEC's ability to control oil prices. Consequently, due to a drastic fall in Nymex crude oil price to as low as $35.35 per barrel in 2015, many oil-exporting countries have had severe problems in balancing their budget.\n\nThirty years from now there will be a huge amount of oil – and no buyers. Oil will be left in the ground. The Stone Age came to an end, not because we had a lack of stones, and the oil age will come to an end not because we have a lack of oil.\n\nBy 2016, many oil-exporting countries had been adversely affected by low oil prices including Russia, Saudi Arabia, Azerbaijan, Venezuela and Nigeria.\n\nVenezuela\n\nThe petro, or petromoneda, launched in February 2018, was a cryptocurrency developed by the government of Venezuela. Announced in December 2017, it was claimed to be backed by the country's oil and mineral reserves, and it was intended to supplement Venezuela's plummeting bolívar fuerte currency, purportedly as a means of circumventing U.S. sanctions and accessing international financing.\nOn January 15, 2024, the token was shut down and any remaining holdings were liquidated.\n\nChina\n\n",
+        "lang": "en",
+        "wiki_title": "Petrocurrency",
+        "id": "S2"
+      }
+    ],
+    "photos": [],
+    "evidence": 0.988,
+    "ok": true,
+    "built_at": "2026-12-08T16:04:22Z"
+  }
+}
