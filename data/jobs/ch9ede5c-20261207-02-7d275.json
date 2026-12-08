@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261207-02-7d275",
   "channel": "웃짬",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-06T16:09:59Z",
   "topic": {
     "title": "플랜테이션 경제",
@@ -85,6 +85,11 @@
       "status": "SCHEDULED",
       "at": "2026-12-06T16:15:55Z",
       "note": "예약공개 12-07 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-08T02:03:39Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -634,7 +639,7 @@
     "variable": "hook_pref",
     "arm": "result_first"
   },
-  "updated_at": "2026-12-06T16:15:55Z",
+  "updated_at": "2026-12-08T02:03:39Z",
   "pack": {
     "topic": {
       "title": "플랜테이션 경제",
