@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20261208-02-59917",
   "channel": "도개",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-07T16:11:57Z",
   "topic": {
     "title": "온돌",
@@ -85,6 +85,11 @@
       "status": "SCHEDULED",
       "at": "2026-12-07T16:19:29Z",
       "note": "예약공개 12-08 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-08T18:31:35Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -637,7 +642,7 @@
     "variable": "hook_pref",
     "arm": "surprising_fact"
   },
-  "updated_at": "2026-12-07T16:19:29Z",
+  "updated_at": "2026-12-08T18:31:35Z",
   "pack": {
     "topic": {
       "title": "온돌",
