@@ -1,0 +1,673 @@
+{
+  "id": "ch9ede5c-20261210-01-ba164",
+  "channel": "웃짬",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-09T16:09:01Z",
+  "topic": {
+    "title": "기축통화",
+    "wiki_title": "기축통화",
+    "category": "환율달러",
+    "source": "seed",
+    "angle": "공식 설명이 말하지 않는 것",
+    "score": 0.7684,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 0.929,
+      "evidence": 0.6,
+      "performance": 1.663,
+      "stimulus": 0.35,
+      "explore": 0.316
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 0.93 · 근거 0.60 · 성과prior 1.66(n=2) · 탐색 0.32 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.8244,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.929,
+        "evidence": 1.0,
+        "performance": 1.663,
+        "stimulus": 0.35,
+        "explore": 0.316
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.93 · 근거 1.00 · 성과prior 1.66(n=2) · 탐색 0.32 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-09T16:09:01Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-09T16:09:01Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-09T16:09:53Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-09T16:10:58Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "surprising_fact",
+      "first_line": "미국 달러가 기축통화가 된 건 금 때문이 아니었습니다.",
+      "screen_text": "달러의 진짜 기원",
+      "title": "달러가 기축통화가 된 진짜 이유, 금 아니었습니다",
+      "promise": "브레튼우즈 체제 이전, 파운드가 무너진 틈새를 달러가 어떻게 파고들었는지 알 수 있습니다.",
+      "evidence_quote": "케인스안과 화이트안이 대립해 방코르로 불리는 세계통화 창출을 골자로 한 케인스안은 폐기되고, 더욱이 채택된 화이트안에서도 유니타스라는 새로운 통화에 대해서는 기각되고 말았다.",
+      "eval": {
+        "score": 1.044,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.8,
+          "type_variety": 0.3
+        },
+        "experiment_bonus": 0.12
+      }
+    },
+    "candidates": [
+      {
+        "type": "surprising_fact",
+        "first_line": "미국 달러가 기축통화가 된 건 금 때문이 아니었습니다.",
+        "screen_text": "달러의 진짜 기원",
+        "title": "달러가 기축통화가 된 진짜 이유, 금 아니었습니다",
+        "promise": "브레튼우즈 체제 이전, 파운드가 무너진 틈새를 달러가 어떻게 파고들었는지 알 수 있습니다.",
+        "evidence_quote": "케인스안과 화이트안이 대립해 방코르로 불리는 세계통화 창출을 골자로 한 케인스안은 폐기되고, 더욱이 채택된 화이트안에서도 유니타스라는 새로운 통화에 대해서는 기각되고 말았다.",
+        "eval": {
+          "score": 1.044,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.8,
+            "type_variety": 0.3
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "미국은 매년 수천억 달러를 '종이 찍어' 벌어갑니다.",
+        "screen_text": "시뇨리지 수익의 정체",
+        "title": "달러 찍어 세계 자산 사는 미국, 누가 그 비용을 내나",
+        "promise": "기축통화 발권국만이 누리는 '시뇨리지' 특권과, 그 비용을 떠안는 나머지 국가의 구조를 설명합니다.",
+        "evidence_quote": "본래 달러는 미국의 국내 통화이며 미국의 절대적으로 우세한 경제력을 배경으로 하여 유통되고 있을 뿐이다.",
+        "eval": {
+          "score": 0.904,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "세계통화 '방코르'가 채택됐다면 달러 패권은 없었을 겁니다.",
+        "screen_text": "사라진 세계통화",
+        "title": "세계통화 '방코르'가 거부된 이유, 달러 패권의 시작",
+        "promise": "케인스가 제안한 초국가적 통화가 왜 미국 반대로 무산됐는지, 그 구조적 이유를 보여드립니다.",
+        "evidence_quote": "케인스안과 화이트안이 대립해 방코르로 불리는 세계통화 창출을 골자로 한 케인스안은 폐기되고, 더욱이 채택된 화이트안에서도 유니타스라는 새로운 통화에 대해서는 기각되고 말았다.",
+        "eval": {
+          "score": 0.8795,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "스페인 은화는 3세기, 파운드는 1세기, 달러는 80년째입니다.",
+        "screen_text": "기축통화 수명 비교",
+        "title": "스페인 은화 300년 vs 달러 80년, 기축통화의 수명",
+        "promise": "역대 기축통화의 수명과 교체 조건을 비교해, 달러가 직면한 구조적 한계를 짚어드립니다.",
+        "evidence_quote": "스페인의 정치적 우위와 대서양과 태평양을 아우르는 스페인 상업로 그리고 정제된 은화의 품질이 2세기에 거쳐 국제적으로 스페인 은화를 결제수단으로 통용되도록 만들었다.",
+        "eval": {
+          "score": 0.8493,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "1971년 금태환 중단, 달러는 '빚'이 되고도 왕좌를 지켰습니다.",
+        "screen_text": "금본위제 붕괴 후",
+        "title": "금과 끊어진 달러가 기축통화로 남은 결정적 이유",
+        "promise": "닉슨 쇼크로 금본위제가 끝났는데도 달러가 대체되지 못한, 무역 결제와 외환시장의 구조적 이유를 밝힙니다.",
+        "evidence_quote": "브레튼우즈 금태환 체제가 1971년 끝났고, 1976년 킹스턴 합의로 변동환율제로 이행했다. 그럼에도 달러는 여전히 지배적인 글로벌 준비통화로 남아 있다.",
+        "eval": {
+          "score": 0.3087,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "달러 비중 58%, 유로 20%... 격차는 좁혀지지 않습니다.",
+        "screen_text": "준비통화 점유율 58:20",
+        "title": "달러 58% vs 유로 20%, 20년째 안 좁혀지는 격차",
+        "promise": "유로 출범 후 20년이 지나도 달러 점유율이 3배 차이로 벌어지는, 통화 신뢰의 수치적 증거를 확인하세요.",
+        "evidence_quote": "2024년에 미국 달러는 여전히 세계 준비통화의 58%를 차지했고, 유로는 20%를 차지했다.",
+        "eval": {
+          "score": 0.2933,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 0.5,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "달러 기축통화의 진짜 시작",
+    "target_seconds": 40,
+    "category": "환율달러",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "미국 달러가 기축통화가 된 건 금 때문이 아니었습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P4"
+        },
+        "claims": [
+          {
+            "text": "달러 기축통화 기원은 금본위제가 아님",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "달러는 미국의 국내 통화이며 미국의 절대적으로 우세한 경제력을 배경으로 하여 유통되고 있을 뿐이다"
+          }
+        ]
+      },
+      {
+        "narration": "1944년 브레튼우즈 회의 전, 세계 기준은 영국 파운드였습니다.",
+        "visual": {
+          "type": "text",
+          "headline": "1944년 이전: 파운드 기준",
+          "sub": "세계 참조 통화"
+        },
+        "claims": [
+          {
+            "text": "1944년 이전 세계 기준 통화는 영국 파운드",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "Before 1944, the world reference currency was the United Kingdom's sterling"
+          }
+        ]
+      },
+      {
+        "narration": "브레튼우즈 체제에서 달러는 금 태환을 약속하며 중심이 됐습니다.",
+        "visual": {
+          "type": "stat",
+          "big": "1944년",
+          "small": "브레튼우즈 체제 출범"
+        },
+        "claims": [
+          {
+            "text": "1944년 브레튼우즈 회의에서 달러 중심 체제 수립",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "The US dollar became the world's principal reserve currency under the Bretton Woods system in 1944"
+          }
+        ]
+      },
+      {
+        "narration": "1971년 금 태환 중단 후에도 달러는 무역 결제의 중심에 남았습니다.",
+        "visual": {
+          "type": "steps",
+          "title": "달러 지배력 유지",
+          "items": [
+            "금 태환 중단",
+            "변동환율제 전환",
+            "달러 결제 지속"
+          ]
+        },
+        "claims": [
+          {
+            "text": "1971년 금 태환 중단 후에도 달러 지배력 지속",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "The Bretton Woods gold-convertibility system ended in 1971... the dollar nevertheless remained the dominant global reserve currency"
+          }
+        ]
+      },
+      {
+        "narration": "2024년 기준 세계 외환보유고의 58%가 여전히 달러입니다.",
+        "visual": {
+          "type": "compare",
+          "title": "외환보유고 비중 2024년",
+          "a": {
+            "label": "달러",
+            "value": 58
+          },
+          "b": {
+            "label": "유로",
+            "value": 20
+          },
+          "unit": "%"
+        },
+        "claims": [
+          {
+            "text": "2024년 달러 외환보유고 비중 58%",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "In 2024, the US dollar still accounted for 58% of the world's reserve currencies, while the euro accounted for 20%"
+          }
+        ]
+      },
+      {
+        "narration": "파운드가 무너진 틈새를 미국의 경제력이 파고든 결과로 해석됩니다.",
+        "visual": {
+          "type": "text",
+          "headline": "경제력이 만든 기축통화",
+          "sub": "금 아닌 신뢰의 산물"
+        },
+        "claims": [
+          {
+            "text": "미국 경제력이 파운드 공백을 메워 기축통화 자리 차지",
+            "kind": "interpretation",
+            "source": "S1",
+            "quote": "달러는 미국의 국내 통화이며 미국의 절대적으로 우세한 경제력을 배경으로 하여 유통되고 있을 뿐이다"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "달러 기축통화 기원은 금본위제가 아님",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 기축 통화",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%B6%95_%ED%86%B5%ED%99%94",
+        "published": "2026-11-03",
+        "checked_at": "2026-12-09",
+        "quote": "달러는 미국의 국내 통화이며 미국의 절대적으로 우세한 경제력을 배경으로 하여 유통되고 있을 뿐이다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "1944년 이전 세계 기준 통화는 영국 파운드",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — World currency",
+        "source_url": "https://en.wikipedia.org/wiki/World_currency",
+        "published": "2026-12-08",
+        "checked_at": "2026-12-09",
+        "quote": "Before 1944, the world reference currency was the United Kingdom's sterling",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "1944년 브레튼우즈 회의에서 달러 중심 체제 수립",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — World currency",
+        "source_url": "https://en.wikipedia.org/wiki/World_currency",
+        "published": "2026-12-08",
+        "checked_at": "2026-12-09",
+        "quote": "The US dollar became the world's principal reserve currency under the Bretton Woods system in 1944",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 3,
+        "text": "1971년 금 태환 중단 후에도 달러 지배력 지속",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — World currency",
+        "source_url": "https://en.wikipedia.org/wiki/World_currency",
+        "published": "2026-12-08",
+        "checked_at": "2026-12-09",
+        "quote": "The Bretton Woods gold-convertibility system ended in 1971... the dollar nevertheless remained the dominant global reserve currency",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 4,
+        "text": "2024년 달러 외환보유고 비중 58%",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — World currency",
+        "source_url": "https://en.wikipedia.org/wiki/World_currency",
+        "published": "2026-12-08",
+        "checked_at": "2026-12-09",
+        "quote": "In 2024, the US dollar still accounted for 58% of the world's reserve currencies, while the euro accounted for 20%",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 5,
+        "text": "미국 경제력이 파운드 공백을 메워 기축통화 자리 차지",
+        "kind": "interpretation",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 기축 통화",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%B6%95_%ED%86%B5%ED%99%94",
+        "published": "2026-11-03",
+        "checked_at": "2026-12-09",
+        "quote": "달러는 미국의 국내 통화이며 미국의 절대적으로 우세한 경제력을 배경으로 하여 유통되고 있을 뿐이다",
+        "verified": true,
+        "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+      }
+    ],
+    "eval": {
+      "chars": 210,
+      "est_seconds": 38.9,
+      "scenes": 6,
+      "avg_new_tokens_per_scene": 7.2,
+      "max_scene_similarity": 0.17,
+      "visual_mix": {
+        "photo": 1,
+        "compare": 1,
+        "text": 2,
+        "steps": 1,
+        "stat": 1
+      },
+      "target_seconds_declared": 40
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "달러 기축통화 기원은 금본위제가 아님",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 기축 통화",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%B6%95_%ED%86%B5%ED%99%94",
+      "published": "2026-11-03",
+      "checked_at": "2026-12-09",
+      "quote": "달러는 미국의 국내 통화이며 미국의 절대적으로 우세한 경제력을 배경으로 하여 유통되고 있을 뿐이다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "1944년 이전 세계 기준 통화는 영국 파운드",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — World currency",
+      "source_url": "https://en.wikipedia.org/wiki/World_currency",
+      "published": "2026-12-08",
+      "checked_at": "2026-12-09",
+      "quote": "Before 1944, the world reference currency was the United Kingdom's sterling",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "1944년 브레튼우즈 회의에서 달러 중심 체제 수립",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — World currency",
+      "source_url": "https://en.wikipedia.org/wiki/World_currency",
+      "published": "2026-12-08",
+      "checked_at": "2026-12-09",
+      "quote": "The US dollar became the world's principal reserve currency under the Bretton Woods system in 1944",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 3,
+      "text": "1971년 금 태환 중단 후에도 달러 지배력 지속",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — World currency",
+      "source_url": "https://en.wikipedia.org/wiki/World_currency",
+      "published": "2026-12-08",
+      "checked_at": "2026-12-09",
+      "quote": "The Bretton Woods gold-convertibility system ended in 1971... the dollar nevertheless remained the dominant global reserve currency",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 4,
+      "text": "2024년 달러 외환보유고 비중 58%",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — World currency",
+      "source_url": "https://en.wikipedia.org/wiki/World_currency",
+      "published": "2026-12-08",
+      "checked_at": "2026-12-09",
+      "quote": "In 2024, the US dollar still accounted for 58% of the world's reserve currencies, while the euro accounted for 20%",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 5,
+      "text": "미국 경제력이 파운드 공백을 메워 기축통화 자리 차지",
+      "kind": "interpretation",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 기축 통화",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%B6%95_%ED%86%B5%ED%99%94",
+      "published": "2026-11-03",
+      "checked_at": "2026-12-09",
+      "quote": "달러는 미국의 국내 통화이며 미국의 절대적으로 우세한 경제력을 배경으로 하여 유통되고 있을 뿐이다",
+      "verified": true,
+      "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "surprising_fact"
+  },
+  "updated_at": "2026-12-09T16:10:58Z",
+  "pack": {
+    "topic": {
+      "title": "기축통화",
+      "wiki_title": "기축통화",
+      "category": "환율달러",
+      "source": "seed",
+      "angle": "공식 설명이 말하지 않는 것",
+      "score": 0.7684,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.929,
+        "evidence": 0.6,
+        "performance": 1.663,
+        "stimulus": 0.35,
+        "explore": 0.316
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.93 · 근거 0.60 · 성과prior 1.66(n=2) · 탐색 0.32 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.8244,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 0.929,
+          "evidence": 1.0,
+          "performance": 1.663,
+          "stimulus": 0.35,
+          "explore": 0.316
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 0.93 · 근거 1.00 · 성과prior 1.66(n=2) · 탐색 0.32 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 기축 통화",
+        "url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%B6%95_%ED%86%B5%ED%99%94",
+        "published": "2026-11-03",
+        "fetched_at": "2026-12-09",
+        "text": "기축 통화(基軸通貨, world currency)는 외환 시장에서 삼각 거래를 할 때 매개로 이용되는 통화, 즉 통화 사이의 교환 수단이 되는 통화를 말한다. 외환시장에서 모든 개별 통화를 직접 거래하는 시장이 마련되어 있지 않아 외환거래시 제3의 통화를 매개로 교차환율에 의하여 외환거래가 이루어진다. 이 때 외환거래의 매개가 되는 제3의 통화가 기축통화이다.\n\n개요\n현행 IMF 체제하에서는 미 달러가 국제통화로서 금과 함께 널리 국제간의 결제에 쓰이고 있다. 본래 달러는 미국의 국내 통화이며 미국의 절대적으로 우세한 경제력을 배경으로 하여 유통되고 있을 뿐이다. 그랬던 것이 미국의 경제적 지위의 후퇴와 달러 위기, 국제 유동성의 부족에서 참된 국제통화를 희망하는 여론이 높아지게 되었다. 전후의 국제 통화제도를 둘러싸고 케인스안과 화이트안이 대립해 방코르로 불리는 세계통화 창출을 골자로 한 케인스안은 폐기되고, 더욱이 채택된 화이트안에서도 유니타스라는 새로운 통화에 대해서는 기각되고 말았다. 그런데 트리판 교수에 의해 다시금 방코르를 채택하자는 논의가 일어나 세계통화 문제가 주목되게 되었다.\n\n역사\n\n스페인 달러(17세기 ~ 19세기)\n17세기와 18세기에 스페인 은화가 아메리카 대륙 서쪽에서 유럽 대륙 동쪽까지 널리 사용된 것이 세계 최초의 기축 통화 형성이라고 여겨진다. 스페인의 정치적 우위와 대서양과 태평양을 아우르는 스페인 상업로 그리고 정제된 은화의 품질이 2세기에 거쳐 국제적으로 스페인 은화를 결제수단으로 통용되도록 만들었다. 필리핀, 미크로네시아, 괌 그리고 캐롤라인 군도 같은 스페인의 아시아 식민지와 중국 그리고 다른 동남아시아에서는 19세기 중반까지 법정통화로 통용되었다.\n\n금본위제(19세기 ~ 20세기)\n금본위제는 화폐의 가치를 금의 가치로 나타내는 것이다. 금 본위 제도는 제1차 세계 대전 후 금지금본위제의 형태로 많은 나라에서 채용되었다. 금 본위 제도는 최초로 1819년 영국에 의해서 시작되었으며 제1차 세계대전이 일어나기 전까지 안정적으로 유지되었다.\n\n영국 파운드화\n\n미국 달러화\n달러는 현재 가장 중요시 되는 기축통화이며, 전 세계 무역 결제 수단의 가장 큰 부분을 차지한다.\n\n유로화\n예전의 기축통화는 독일 마르크화, 프랑스 프랑화였는데, 이를 유로화가 계승했다.\n\n일본 엔화\n일본의 ¥(엔)이다. 안전자산으로 여겨지며, 글로벌 경제가 둔화되는 상황에서 엔화 가치가 오르는 경향이 많다.\n\n같이 보기\n주요 통화 - 세계 5대 주요 통화($,€,£,¥ )\n\n각주",
+        "lang": "ko",
+        "wiki_title": "기축 통화",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — World currency",
+        "url": "https://en.wikipedia.org/wiki/World_currency",
+        "published": "2026-12-08",
+        "fetched_at": "2026-12-09",
+        "text": "A world currency, supranational currency, or global currency is a currency that is widely used in international finance or in international trade to price goods or other transactions. It is generally a currency which is stable in terms of inflation and has a high demand on the foreign exchange market. Greek and Roman coins were the first world currency, followed by Dutch guilders in the early 17th century, Spanish dollars through 19th century, and the pound sterling through the early 20th century. The US dollar became the world's principal reserve currency under the Bretton Woods system in 1944. The Bretton Woods gold-convertibility system ended in 1971, and the Jamaica Accords of 1976 formalized the transition to a floating exchange-rate system. The dollar nevertheless remained the dominant global reserve currency and continues to hold that role today. \nFollowing the 2008 financial crisis, there have been international efforts to move away from the US dollar as a reserve currency, slightly reducing its role as world currency. In 2024, the US dollar still accounted for 58% of the world's reserve currencies, while the euro accounted for 20%. The yen, pound sterling, Canadian dollar, Australian dollar and renminbi accounted for the remainder.\n\nHistory\nAccording to Barry Eichengreen, Greek and Roman coins were the first world currencies.\n\nFirst European Banknotes (17th century)\nThe first European banknotes were issued in 1661 by Stockholms Banco. Founded by Johan Palmstruch, it was a predecessor of Sweden's central bank Sveriges Riksbank. As commercial activity and trade shifted northward in 17th century Europe, deposits at and notes issued by the Bank of Amsterdam denominated in Dutch guilders became the means of payment for much trade in the western world.\n\nSpanish dollar (17th – 19th centuries)\n\nIn the 17th and 18th centuries, the use of silver Spanish dollars or eight-real coins, also known as \"pieces of eight\", extended from the Spanish territories in the Americas westwards to Asia and eastwards to Europe. This then formed the first worldwide currency. Spain's political supremacy on the world stage, the importance of Spanish commercial routes across the Atlantic and the Pacific, and the coin's quality and purity of silver helped it become internationally accepted for about three centuries. It was legal tender in Spain's Pacific territories of Philippines, Guam and Micronesia, and later in China and other Southeast Asian countries, until the mid-19th century. In the Americas it was legal tender in all of South and Central America (except Brazil) and in the US and Canada until the 19th century. The Spanish dollar was legal tender in the United States until the Coinage Act of 1857. In Europe it was legal tender in the Iberian Peninsula, as well as most of Italy including Milan, the Kingdom of Naples, Sicily and Sardinia; in the Franche-Comté (France); and in the Spanish Netherlands. It was also used in other European states including the Austrian Habsburg territories.\nAfter Mexican Independence in 1821, the Spanish dollar continued to be used in many parts of the Americas, together with the Mexican Peso from the 1860s onward. The Mexican peso, the US dollar, and the Canadian dollar all trace their origins back to the Spanish dollar. This also includes the use of the caduceus sign ($), also known as the dollar sign.\n\nSterling\nBefore 1944, the world reference currency was the United Kingdom's sterling. The transition between sterling and United States dollar and its impact for central banks was described recently.\n\nU.S. dollar\n\nIn the period following the Bretton Woods Conference of 1944, exchange rates around the world were pegged to the United States dollar, which could be exchanged for a fixed amount of gold. This reinforced the dominance of the US dollar as a global currency.\nSince the collapse of the fixed exchange rate regime and the gold standard and the institution of floating exchange rates following the Smithsonian Agreement in 1971, most currencies around the world have no longer been pegged to the United States dollar. However, as the United States has the world's largest economy, most international transactions continue to be conducted with the United States dollar, and it has remained the de facto world currency. According to Robert Gilpin in Global Political Economy: Understanding the International Economic Order (2001): \"Somewhere between 40 and 60 percent of international financial transactions are denominated in dollars. For decades the dollar has also been the world's principal reserve currency; in 1996, the dollar accounted for approximately two-thirds of the world's foreign exchange reserves\", as compared to about one-quarter held in euros (see Reserve Currency).\nSome of the world's currencies are still pegged to the dollar. Some countries, such as Ecuador, El Salvador, and Panama, have gone even further and eliminated their own currency (see dollarization) in favor of the United States dollar.\nOnly two serious challengers to the status of the United States dollar as a world currency have arisen. During the 1980s, the Japanese yen became increasingly used as an international currency, but that usage diminished with the Japanese recession in the 1990s. More recently, the euro has increasingly competed with the United States dollar in international finance.\n\nEuro\nThe euro inherited its status as a major reserve currency from the German mark (DM) and its contribution to official reserves has increased as banks seek to diversify their reserves and trade in the eurozone expands.\nAs of December 2006, the euro surpassed the dollar in the combined value of cash in circulation. The value of euro notes in circulation has risen to more than €610 billion, equivalent to US$800 billion at the exchange rates at the time. A 2016 report by the World Trade Organization shows that the world's energy, food and services trade are made 60% with US dollar and 40% by euro.\n\nRecent proposals (21st century)\n\nGovernmental\nEnlargement (diversification) of the list of currencies used as reserve ones, based on agreed measures to promote the development of major regional financial centers. In this context, we should consider possible establishment of specific regional mechanisms which would contribute to reducing volatility of exchange rates of such reserve currencies.\nIntroduction of a supra-national reserve currency to be issued by international financial institutions.",
+        "lang": "en",
+        "wiki_title": "World currency",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:The universal currency. (15785184470).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/The_universal_currency._%2815785184470%29.jpg/1920px-The_universal_currency._%2815785184470%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/The_universal_currency._%2815785184470%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:The_universal_currency._(15785184470).jpg",
+        "width": 4000,
+        "height": 3000,
+        "license": "CC BY 2.0",
+        "artist": "Billie Grace Ward from New York, USA",
+        "caption": "No matter where you are on Earth, you're spending time.Author lived somewhere in 236-250 West 64th Street, Manhattan",
+        "id": "P1"
+      },
+      {
+        "file": "File:Maharlika Nation Executive Order 2024-005 - page1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Maharlika_Nation_Executive_Order_2024-005_-_page1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Maharlika_Nation_Executive_Order_2024-005_-_page1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Maharlika_Nation_Executive_Order_2024-005_-_page1.jpg",
+        "width": 1654,
+        "height": 2337,
+        "license": "CC BY 4.0",
+        "artist": "Baeamala",
+        "caption": "EXECUTIVE ORDER NO. 2024-005: AN ORDER DECLARING THE APPROVAL TO RELEASE THE HUMANITARIAN CURRENCY BOTH PHYSICAL “GOLDEN ZION” AND DIGITAL “MAHARLIKAN GOLDEN ZI",
+        "id": "P2"
+      },
+      {
+        "file": "File:Maharlika Nation Executive Order 2024-005 - page2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Maharlika_Nation_Executive_Order_2024-005_-_page2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Maharlika_Nation_Executive_Order_2024-005_-_page2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Maharlika_Nation_Executive_Order_2024-005_-_page2.jpg",
+        "width": 1654,
+        "height": 2337,
+        "license": "CC BY 4.0",
+        "artist": "Baeamala",
+        "caption": "EXECUTIVE ORDER NO. 2024-005: AN ORDER DECLARING THE APPROVAL TO RELEASE THE HUMANITARIAN CURRENCY BOTH PHYSICAL “GOLDEN ZION” AND DIGITAL “MAHARLIKAN GOLDEN ZI",
+        "id": "P3"
+      },
+      {
+        "file": "File:World currencies past and present.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/World_currencies_past_and_present.jpg/1920px-World_currencies_past_and_present.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/World_currencies_past_and_present.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:World_currencies_past_and_present.jpg",
+        "width": 4608,
+        "height": 3456,
+        "license": "CC0",
+        "artist": "The People's Internet",
+        "caption": "A set of past and present world currencies in a pile, entirely encompassed by the camera field of view",
+        "id": "P4"
+      },
+      {
+        "file": "File:001 International money collection - various currencies displayed in a hotel reception in South Korea.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/001_International_money_collection_-_various_currencies_displayed_in_a_hotel_reception_in_South_Korea.jpg/1920px-001_International_money_collection_-_various_currencies_displayed_in_a_hotel_reception_in_South_Korea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/001_International_money_collection_-_various_currencies_displayed_in_a_hotel_reception_in_South_Korea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:001_International_money_collection_-_various_currencies_displayed_in_a_hotel_reception_in_South_Korea.jpg",
+        "width": 2160,
+        "height": 2880,
+        "license": "CC BY 3.0",
+        "artist": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+        "caption": "International money collection. Paper banknotes of various world currencies displayed in a hotel reception area in South Korea. Global currency showcase of diff",
+        "id": "P5"
+      },
+      {
+        "file": "File:001 World banknote display - global currency collection in a hotel in South Korea.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/001_World_banknote_display_-_global_currency_collection_in_a_hotel_in_South_Korea.jpg/1920px-001_World_banknote_display_-_global_currency_collection_in_a_hotel_in_South_Korea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/001_World_banknote_display_-_global_currency_collection_in_a_hotel_in_South_Korea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:001_World_banknote_display_-_global_currency_collection_in_a_hotel_in_South_Korea.jpg",
+        "width": 2160,
+        "height": 2880,
+        "license": "CC BY 3.0",
+        "artist": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+        "caption": "Global money collection. Paper banknotes of various countries, world currencies displayed in a hotel reception area in South Korea. Global currency showcase of ",
+        "id": "P6"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-09T16:09:01Z"
+  }
+}

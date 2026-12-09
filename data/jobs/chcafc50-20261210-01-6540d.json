@@ -1,0 +1,360 @@
+{
+  "id": "chcafc50-20261210-01-6540d",
+  "channel": "도개",
+  "status": "NEEDS_REVIEW",
+  "created_at": "2026-12-09T16:03:01Z",
+  "topic": {
+    "title": "보안",
+    "wiki_title": "보안",
+    "category": "첨단기술",
+    "source": "google_trends_kr",
+    "views": 0,
+    "fit": 0.8,
+    "angle": "공인인증서 의무화 폐지(2020) 이후, 금융·행정·의료 분야에서 '간편인증·마이데이터·패스키'가 재편한 인증 생태계",
+    "score": 0.8476,
+    "components": {
+      "interest": 0.7,
+      "fit": 0.8,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 2.229,
+      "stimulus": 0.35,
+      "explore": 0.312
+    },
+    "explain": "관심 0.70 · 적합 0.80 · 신선도 1.00 · 근거 0.60 · 성과prior 2.23(n=2) · 탐색 0.31 · 자극 0.35",
+    "evidence": 0.867,
+    "rescored": {
+      "score": 0.885,
+      "components": {
+        "interest": 0.7,
+        "fit": 0.8,
+        "novelty": 1.0,
+        "evidence": 0.867,
+        "performance": 2.229,
+        "stimulus": 0.35,
+        "explore": 0.312
+      },
+      "explain": "관심 0.70 · 적합 0.80 · 신선도 1.00 · 근거 0.87 · 성과prior 2.23(n=2) · 탐색 0.31 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-09T16:03:01Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-09T16:03:01Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-09T16:03:42Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "NEEDS_REVIEW",
+      "at": "2026-12-09T16:05:53Z",
+      "note": "script: LLMValidationError: JSON 응답을 얻지 못했습니다: 장면 3 나레이션에 알파벳이 있음(한글로 풀어 쓸 것): 영어 'secure'는 16세기 라틴어 '세큐루스'에서 나왔는데, '세'"
+    }
+  ],
+  "attempts": {
+    "script": 1
+  },
+  "error": {
+    "stage": "script",
+    "class": "content_quality",
+    "message": "LLMValidationError: JSON 응답을 얻지 못했습니다: 장면 3 나레이션에 알파벳이 있음(한글로 풀어 쓸 것): 영어 'secure'는 16세기 라틴어 '세큐루스'에서 나왔는데, '세'",
+    "at": "2026-12-09T16:05:53Z"
+  },
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "surprising_fact",
+      "first_line": "공인인증서가 사라진 건 보안이 약해져서가 아닙니다",
+      "screen_text": "폐지의 진짜 이유",
+      "title": "공인인증서 폐지, 보안 때문 아니었음",
+      "promise": "20년 독점 체제가 무너진 행정·기술적 진짜 이유를 알려드립니다",
+      "evidence_quote": "보안은 피해발생의 원인이 ‘인간의 행위‘라는 점에서 안전이라는 개념과 구분된다",
+      "eval": {
+        "score": 1.0546,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.91,
+          "type_variety": 0.3
+        },
+        "experiment_bonus": 0.12
+      }
+    },
+    "candidates": [
+      {
+        "type": "surprising_fact",
+        "first_line": "공인인증서가 사라진 건 보안이 약해져서가 아닙니다",
+        "screen_text": "폐지의 진짜 이유",
+        "title": "공인인증서 폐지, 보안 때문 아니었음",
+        "promise": "20년 독점 체제가 무너진 행정·기술적 진짜 이유를 알려드립니다",
+        "evidence_quote": "보안은 피해발생의 원인이 ‘인간의 행위‘라는 점에서 안전이라는 개념과 구분된다",
+        "eval": {
+          "score": 1.0546,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 0.3
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "내 건강·금융 데이터, 이젠 '내 허락' 없인 아무도 못 씁니다",
+        "screen_text": "데이터 주권 복귀",
+        "title": "마이데이터로 바뀐 데이터 손익 계산서",
+        "promise": "기관·플랫폼이 독점하던 데이터 통제권이 개인에게 넘어온 메커니즘을 설명합니다",
+        "evidence_quote": "신원 관리 – 적절한 개인이 적절한 시기에 적절한 이유로 적절한 자원에 접근할 수 있도록 하는 것",
+        "eval": {
+          "score": 0.9674,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.97,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "해킹 피해 99%는 '비밀번호 도용'인데, 패스키는 비밀번호가 없습니다",
+        "screen_text": "비번 없는 로그인",
+        "title": "비밀번호 없는 시대, 패스키가 막는 99%",
+        "promise": "자격증명 탈취 공격을 원천 차단하는 공개키 암호 방식의 수치를 확인하세요",
+        "evidence_quote": "취약점 공격 (Exploit, 명사) – 보안 시스템(주로 사이버 보안 시스템)의 취약성을 이용하는 수단",
+        "eval": {
+          "score": 0.8795,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "액티브엑스 20년 vs 패스키 1년, 보안 강도는 역전됐습니다",
+        "screen_text": "20년 vs 1년 비교",
+        "title": "공인인증서 vs 패스키, 무엇이 다를까",
+        "promise": "플러그인 의존하던 구 구조와 기기 내장 인증의 결정적 차이를 비교합니다",
+        "evidence_quote": "컴퓨터 보안의 수단에는 시스템의 물리 보안과 그 안에 보관된 정보 보안이 포함된다",
+        "eval": {
+          "score": 0.879,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "problem_solution",
+        "first_line": "공공·금융·의료마다 다른 인증, '하나의 키'로 풀렸습니다",
+        "screen_text": "통합 인증의 완성",
+        "title": "간편인증·패스키로 끝난 다중 인증 지옥",
+        "promise": "분절됐던 인증 체계가 FIDO·패스키 표준으로 어떻게 통합됐는지 보여드립니다",
+        "evidence_quote": "접근 제어 – 장소나 기타 자원에 대한 접근을 선택적으로 제한하는 것",
+        "eval": {
+          "score": 0.8092,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 0.4,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "여권 안 칩처럼, 당신 폰에도 '보안 칩'이 따로 있습니다",
+        "screen_text": "폰 속 숨은 보안칩",
+        "title": "간편인증·패스키, 폰 하드웨어가 지킨다",
+        "promise": "소프트웨어 아닌 '신뢰실행환경(TEE)' 하드웨어가 키를 지키는 원리를 공개합니다",
+        "evidence_quote": "컴퓨터 보안의 수단에는 시스템의 물리 보안과 그 안에 보관된 정보 보안이 포함된다",
+        "eval": {
+          "score": 0.8087,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 0.4,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": null,
+  "claims": [],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "surprising_fact"
+  },
+  "updated_at": "2026-12-09T16:05:53Z",
+  "pack": {
+    "topic": {
+      "title": "보안",
+      "wiki_title": "보안",
+      "category": "첨단기술",
+      "source": "google_trends_kr",
+      "views": 0,
+      "fit": 0.8,
+      "angle": "공인인증서 의무화 폐지(2020) 이후, 금융·행정·의료 분야에서 '간편인증·마이데이터·패스키'가 재편한 인증 생태계",
+      "score": 0.8476,
+      "components": {
+        "interest": 0.7,
+        "fit": 0.8,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 2.229,
+        "stimulus": 0.35,
+        "explore": 0.312
+      },
+      "explain": "관심 0.70 · 적합 0.80 · 신선도 1.00 · 근거 0.60 · 성과prior 2.23(n=2) · 탐색 0.31 · 자극 0.35",
+      "evidence": 0.867,
+      "rescored": {
+        "score": 0.885,
+        "components": {
+          "interest": 0.7,
+          "fit": 0.8,
+          "novelty": 1.0,
+          "evidence": 0.867,
+          "performance": 2.229,
+          "stimulus": 0.35,
+          "explore": 0.312
+        },
+        "explain": "관심 0.70 · 적합 0.80 · 신선도 1.00 · 근거 0.87 · 성과prior 2.23(n=2) · 탐색 0.31 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 보안",
+        "url": "https://ko.wikipedia.org/wiki/%EB%B3%B4%EC%95%88",
+        "published": "2026-11-03",
+        "fetched_at": "2026-12-09",
+        "text": "보안(保安)은 잠재적 위해(또는 기타 원치 않는 강제)로부터의 보호 또는 그에 대한 복원력을 의미한다. 보안의 수혜자(기술적으로 참조 대상)는 개인이나 사회 집단, 사물과 제도, 생태계 또는 원치 않는 변화에 취약한 기타 모든 실체나 현상이 될 수 있다.\n\n보안은 주로 적대 세력으로부터의 보호를 의미하지만, 그 외에도 광범위한 의미를 지닌다. 예를 들어 위해가 없는 상태(예: 결핍으로부터의 자유), 필수적인 재화의 존재(예: 식량 안보), 잠재적 손상이나 위해에 대한 복원력(예: 견고한 기초), 비밀 유지(예: 보안 전화 회선), 격리(예: 보안실 또는 유치장), 그리고 마음의 상태(예: 정서적 안정) 등이 있다.\n보안은 감정이면서 동시에 현실의 상태이다. 실제로 안전하지 않은데도 보안이 유지되고 있다고 느낄 수 있으며, 반대로 안전한데도 불안을 느낄 수도 있다. 이러한 구분은 영어권에서 명확하게 표현되지 않는 경우가 많다.\n이 용어는 또한 보안을 제공하는 행위나 시스템(보안 회사, 보안 경찰, 보안군, 보안 서비스, 보안 기관, 경비원, 사이버 보안 시스템, 보안 카메라, 원격 경비)을 지칭하는 데도 사용된다. 보안은 물리적일 수도 있고 가상적일 수도 있다.\n일반적으로 보안은 피해발생의 원인이 ‘인간의 행위‘라는 점에서 안전이라는 개념과 구분된다. 이러한 특성에도 불구하고 아직 한국 내에서는 두 용어를 크게 구분하지 않고 혼용하여 쓰는 경향이 있다.\n\n어원\n'secure'(안전한, 보안이 철저한)라는 단어는 16세기에 영어에 등장했다. 이는 걱정으로부터의 자유를 의미하는 라틴어 'securus'에서 유래했으며, 'se'(~이 없는)와 'cura'(걱정, 불안)의 합성어이다.\n\n개요\n\n참조 대상\n보안 참조 대상은 보안 정책이나 담론의 중심이 되는 대상을 말한다. 예를 들어, 참조 대상은 보안 정책이나 시스템의 잠재적 수혜자(또는 피해자)가 될 수 있다.\n보안 참조 대상은 개인이나 사회 집단, 사물, 제도, 생태계, 또는 주변 환경의 힘에 의해 원치 않는 변화를 겪기 쉬운 기타 모든 현상이 될 수 있다. 해당 참조 대상은 여러 참조 대상이 결합된 형태일 수 있는데, 예를 들어 국민 국가가 수많은 개별 시민으로 구성되는 것과 같다.\n\n문맥\n보안 문맥은 보안 참조 대상과 그 환경 사이의 관계를 의미한다. 이러한 관점에서 보안과 불안정은 우선 환경이 참조 대상에 유익한지 아니면 적대적인지에 따라 달라지며, 또한 참조 대상이 생존하고 번영하기 위해 환경에 대응할 수 있는 능력이 어느 정도인지에 따라 달라진다.\n\n역량\n참조 대상이 보안을 확보하기 위해 사용하는 수단(또는 제공받는 수단)은 매우 다양하다. 예를 들면 다음과 같다:\n\n환경에 강제적인 힘을 투사할 수 있는 능력을 포함한 강제적 역량(예: 항공모함, 권총, 화기)\n보호 시스템(예: 잠금장치, 울타리, 벽, 바이러스 검사 소프트웨어, 대공 방어 시스템, 갑주)\n경보 시스템(예: 알람, 레이더)\n불안정이 발생하는 것을 방지하기 위한 외교적 및 사회적 행동(예: 갈등 예방 및 전환 전략)\n지속적인 경제적, 물리적, 생태적 보안 조건을 조성하기 위한 정책(예: 경제 개혁, 생태 보호, 점진적 비군사화, 군사화)\n\n효과\n보안을 제공하기 위한 모든 행동은 여러 가지 효과를 가질 수 있다. 어떤 행동은 문맥 내의 여러 또는 모든 보안 참조 대상의 보안을 강화하는 폭넓은 이익을 줄 수 있다. 반면, 그 행동이 일시적으로만 효과가 있거나, 한 참조 대상의 이익을 위해 다른 참조 대상의 희생을 강요하거나, 완전히 효과가 없거나 오히려 역효과를 낼 수도 있다.\n\n논쟁적 접근 방식\n보안에 대한 접근 방식은 논쟁의 대상이며 토론의 주제가 된다. 예를 들어, 국가안전보장 전략에 관한 논쟁에서 일부는 보안이 적대적인 환경에서 보안 참조 대상을 보호하기 위해 보호 및 강제 역량을 개발하는 것에 주로 달려 있다고 주장한다(그리고 잠재적으로 그 힘을 환경에 투사하여 전략적 우위를 점하는 것까지 포함한다). 다른 이들은 보안이 공평한 관계가 발전할 수 있는 조건을 구축하는 것에 주로 달려 있다고 주장하는데, 이는 행위자 간의 적대감을 줄이고, 근본적인 욕구가 충족되도록 보장하며, 이해관계의 차이가 효과적으로 협상될 수 있도록 함으로써 이루어진다.\n\n보안 문맥 (예시)\n다음 표는 보안 문제가 두드러지게 나타나는 주요 영역들을 보여준다.\n\n보안 문맥의 범위는 다음과 같은 사례들로 설명할 수 있다(가나다순).\n\n컴퓨터 보안\n\n사이버 보안 또는 IT 보안으로도 알려진 컴퓨터 보안은 컴퓨터 및 스마트폰과 같은 컴퓨팅 장치뿐만 아니라 사설 및 공용 네트워크, 인터넷과 같은 컴퓨터 망의 보안을 의미한다. 대부분의 사회에서 컴퓨터 시스템에 대한 의존도가 높아짐에 따라 이 분야의 중요성이 커지고 있다. 이는 하드웨어, 소프트웨어, 데이터, 사람, 그리고 시스템에 접속하는 절차의 보호와 관련이 있다. 컴퓨터 보안의 수단에는 시스템의 물리 보안과 그 안에 보관된 정보 보안이 포함된다.\n\n기업 보안\n\n기업 보안은 간첩 행위, 절도, 손상 및 기타 위협에 대한 기업의 복원력을 의미한다. IT 시스템에 대한 의존도가 높아지고 기업의 물리적 존재가 여러 국가에 걸쳐 고도로 분산됨에 따라 기업의 보안은 더욱 복잡해졌으며, 여기에는 기업에 적대적이거나 급격히 적대적으로 변할 수 있는 환경도 포함된다.\n\n환경 보안\n\n생태 보안으로도 알려진 환경 보안은 생태계와 생물권의 온전함, 특히 (인간의 삶을 포함한) 생물 다양성을 유지할 수 있는 능력과 관련된 보안을 의미한다. 인간에 의한 생태계 파괴의 영향이 커짐에 따라 생태계 보안은 더 많은 관심을 받고 있다.\n\n가정 보안\n\n가정 보안은 보통 주거지로 사용되는 자산에 사용되는 보안 시스템(일반적으로 문, 잠금장치, 경보 시스템, 조명, 울타리 포함)과 개인적인 보안 관행(문 잠금 확인, 경보 활성화, 창문 닫기 등)을 의미한다.\n\n인간 안전\n\n인간 안전은 자신을 보호하려는 국민 국가의 권리에 대한 전통적인 강조에 대응하여 나타난 새로운 패러다임으로, 사람(개인 및 공동체) 보안의 최우선성에 초점을 맞춘다. 이 개념은 \"자유와 존엄 속에서 살 권리\"를 강조하고 \"모든 개인, 특히 취약한 사람들이 공포로부터의 자유와 결핍으로부터의 자유를 누릴 자격이 있음\"을 인정한 유엔 총회에 의해 지지받고 있다.\n\n정보 보안\n\n정보 보안은 모든 형태의 정보 보안을 의미한다. 구두, 서면, 디지털, 네트워크, 기술 및 절차적 형태의 정보는 모두 정보 보안 관리 체계에서 다뤄질 수 있는 사례들이다. 따라서 컴퓨터 보안, IT 보안, ICT 보안 및 네트워크 보안은 모두 정보 보안의 하위 도메인이다.\n\n국가안전보장\n\n국가안전보장은 국민, 경제, 제도를 포함한 국민 국가의 보안을 의미한다. 실제로 국가 정부는 외교, 경제력, 군사적 역량을 포함한 광범위한 수단에 의존한다.\n\n자원 안보\n\n\"자원 안보\"는 재화의 생산과 인간의 욕구 충족에 필요한 자재 공급이 미래에도 안정적으로 유지될 수 있도록 보장하려는 정치적 및 상업적 목표를 의미한다. 이는 물, 에너지, 식량, 산업용 원재료와 같은 자원의 공급을 세계적인 고갈 위험과 무역 제한, 정부 또는 테러범의 간섭, 또는 시장 실패로 인한 국가적 공급 위험으로부터 보호하는 것을 포함한다. 희토류와 같은 핵심 원자재가 자원 안보 계획의 중요한 초점이지만, 자원 안보는 더 넓은 범위의 자원을 포괄한다. 안전하고 영양가 있는 식량에 대한 안정적인 공급과 접근을 보장하는 식량 안전 보장과 에너지 안보는 자원 안보의 중요한 측면이다. 식량 안보는 세계 인구가 증가하고 과도한 사용과 기후변화로 인해 생산 가능한 토지가 감소함에 따라 그 중요성이 커지고 있다.\n\n영국 정부는 2012년 3월 \"가치 있는 자원 최대한 활용하기\"라는 부제의 잉글랜드 자원 안보 실행 계획을 발표했다. 이는 영국 산업 연맹(CBI) 및 공학 고용주 연맹(EEF)과 같은 기업 및 기업 지도자들의 우려와 영국 하원 과학 기술 위원회의 연구에 대응한 것이었다. 이 실행 계획은 부처 간 협력 이니셔티브였으며, 환경식품농무부(DEFRA)가 기업 문의의 주된 접구로서 주도적인 역할을 맡았다.\n\n정부와 기업의 우려는 에너지 안보와 식량 안보 조치에 의해 이미 다루어지지 않은 것들에 집중하면서 \"다양한 재생 가능 및 비재생 가능 자원\"과 관련되었으며, 특히 공급 압박을 받는 특정 금속 및 자재의 공급 보호를 목표로 했다. 자원 부족에 대한 일반화된 공포는 부적절한 것으로 여겨졌다. 예를 들어, 당시 비즈니스혁신기술부 장관이었던 빈스 케이블은 2011년 12월 자원 관리에 대한 공공 정책적 접근에 대해 다음과 같이 언급했다.토머스 로버트 맬서스 목사가 인구 증가가 토지의 식량 공급 능력을 필연적으로 앞지를 것이라고 처음 예측한 지 200년이 넘었습니다. 그 이후 수년 동안 인간의 창의성과 새로운 무역로의 영향은 그의 예측이 틀렸음을 보여주었습니다. 물론 완전히는 아닙니다. 어류 고갈은 전형적인 맬서스적 문제이며 안타깝게도 일부 어업 자원에 돌이킬 수 없는 피해를 주고 있습니다. 향고래는 전기 이전의 세상을 밝히기 위한 고래기름 수요로 인해 멸종 위기까지 몰렸습니다. 하지만 대부분의 경우 자원에 대한 비관론은 빗나갔습니다.\n 마찬가지로 실행 계획은 일반적으로 \"자원 안보\" 문제가 자원의 \"희소성\"에 관한 것이 아니라 가용성, 공급 제약, 그리고 새로운 공급원을 확보하는 데 드는 잠재적인 재무적 및 환경적 비용에 관한 것이라고 명시하고 있다.\n영국 제조업체 대표 기구인 EEF(현재의 Make UK)는 2014년 '제조업을 위한 자재: 공급 보호'라는 보고서를 발행하고, 국가의 필수 자재 공급을 보호하기 위한 정부의 조치를 촉구했다. 보고서는 \"전략적 공급을 중국에 과도하게 의존하는 것\"을 핵심 문제로 꼽았다. EEF와 다른 파트너들은 정부 내의 \"자원 관리국\"이 \"정부 전체의 조치를 전략적으로 조정할 수 있을 것\"이라고 주장했다. 이 사무국은 비즈니스혁신기술부의 일부로 구성되어 자원 안보 위험에 대한 개요를 유지하게 될 것이었다.\n\n보안에 대한 인식\n무언가가 어느 정도로 '안전'한지 정확히 아는 것은 불가능하며 취약성을 측정하는 것이 불가피하기 때문에, 보안에 대한 인식은 종종 크게 달라진다. 예를 들어, 미국에서는 지진으로 인한 사망 공포가 흔하지만, 실제로는 욕실 바닥에서 미끄러져 죽는 사람이 더 많다. 또한 프랑스, 영국, 미국에서는 테러리즘으로 인한 사망자보다 집 안에서 파트너에 의해 살해당하는 여성이 훨씬 더 많다.\n인식의 또 다른 문제는 군대나 바이러스 검사 소프트웨어와 같은 보안 시스템의 존재 자체가 보안을 의미한다고 가정하는 일반적인 생각이다. 예를 들어, 한 장치에 두 개의 컴퓨터 보안 프로그램이 설치되어 있으면 서로 제대로 작동하지 못하게 방해할 수 있는데도, 사용자는 하나의 프로그램만 있을 때보다 두 배의 보호를 받는다고 생각할 수 있다.\n보안 연극은 보안 자체에 반드시 영향을 주지 않으면서 보안에 대한 인식을 바꾸는 조치들을 일컫는 비판적인 용어이다. 예를 들어, 경보 시스템이 있다고 광고하는 집과 같은 시각적인 보안 표시는 시스템이 제대로 작동하는지 여부와 관계없이 불법침입인을 저지할 수 있다. 마찬가지로, 테러 공격 이후 도시 거리에 군 병력을 증강 배치하는 것은 추가 공격의 위험을 줄이는지 여부와 관계없이 대중을 안심시키는 데 도움이 될 수 있다.\n\n반복되는 개념\n보안의 다양한 분야에서 특정한 개념들이 반복적으로 나타난다.\n\n접근 제어 – 장소나 기타 자원에 대한 접근을 선택적으로 제한하는 것.\n확신(Assurance) – 보안 조치가 예상대로 작동할 것이라는 신뢰의 표현.\n허가 – 정보 보안 및 일반적인 컴퓨터 보안, 특히 접근 제어와 관련하여 자원에 대한 접근 권한/특권을 지정하는 기능.\n암호 – 정보를 암호화하거나 복호화하여 이해할 수 없게 만드는 일련의 단계를 정의한 알고리즘.\n대응 조치(Countermeasure) – 행위나 시스템이 의도한 효과를 내지 못하도록 방지하는 수단.\n심층 방어(Defense in depth) – 더 넓은 범위의 보안 조치가 보안을 강화할 것이라는 생각.\n취약점 공격 (Exploit, 명사) – 보안 시스템(주로 사이버 보안 시스템)의 취약성을 이용하는 수단.\n신원 관리 – 적절한 개인이 적절한 시기에 적절한 이유로 적절한 자원에 접근할 수 있도록 하는 것.\n비밀번호 – 일반적으로 사용자의 신원을 확인하는 데 사용되는 문자열 형태의 비밀 데이터.\n복원력(Resilience) – 개인, 공동체, 국가 또는 시스템이 불리한 외부 힘에 저항할 수 있는 정도.\n위험성 – 손상, 위해 또는 손실로 이어질 수 있는 가능한 사건.\n보안 관리 – 조직의 자산(사람, 건물, 기계, 시스템 및 정보 자산 포함)을 식별하고, 이러한 자산을 보호하기 위한 정책 및 절차를 개발, 문서화 및 시행하는 것.\n보안 씰\n위협 – 위해의 잠재적 근원.\n취약성 – 외부의 힘에 의해 무언가가 변화(대개 원치 않는 방식으로)될 수 있는 정도.\n\n같이 보기\n\n안전\n평화\n위험성\n익명\n프라이버시\n\n각주\n\n내용주",
+        "lang": "ko",
+        "wiki_title": "보안",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Security",
+        "url": "https://en.wikipedia.org/wiki/Security",
+        "published": "2026-12-08",
+        "fetched_at": "2026-12-09",
+        "text": "Security is protection from, or resilience against, potential harm (or other unwanted coercion). Beneficiaries (technically referents) of security may be persons and social groups, objects and institutions, ecosystems, or any other entity or phenomenon vulnerable to unwanted change. \n\nSecurity mostly refers to protection from hostile forces, but it has a wide range of other senses: for example, as the absence of harm (e.g., freedom from want); as the presence of an essential good (e.g., food security); as resilience against potential damage or harm (e.g. secure foundations); as secrecy (e.g., a secure telephone line); as containment (e.g., a secure room or cell); and as a state of mind (e.g., emotional security).\nSecurity is both a feeling and a state of reality. One might feel secure when one is not actually so; or might feel insecure despite being safe. This distinction is usually not very clear to express in the English language.\nThe term is also used to refer to acts and systems whose purpose may be to provide security (security company, security police, security forces, security service, security agency, security guard, cyber security systems, security cameras, remote guarding). Security can be physical and virtual.\n\nEtymology\nThe word 'secure' entered the English language in the 16th century. It is derived from Latin securus, meaning freedom from anxiety: se (without) + cura (care, anxiety).\n\nOverview\n\nReferent\nA security referent is the focus of a security policy or discourse; for example, a referent may be a potential beneficiary (or victim) of a security policy or system.\nSecurity referents may be persons or social groups, objects, institutions, ecosystems, or any other phenomenon vulnerable to unwanted change by the forces of its environment. The referent in question may combine many referents in the same way that, for example, a nation-state is composed of many individual citizens.\n\nContext\nThe security context is the relationships between a security referent and its environment. From this perspective, security and insecurity depend first on whether the environment is beneficial or hostile to the referent and also on how capable the referent is of responding to their environment in order to survive and thrive.\n\nCapabilities\nThe means by which a referent provides for security (or is provided for) vary widely. They include, for example:\n\nCoercive capabilities, including the capacity to project coercive power into the environment (e.g., aircraft carriers, handguns, firearms);\nProtective systems (e.g., lock, fence, wall, antivirus software, air defence system, armour)\nWarning systems (e.g., alarm, radar)\nDiplomatic and social action intended to prevent insecurity from developing (e.g. conflict prevention and transformation strategies); and\nPolicy intended to develop the lasting economic, physical, ecological, and other conditions of security (e.g., economic reform, ecological protection, progressive demilitarization, militarization).\n\nEffects\nAny action intended to provide security may have multiple effects. An action may have a wide benefit, enhancing security for several or all security referents in the context; alternatively, the action may be effective only temporarily, benefit one referent at the expense of another, or be entirely ineffective or counterproductive.\n\nContested approaches\nApproaches to security are contested and the subject of debate. For example, in debate about national security strategies, some argue that security depends principally on developing protective and coercive capabilities in order to protect the security referent in a hostile environment (and potentially to project that power into its environment, and dominate it to the point of strategic supremacy). Others argue that security depends principally on building the conditions in which equitable relationships can develop, partly by reducing antagonism between actors, ensuring that fundamental needs can be met, and also ensuring that differences of interest can be negotiated effectively.\n\nSecurity contexts (examples)\nThe table shows some of the main domains where security concerns are prominent.\n\nThe range of security contexts is illustrated by the following examples (in alphabetical order):\n\nComputer security\n\nComputer security, also known as cybersecurity or IT security, refers to the security of computing devices such as computers and smartphones, as well as computer networks such as private and public networks, and the Internet. The field has growing importance due to the increasing reliance on computer systems in most societies. It concerns the protection of hardware, software, data, people, and also the procedures by which systems are accessed. The means of computer security include the physical security of systems and the security of information held on them.\n\nCorporate security\n\nCorporate security refers to the resilience of corporations against espionage, theft, damage, and other threats. The security of corporations has become more complex as reliance on IT systems has increased, and their physical presence has become more highly distributed across several countries, including environments that are, or may rapidly become, hostile to them.\n\nEnvironmental security\n\nEnvironmental security, also known as ecological security, refers to the integrity of ecosystems and the biosphere, particularly in relation to their capacity to sustain a diversity of life-forms (including human life). The security of ecosystems has attracted greater attention as the impact of ecological damage by humans has grown.\n\nHome security\n\nHome security normally refers to the security systems used on a property used as a dwelling (commonly including doors, locks, alarm systems, lighting, fencing); and personal security practices (such as ensuring doors are locked, alarms are activated, windows are closed etc.)\n\nHuman security\n\nHuman security is an emerging paradigm that, in response to traditional emphasis on the right of nation-states to protect themselves, has focused on the primacy of the security of people (individuals and communities). The concept is supported by the United Nations General Assembly, which has stressed \"the right of people to live in freedom and dignity\" and recognized \"that all individuals, in particular vulnerable people, are entitled to freedom from fear and freedom from want\".\n\nInformation security\n\nInformation security refers to the security of information in any form.",
+        "lang": "en",
+        "wiki_title": "Security",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:US Navy 090210-N-9671T-144 A port security boat patrols the waters near Kuwait Naval Base.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/US_Navy_090210-N-9671T-144_A_port_security_boat_patrols_the_waters_near_Kuwait_Naval_Base.jpg/1920px-US_Navy_090210-N-9671T-144_A_port_security_boat_patrols_the_waters_near_Kuwait_Naval_Base.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/US_Navy_090210-N-9671T-144_A_port_security_boat_patrols_the_waters_near_Kuwait_Naval_Base.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:US_Navy_090210-N-9671T-144_A_port_security_boat_patrols_the_waters_near_Kuwait_Naval_Base.jpg",
+        "width": 3128,
+        "height": 1881,
+        "license": "Public domain",
+        "artist": "U.S. Navy photo by Mass Communication Specialist 2nd Class Kenneth G. Takada",
+        "caption": "KUWAIT NAVAL BASE (Feb. 10, 2009) A port security boat assigned to Maritime Expeditionary Squadron (MSRON) 1 patrols the waters near Kuwait Naval Base. MSRON-1 ",
+        "id": "P1"
+      },
+      {
+        "file": "File:Armoured security hut at Islamabad International Airport.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Armoured_security_hut_at_Islamabad_International_Airport.jpg/1920px-Armoured_security_hut_at_Islamabad_International_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Armoured_security_hut_at_Islamabad_International_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Armoured_security_hut_at_Islamabad_International_Airport.jpg",
+        "width": 3472,
+        "height": 3417,
+        "license": "CC0",
+        "artist": "Pr0pulsion 123",
+        "caption": "An armoured security hut of the ASF at the entrance of the international departures section of Islamabad International Airport",
+        "id": "P2"
+      },
+      {
+        "file": "File:Satyajit Chowdhury with Roberto Mugavero President of OSDIFE CBRNe Security and Defense Observatory.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Satyajit_Chowdhury_with_Roberto_Mugavero_President_of_OSDIFE_CBRNe_Security_and_Defense_Observatory.jpg/1920px-Satyajit_Chowdhury_with_Roberto_Mugavero_President_of_OSDIFE_CBRNe_Security_and_Defense_Observatory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Satyajit_Chowdhury_with_Roberto_Mugavero_President_of_OSDIFE_CBRNe_Security_and_Defense_Observatory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Satyajit_Chowdhury_with_Roberto_Mugavero_President_of_OSDIFE_CBRNe_Security_and_Defense_Observatory.jpg",
+        "width": 6240,
+        "height": 4160,
+        "license": "CC0",
+        "artist": "Satyajitchy",
+        "caption": "Satyajit Chowdhury with Roberto Mugavero President of OSDIFE CBRNe Security and Defense Observatory",
+        "id": "P3"
+      },
+      {
+        "file": "File:AUGUSTINE UNIVERSITY ILARA EPE, PRIESTS LODGE SECURITY POST.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/AUGUSTINE_UNIVERSITY_ILARA_EPE%2C_PRIESTS_LODGE_SECURITY_POST.jpg/1920px-AUGUSTINE_UNIVERSITY_ILARA_EPE%2C_PRIESTS_LODGE_SECURITY_POST.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/AUGUSTINE_UNIVERSITY_ILARA_EPE%2C_PRIESTS_LODGE_SECURITY_POST.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:AUGUSTINE_UNIVERSITY_ILARA_EPE,_PRIESTS_LODGE_SECURITY_POST.jpg",
+        "width": 4032,
+        "height": 3024,
+        "license": "CC0",
+        "artist": "Ourlibrary",
+        "caption": "AUGUSTINE UNIVERSITY ILARA EPE, PRIESTS LODGE SECURITY POST",
+        "id": "P4"
+      }
+    ],
+    "evidence": 0.867,
+    "ok": true,
+    "built_at": "2026-12-09T16:03:01Z"
+  }
+}

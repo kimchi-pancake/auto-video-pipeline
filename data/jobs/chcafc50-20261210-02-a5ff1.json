@@ -1,0 +1,759 @@
+{
+  "id": "chcafc50-20261210-02-a5ff1",
+  "channel": "도개",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-09T16:05:55Z",
+  "topic": {
+    "title": "기소",
+    "wiki_title": "기소",
+    "category": "역사유산",
+    "source": "google_trends_kr",
+    "views": 0,
+    "fit": 0.78,
+    "angle": "검사 독점 기소권·불기소 처분 이유 공개 의무화·재정신청 제도, 한국형 기소 체계의 견제 장치들",
+    "score": 0.6854,
+    "components": {
+      "interest": 0.7,
+      "fit": 0.78,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.702,
+      "stimulus": 0.35,
+      "explore": 0.221
+    },
+    "explain": "관심 0.70 · 적합 0.78 · 신선도 1.00 · 근거 0.60 · 성과prior 0.70(n=6) · 탐색 0.22 · 자극 0.35",
+    "evidence": 0.858,
+    "rescored": {
+      "score": 0.7215,
+      "components": {
+        "interest": 0.7,
+        "fit": 0.78,
+        "novelty": 1.0,
+        "evidence": 0.858,
+        "performance": 0.702,
+        "stimulus": 0.35,
+        "explore": 0.221
+      },
+      "explain": "관심 0.70 · 적합 0.78 · 신선도 1.00 · 근거 0.86 · 성과prior 0.70(n=6) · 탐색 0.22 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-09T16:05:55Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-09T16:05:55Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-09T16:07:41Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-09T16:08:14Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "surprising_fact",
+      "first_line": "경찰서장도 기소권을 가진다는 사실 아셨나요?",
+      "screen_text": "경찰도 기소한다",
+      "title": "검사만 기소한다? 경찰도 기소권이 있습니다",
+      "promise": "한국에서 경찰이 실제로 기소권을 행사하는 즉결심판 제도의 정체를 알려드립니다.",
+      "evidence_quote": "경찰서장에게 부여된 즉결심판 회부 권한에 의하여 실질적으로 경찰도 기소권을 가지고 있다.",
+      "eval": {
+        "score": 1.0529,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.89,
+          "type_variety": 0.3
+        },
+        "experiment_bonus": 0.12
+      }
+    },
+    "candidates": [
+      {
+        "type": "surprising_fact",
+        "first_line": "경찰서장도 기소권을 가진다는 사실 아셨나요?",
+        "screen_text": "경찰도 기소한다",
+        "title": "검사만 기소한다? 경찰도 기소권이 있습니다",
+        "promise": "한국에서 경찰이 실제로 기소권을 행사하는 즉결심판 제도의 정체를 알려드립니다.",
+        "evidence_quote": "경찰서장에게 부여된 즉결심판 회부 권한에 의하여 실질적으로 경찰도 기소권을 가지고 있다.",
+        "eval": {
+          "score": 1.0529,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 0.3
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "영국 기소장엔 'R 대 피고인'이라 적힙니다",
+        "screen_text": "R은 여왕을 뜻함",
+        "title": "영미법 기소장의 비밀, 'R'의 정체는 레지나",
+        "promise": "영국 형사소송에서 기소 주체가 '여왕(R)'으로 표기되는 역사적 배경을 알려드립니다.",
+        "evidence_quote": "영국의 형사소송에서 모든 원고(plaintiff)는 크라운이다. 예를 들어 스미스에 대한 기소가 이루어지면 'R 대 스미스'라고 부르는데, 여기서 'R'은 라틴어로 '여왕(Regina)'을 말한다.",
+        "eval": {
+          "score": 0.9944,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "독일·일본은 검사 기소독점 견제 장치가 다릅니다",
+        "screen_text": "견제 장치 비교",
+        "title": "한국만 없는 검사 기소독점 견제, 해외는 어떻게?",
+        "promise": "독일의 기소강제절차와 일본의 검찰심사회 제도를 비교해 한국과의 차이를 보여드립니다.",
+        "evidence_quote": "독일에서는 형사소송법에 기소강제절차를 규정하여 기소법정주의를 가미하고 있으며, 일본에서는 1948년부터 검찰심사회를 두어 검사의 기소독점을 견제하고 있다.",
+        "eval": {
+          "score": 0.9909,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "problem_solution",
+        "first_line": "검사 불기소에 이의 있으면 '재정신청' 하세요",
+        "screen_text": "재정신청 제도",
+        "title": "검사 불기소에 불복하는 유일한 길, 재정신청",
+        "promise": "재정신청 제도가 어떻게 검사의 불기소 처분을 법원이 다시 판단하게 하는지 과정을 공개합니다.",
+        "evidence_quote": "이를 통제하기 위해 독일에서는 형사소송법에 기소강제절차를 규정하여 기소법정주의(起訴法定主義)를 가미하고 있으며, 일본에서는 1948년부터 검찰심사회를 두어 검사의 기소독점을 견제하고 있다.",
+        "eval": {
+          "score": 0.916,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 1.0,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "불기소 처분 이유, 검사만 알면 국민은 모릅니다",
+        "screen_text": "이유 비공개 현실",
+        "title": "불기소 이유 공개 의무화, 누구를 위한 제도인가",
+        "promise": "불기소 처분 시 이유 공개가 의무화되지 않은 현행 구조에서 발생하는 정보 비대칭을 짚어드립니다.",
+        "evidence_quote": "검사는 양형의 조건을 정한 형법 제51조의 내용인 1. 범인의 연령, 성행, 지능과 환경 2. 피해자와의 관계 3. 범행의 동기, 수단과 결과 4. 범행 후의 정황을 고려하여 기소하지 않는 것이 타당하다고 판단되는 때에는 불기소 처분을 할 수 있으며",
+        "eval": {
+          "score": 0.913,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.97,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "범죄 혐의가 있어도 검사가 기소 안 할 수 있습니다",
+        "screen_text": "기소 안 해도 됨",
+        "title": "혐의 있어도 기소 안 하는 '기소편의주의'의 실체",
+        "promise": "검사가 양형 조건을 따져 불기소하는 법적 근거와 그 위험성을 설명합니다.",
+        "evidence_quote": "범죄의 혐의가 있다고 해서 국가기관인 검사가 반드시 이를 기소해야 하는 것은 아니다.",
+        "eval": {
+          "score": 0.9039,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.88,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "한국에서 경찰도 기소한다",
+    "target_seconds": 40,
+    "category": "역사유산",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "경찰서장도 기소권을 가진다는 사실 아셨나요?",
+        "visual": {
+          "type": "stat",
+          "big": "기소 독점권?",
+          "small": "검사만 기소한다 알려져"
+        },
+        "claims": [
+          {
+            "text": "한국은 검사 기소 독점권이 원칙으로 알려져 있다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "대한민국에서 형사소송법에 의하여 검사가 공소를 제기하도록 되어 있어 기소 독점권을 가진 것으로 알려졌으나"
+          }
+        ]
+      },
+      {
+        "narration": "경찰서장은 즉결심판 회부 권한으로 실질적 기소권을 행사합니다.",
+        "visual": {
+          "type": "text",
+          "headline": "즉결심판 회부 = 기소",
+          "sub": "경찰서장 권한으로 법원 심판 요구"
+        },
+        "claims": [
+          {
+            "text": "경찰서장에게 부여된 즉결심판 회부 권한으로 실질적 기소권 보유",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "경찰서장에게 부여된 즉결심판 회부 권한에 의하여 실질적으로 경찰도 기소권을 가지고 있다"
+          }
+        ]
+      },
+      {
+        "narration": "기소란 검사가 법원에 심판을 요구해 재판절차를 시작하는 것입니다.",
+        "visual": {
+          "type": "steps",
+          "title": "기소의 정의와 효과",
+          "items": [
+            "검사가 공소 제기",
+            "수사 종결 의미",
+            "재판 절차 개시"
+          ]
+        },
+        "claims": [
+          {
+            "text": "기소는 검사가 법원 심판을 요구하는 공소 제기",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "기소(起訴, 영어: criminal charge, prosecution, indictment)란 검사가 특정한 형사사건에 대하여 법원의 심판을 요구하는 것이다.",
+            "quote_found_by": "code"
+          },
+          {
+            "text": "기소로 수사가 종결되고 재판절차가 개시됨",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "검사의 기소는 수사의 종결을 의미하고, 기소를 함으로써 법원의 재판절차가 개시된다"
+          }
+        ]
+      },
+      {
+        "narration": "기소편의주의는 검사가 혐의가 있어도 불기소할 수 있는 제도입니다.",
+        "visual": {
+          "type": "stat",
+          "big": "형사소송법 247조",
+          "small": "기소편의주의 근거 조문"
+        },
+        "claims": [
+          {
+            "text": "기소편의주의는 형사소송법 제247조에 규정됨",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "대한민국 형사소송법 제247조에 의하여 규정된 기소편의주의에 의하여"
+          },
+          {
+            "text": "검사는 양형 조건 고려해 불기소 처분 가능",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "검사는 양형의 조건을 정한 형법 제51조의 내용인 1. 범인의 연령, 성행, 지능과 환경 등을 고려하여 기소하지 않는 것이 타당하다고 판단되는 때에는 불기소 처분을 할 수 있으며"
+          }
+        ]
+      },
+      {
+        "narration": "일본은 1948년 검찰심사회를 두어 기소독점을 견제했습니다.",
+        "visual": {
+          "type": "compare",
+          "title": "기소독점 견제 장치",
+          "a": {
+            "label": "독일",
+            "value": 1948
+          },
+          "b": {
+            "label": "일본",
+            "value": 1948
+          },
+          "unit": "년도"
+        },
+        "claims": [
+          {
+            "text": "일본은 1948년부터 검찰심사회를 두어 검사 기소독점 견제",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "일본에서는 1948년부터 검찰심사회를 두어 검사의 기소독점을 견제하고 있다"
+          }
+        ]
+      },
+      {
+        "narration": "경찰의 즉결심판 회부는 예외적 기소권으로 한국 형사사법의 독특한 특징입니다.",
+        "visual": {
+          "type": "text",
+          "headline": "한국만의 독특한 제도",
+          "sub": "경찰 즉결심판 회부 = 실질적 기소권"
+        },
+        "claims": [
+          {
+            "text": "경찰 즉결심판 회부는 한국 형사사법의 독특한 예외적 기소권",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "경찰서장에게 부여된 즉결심판 회부 권한에 의하여 실질적으로 경찰도 기소권을 가지고 있다",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "한국은 검사 기소 독점권이 원칙으로 알려져 있다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 기소",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%86%8C",
+        "published": "2026-11-14",
+        "checked_at": "2026-12-09",
+        "quote": "대한민국에서 형사소송법에 의하여 검사가 공소를 제기하도록 되어 있어 기소 독점권을 가진 것으로 알려졌으나",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "경찰서장에게 부여된 즉결심판 회부 권한으로 실질적 기소권 보유",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 기소",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%86%8C",
+        "published": "2026-11-14",
+        "checked_at": "2026-12-09",
+        "quote": "경찰서장에게 부여된 즉결심판 회부 권한에 의하여 실질적으로 경찰도 기소권을 가지고 있다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "기소는 검사가 법원 심판을 요구하는 공소 제기",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 기소",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%86%8C",
+        "published": "2026-11-14",
+        "checked_at": "2026-12-09",
+        "quote": "기소(起訴, 영어: criminal charge, prosecution, indictment)란 검사가 특정한 형사사건에 대하여 법원의 심판을 요구하는 것이다.",
+        "verified": true,
+        "note": "출처 본문에서 코드가 근거 문장을 찾아 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 2,
+        "text": "기소로 수사가 종결되고 재판절차가 개시됨",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 기소",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%86%8C",
+        "published": "2026-11-14",
+        "checked_at": "2026-12-09",
+        "quote": "검사의 기소는 수사의 종결을 의미하고, 기소를 함으로써 법원의 재판절차가 개시된다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 3,
+        "text": "기소편의주의는 형사소송법 제247조에 규정됨",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 기소",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%86%8C",
+        "published": "2026-11-14",
+        "checked_at": "2026-12-09",
+        "quote": "대한민국 형사소송법 제247조에 의하여 규정된 기소편의주의에 의하여",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 3,
+        "text": "검사는 양형 조건 고려해 불기소 처분 가능",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 기소",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%86%8C",
+        "published": "2026-11-14",
+        "checked_at": "2026-12-09",
+        "quote": "검사는 양형의 조건을 정한 형법 제51조의 내용인 1. 범인의 연령, 성행, 지능과 환경 등을 고려하여 기소하지 않는 것이 타당하다고 판단되는 때에는 불기소 처분을 할 수 있으며",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C7",
+        "scene": 4,
+        "text": "일본은 1948년부터 검찰심사회를 두어 검사 기소독점 견제",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 기소",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%86%8C",
+        "published": "2026-11-14",
+        "checked_at": "2026-12-09",
+        "quote": "일본에서는 1948년부터 검찰심사회를 두어 검사의 기소독점을 견제하고 있다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C8",
+        "scene": 5,
+        "text": "경찰 즉결심판 회부는 한국 형사사법의 독특한 예외적 기소권",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 기소",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%86%8C",
+        "published": "2026-11-14",
+        "checked_at": "2026-12-09",
+        "quote": "경찰서장에게 부여된 즉결심판 회부 권한에 의하여 실질적으로 경찰도 기소권을 가지고 있다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 205,
+      "est_seconds": 38.0,
+      "scenes": 6,
+      "avg_new_tokens_per_scene": 7.0,
+      "max_scene_similarity": 0.25,
+      "visual_mix": {
+        "text": 2,
+        "steps": 1,
+        "compare": 1,
+        "stat": 2
+      },
+      "target_seconds_declared": 40
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "한국은 검사 기소 독점권이 원칙으로 알려져 있다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 기소",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%86%8C",
+      "published": "2026-11-14",
+      "checked_at": "2026-12-09",
+      "quote": "대한민국에서 형사소송법에 의하여 검사가 공소를 제기하도록 되어 있어 기소 독점권을 가진 것으로 알려졌으나",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "경찰서장에게 부여된 즉결심판 회부 권한으로 실질적 기소권 보유",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 기소",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%86%8C",
+      "published": "2026-11-14",
+      "checked_at": "2026-12-09",
+      "quote": "경찰서장에게 부여된 즉결심판 회부 권한에 의하여 실질적으로 경찰도 기소권을 가지고 있다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "기소는 검사가 법원 심판을 요구하는 공소 제기",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 기소",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%86%8C",
+      "published": "2026-11-14",
+      "checked_at": "2026-12-09",
+      "quote": "기소(起訴, 영어: criminal charge, prosecution, indictment)란 검사가 특정한 형사사건에 대하여 법원의 심판을 요구하는 것이다.",
+      "verified": true,
+      "note": "출처 본문에서 코드가 근거 문장을 찾아 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 2,
+      "text": "기소로 수사가 종결되고 재판절차가 개시됨",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 기소",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%86%8C",
+      "published": "2026-11-14",
+      "checked_at": "2026-12-09",
+      "quote": "검사의 기소는 수사의 종결을 의미하고, 기소를 함으로써 법원의 재판절차가 개시된다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 3,
+      "text": "기소편의주의는 형사소송법 제247조에 규정됨",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 기소",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%86%8C",
+      "published": "2026-11-14",
+      "checked_at": "2026-12-09",
+      "quote": "대한민국 형사소송법 제247조에 의하여 규정된 기소편의주의에 의하여",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 3,
+      "text": "검사는 양형 조건 고려해 불기소 처분 가능",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 기소",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%86%8C",
+      "published": "2026-11-14",
+      "checked_at": "2026-12-09",
+      "quote": "검사는 양형의 조건을 정한 형법 제51조의 내용인 1. 범인의 연령, 성행, 지능과 환경 등을 고려하여 기소하지 않는 것이 타당하다고 판단되는 때에는 불기소 처분을 할 수 있으며",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C7",
+      "scene": 4,
+      "text": "일본은 1948년부터 검찰심사회를 두어 검사 기소독점 견제",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 기소",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%86%8C",
+      "published": "2026-11-14",
+      "checked_at": "2026-12-09",
+      "quote": "일본에서는 1948년부터 검찰심사회를 두어 검사의 기소독점을 견제하고 있다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C8",
+      "scene": 5,
+      "text": "경찰 즉결심판 회부는 한국 형사사법의 독특한 예외적 기소권",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 기소",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%86%8C",
+      "published": "2026-11-14",
+      "checked_at": "2026-12-09",
+      "quote": "경찰서장에게 부여된 즉결심판 회부 권한에 의하여 실질적으로 경찰도 기소권을 가지고 있다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "surprising_fact"
+  },
+  "updated_at": "2026-12-09T16:08:14Z",
+  "pack": {
+    "topic": {
+      "title": "기소",
+      "wiki_title": "기소",
+      "category": "역사유산",
+      "source": "google_trends_kr",
+      "views": 0,
+      "fit": 0.78,
+      "angle": "검사 독점 기소권·불기소 처분 이유 공개 의무화·재정신청 제도, 한국형 기소 체계의 견제 장치들",
+      "score": 0.6854,
+      "components": {
+        "interest": 0.7,
+        "fit": 0.78,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.702,
+        "stimulus": 0.35,
+        "explore": 0.221
+      },
+      "explain": "관심 0.70 · 적합 0.78 · 신선도 1.00 · 근거 0.60 · 성과prior 0.70(n=6) · 탐색 0.22 · 자극 0.35",
+      "evidence": 0.858,
+      "rescored": {
+        "score": 0.7215,
+        "components": {
+          "interest": 0.7,
+          "fit": 0.78,
+          "novelty": 1.0,
+          "evidence": 0.858,
+          "performance": 0.702,
+          "stimulus": 0.35,
+          "explore": 0.221
+        },
+        "explain": "관심 0.70 · 적합 0.78 · 신선도 1.00 · 근거 0.86 · 성과prior 0.70(n=6) · 탐색 0.22 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 기소",
+        "url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%86%8C",
+        "published": "2026-11-14",
+        "fetched_at": "2026-12-09",
+        "text": "기소(起訴, 영어: criminal charge, prosecution, indictment)란 검사가 특정한 형사사건에 대하여 법원의 심판을 요구하는 것이다. '공소(公訴)의 제기(提起)'라고도 한다. 검사의 기소는 수사의 종결을 의미하고, 기소를 함으로써 법원의 재판절차가 개시된다. 대한민국에서 형사소송법에 의하여 검사가 공소를 제기하도록 되어 있어 기소 독점권을 가진 것으로 알려졌으나 경찰서장에게 부여된 즉결심판 회부 권한에 의하여 실질적으로 경찰도 기소권을 가지고 있다.\n\n사인소추와 친고죄\n과거 유럽에서는 피해자 등이 기소를 하는 사인소추(私人訴追)가 폭넓게 인정되기도 했지만, 현재는 명예훼손, 마당·헛간침입, 재물손괴 등 극히 일부의 사소한 범죄를 제외하고는 검사만이 범죄의 기소를 할 수 있다.\n독일 형법과 이를 계수(繼受)한 일본, 중화민국, 대한민국 형법에 규정된 친고죄는 사인소추를 국가소추주의 아래에 녹여낸 형사제도이다.\n\n기소편의주의\n대한민국 형사소송법 제247조에 의하여 규정된 기소편의주의에 의하여 범죄의 혐의가 있다고 해서 국가기관인 검사가 반드시 이를 기소해야 하는 것은 아니다. 검사는 양형의 조건을 정한 형법 제51조의 내용인 1. 범인의 연령, 성행, 지능과 환경 2. 피해자와의 관계 3. 범행의 동기, 수단과 결과 4. 범행 후의 정황을 고려하여 기소하지 않는 것이 타당하다고 판단되는 때에는 불기소 처분을 할 수 있으며 이때는 기소유예 처분이나 법무부령인 검찰사건처리규칙에 의하여 각하를 한다.\n행정력의 한계 등의 이유로 기소편의주의의 필요성에도 불구하고 이러한 검사의 불기소처분은 악용에 의한 독단과 뇌물·부정한 압력 등에 의한 독직의 위험성이 크기 때문에 이를 통제하기 위해 독일에서는 형사소송법에 기소강제절차를 규정하여 기소법정주의(起訴法定主義)를 가미하고 있으며, 일본에서는 1948년부터 검찰심사회를 두어 검사의 기소독점을 견제하고 있다.\n\n영미법\n영미법에서는 전통적으로 대배심에서 기소를 하였으나, 현재는 미국의 주(州) 정부에서만 대배심제도를 운용하고 있다. 영국에서는 사인소추를 제외한 모든 기소가 검사에 의해 이루어진다. 영국의 형사소송에서 모든 원고(plaintiff)는 크라운이다. 예를 들어 스미스에 대한 기소가 이루어지면 'R 대 스미스'라고 부르는데, 여기서 'R'은 라틴어로 '여왕(Regina)'을 말한다.\n\n약식기소\n약식기소(略式起訴)는 벌금이나 과료형의 처분이 인정되는 사건에 대하여 피의자의 이의가 없을 경우에 서면 심리에 의한 약식명령의 재판을 청구하기 위한 기소절차의 방식이다.\n\n같이 보기\n고소\n불기소\n\n외부 링크",
+        "lang": "ko",
+        "wiki_title": "기소",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Criminal charge",
+        "url": "https://en.wikipedia.org/wiki/Criminal_charge",
+        "published": "2026-12-08",
+        "fetched_at": "2026-12-09",
+        "text": "A criminal charge is a formal allegation made by a governmental authority (usually a public prosecutor or the police) asserting that somebody has committed a crime. This can result in a conviction (guilty), acquittal (not guilty), or the charges being dropped.  A charging document, which contains one or more criminal charges or counts, can take several forms, including:\n\ncomplaint\ninformation\nindictment\ncitation\ntraffic ticket\nThe charging document is what generally starts a criminal case in court. But the procedure by which somebody is charged with a crime and what happens when somebody has been charged varies from country to country and even sometimes within a country.\nBefore a person is found guilty of a crime, a criminal charge must be proven beyond a reasonable doubt.\n\nPunishment\nThere can be multiple punishments due to certain criminal charges. Minor criminal charges such as misdemeanors, tickets, and infractions have less harsh punishments. The judge usually sentences the person accused of committing the charges right after the hearing. The punishments generally include fines, suspension, probation, a small amount of jail time, or alcohol and drug classes. If the criminal charges are considered more serious like a felony, then there is a lengthier process for determining the punishment. Felonies include the most serious crimes such as murder and treason. In addition to the trial that decides innocence or guilt, there is a separate trial (after one is convicted) that determines the punishment(s) for the criminal charges committed.\n\nRights when facing criminal charges\n\nEurope\nArticle 6 of the European Convention on Human Rights protects the right to a fair trial.\n\nIndia\nAs per Article 21 of the Constitution of India, \"No person shall be deprived of his life or personal liberty except according to procedure established by law, nor shall any person be denied equality before the law or the equal protection of the laws within the territory of India\". It also covers a just and fair trial without any arbitrary procedure, which confers that arrest should not only be legal but also justified. In this context, this article consists of the procedural and constitutional rights of the accused before and after the arrest in India. Except when exceptions are created, the accused person, unless and until provided otherwise, is considered innocent until proven guilty before the court of law.\n\nUnited States\nIn the United States, people facing criminal charges in any situation enjoy certain rights under the Constitution. These rights include the right to remain silent, habeas corpus, the right to an attorney, and double jeopardy. It is important for someone who faces criminal charges to know their rights so they can take the proper action to exercise their rights. Among those rights are a criminal suspect's Miranda Rights which are read to a suspect prior to interrogation while in the custody of the police. If a suspect is not given a Miranda warning prior to interrogation it is possible that the suspect's statements will be excluded from evidence in a later criminal prosecution.\n\nProsecution\nIn the United States, many people avoid criminal charges by staying out of the state where they committed the crime. A person facing state criminal charges is always prosecuted in the state where they committed the charges. A person may be able to get away with minor violations like a ticket, but they will not be able to hide from something like a misdemeanor or a felony. \nThere are about sixty criminal charges that are considered more serious that people face every day. These charges can range from less serious actions such as shoplifting or vandalism to more serious crimes such as murder.\n\nReckoning\nIn the United States, a person may be unaware that they have been charged. They can contact an attorney to ascertain if they have been charged with any crime. A police officer may also charge someone after investigating the possible crime committed.\n\nSee also\nConviction rate\nCrime clearance rate\n\nReferences",
+        "lang": "en",
+        "wiki_title": "Criminal charge",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Criminal Complaint, 1838 (laarc-1 100 100~1).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Criminal_Complaint%2C_1838_%28laarc-1_100_100~1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Criminal_Complaint%2C_1838_%28laarc-1_100_100~1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Criminal_Complaint,_1838_(laarc-1_100_100~1).jpg",
+        "width": 1256,
+        "height": 1850,
+        "license": "Public domain",
+        "artist": "Unknown authorUnknown author",
+        "caption": "Criminal Complaint, 1838 Juan Y. Warner filed a petition alleging that Agustin Martinez entered his home and attacked him with a sword. Warner requested that Ma",
+        "id": "P1"
+      },
+      {
+        "file": "File:Criminal Complaint, 1838 (laarc-1 100 100~2).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Criminal_Complaint%2C_1838_%28laarc-1_100_100~2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Criminal_Complaint%2C_1838_%28laarc-1_100_100~2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Criminal_Complaint,_1838_(laarc-1_100_100~2).jpg",
+        "width": 1275,
+        "height": 2081,
+        "license": "Public domain",
+        "artist": "Unknown authorUnknown author",
+        "caption": "Criminal Complaint, 1838 Juan Y. Warner filed a petition alleging that Agustin Martinez entered his home and attacked him with a sword. Warner requested that Ma",
+        "id": "P2"
+      },
+      {
+        "file": "File:List of criminal cases, 1839 (laarc-1 52 52~1).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/List_of_criminal_cases%2C_1839_%28laarc-1_52_52~1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/List_of_criminal_cases%2C_1839_%28laarc-1_52_52~1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:List_of_criminal_cases,_1839_(laarc-1_52_52~1).jpg",
+        "width": 1275,
+        "height": 1862,
+        "license": "Public domain",
+        "artist": "Unknown authorUnknown author",
+        "caption": "List of criminal cases, 1839 List of criminal cases brought before the tribunal under the charge of Gil Ybarra, most of which are pending.; Original Spanish doc",
+        "id": "P3"
+      },
+      {
+        "file": "File:List of criminal cases, 1839 (laarc-1 52 52~2).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/List_of_criminal_cases%2C_1839_%28laarc-1_52_52~2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/List_of_criminal_cases%2C_1839_%28laarc-1_52_52~2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:List_of_criminal_cases,_1839_(laarc-1_52_52~2).jpg",
+        "width": 1263,
+        "height": 2081,
+        "license": "Public domain",
+        "artist": "Unknown authorUnknown author",
+        "caption": "List of criminal cases, 1839 List of criminal cases brought before the tribunal under the charge of Gil Ybarra, most of which are pending.; Original Spanish doc",
+        "id": "P4"
+      },
+      {
+        "file": "File:U.S. Homeland Security Secretary Kirstjen Nielsen, Acting Attorney General Matthew Whitaker, Commerce Secretary Wilbur Ross, FBI Director Christopher Wray Announces 23 Criminal Charges Against China's Huawei & Wanzhou Meng.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/U.S._Homeland_Security_Secretary_Kirstjen_Nielsen%2C_Acting_Attorney_General_Matthew_Whitaker%2C_Commerce_Secretary_Wilbur_Ross%2C_FBI_Director_Christopher_Wray_Announces_23_Criminal_Charges_Against_China%27s_Huawei_%26_Wanzhou_Meng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/U.S._Homeland_Security_Secretary_Kirstjen_Nielsen%2C_Acting_Attorney_General_Matthew_Whitaker%2C_Commerce_Secretary_Wilbur_Ross%2C_FBI_Director_Christopher_Wray_Announces_23_Criminal_Charges_Against_China%27s_Huawei_%26_Wanzhou_Meng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:U.S._Homeland_Security_Secretary_Kirstjen_Nielsen,_Acting_Attorney_General_Matthew_Whitaker,_Commerce_Secretary_Wilbur_Ross,_FBI_Director_Christopher_Wray_Announces_23_Criminal_Charges_Against_China%27s_Huawei_%26_Wanzhou_Meng.jpg",
+        "width": 1575,
+        "height": 745,
+        "license": "Public domain",
+        "artist": "U.S. Department of Justice",
+        "caption": "Acting U.S. Attorney General Matthew Whitaker, Homeland Security Secretary Kirstjen Nielsen, Commerce Secretary Wilbur Ross, FBI Director Christopher Wray, U.S.",
+        "id": "P5"
+      },
+      {
+        "file": "File:U.S. FBI Director Christopher Wray, Acting Attorney General Matthew Whitaker, Commerce Secretary Wilbur Ross Announced 23 Criminal Charges Against China's Huawei & Wanzhou Meng.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/U.S._FBI_Director_Christopher_Wray%2C_Acting_Attorney_General_Matthew_Whitaker%2C_Commerce_Secretary_Wilbur_Ross_Announced_23_Criminal_Charges_Against_China%27s_Huawei_%26_Wanzhou_Meng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/U.S._FBI_Director_Christopher_Wray%2C_Acting_Attorney_General_Matthew_Whitaker%2C_Commerce_Secretary_Wilbur_Ross_Announced_23_Criminal_Charges_Against_China%27s_Huawei_%26_Wanzhou_Meng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:U.S._FBI_Director_Christopher_Wray,_Acting_Attorney_General_Matthew_Whitaker,_Commerce_Secretary_Wilbur_Ross_Announced_23_Criminal_Charges_Against_China%27s_Huawei_%26_Wanzhou_Meng.jpg",
+        "width": 1592,
+        "height": 816,
+        "license": "Public domain",
+        "artist": "U.S. Department of Justice",
+        "caption": "Acting U.S. Attorney General Matthew Whitaker, Homeland Security Secretary Kirstjen Nielsen, Commerce Secretary Wilbur Ross, FBI Director Christopher Wray, U.S.",
+        "id": "P6"
+      },
+      {
+        "file": "File:Treasury Under Secretary for Enforcement James Johnson announces that criminal charges have been brought against Eric Robert Rudolf.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Treasury_Under_Secretary_for_Enforcement_James_Johnson_announces_that_criminal_charges_have_been_brought_against_Eric_Robert_Rudolf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Treasury_Under_Secretary_for_Enforcement_James_Johnson_announces_that_criminal_charges_have_been_brought_against_Eric_Robert_Rudolf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Treasury_Under_Secretary_for_Enforcement_James_Johnson_announces_that_criminal_charges_have_been_brought_against_Eric_Robert_Rudolf.jpg",
+        "width": 1480,
+        "height": 1181,
+        "license": "Public domain",
+        "artist": "US Department of the Treasury",
+        "caption": "Treasury Under Secretary for Enforcement James Johnson (right) announces at the Dept. of Justice in Washington that criminal charges have been brought against E",
+        "id": "P7"
+      }
+    ],
+    "evidence": 0.858,
+    "ok": true,
+    "built_at": "2026-12-09T16:05:55Z"
+  }
+}
