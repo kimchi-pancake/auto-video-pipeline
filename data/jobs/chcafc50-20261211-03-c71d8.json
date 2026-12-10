@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20261211-03-c71d8",
   "channel": "도개",
-  "status": "SCRIPT_READY",
+  "status": "SCHEDULED",
   "created_at": "2026-12-10T16:08:59Z",
   "topic": {
     "title": "한국방송공사",
@@ -57,6 +57,36 @@
       "status": "SCRIPT_READY",
       "at": "2026-12-10T16:10:18Z",
       "note": "대본·주장 검증 완료"
+    },
+    {
+      "status": "ASSETS_READY",
+      "at": "2026-12-10T16:15:20Z",
+      "note": "장면 자료 5개 확보"
+    },
+    {
+      "status": "RENDERING",
+      "at": "2026-12-10T16:15:20Z",
+      "note": "합성 시작"
+    },
+    {
+      "status": "QUALITY_CHECK",
+      "at": "2026-12-10T16:15:53Z",
+      "note": "합성 완료"
+    },
+    {
+      "status": "READY_TO_UPLOAD",
+      "at": "2026-12-10T16:15:56Z",
+      "note": "품질 검사 통과"
+    },
+    {
+      "status": "UPLOADING",
+      "at": "2026-12-10T16:16:33Z",
+      "note": "업로드 시작"
+    },
+    {
+      "status": "SCHEDULED",
+      "at": "2026-12-10T16:17:11Z",
+      "note": "예약공개 12-11 20:00"
     }
   ],
   "attempts": {},
@@ -514,20 +544,134 @@
       "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
     }
   ],
-  "assets": null,
-  "files": {},
-  "qc": null,
+  "assets": [
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:KBS Main Building in 2018.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:KBS_Main_Building_in_2018.jpg",
+          "license": "Attribution",
+          "artist": "Garam",
+          "caption": "Main Building of Korean Broadcasting System in 2018."
+        }
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "compare"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    }
+  ],
+  "files": {
+    "video": "/tmp/v2_work/chcafc50-20261211-03-c71d8/out/video.mp4",
+    "thumbnail": "/tmp/v2_work/chcafc50-20261211-03-c71d8/out/thumbnail_shorts.jpg",
+    "ass": "/tmp/v2_work/chcafc50-20261211-03-c71d8/out/subtitles.ass",
+    "bgm": "piano.mp3",
+    "voice": "ko-KR-HyunsuMultilingualNeural"
+  },
+  "qc": {
+    "passed": true,
+    "failed": [],
+    "checks": [
+      {
+        "name": "claims_verified",
+        "ok": true,
+        "detail": "6개 중 미검증 0개"
+      },
+      {
+        "name": "photo_licenses",
+        "ok": true,
+        "detail": "사진 1장, 라이선스 기록 누락 0장"
+      },
+      {
+        "name": "not_duplicate",
+        "ok": true,
+        "detail": "최근 제목과 최대 유사도 0.00"
+      },
+      {
+        "name": "visual_fallbacks",
+        "ok": true,
+        "detail": "대체된 장면 0개"
+      },
+      {
+        "name": "playable",
+        "ok": true,
+        "detail": "36.9s"
+      },
+      {
+        "name": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "name": "duration",
+        "ok": true,
+        "detail": "36.9s (허용 8~75초)"
+      },
+      {
+        "name": "audio_stream",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "first_frame",
+        "ok": true,
+        "detail": "밝기 91/편차 56; 밝기 92/편차 56"
+      },
+      {
+        "name": "last_frame",
+        "ok": true,
+        "detail": "밝기 36/편차 24"
+      },
+      {
+        "name": "no_long_silence",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "audible",
+        "ok": true,
+        "detail": "평균 -18.1dB"
+      },
+      {
+        "name": "subtitle_sync",
+        "ok": true,
+        "detail": "자막 18개, 마지막 36.5s / 영상 36.9s"
+      }
+    ]
+  },
   "youtube": {
-    "video_id": null,
-    "scheduled_at": null,
-    "privacy": null
+    "video_id": "u6b2CYdv13U",
+    "scheduled_at": "2026-12-11T20:00:00+09:00",
+    "privacy": "private"
   },
   "experiment": {
     "id": "도개-hook_pref-20261206",
     "variable": "hook_pref",
     "arm": "result_first"
   },
-  "updated_at": "2026-12-10T16:10:18Z",
+  "updated_at": "2026-12-10T16:17:11Z",
   "pack": {
     "topic": {
       "title": "한국방송공사",
