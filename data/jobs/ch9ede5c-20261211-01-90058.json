@@ -1,0 +1,814 @@
+{
+  "id": "ch9ede5c-20261211-01-90058",
+  "channel": "웃짬",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-10T16:11:43Z",
+  "topic": {
+    "title": "관세",
+    "wiki_title": "관세",
+    "category": "무역제재",
+    "source": "seed",
+    "angle": "어떤 조건이면 다시 벌어질 수 있나(조건부로)",
+    "score": 0.7798,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 0.875,
+      "evidence": 0.6,
+      "performance": 1.843,
+      "stimulus": 0.35,
+      "explore": 0.367
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 0.88 · 근거 0.60 · 성과prior 1.84(n=2) · 탐색 0.37 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.8358,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.875,
+        "evidence": 1.0,
+        "performance": 1.843,
+        "stimulus": 0.35,
+        "explore": 0.367
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.88 · 근거 1.00 · 성과prior 1.84(n=2) · 탐색 0.37 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-10T16:11:43Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-10T16:11:43Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-10T16:12:27Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-10T16:13:15Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "result_first",
+      "first_line": "경제학자 거의 전원이 '관세는 자해 행위'라고 동의합니다.",
+      "screen_text": "전문가 합의: 자해 행위",
+      "title": "자유무역이 이긴 이유: 경제학계의 만장일치",
+      "promise": "왜 학계가 관세를 '성장과 후생을 깎는 정책'으로 보는지, 그럼에도 정치권이 관세를 쓰는 구조적 이유를 함께 이해합니다.",
+      "evidence_quote": "There is near unanimous consensus among economists that tariffs are self-defeating and have a negative effect on economic growth and economic welfare",
+      "eval": {
+        "score": 0.9967,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 0.5,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 0.3,
+          "no_greeting": 1.0,
+          "novel": 0.91,
+          "type_variety": 1.0
+        },
+        "experiment_bonus": 0.12
+      }
+    },
+    "candidates": [
+      {
+        "type": "result_first",
+        "first_line": "경제학자 거의 전원이 '관세는 자해 행위'라고 동의합니다.",
+        "screen_text": "전문가 합의: 자해 행위",
+        "title": "자유무역이 이긴 이유: 경제학계의 만장일치",
+        "promise": "왜 학계가 관세를 '성장과 후생을 깎는 정책'으로 보는지, 그럼에도 정치권이 관세를 쓰는 구조적 이유를 함께 이해합니다.",
+        "evidence_quote": "There is near unanimous consensus among economists that tariffs are self-defeating and have a negative effect on economic growth and economic welfare",
+        "eval": {
+          "score": 0.9967,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "1820년 영국 평균 관세율 50%, 오늘날 선진국은 2~3%입니다.",
+        "screen_text": "50% vs 2% 관세 차이",
+        "title": "산업혁명기 영국은 왜 초고율 관세를 썼나",
+        "promise": "현재와 200년 전 관세율 차이를 통해 '유치산업 보호'가 언제 효과적이고 언제 해로운지 구분하는 기준을 얻습니다.",
+        "evidence_quote": "By 1820, the UK's average tariff rate on manufactured imports was 45–55%.",
+        "eval": {
+          "score": 0.9617,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "관세 10달러가 국내 가격 20달러 올리고 수입량은 30% 줄입니다.",
+        "screen_text": "10달러 세금, 20달러 부담",
+        "title": "그래프로 보는 관세의 숨은 비용: 후생 손실",
+        "promise": "수요공급 그래프상 관세액보다 큰 소비자 부담 증가분(사중손실)과 생산자 이득, 정부 수입의 불일치를 수치로 확인합니다.",
+        "evidence_quote": "소비자의 입장에서 보면 관세의 부과는 같은 제품을 보다 비싼 가격에 구입하는 것이 되고 이는 소비자 후생의 손실이 된다.",
+        "eval": {
+          "score": 0.9609,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "영국이 관세를 없애자 하위 90% 소득이 늘고 상위 10%만 줄었습니다.",
+        "screen_text": "관세 철폐 = 빈부 격차 축소",
+        "title": "옥수수법 폐지, 누가 울고 누가 웃었나",
+        "promise": "1846년 영국 옥수수법 폐지 데이터가 보여주는 관세 철폐의 실질적 손익 분배 구조를 확인합니다.",
+        "evidence_quote": "the repeal of the Corn Laws benefitted the bottom 90% of income earners in the United Kingdom economically, while causing income losses for the top 10% of income earners.",
+        "eval": {
+          "score": 0.9311,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "관세 부담은 수출국·수입업자·소비자 세 명이 나눠 집니다.",
+        "screen_text": "관세, 누가 내나?",
+        "title": "관세 폭탄, 정작 맞는 건 자국 기업과 소비자",
+        "promise": "관세의 경제적 귀착(Incidence) 이론으로 수출국 가격 인하, 수입업자 마진 축소, 소비자 가격 상승 중 누가 얼마나 부담하는지 파악합니다.",
+        "evidence_quote": "The economic burden of tariffs falls on the importer, the exporter, and the consumer.",
+        "eval": {
+          "score": 0.8249,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "관세는 소비자를 '저렴한 가격'으로부터 보호하는 세금입니다.",
+        "screen_text": "소비자 보호 세금?",
+        "title": "관세의 진짜 정의: 비싼 가격 지키기",
+        "promise": "밀턴 프리드먼이 말한 '관세는 소비자를 저렴한 가격으로부터 보호한다'는 역설의 의미를 정확히 이해합니다.",
+        "evidence_quote": "We call a tariff a protective measure. It does protect . . . It protects the consumer against low prices.",
+        "eval": {
+          "score": 0.8232,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "관세, 성장과 후생을 깎는 이유",
+    "target_seconds": 45,
+    "category": "무역제재",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "경제학자 거의 전원이 관세를 '자해 행위'라고 동의합니다.",
+        "visual": {
+          "type": "stat",
+          "big": "전문가 합의",
+          "small": "성장·후생 부정적"
+        },
+        "claims": [
+          {
+            "text": "경제학계에서 관세가 경제성장과 후생에 부정적이라는 합의가 존재합니다.",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "There is near unanimous consensus among economists that tariffs are self-defeating and have a negative effect on economic growth and economic welfare"
+          }
+        ]
+      },
+      {
+        "narration": "수입품에 세금을 매기면 국내 가격이 올라가 소비자 부담이 커집니다.",
+        "visual": {
+          "type": "compare",
+          "title": "관세 부과 전후 가격",
+          "a": {
+            "label": "세계 가격",
+            "value": 50
+          },
+          "b": {
+            "label": "관세 포함",
+            "value": 60
+          },
+          "unit": "달러"
+        },
+        "claims": [
+          {
+            "text": "자료의 예시에서 세계 가격 50달러에 관세 10달러가 더해져 국내 공급 가격이 60달러가 됩니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "특정 상품의 세계 가격은 50 달러이고 수입전 국내 가격은 완전 경쟁 상태라 할 때 70 달러이다. 60 달러 선은 세계 가격에 관세 10 달러를 부과한 것이다."
+          }
+        ]
+      },
+      {
+        "narration": "가격 상승으로 수요는 줄고 국내 생산은 늘지만 사회적 후생은 순손실을 봅니다.",
+        "visual": {
+          "type": "steps",
+          "title": "관세의 경제적 효과",
+          "items": [
+            "가격 상승",
+            "수요 감소·생산 증가",
+            "후생 순손실"
+          ]
+        },
+        "claims": [
+          {
+            "text": "관세 부과로 국내 가격이 오르면 수요는 줄고 국내 생산은 늘어나지만 소비자 후생 손실이 발생해 사회 전체적으로 순손실이 생깁니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "소비자의 입장에서 보면 관세의 부과는 같은 제품을 보다 비싼 가격에 구입하는 것이 되고 이는 소비자 후생의 손실이 된다."
+          }
+        ]
+      },
+      {
+        "narration": "수입 원자재 가격 상승은 수출 산업의 경쟁력까지 약화시킵니다.",
+        "visual": {
+          "type": "text",
+          "headline": "공급망 비용 상승",
+          "sub": "수출 경쟁력 저하"
+        },
+        "claims": [
+          {
+            "text": "관세가 수입 원자재와 중간재 가격을 올려 수출 기업의 생산 비용을 높이고 공급망을 교란시킬 수 있다는 분석이 있습니다.",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "Import tariffs can also harm domestic exporters by disrupting their supply chains and raising their input costs.",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      },
+      {
+        "narration": "그럼에도 정치권은 특정 산업 보호와 표심을 위해 관세를 선택합니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P7"
+        },
+        "claims": [
+          {
+            "text": "관세가 국내 산업 보호와 재정 수입 확보, 정치적 목적 등으로 사용되어 왔다는 역사적 사실이 확인됩니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "관세는 수입국이 자국의 산업을 보호하기 위해 시행하는 가장 일반적인 보호 무역 정책이다."
+          }
+        ]
+      },
+      {
+        "narration": "보복 관세로 무역이 위축되면 모두의 후생이 더 줄어들 수 있습니다.",
+        "visual": {
+          "type": "steps",
+          "title": "보복 관세 연쇄",
+          "items": [
+            "상대국 보복",
+            "무역 위축",
+            "후생 추가 감소"
+          ]
+        },
+        "claims": [
+          {
+            "text": "상대국이 보복 관세로 대응하면 무역량이 더 줄고 경제적 후생 손실이 커질 수 있다는 분석이 있습니다.",
+            "kind": "interpretation",
+            "source": "S1",
+            "quote": "상호관세를 상치시켜 상대국의 수출을 억압하면 국제무역은 점차로 한정되어 국제 분업의 이익이 충분히 확보되지 않는다."
+          }
+        ]
+      },
+      {
+        "narration": "역사적으로 관세 인하가 소득 하위 90%의 실질 소득을 높인 사례도 있습니다.",
+        "visual": {
+          "type": "stat",
+          "big": "하위 90% 혜택",
+          "small": "1846년 곡물법 폐지 후"
+        },
+        "claims": [
+          {
+            "text": "1846년 영국의 곡물법 폐지 이후 소득 하위 90%의 경제적 후생이 개선됐다는 2021년 연구 결과가 있습니다.",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "According to a 2021 study, the repeal of the Corn Laws benefitted the bottom 90% of income earners in the United Kingdom economically"
+          }
+        ]
+      },
+      {
+        "narration": "관세는 보호하려는 산업마저 해칠 수 있는 구조적 모순을 안고 있습니다.",
+        "visual": {
+          "type": "text",
+          "headline": "자해적 구조",
+          "sub": "보호 대상도 피해"
+        },
+        "claims": [
+          {
+            "text": "관세가 의도한 보호 대상 산업조차 원자재 비용 상승과 보복 관세로 인해 피해를 볼 수 있다는 점이 구조적 모순으로 지적됩니다.",
+            "kind": "interpretation",
+            "source": "S2",
+            "quote": "Often intended to protect specific industries, tariffs can end up backfiring and harming the industries they were intended to protect through rising input costs and retaliatory tariffs."
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "경제학계에서 관세가 경제성장과 후생에 부정적이라는 합의가 존재합니다.",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Tariff",
+        "source_url": "https://en.wikipedia.org/wiki/Tariff",
+        "published": "2026-12-10",
+        "checked_at": "2026-12-10",
+        "quote": "There is near unanimous consensus among economists that tariffs are self-defeating and have a negative effect on economic growth and economic welfare",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "자료의 예시에서 세계 가격 50달러에 관세 10달러가 더해져 국내 공급 가격이 60달러가 됩니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 관세",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B4%80%EC%84%B8",
+        "published": "2026-12-04",
+        "checked_at": "2026-12-10",
+        "quote": "특정 상품의 세계 가격은 50 달러이고 수입전 국내 가격은 완전 경쟁 상태라 할 때 70 달러이다. 60 달러 선은 세계 가격에 관세 10 달러를 부과한 것이다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "관세 부과로 국내 가격이 오르면 수요는 줄고 국내 생산은 늘어나지만 소비자 후생 손실이 발생해 사회 전체적으로 순손실이 생깁니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 관세",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B4%80%EC%84%B8",
+        "published": "2026-12-04",
+        "checked_at": "2026-12-10",
+        "quote": "소비자의 입장에서 보면 관세의 부과는 같은 제품을 보다 비싼 가격에 구입하는 것이 되고 이는 소비자 후생의 손실이 된다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 3,
+        "text": "관세가 수입 원자재와 중간재 가격을 올려 수출 기업의 생산 비용을 높이고 공급망을 교란시킬 수 있다는 분석이 있습니다.",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Tariff",
+        "source_url": "https://en.wikipedia.org/wiki/Tariff",
+        "published": "2026-12-10",
+        "checked_at": "2026-12-10",
+        "quote": "Import tariffs can also harm domestic exporters by disrupting their supply chains and raising their input costs.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 4,
+        "text": "관세가 국내 산업 보호와 재정 수입 확보, 정치적 목적 등으로 사용되어 왔다는 역사적 사실이 확인됩니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 관세",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B4%80%EC%84%B8",
+        "published": "2026-12-04",
+        "checked_at": "2026-12-10",
+        "quote": "관세는 수입국이 자국의 산업을 보호하기 위해 시행하는 가장 일반적인 보호 무역 정책이다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 5,
+        "text": "상대국이 보복 관세로 대응하면 무역량이 더 줄고 경제적 후생 손실이 커질 수 있다는 분석이 있습니다.",
+        "kind": "interpretation",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 관세",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B4%80%EC%84%B8",
+        "published": "2026-12-04",
+        "checked_at": "2026-12-10",
+        "quote": "상호관세를 상치시켜 상대국의 수출을 억압하면 국제무역은 점차로 한정되어 국제 분업의 이익이 충분히 확보되지 않는다.",
+        "verified": true,
+        "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+      },
+      {
+        "id": "C7",
+        "scene": 6,
+        "text": "1846년 영국의 곡물법 폐지 이후 소득 하위 90%의 경제적 후생이 개선됐다는 2021년 연구 결과가 있습니다.",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Tariff",
+        "source_url": "https://en.wikipedia.org/wiki/Tariff",
+        "published": "2026-12-10",
+        "checked_at": "2026-12-10",
+        "quote": "According to a 2021 study, the repeal of the Corn Laws benefitted the bottom 90% of income earners in the United Kingdom economically",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C8",
+        "scene": 7,
+        "text": "관세가 의도한 보호 대상 산업조차 원자재 비용 상승과 보복 관세로 인해 피해를 볼 수 있다는 점이 구조적 모순으로 지적됩니다.",
+        "kind": "interpretation",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Tariff",
+        "source_url": "https://en.wikipedia.org/wiki/Tariff",
+        "published": "2026-12-10",
+        "checked_at": "2026-12-10",
+        "quote": "Often intended to protect specific industries, tariffs can end up backfiring and harming the industries they were intended to protect through rising input costs and retaliatory tariffs.",
+        "verified": true,
+        "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+      }
+    ],
+    "eval": {
+      "chars": 302,
+      "est_seconds": 55.9,
+      "scenes": 8,
+      "avg_new_tokens_per_scene": 9.1,
+      "max_scene_similarity": 0.12,
+      "visual_mix": {
+        "stat": 2,
+        "photo": 1,
+        "steps": 2,
+        "compare": 1,
+        "text": 2
+      },
+      "target_seconds_declared": 45
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "경제학계에서 관세가 경제성장과 후생에 부정적이라는 합의가 존재합니다.",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Tariff",
+      "source_url": "https://en.wikipedia.org/wiki/Tariff",
+      "published": "2026-12-10",
+      "checked_at": "2026-12-10",
+      "quote": "There is near unanimous consensus among economists that tariffs are self-defeating and have a negative effect on economic growth and economic welfare",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "자료의 예시에서 세계 가격 50달러에 관세 10달러가 더해져 국내 공급 가격이 60달러가 됩니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 관세",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B4%80%EC%84%B8",
+      "published": "2026-12-04",
+      "checked_at": "2026-12-10",
+      "quote": "특정 상품의 세계 가격은 50 달러이고 수입전 국내 가격은 완전 경쟁 상태라 할 때 70 달러이다. 60 달러 선은 세계 가격에 관세 10 달러를 부과한 것이다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "관세 부과로 국내 가격이 오르면 수요는 줄고 국내 생산은 늘어나지만 소비자 후생 손실이 발생해 사회 전체적으로 순손실이 생깁니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 관세",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B4%80%EC%84%B8",
+      "published": "2026-12-04",
+      "checked_at": "2026-12-10",
+      "quote": "소비자의 입장에서 보면 관세의 부과는 같은 제품을 보다 비싼 가격에 구입하는 것이 되고 이는 소비자 후생의 손실이 된다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 3,
+      "text": "관세가 수입 원자재와 중간재 가격을 올려 수출 기업의 생산 비용을 높이고 공급망을 교란시킬 수 있다는 분석이 있습니다.",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Tariff",
+      "source_url": "https://en.wikipedia.org/wiki/Tariff",
+      "published": "2026-12-10",
+      "checked_at": "2026-12-10",
+      "quote": "Import tariffs can also harm domestic exporters by disrupting their supply chains and raising their input costs.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 4,
+      "text": "관세가 국내 산업 보호와 재정 수입 확보, 정치적 목적 등으로 사용되어 왔다는 역사적 사실이 확인됩니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 관세",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B4%80%EC%84%B8",
+      "published": "2026-12-04",
+      "checked_at": "2026-12-10",
+      "quote": "관세는 수입국이 자국의 산업을 보호하기 위해 시행하는 가장 일반적인 보호 무역 정책이다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 5,
+      "text": "상대국이 보복 관세로 대응하면 무역량이 더 줄고 경제적 후생 손실이 커질 수 있다는 분석이 있습니다.",
+      "kind": "interpretation",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 관세",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B4%80%EC%84%B8",
+      "published": "2026-12-04",
+      "checked_at": "2026-12-10",
+      "quote": "상호관세를 상치시켜 상대국의 수출을 억압하면 국제무역은 점차로 한정되어 국제 분업의 이익이 충분히 확보되지 않는다.",
+      "verified": true,
+      "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+    },
+    {
+      "id": "C7",
+      "scene": 6,
+      "text": "1846년 영국의 곡물법 폐지 이후 소득 하위 90%의 경제적 후생이 개선됐다는 2021년 연구 결과가 있습니다.",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Tariff",
+      "source_url": "https://en.wikipedia.org/wiki/Tariff",
+      "published": "2026-12-10",
+      "checked_at": "2026-12-10",
+      "quote": "According to a 2021 study, the repeal of the Corn Laws benefitted the bottom 90% of income earners in the United Kingdom economically",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C8",
+      "scene": 7,
+      "text": "관세가 의도한 보호 대상 산업조차 원자재 비용 상승과 보복 관세로 인해 피해를 볼 수 있다는 점이 구조적 모순으로 지적됩니다.",
+      "kind": "interpretation",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Tariff",
+      "source_url": "https://en.wikipedia.org/wiki/Tariff",
+      "published": "2026-12-10",
+      "checked_at": "2026-12-10",
+      "quote": "Often intended to protect specific industries, tariffs can end up backfiring and harming the industries they were intended to protect through rising input costs and retaliatory tariffs.",
+      "verified": true,
+      "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "result_first"
+  },
+  "updated_at": "2026-12-10T16:13:15Z",
+  "pack": {
+    "topic": {
+      "title": "관세",
+      "wiki_title": "관세",
+      "category": "무역제재",
+      "source": "seed",
+      "angle": "어떤 조건이면 다시 벌어질 수 있나(조건부로)",
+      "score": 0.7798,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.875,
+        "evidence": 0.6,
+        "performance": 1.843,
+        "stimulus": 0.35,
+        "explore": 0.367
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.88 · 근거 0.60 · 성과prior 1.84(n=2) · 탐색 0.37 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.8358,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 0.875,
+          "evidence": 1.0,
+          "performance": 1.843,
+          "stimulus": 0.35,
+          "explore": 0.367
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 0.88 · 근거 1.00 · 성과prior 1.84(n=2) · 탐색 0.37 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 관세",
+        "url": "https://ko.wikipedia.org/wiki/%EA%B4%80%EC%84%B8",
+        "published": "2026-12-04",
+        "fetched_at": "2026-12-10",
+        "text": "관세(關稅, tariff or import tax)는 국제 무역에서 교역되는 상품에 부과되는 세금이다. 관세는 수입국이 자국의 산업을 보호하기 위해 시행하는 가장 일반적인 보호 무역 정책이다. 교역품에 세금을 부과하고 수출입 관련 업무를 처리하는 곳을 세관이라 한다.\n\n개요\n관세란 수입품에 부과하는 세금이다. 관세는 보호관세와 재정 관세로 구분된다. 재정관세는 후진국에서 재정수입을 확보하는 비교적 용이한 재원으로서 수입품에 과세(課稅)하기 위해 이용되고 있다. 물론 선진국에서도 재정관세가 이용되지 않는 것은 아니나, 일반적으로 관세는 보호관세로서 사용되고 있다.  보호관세는 국제 경쟁력이 없는 국내 산업 부문이 외국 상품의 수입에 의하여 직접, 간접으로 현저한 타격을 입지 않도록 할 목적으로 실시된다.  그러나 무역 참가국이 자국의 국내 산업을 보호하기 위해 대폭적으로 또 광범위하게 관세를 부과하면 여러 가지의 폐해가 생긴다.  첫째로 상호관세를 상치시켜 상대국의 수출을 억압하면 국제무역은 점차로 한정되어 국제 분업의 이익이 충분히 확보되지 않는다.  둘째로 국내의 생산자나 소비자는 관세분(關稅分)만큼 높은 원자재나 소비재를 구입하지 않으면 안 되므로 생산물의 코스트가 그만큼 많이 먹히고 국제 경쟁력이 저하되든지 소비자의 생계비가 상승하여 임금 인상이 발생하는 경향이 있다.  관세의 종류에는 먼저 종가세(從價稅)와 종량세(從量稅)가 있다. 종가세는 수입품 가격을 기준으로 관세액을 정하는 것으로, 수입품 가격을 어떻게 생각하느냐가 중요하다.     이에 대해 종량세는 수입품의 수량을 과세의 기준으로 한다. 종량세는 수출국에 따라 가격차가 큰 경우나 수송비 부담의 영향이 큰 경우, 수입품의 품질이 균등하다면 저가(低價) 수입품에 대하여 희망하는 관세를 부과할 수가 있다. 종가세와 종량세를 혼용(混用)하는 관세로 혼합 관세가 있다. 이에는 종가세와 종량세의 어느 쪽이든 세액이 높은 것을 택하는 선택 관세와 양자를 동시에 부과하는 복합 관세가 있다. 혼합 관세는 단가가 싼 중소기업의 제품을 외국의 경쟁으로부터 보호할 목적으로 흔히 잘 채용된다.  다음으로 관세 할당제도가 있다. 이것은 수입 제한과 관세 정책의 복합물과 같은 것인데, 일정한 상품의 국내 필요량 중, 국내 공급 능력이 있는 부분에는 높은 관세율을 부과하고, 나머지는 수입 필요량으로서 낮은 세율이 부과되는 방법으로 되어 있다.  끝으로 국정 세율과 협정 세율의 구분이다.  국정 세율은, 전 수입 품목에 대해 장기의 기본적 세율을 규정하는 기본 세율과, 일부 품목에 대하여 일시적으로 기본 세율을 수정하여 일정기간 기본 세율로 바꾸어 적용시키는 잠적 세율로 구분된다. 다음에 협정 세율은 어떤 나라들 사이에 무역을 확대할 목적으로 일부 품목에 대하여 상호 유리한 관세율을 조약에 따라 협정한 것을 말한다. 그러나 현재 가트(GATT)에 세계 태반의 나라들이 가맹하고 있는 상태로는 협정 세율은 법률적으로 가트 가맹의 모든 나라들에 적용시키는 것이 되므로 원칙적으로 협정 세율은 가트 세율이라 할 수 있다. 이와 같이 가트의 규정에 따른 유리한 세율을 약속한 것을 양허 세율(讓許稅率)이라 하고 이의 인상에는 귀찮은 구속이 부과되어 있다. 협정 세율은 가트 비가맹국의 경우에도 상대국이 우리 나라에 관세의 최혜국대우(最惠國待遇)나 무차별 대우를 협정하고 있으면 실제로 적용된다.  그리고 이와 같은 협정을 하지 않아도 상대국이 실질상 이와 같은 대우를 하고 있을 경우에는 상대국에 협정 세율의 범위내에서 유리한 세율이 적용된다. 이것을 편익 세율(便益稅率)이라 하는데, 실행 세율로서는 첫째로 협정 세율이, 다음에 잠정 세율이, 최후에 기본 세율이 적용된다.\n\n관세의 종류\n\n무역의 유형에 따른 관세의 종류\n수출관세(수출세) : 수출품에 대하여 부과되는 관세.\n수입관세(수입세) : 수입품에 대하여 부과되는 관세.\n통과관세(통과세) : 국경을 통과하는 물품에 대하여 부과되는 관세.\n\n상품의 관세율의 결정기준에 따른 관세의 종류\n종가관세(종가세) : 수입물품의 가격을 과세표준으로 하여 부과되는 관세.\n종량관세(종량세) : 수입품의 개수 ·용적 ·면적 ·중량 등의 일정한 단위수량을 과세표준으로 하여 부과되는 관세.\n\n과세목적에 따른 관세의 종류\n재정관세 : 국고수입을 주목적으로 부과되는 관세.\n보호관세 : 국내산업의 보호를 목적으로 부과되는 관세\n\n관세부과의 형평성에 따른 관세의 종류\n공통관세 : 관세동맹을 결성한 국가들이 가맹국 이외의 국가로부터의 수입품에 대하여 공통적으로 부과되는 관세.\n차별관세 : 특정 상품의 관세율이 다른 상품에 대해 적용하는 관세율과 다르게 부과되는 관세.\n\n종류\n수입품에 부과 되는 관세는 목적에 따라 다음과 같은 종류가 있다.\n\n상계 관세 : 수출국이 그 나라의 수출 산업에 지원하는 수출 장려금 또는 수출 보조금을 상쇄하기 위한 관세\n보복 관세 : 상대국이 자국의 수출품에 대해 차별 대우를 할 경우 이에 대응하기 위한 관세\n긴급 관세 : 특정 상품이 급속도로 수입되어 자국 산업의 피해가 막대할 때 이를 보호하기 위해 입법 절차 없이 행정부의 권한으로 시행하는 관세\n반덤핑 관세 : 원가 이하로 수출하는 수출국의 수출품에 부과되는 관세\n물가 형평 관세 : 특정 수입품의 가격이 지나치게 높거나 낮을 경우 이를 조정하기 위한 관세\n\n특혜 관세\n특혜관세(特惠關稅, Preferential Tariff))는 어떤 나라(특히 저개발국)로부터의 수입품에 대하여 타국에서의 수입품에 부과하는 것보다도 특별히 낮은 세율(또는 무관세)로 부과하는 관세제도를 말한다.\n과거 식민지국과 본국간의 식민지 특혜관세 제도가 있는데, 지금도 EU의 ACP국가나 지중해 연안국가에 대한 특혜나 미국의 카리브해 연안국가에 대한 특혜관세제도 등이 있다. 가장 대표적인 특혜관세는 1970년대 이후 선진국들이 개발도상국들의 상품에 대하여 시행하는 일반특혜관세제도(GSP)이다. 또한 1989년 범개발도상국간 특혜무역제도(GSTP) 협정의 발효에 따라 개도국간 관세상의 특혜제도도 있다.\n\n대항 관세\n대항관세(對抗關稅)는 상대국이 그 나라의 산업보호 기타 특수한 사정을 명분으로 삼아 긴급관세 제도를 실시했을 경우, 이에 대항하기 위해서 그 상대국으로부터의 수입품에 대한 관세의 인상을 말한다.\n\n통관 절차\n외국으로부터 재화나 용역을 수입하여 국내에서 사용하거나 유통 또는 판매하고자 하는 수입상은 세관에 수입품목을 신고하고 관세를 포함한 정해진 세금을 납부하여야 한다. 이와 같이 수입품을 신고하고 세금을 납부하여 국내로 반입하는 것을 통관이라 한다. 다음은 일반적인 통관 절차이다.\n\n입항과 하역: 수입품이 항구나 공항에 도착하면 이를 하역한다.\n보세 운송 및 보세구역 반입: 통관 절차가 완료될 때까지 수입품을 보관하는 구역을 보세 구역이라 한다.\n보세 무역: 단순한 중계 무역일 경우 보세 구역에서 바로 수출할 수 있으며 이를 보세 무역이라 한다. 이 경우 관세는 부과되지 않는다. 원자재를 수입하여 가공한 후 다시 수출할 것을 목적으로 특정한 공장을 보세 구역으로 지정할 수도 있다. 이러한 가공 무역을 보세 가공 무역이라 한다.\n수입 신고: 국내에 반입되기 전에 물품의 종류에 따라 정해진 관세와 세금을 신고하는 절차이다. 국가가 지정한 특정한 품목 이외의 것을 신고만으로 자유롭게 수입할 수 있도록 하는 제도를 수입신고제라 한다.\n수입 허가: 특정 품목에 대해서는 국가가 수입을 제한할 수 있으며 이 경우 수입상은 국가의 허가를 받아 수입품을 반입하여야 한다.\n관세사: 수입 신고는 교역되는 모든 상품을 대상으로 하므로 일반인이 일일이 대응하여 처리하기 어렵기 때문에 이를 전문으로 하는 관세사의 도움을 받는다.\n물품 검사: 세관은 밀수를 방지하고 공정한 과세를 시행하기 위해 신고한 물품을 검사한다.\n관세의 과세 및 납부: 국제 무역에서는 통관 절차의 편의를 위해 관세품목분류코드(HC CODE)을 마련하였으며, 나라마다 이를 기준으로 각자의 관세를 부과하고 있다.\n수입품 반출: 통관 절차가 끝난 수입품을 반출한다.\n\n관세의 효과\n\n오른쪽의 수요 공급 그래프에서 보여주는 특정 상품의 세계 가격은 50 달러이고 수입전 국내 가격은 완전 경쟁 상태라 할 때 70 달러이다. 60 달러 선은 세계 가격에 관세 10 달러를 부과한 것이다. 이를 바탕으로 관세의 경제적 효과를 살펴 보면 다음과 같다.\n\n수요 억제 효과: 이 그래프에서 세계 가격인 50 달러 일 때 국내의 수요량은 Y2이다. 관세를 부과하여 국내 공급 가격이 60 달러가 되면 수요는 Y4로 줄어든다.\n생산 증가 효과: 이 그래프에서 세계 가격인 50 달러 일 때 국내의 공급량은 Y1이다. 관세를 부과하여 국내 공급 가격이 60 달러가 되면 공급은 Y3로 증가한다. 이와 같은 관세 부과로 인한 국내 생산의 증대를 국내산업보호효과라 한다.\n재정 수입 증가 효과: 이 그래프에서 수입량은 Y4-Y3이고 수입량 1 단위 당 10 달러의 관세가 부과 되기 때문에 정부는 수입량 x 단위 관세 만큼의 재정수입증가를 기대할 수 있다.\n국제 수지 개선 효과: 이 그래프에서 관세로 인해 줄어드는 수입량은 두 개의 녹색 삼각형 넓이이다. 즉 관세의 부과로 인해 같은 크기의 국제 수지 개선을 기대할 수 있다.\n사회후생의 손실: 소비자의 입장에서 보면 관세의 부과는 같은 제품을 보다 비싼 가격에 구입하는 것이 되고 이는 소비자 후생의 손실이 된다.\n\n통상 정책에 대한 논쟁\n관세는 대표적인 보호 무역 정책이다. 자유 무역 정책과 보호 무역 정책은 상충되는 통상 정책으로 많은 논쟁이 이어지고 있다. 신자유주의를 기반으로 한 자유 무역 협정은 관세와 같은 보호 무역 정책의 철폐를 위해 이루어지는 무역 협정이다. 이들은 비교우위론을 근거로 자유 무역을 옹호한다. 그러나, 장하준과 같은 경제학자들은 신자유주의의 자유 무역이 선진국의 이익만을 옹호한다고 비판한다.\n\n같이 보기\n수입\n수출\n국제 무역\n자유 무역\n보호 무역\n\n각주\n\n외부 링크\n통관 조회",
+        "lang": "ko",
+        "wiki_title": "관세",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Tariff",
+        "url": "https://en.wikipedia.org/wiki/Tariff",
+        "published": "2026-12-10",
+        "fetched_at": "2026-12-10",
+        "text": "A tariff, or import tax, is a duty imposed by a national government, customs territory, or supranational union on imports of goods and is paid by the importer. Exceptionally, an export tax may be levied on exports of goods or raw materials and is paid by the exporter. Besides being a source of revenue, import duties can also be a form of regulation of foreign trade and policy that burden foreign products to encourage or safeguard domestic industry. Protective tariffs are among the most widely used instruments of protectionism, along with import quotas and export quotas and other non-tariff barriers to trade.\nTariffs can be fixed (a constant sum per unit of imported goods or a percentage of the price) or variable (the amount varies according to the price). Tariffs on imports are designed to raise the price of imported goods to discourage consumption. The intention is for citizens to buy local products instead, which, according to supporters, would stimulate their country's economy. Tariffs therefore provide an incentive to develop production and replace imports with domestic products. Tariffs are meant to reduce pressure from foreign competition and, according to supporters, would help reduce the trade deficit. They have historically been justified as a means to protect infant industries and to allow import substitution industrialisation (industrializing a nation by replacing imported goods with domestic production). Tariffs may also be used to rectify artificially low prices for certain imported goods, due to dumping, export subsidies or currency manipulation. The effect is to raise the price of the goods in the destination country.\nThere is near unanimous consensus among economists that tariffs are self-defeating and have a negative effect on economic growth and economic welfare, while free trade and the reduction of trade barriers has a positive effect on economic growth. American economist Milton Friedman said of tariffs: \"We call a tariff a protective measure. It does protect . . . It protects the consumer against low prices.\" Although trade liberalisation can sometimes result in unequally distributed losses and gains, and can, in the short run, cause economic dislocation of workers in import-competing sectors, the advantages of free trade are lowering costs of goods for both producers and consumers. The economic burden of tariffs falls on the importer, the exporter, and the consumer. Often intended to protect specific industries, tariffs can end up backfiring and harming the industries they were intended to protect through rising input costs and retaliatory tariffs. Import tariffs can also harm domestic exporters by disrupting their supply chains and raising their input costs.\n\nEtymology\nThe word tariff ultimately derives from the Arabic taʿrīf, meaning \"proclamation\" or \"information\" (from ʿarafa, \"to make known\"). The Arabic word entered the languages of Europe in the sense \"list of prices or duties\" in the 16th century, via trade with the Levant. It appears earliest in Italian.\n\nHistory\n\nAncient Greece\n\nIn the city state of Athens, the port of Piraeus enforced a system of levies to raise taxes for the Athenian government. Grain was a key commodity that was imported through the port, and Piraeus was one of the main ports in the east Mediterranean. A levy of two percent was placed on goods arriving in the market through the docks of Piraeus. The Athenian government also placed restrictions on the lending of money and transport of grain to only be allowed through the port of Piraeus.\n\nBritain\n\nIn the 14th century, Edward III took interventionist measures, such as banning the import of woollen cloth in an attempt to develop local manufacturing. Beginning in 1489, Henry VII took actions such as increasing export duties on raw wool. The Tudor monarchs, especially Henry VIII and Elizabeth I, used protectionism, subsidies, distribution of monopoly rights, government-sponsored industrial espionage and other means of government intervention to protect the wool industry.\nA protectionist turning point in British economic policy came in 1721, when policies to promote manufacturing industries were introduced by Robert Walpole. These included, for example, increased tariffs on imported foreign manufactured goods, export subsidies, reduced tariffs on imported raw materials used for manufactured goods and the abolition of export duties on most manufactured goods. Britain was thus among the first countries to pursue a strategy of large-scale infant-industry development. Outlining his policy, Walpole declared that \"it is very obvious, that nothing would more contribute to the obtaining so publick [sic] a Good, than to make the Exportation of our own Manufactures, and the Importation of the Commodities used in the manufacturing of them, as easy and unconditional as possible\".\nBritish protectionist policies continued over the next century, with Britain remained a highly protectionist country until the mid-19th century. By 1820, the UK's average tariff rate on manufactured imports was 45–55%. In 1815 the Corn Laws were enforced: tariffs and other trade restrictions on imported food and corn. The laws were designed to keep corn prices high to favour domestic farmers, and represented British mercantilism. The Corn Laws enhanced the profits and political power associated with land ownership. The laws raised food prices and the costs of living for the British public, and hampered the growth of other British economic sectors, such as manufacturing, by reducing the disposable income of the British public.\nIn 1846 the Corn Laws were repealed, so tariffs were significantly reduced. Economic historians see the repeal of the Corn Laws as a decisive shift towards free trade in Britain. According to a 2021 study, the repeal of the Corn Laws benefitted the bottom 90% of income earners in the United Kingdom economically, while causing income losses for the top 10% of income earners.\nIn the UK customs duties on many manufactured goods were also abolished. The Navigation Acts were abolished in 1849 when free traders won the public debate in the UK. But while free trade progressed in the UK, protectionism continued on the Continent. The UK unilaterally pursued free trade, even as most other large industrial powers retained protectionist policies.",
+        "lang": "en",
+        "wiki_title": "Tariff",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:A bill to be entitled \"An act to impose a duty on tobacco and an additional duty on cotton exported from the Confederate States\" - DPLA - fe28d7957782193827d139108e4f1f38 (page 2).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/A_bill_to_be_entitled_%22An_act_to_impose_a_duty_on_tobacco_and_an_additional_duty_on_cotton_exported_from_the_Confederate_States%22_-_DPLA_-_fe28d7957782193827d139108e4f1f38_%28page_2%29.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/A_bill_to_be_entitled_%22An_act_to_impose_a_duty_on_tobacco_and_an_additional_duty_on_cotton_exported_from_the_Confederate_States%22_-_DPLA_-_fe28d7957782193827d139108e4f1f38_%28page_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:A_bill_to_be_entitled_%22An_act_to_impose_a_duty_on_tobacco_and_an_additional_duty_on_cotton_exported_from_the_Confederate_States%22_-_DPLA_-_fe28d7957782193827d139108e4f1f38_(page_2).jpg",
+        "width": 2134,
+        "height": 3547,
+        "license": "Public domain",
+        "artist": "Confederate States of America",
+        "caption": "House of Representatives, December 13, 1864.--Read first and second times, and made special order after last special order and day to day, and ordered to be pri",
+        "id": "P1"
+      },
+      {
+        "file": "File:You're Next - DPLA - 5dd0de9d2a7e7360afcede9fafce82b6.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/You%27re_Next_-_DPLA_-_5dd0de9d2a7e7360afcede9fafce82b6.jpg/1920px-You%27re_Next_-_DPLA_-_5dd0de9d2a7e7360afcede9fafce82b6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/You%27re_Next_-_DPLA_-_5dd0de9d2a7e7360afcede9fafce82b6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:You%27re_Next_-_DPLA_-_5dd0de9d2a7e7360afcede9fafce82b6.jpg",
+        "width": 3396,
+        "height": 3921,
+        "license": "Public domain",
+        "artist": "Bartholomew, Charles Lewis 'Bart', 1869-1949",
+        "caption": "Oscar Underwood is dressed as a barber, and wields a pair of scissors labelled Extra Session, gesturing at a wildly hairy Tariff bill. According to the New York",
+        "id": "P2"
+      },
+      {
+        "file": "File:At Work - DPLA - 393b50a768e645dd4953dd26d09b6b7d.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/At_Work_-_DPLA_-_393b50a768e645dd4953dd26d09b6b7d.jpg/1920px-At_Work_-_DPLA_-_393b50a768e645dd4953dd26d09b6b7d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/At_Work_-_DPLA_-_393b50a768e645dd4953dd26d09b6b7d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:At_Work_-_DPLA_-_393b50a768e645dd4953dd26d09b6b7d.jpg",
+        "width": 3408,
+        "height": 4042,
+        "license": "Public domain",
+        "artist": "Bartholomew, Charles Lewis 'Bart', 1869-1949",
+        "caption": "A scientist wearing an apron labelled Tariff Board is working at a bench and holds a test tube labelled High Tariff while on the bench sits a beaker labelled Sc",
+        "id": "P3"
+      },
+      {
+        "file": "File:Out Of the Game? - DPLA - 1e1278cba657c4ed5165d4fdae416179.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Out_Of_the_Game%3F_-_DPLA_-_1e1278cba657c4ed5165d4fdae416179.jpg/1920px-Out_Of_the_Game%3F_-_DPLA_-_1e1278cba657c4ed5165d4fdae416179.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Out_Of_the_Game%3F_-_DPLA_-_1e1278cba657c4ed5165d4fdae416179.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Out_Of_the_Game%3F_-_DPLA_-_1e1278cba657c4ed5165d4fdae416179.jpg",
+        "width": 3408,
+        "height": 4008,
+        "license": "Public domain",
+        "artist": "Bartholomew, Charles Lewis 'Bart', 1869-1949",
+        "caption": "William Jennings Bryan and Dave Hill look on, dismayed, as Grover Cleveland returns to the Political Field, hefting the Tariff Reform ball. The caption reads Th",
+        "id": "P4"
+      },
+      {
+        "file": "File:Poison For Him - DPLA - ba9e2c6d567a189454b9e9d2ca097e46.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Poison_For_Him_-_DPLA_-_ba9e2c6d567a189454b9e9d2ca097e46.jpg/1920px-Poison_For_Him_-_DPLA_-_ba9e2c6d567a189454b9e9d2ca097e46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Poison_For_Him_-_DPLA_-_ba9e2c6d567a189454b9e9d2ca097e46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Poison_For_Him_-_DPLA_-_ba9e2c6d567a189454b9e9d2ca097e46.jpg",
+        "width": 3400,
+        "height": 4451,
+        "license": "Public domain",
+        "artist": "Bartholomew, Charles Lewis 'Bart', 1869-1949",
+        "caption": "The Republican elephant, with bandages on his face and his arm in a sling says, Wonder if they gave her a dose of Payne Aldrich Tariff. In the background, a reg",
+        "id": "P5"
+      },
+      {
+        "file": "File:The Tariff -- Don't Shoot, Bill, I'll Come Down - DPLA - 9067753c82e4e9ff7e28ec18f8b4bc8a.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/The_Tariff_--_Don%27t_Shoot%2C_Bill%2C_I%27ll_Come_Down_-_DPLA_-_9067753c82e4e9ff7e28ec18f8b4bc8a.jpg/1920px-The_Tariff_--_Don%27t_Shoot%2C_Bill%2C_I%27ll_Come_Down_-_DPLA_-_9067753c82e4e9ff7e28ec18f8b4bc8a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/The_Tariff_--_Don%27t_Shoot%2C_Bill%2C_I%27ll_Come_Down_-_DPLA_-_9067753c82e4e9ff7e28ec18f8b4bc8a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Tariff_--_Don%27t_Shoot,_Bill,_I%27ll_Come_Down_-_DPLA_-_9067753c82e4e9ff7e28ec18f8b4bc8a.jpg",
+        "width": 3736,
+        "height": 3916,
+        "license": "Public domain",
+        "artist": "Bartholomew, Charles Lewis 'Bart', 1869-1949",
+        "caption": "The tariff as a frightened raccoon hides up the High Tariff tree from an armed President Taft.",
+        "id": "P6"
+      },
+      {
+        "file": "File:A Disappointing Grist - DPLA - 366799f7bd4eda1b6c3876f9578001dc.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/A_Disappointing_Grist_-_DPLA_-_366799f7bd4eda1b6c3876f9578001dc.jpg/1920px-A_Disappointing_Grist_-_DPLA_-_366799f7bd4eda1b6c3876f9578001dc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/A_Disappointing_Grist_-_DPLA_-_366799f7bd4eda1b6c3876f9578001dc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:A_Disappointing_Grist_-_DPLA_-_366799f7bd4eda1b6c3876f9578001dc.jpg",
+        "width": 5432,
+        "height": 3692,
+        "license": "Public domain",
+        "artist": "Bartholomew, Charles Lewis 'Bart', 1869-1949",
+        "caption": "The Democratic donkey is hitched up to the White House, labelled 'The Tariff Mill,' which is constantly churning out politics for tariff legislation. Expresses ",
+        "id": "P7"
+      },
+      {
+        "file": "File:The Eyes Of the Country Are On Washington - DPLA - afec65eb07dd4625645597a76bc6dc28.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/The_Eyes_Of_the_Country_Are_On_Washington_-_DPLA_-_afec65eb07dd4625645597a76bc6dc28.jpg/1920px-The_Eyes_Of_the_Country_Are_On_Washington_-_DPLA_-_afec65eb07dd4625645597a76bc6dc28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/The_Eyes_Of_the_Country_Are_On_Washington_-_DPLA_-_afec65eb07dd4625645597a76bc6dc28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Eyes_Of_the_Country_Are_On_Washington_-_DPLA_-_afec65eb07dd4625645597a76bc6dc28.jpg",
+        "width": 5442,
+        "height": 3740,
+        "license": "Public domain",
+        "artist": "Bartholomew, Charles Lewis 'Bart', 1869-1949",
+        "caption": "The caption reads 'They will be turned on business with the close of the tariff excitement -- so close the exhibition.' Columbia looks as Tariff revision parach",
+        "id": "P8"
+      },
+      {
+        "file": "File:Revising the Tariff - DPLA - 280486581f5804349e39c7275c5f3cba.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Revising_the_Tariff_-_DPLA_-_280486581f5804349e39c7275c5f3cba.jpg/1920px-Revising_the_Tariff_-_DPLA_-_280486581f5804349e39c7275c5f3cba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Revising_the_Tariff_-_DPLA_-_280486581f5804349e39c7275c5f3cba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Revising_the_Tariff_-_DPLA_-_280486581f5804349e39c7275c5f3cba.jpg",
+        "width": 7800,
+        "height": 5435,
+        "license": "Public domain",
+        "artist": "Bartholomew, Charles Lewis 'Bart', 1869-1949",
+        "caption": "Oscar Underwood stands in the middle of the United States, holding a paper that says Tariff Schedules under preparation by Oscar Underwood Democratic Tariff Exp",
+        "id": "P9"
+      },
+      {
+        "file": "File:Trying To Help Him Out Of the Hole - DPLA - d0bd85e25904cba43ba3cdba782d1a5b.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Trying_To_Help_Him_Out_Of_the_Hole_-_DPLA_-_d0bd85e25904cba43ba3cdba782d1a5b.jpg/1920px-Trying_To_Help_Him_Out_Of_the_Hole_-_DPLA_-_d0bd85e25904cba43ba3cdba782d1a5b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Trying_To_Help_Him_Out_Of_the_Hole_-_DPLA_-_d0bd85e25904cba43ba3cdba782d1a5b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Trying_To_Help_Him_Out_Of_the_Hole_-_DPLA_-_d0bd85e25904cba43ba3cdba782d1a5b.jpg",
+        "width": 3412,
+        "height": 4040,
+        "license": "Public domain",
+        "artist": "Bartholomew, Charles Lewis 'Bart', 1869-1949",
+        "caption": "Minnesota Representative James A. Tawney extends a board labeled Tariff Board to a man in water surrounded by the words The Tariff. The body of water is labeled",
+        "id": "P10"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-10T16:11:43Z"
+  }
+}

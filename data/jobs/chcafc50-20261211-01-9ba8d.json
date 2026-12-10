@@ -1,0 +1,416 @@
+{
+  "id": "chcafc50-20261211-01-9ba8d",
+  "channel": "도개",
+  "status": "NEEDS_REVIEW",
+  "created_at": "2026-12-10T16:01:51Z",
+  "topic": {
+    "title": "오징어 게임",
+    "wiki_title": "오징어 게임",
+    "category": "대중문화",
+    "source": "seed",
+    "angle": "숫자로 보면 얼마나 압도적인가",
+    "score": 0.9685,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 3.506,
+      "stimulus": 0.35,
+      "explore": 0.365
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 3.51(n=2) · 탐색 0.36 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 1.0245,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 3.506,
+        "stimulus": 0.35,
+        "explore": 0.365
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 3.51(n=2) · 탐색 0.36 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-10T16:01:51Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-10T16:01:51Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-10T16:02:35Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "NEEDS_REVIEW",
+      "at": "2026-12-10T16:05:09Z",
+      "note": "script: LLMValidationError: JSON 응답을 얻지 못했습니다: 근거 자료에 없는 숫자 ['94'] (나레이션: 한국어 대사와 한국적 설정이 자막만으로 94개국 1위를 만든 핵심 원리입) — 자료에 있는 사실로"
+    }
+  ],
+  "attempts": {
+    "script": 1
+  },
+  "error": {
+    "stage": "script",
+    "class": "content_quality",
+    "message": "LLMValidationError: JSON 응답을 얻지 못했습니다: 근거 자료에 없는 숫자 ['94'] (나레이션: 한국어 대사와 한국적 설정이 자막만으로 94개국 1위를 만든 핵심 원리입) — 자료에 있는 사실로 바꿔라",
+    "at": "2026-12-10T16:05:09Z"
+  },
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "result_first",
+      "first_line": "공개 28일 만에 넷플릭스 역대 1위, 그 비결은 '번역'이 아니었습니다",
+      "screen_text": "비결은 현지화 아님",
+      "title": "전 세계 1위 만든 건 자막이 아닌 '보편성'입니다",
+      "promise": "한국적 설정이 어떻게 언어·문화 장벽 없이 94개국 1위를 차지했는지 핵심 원리를 알 수 있습니다.",
+      "evidence_quote": "It became Netflix's most-watched series and received numerous accolades, including six Primetime Emmy Awards and one Golden Globe.",
+      "eval": {
+        "score": 1.0536,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 0.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.94,
+          "type_variety": 1.0
+        },
+        "experiment_bonus": 0.12
+      }
+    },
+    "candidates": [
+      {
+        "type": "result_first",
+        "first_line": "공개 28일 만에 넷플릭스 역대 1위, 그 비결은 '번역'이 아니었습니다",
+        "screen_text": "비결은 현지화 아님",
+        "title": "전 세계 1위 만든 건 자막이 아닌 '보편성'입니다",
+        "promise": "한국적 설정이 어떻게 언어·문화 장벽 없이 94개국 1위를 차지했는지 핵심 원리를 알 수 있습니다.",
+        "evidence_quote": "It became Netflix's most-watched series and received numerous accolades, including six Primetime Emmy Awards and one Golden Globe.",
+        "eval": {
+          "score": 1.0536,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "탈락자 한 명당 1억 원, 주최 측은 얼마를 벌까요?",
+        "screen_text": "상금의 출처",
+        "title": "456억 상금, 누가 채우고 누가 가져가나",
+        "promise": "상금 456억 원이 참가자 사망으로 누적되는 구조에서 주최 측의 실질적 비용이 얼마인지 계산해 드립니다.",
+        "evidence_quote": "한 사람이 탈락할 때마다 상금 1억 원이 누적되어 최종적으로 우승자는 총 456억 원을 차지하게 된다.",
+        "eval": {
+          "score": 0.9947,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "우승 상금 456억 원, 참가자 수와 똑같습니다",
+        "screen_text": "456명 = 456억",
+        "title": "오징어 게임, 숫자 456의 숨은 의미",
+        "promise": "참가자 수와 상금 액수가 정확히 일치하는 설계의 이유를 알 수 있습니다.",
+        "evidence_quote": "456명의 플레이어가 456억 원(미화 3,986만 달러)의 상금을 목표로 목숨을 걸고 일련의 치명적인 어린이 게임을 플레이하는 비밀 대회를 중심으로 전개된다.",
+        "eval": {
+          "score": 0.9369,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "넷플릭스 공동 CEO도 '이 규모는 할리우드 밖에서 처음'이라 했습니다",
+        "screen_text": "역사적 첫 사례",
+        "title": "오징어 게임 이전엔 없던 넷플릭스의 판단",
+        "promise": "테드 서랜도스가 2018년 밝힌 '할리우드 밖에서 이 규모의 성공은 없었다'는 발언의 맥락을 확인할 수 있습니다.",
+        "evidence_quote": "The exciting thing for me would be if the next Stranger Things came from outside America. Right now, historically, nothing of that scale has ever come from anywhere but Hollywood.",
+        "eval": {
+          "score": 0.8471,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "감독 본인도 빚내서 살던 시절 이 이야기를 썼습니다",
+        "screen_text": "현실이 된 각본",
+        "title": "감독의 현실과 극중 게임, 무엇이 같고 다른가",
+        "promise": "황동혁 감독이 겪은 실제 채무 위기와 드라마 설정의 결정적 차이 한 가지를 확인할 수 있습니다.",
+        "evidence_quote": "Around 2008, Hwang Dong-hyuk tried unsuccessfully to get investment for a different movie script that he had written, and he, his mother, and his grandmother had to take out loans to stay afloat, but still struggled amid the debt crisis within the country.",
+        "eval": {
+          "score": 0.8384,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 0.4,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "대본은 2009년에 완성됐는데 제작사는 10년 뒤 나타났습니다",
+        "screen_text": "10년간 거절당함",
+        "title": "황동혁 감독이 10년 동안 겪은 거절의 기록",
+        "promise": "넷플릭스가 선택하기 전까지 한국 제작사들이 '기괴하다'며 외면한 구체적 이유를 알 수 있습니다.",
+        "evidence_quote": "황동혁은 2009년에 이 이야기를 집필했지만, 넷플릭스가 해외 프로그램 제공을 확대하기 위한 노력의 일환으로 2019년경 관심을 갖기 전까지 아이디어에 자금을 조달할 제작사를 찾지 못했다.",
+        "eval": {
+          "score": 0.8218,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": null,
+  "claims": [],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "result_first"
+  },
+  "updated_at": "2026-12-10T16:05:09Z",
+  "pack": {
+    "topic": {
+      "title": "오징어 게임",
+      "wiki_title": "오징어 게임",
+      "category": "대중문화",
+      "source": "seed",
+      "angle": "숫자로 보면 얼마나 압도적인가",
+      "score": 0.9685,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 3.506,
+        "stimulus": 0.35,
+        "explore": 0.365
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 3.51(n=2) · 탐색 0.36 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 1.0245,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 3.506,
+          "stimulus": 0.35,
+          "explore": 0.365
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 3.51(n=2) · 탐색 0.36 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 오징어 게임",
+        "url": "https://ko.wikipedia.org/wiki/%EC%98%A4%EC%A7%95%EC%96%B4_%EA%B2%8C%EC%9E%84",
+        "published": "2026-11-04",
+        "fetched_at": "2026-12-10",
+        "text": "오징어 게임(영어: Squid Game)은 황동혁이 제작, 각본, 감독을 맡아 2021년 9월 17일부터 공개 된 대한민국의 디스토피아 생존 스릴러 넷플릭스 TV 시리즈이다.\n\n기획\n이 시리즈는 심각한 재정적 어려움에 처한 456명의 플레이어가 456억 원(미화 3,986만 달러)의 상금을 목표로 목숨을 걸고 일련의 치명적인 어린이 게임을 플레이하는 비밀 대회를 중심으로 전개된다. 이 시리즈의 제목은 한국 어린이 게임인 오징어에서 따왔다. 이정재가 앙상블 출연진을 이끈다.\n황동혁은 자신의 한국에서의 경제적 어려움과 자본주의의 계급 격차를 바탕으로 이 아이디어를 구상했다. 황동혁은 2009년에 이 이야기를 집필했지만, 넷플릭스가 해외 프로그램 제공을 확대하기 위한 노력의 일환으로 2019년경 관심을 갖기 전까지 아이디어에 자금을 조달할 제작사를 찾지 못했다.\n오징어 게임 시즌 1은 2021년 9월 17일 전 세계적으로 출시되어 비평가들의 호평과 국제적인 관심을 받았다. 이 시리즈는 넷플릭스에서 가장 많이 시청한 시리즈가 되었으며 프라임타임 에미상 6개와 골든 글로브상 1개를 포함하여 수많은 상을 받았다. 오징어 게임 시즌 2의 제작은 2023년 7월 시작돼 2024년 12월 26일 개봉됐다. 오징어 게임 시즌 3와 마지막 시즌 시즌 2와 연속 촬영돼 2025년 공개될 예정이다.\n\n줄거리\n한국의 한 도시, 이혼한 아버지이자 노모와 함께 사는 성기훈은 도박 중독으로 인해 심각한 빚에 시달리고 있다. 그러던 중, 그는 막대한 상금을 건 일련의 어린이 게임에 초대받고, 이를 수락해 알 수 없는 장소로 이동한다. 그곳에는 그와 마찬가지로 재정적 위기에 처한 455명의 참가자들이 있었다.\n참가자들은 녹색 운동복을 착용하고, 핑크색 점프수트를 입은 마스크 쓴 경비원들의 감시 속에서 게임을 진행하게 된다. 전체 게임은 검은 복장의 프론트맨이 감독하며, 참가자들은 곧 패배 시 사망에 이른다는 사실을 깨닫는다. 한 사람이 탈락할 때마다 상금 1억 원이 누적되어 최종적으로 우승자는 총 456억 원을 차지하게 된다.\n기훈은 어린 시절 친구 조상우, 탈북자 강새벽 등과 동맹을 맺고, 게임의 신체적·심리적 고통 속에서 생존을 도모한다. 동시에 경찰관 황준호는 실종된 형을 찾기 위해 경비원으로 위장해 게임 내부로 침투한다.\n시즌 2에서는, 게임 우승 이후 3년이 지난 기훈이 프론트맨과 게임을 끝내기 위한 복수를 결심하면서 다시 게임에 참가하게 된다. 프론트맨은 기훈에게 인간 본성상 이 게임은 끝날 수 없음을 보여주려 하며, 기훈은 준호와 협력해 그 실체에 다가서려 한다.\n\n등장인물\n\n시즌1\n이정재 - 456번 성기훈 역: 1974년 10월 31일생. 이혼한 운전사이자 도박 중독자로, 가영이라는 딸이 있다. 어머니와 함께 살고 있으며 딸 가영을 재정적으로 부양하기 위해 애쓰고 있다. 많은 빚을 청산하고, 어머니, 의붓아버지와 함께 미국으로 떠나는 딸을 양육할 수 있을 만큼 재정적으로 안정되었음을 증명하기 위해 게임에 참여한다. 게임에서 승리한 후 그는 게임과 프론트 맨을 끝내기 시작한다.(시즌1) 2020 제33회 오징어게임 우승 이후 4년뒤, 자신때문에 다른 참가자들이 죽었다는 죄책감과 주최측에 대한 원망으로 다시 게임에 참가한다. (시즌 2)\n박해수 - 218번 조상우 역: 전 증권회사 투자팀장. 기훈의 후배로 서울대학교에서 공부했다. 고객으로부터 돈을 훔치고 잘못된 투자로 막대한 빚을 지게 된 경찰을 피해 게임에 참여한다.(시즌 1)\n위하준 - 황준호 역: 실종된 형을 찾기 위해 경비원으로 변장한 채 게임에 잠입한 경찰관이자 잠복형사인 그는 자신의 형이 대회의 주최자인 프론트맨임을 알게 된다.\n정호연 - 067번 강새벽 역: 북한 함경북도 출신의 탈북자. 국경 너머에 있는 부모님을 구해줄 브로커의 비용을 지불하고, 다시 만난 가족을 위해서 집을 사기 위해 게임에 참여한다. (시즌 1)\n오영수 - 001번 오일남 역: 외부 세계에서 죽기를 기다리는 것보다 게임을 선호하고 나중에 게임의 주최자로 밝혀진 뇌종양을 앓고 있는 노인. (시즌 1)\n허성태 - 101번 장덕수 역: 상사와 부하들에게서 훔친 돈을 비롯해 막대한 도박 빚을 청산하기 위해 게임에 뛰어드는 조직폭력배. (시즌 1)\n아누팜 트리파티 - 199번 알리 압둘 역: 고용주가 몇 달 동안 임금을 보류한 후 젊은 가족을 부양하기 위해 게임에 참여하는 파키스탄 출신의 이주 노동자. 상우를 형이라고 부를 정도로 잘 따른다. (시즌 1)\n김주령 - 212번 한미녀 역: 시끄럽고 교활한 여자. 사기 전과 5범이다. 게임에 참가한 이유는 설명되지 않는다. (시즌 1)\n이병헌 - 황인호 역: 게임 감독자이자 2015년 판 게임의 승자인 프론트 맨은 참가한 후 진정으로 좋은 사람이 있다고 믿지 않는다. 시즌 2의 대부분 동안 오영일로 변장하여 플레이어 001로 변장해서 반란을 망친 이후 다시 프론트맨이라는 별칭을 사용한다. (시즌 2~3, 게스트, 시즌 1)\n이서환 - 390번 박정배 역: 술집을 운영하다 오징어 게임에 뛰어드는 기훈의 아주 좋은 친구. (시즌 2, 게스트, 시즌 1)\n\n시즌 2~3\n임시완 - 333번 이명기 역: 암호화폐 사기에 연루돼 돈을 잃은 전직 유튜버. 준희의 전 남자친구이다. 수봉을 포함한 수많은 사람들에게 총합 152억의 손해를 입혔다.\n강하늘 - 388번 강대호 역: 전 해병대원 이라고 거짓말을 하고 성기훈 일행과 동맹을 맺는다. 공기놀이를 잘한다.\n박성훈 - 120번 조현주 역: 성전환 수술을 받을 돈이 부족한 트랜스젠더 여성이자 전직 특수부대 군인\n이진욱 - 246번 박경석 역: 딸의 혈액암 치료비를 마련하기 위해 게임에 참가한 남자\n양동근 - 007번 박용식 역: 잘못을 뉘우친 도박 중독자이자 금자의 아들\n조유리 - 222번 김준희 역: 임신한 명기의 전 여자친구. 명기의 암호화폐를 사다가 돈을 잃고 생계를 꾸려나가고 있다\n강애심 - 149번 장금자 역: 아들의 빚을 갚기 위해 게임에 뛰어드는 용식의 엄마\n박규영 - 강노을 역: 게임을 위해 경비병으로 일하는 전직 군인이자 탈북자로서 게임을 수호하고 탈락한 플레이어를 죽이는 임무를 맡음. 북한에 남아 있는 딸을 찾기 위해 노력한다.\n채국희 - 044번 용궁 선녀 역: 신경증적인 자칭 무당. 다른 사람들을 무시하는 듯한 말투로 반말을 한다.\n이다윗 - 125번 박민수 역: 자신의 마음을 말하는 데 어려움을 겪는 조용하고 소심한 남자. 남규에게 과롭힘을 당한다.\nT.O.P - 최수봉/타노스(230번) 역: 명기가 암호화폐 사기 중 하나의 피해자였기 때문에 게임 내내 명기를 표적으로 삼는 오만하고 건방진 래퍼이자 엑스터시 중독자이다. 게임 내내 나사가 빠진 듯한 모습을 보여준다.\n노재원 - 124번 남규 역: 명기 암호화폐 사기의 또 다른 피해자. 수봉의 오른팔 역할을 하며 수봉과 함께 다른 플레이어, 특히 명기와 민수를 괴롭히는 일에 동참한다. 수봉과 같이 마약 중독자이다.\n원지안 - 380번 세미 역. 민수를 유일하게 믿고 있다.\n김시은 - 095번 김영미 역. 현주를 여자로 인정해 주고 잘 따른다.\n전석호 - 최우석 역\n오달수 - 선장 역: 게임 위치를 찾고 상사를 쓰러 뜨리려는 준호와 나중에 기훈의 사채업자를 돕는 선원. 사실 주최 측 스파이임이 밝혀졌다.\n최원 - 395번 역\n\n에피소드\n\n시즌 1 (2021)\n\n시즌 2 (2024)\n\n시즌 3 (2025)\n\n각주\n\n외부 링크\n 위키미디어 공용에 오징어 게임 관련 미디어 분류가 있습니다.\n오징어 게임 - 넷플릭스",
+        "lang": "ko",
+        "wiki_title": "오징어 게임",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Squid Game",
+        "url": "https://en.wikipedia.org/wiki/Squid_Game",
+        "published": "2026-12-10",
+        "fetched_at": "2026-12-10",
+        "text": "Squid Game (Korean: 오징어 게임; RR: Ojingeo geim) is a South Korean dystopian survival thriller drama television series created, written, and directed by Hwang Dong-hyuk for Netflix. The series depicts a secret contest where 456 players, all of whom are in deep financial hardship, risk their lives to play a series of children's games that result in death if eliminated, for the chance to win a ₩45.6 billion (US$34.02 million) prize. The series' title draws from ojingeo (\"squid\"), a Korean children's game. Lee Jung-jae, who portrays series protagonist Seong Gi-hun, leads an ensemble cast.\nHwang conceived Squid Game based on his own economic struggles, as well as the class disparity in South Korea and capitalism. Although he outlined the story in 2009, Hwang could not find a production company to fund the idea until Netflix took an interest around 2019 as part of a drive to expand its foreign programming offerings. He wrote and directed all episodes of the series.\nThe first season of Squid Game was released worldwide on September 17, 2021, to critical acclaim and international attention. It became Netflix's most-watched series and received numerous accolades, including six Primetime Emmy Awards and one Golden Globe. The second season was released on December 26, 2024, followed by the third and final season on June 27, 2025. The final two seasons, filmed back-to-back, were met with generally positive reviews from critics but were considered inferior to the first season. Squid Game has become one of Netflix's flagship series.\n\nPlot\nIn South Korea, Seong Gi-hun, a divorced father and indebted gambling addict who lives with his elderly mother, is invited to play a series of children's games for a chance at a large cash prize. Accepting the offer, he is taken to an unknown, remote island where he finds himself among 455 other players who are all in deep financial trouble. The players are made to wear green tracksuits, with their personal belongings confiscated, and are kept under watch at all times by masked guards in pink jumpsuits, with the games overseen by the Front Man, who wears a black mask and black uniform. The players soon discover that losing a game results in their deaths, with each death contributing ₩100 million (US$74,600) to the prize pool, which can reach a total of ₩45.6 billion (US$34.02 million). Gi-hun allies with other players, including his childhood friend Cho Sang-woo and North Korean defector Kang Sae-byeok, to try to survive the games' physical and psychological twists, while detective Hwang Jun-ho infiltrates the games as one of the guards to find his missing brother.\nIn the second season, Gi-hun, who had vowed revenge three years after winning the game, participates in it again to take revenge on the Front Man and end the game for good, and is joined by police detective Jun-ho, the Front Man's brother. After assuming full control of the game following its creator's death, the Front Man attempts to make Gi-hun see that there is no way he can end the games due to the true nature of people. Gi-hun starts to play the next Squid Game. Gi-hun allies with other players, including his best friend Park Jung-bae and a pregnant girl, Kim Jun-hee, to try to survive the games' physical and psychological twists. At the same time, Jun-ho and Choi Woo-seok search for the island where the games are held, while young mother and North Korean defector Kang No-eul is recruited to guard the players.\nIn the third and final season, Gi-hun and the players fight for survival in ever-deadlier games, which have dire consequences. In-ho welcomes the VIPs while his brother Jun-ho continues the search for the island, unaware of a traitor in their midst.\n\nCast and characters\n\nIntroduced in season 1\n\nIntroduced in season 2\n\nIntroduced in season 3\n\nEpisodes\n\nSeason 1 (2021)\n\nSeason 2 (2024)\n\nSeason 3 (2025)\n\nProduction\n\nDevelopment\n\nSeason 1\n\nAround 2008, Hwang Dong-hyuk tried unsuccessfully to get investment for a different movie script that he had written, and he, his mother, and his grandmother had to take out loans to stay afloat, but still struggled amid the debt crisis within the country. He spent his free time in a manhwabang (South Korean comic cafe) reading Japanese survival manga such as Battle Royale, Liar Game and Gambling Apocalypse: Kaiji. Hwang compared the characters' situation in these works to his own current situation and considered the idea of being able to join such a survival game to win money to get him out of debt, leading him to write a film script on that concept throughout 2009. Hwang stated, \"I wanted to write a story that was an allegory or fable about modern capitalist society, something that depicts an extreme competition, somewhat like the extreme competition of life. But I wanted it to use the kind of characters we've all met in real life.\" Hwang feared the storyline was \"too difficult to understand and bizarre\" at the time. Hwang tried to sell his story to various South Korean production groups and actors, but had been told it was too grotesque and unrealistic. Hwang put this script aside and over the next ten years successfully completed three other films. including the crime drama film Silenced (2011) and the historical drama film The Fortress (2017).\nIn the 2010s, Netflix had seen a large growth in viewership outside of North America, and started investing in productions in other regions, including South Korea. In 2018, Ted Sarandos, co-CEO of Netflix, stated that they were looking for more successes from overseas productions: \"The exciting thing for me would be if the next Stranger Things came from outside America. Right now, historically, nothing of that scale has ever come from anywhere but Hollywood.\" Netflix had opened up a division in Asia in 2018, and while they were still operating out of temporary leased office space in Seoul, Hwang brought his script to their attention. Kim Minyoung, one of Netflix's content officers for the Asian regions, recognized Hwang's talent from The Fortress and his other films, and upon seeing his script for Squid Game, knew they needed it for the service. Kim said \"[W]e were looking for shows that were different from what's traditionally 'made it,' and Squid Game was exactly it\". In September 2019 Netflix formally announced that they would produce Hwang's work as an original series.",
+        "lang": "en",
+        "wiki_title": "Squid Game",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:20210923—Park Hae-soo 박해수, interview, ELLE Taiwan screenshot (02m20s).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/20210923%E2%80%94Park_Hae-soo_%EB%B0%95%ED%95%B4%EC%88%98%2C_interview%2C_ELLE_Taiwan_screenshot_%2802m20s%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/20210923%E2%80%94Park_Hae-soo_%EB%B0%95%ED%95%B4%EC%88%98%2C_interview%2C_ELLE_Taiwan_screenshot_%2802m20s%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:20210923%E2%80%94Park_Hae-soo_%EB%B0%95%ED%95%B4%EC%88%98,_interview,_ELLE_Taiwan_screenshot_(02m20s).jpg",
+        "width": 1428,
+        "height": 1428,
+        "license": "CC BY 3.0",
+        "artist": "Elle Taiwan",
+        "caption": "Actor Park Hae-soo in 2021 being interviewed about Squid Game for Elle Taiwan.",
+        "id": "P1"
+      },
+      {
+        "file": "File:20210923—Wi Ha-joon 위하준, Squid Game promo, ELLE Taiwan screenshot (05m43s).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/20210923%E2%80%94Wi_Ha-joon_%EC%9C%84%ED%95%98%EC%A4%80%2C_Squid_Game_promo%2C_ELLE_Taiwan_screenshot_%2805m43s%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/20210923%E2%80%94Wi_Ha-joon_%EC%9C%84%ED%95%98%EC%A4%80%2C_Squid_Game_promo%2C_ELLE_Taiwan_screenshot_%2805m43s%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:20210923%E2%80%94Wi_Ha-joon_%EC%9C%84%ED%95%98%EC%A4%80,_Squid_Game_promo,_ELLE_Taiwan_screenshot_(05m43s).jpg",
+        "width": 1503,
+        "height": 1528,
+        "license": "CC BY 3.0",
+        "artist": "Elle Taiwan",
+        "caption": "Actor Wi Ha-joon promoting Squid Game on ELLETV in September 2021.",
+        "id": "P2"
+      },
+      {
+        "file": "File:20210923—Jung Hoyeon 정호연, Squid Game promo, ELLE Taiwan screenshot (05m58s).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/20210923%E2%80%94Jung_Hoyeon_%EC%A0%95%ED%98%B8%EC%97%B0%2C_Squid_Game_promo%2C_ELLE_Taiwan_screenshot_%2805m58s%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/20210923%E2%80%94Jung_Hoyeon_%EC%A0%95%ED%98%B8%EC%97%B0%2C_Squid_Game_promo%2C_ELLE_Taiwan_screenshot_%2805m58s%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:20210923%E2%80%94Jung_Hoyeon_%EC%A0%95%ED%98%B8%EC%97%B0,_Squid_Game_promo,_ELLE_Taiwan_screenshot_(05m58s).jpg",
+        "width": 1428,
+        "height": 1428,
+        "license": "CC BY 3.0",
+        "artist": "Elle Taiwan",
+        "caption": "Model Jung Hoyeon promoting Squid Game on ELLETV in September 2021.",
+        "id": "P3"
+      },
+      {
+        "file": "File:Lee Jung-jae.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Lee_Jung-jae.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Lee_Jung-jae.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Lee_Jung-jae.png",
+        "width": 900,
+        "height": 770,
+        "license": "CC BY 3.0",
+        "artist": "ELLE TAIWAN",
+        "caption": "This screenshot was originally uploaded on YouTube under a CC license. YouTube allows users to mark their videos with a Creative Commons CC BY license.[1]",
+        "id": "P4"
+      },
+      {
+        "file": "File:20190501—Lee Byung-hun 이병헌, 55th Baeksang Arts Awards.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/20190501%E2%80%94Lee_Byung-hun_%EC%9D%B4%EB%B3%91%ED%97%8C%2C_55th_Baeksang_Arts_Awards.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/20190501%E2%80%94Lee_Byung-hun_%EC%9D%B4%EB%B3%91%ED%97%8C%2C_55th_Baeksang_Arts_Awards.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:20190501%E2%80%94Lee_Byung-hun_%EC%9D%B4%EB%B3%91%ED%97%8C,_55th_Baeksang_Arts_Awards.jpg",
+        "width": 1322,
+        "height": 1536,
+        "license": "CC BY 3.0",
+        "artist": "NewsInstar",
+        "caption": "On May 1st, Lee Byung-hun attended and had a photo session at the 55th Baeksang Arts Awards red carpet event at COEX in Samseong-dong, Gangnam-gu, Seoul.",
+        "id": "P5"
+      },
+      {
+        "file": "File:Yim Si Wan Marie Claire Korea Moving Coverjpg.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Yim_Si_Wan_Marie_Claire_Korea_Moving_Coverjpg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Yim_Si_Wan_Marie_Claire_Korea_Moving_Coverjpg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Yim_Si_Wan_Marie_Claire_Korea_Moving_Coverjpg.png",
+        "width": 1034,
+        "height": 897,
+        "license": "CC BY 3.0",
+        "artist": "Marina Clre",
+        "caption": "​2022釜山國際電影節官方雜誌《Marina Clre》訪問《我的光榮時刻》_任時完",
+        "id": "P6"
+      },
+      {
+        "file": "File:241209 Lee Seo Hwan (이서환).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/241209_Lee_Seo_Hwan_%28%EC%9D%B4%EC%84%9C%ED%99%98%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/241209_Lee_Seo_Hwan_%28%EC%9D%B4%EC%84%9C%ED%99%98%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:241209_Lee_Seo_Hwan_(%EC%9D%B4%EC%84%9C%ED%99%98).png",
+        "width": 1080,
+        "height": 1350,
+        "license": "CC BY 3.0",
+        "artist": "K-POPIT 케이팝잇",
+        "caption": "Lee Seo-Hwan attends the press conference for 'Squid Game Season 2' in December 2024.",
+        "id": "P7"
+      },
+      {
+        "file": "File:Squid Game Giant Swing 16.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Squid_Game_Giant_Swing_16.jpg/1920px-Squid_Game_Giant_Swing_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Squid_Game_Giant_Swing_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Squid_Game_Giant_Swing_16.jpg",
+        "width": 2576,
+        "height": 1932,
+        "license": "CC0",
+        "artist": "Jothefiredragon",
+        "caption": "Squid Game skipping rope game on Lan Khon Mueang, a town square near Wat Suthat and Giant Swing (Sao Chingcha)",
+        "id": "P8"
+      },
+      {
+        "file": "File:이병헌 - 어쩔수가없다.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/%EC%9D%B4%EB%B3%91%ED%97%8C_-_%EC%96%B4%EC%A9%94%EC%88%98%EA%B0%80%EC%97%86%EB%8B%A4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/%EC%9D%B4%EB%B3%91%ED%97%8C_-_%EC%96%B4%EC%A9%94%EC%88%98%EA%B0%80%EC%97%86%EB%8B%A4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:%EC%9D%B4%EB%B3%91%ED%97%8C_-_%EC%96%B4%EC%A9%94%EC%88%98%EA%B0%80%EC%97%86%EB%8B%A4.jpg",
+        "width": 1600,
+        "height": 2000,
+        "license": "CC BY 4.0",
+        "artist": "Kevin Paul",
+        "caption": "Lee Byung-hun at Q&A for No Other Choice in Los Angeles, California",
+        "id": "P9"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-10T16:01:51Z"
+  }
+}

@@ -1,0 +1,403 @@
+{
+  "id": "chcafc50-20261211-02-ca94b",
+  "channel": "도개",
+  "status": "NEEDS_REVIEW",
+  "created_at": "2026-12-10T16:05:12Z",
+  "topic": {
+    "title": "바라카 원자력 발전소",
+    "wiki_title": "바라카 원자력 발전소",
+    "category": "첨단기술",
+    "source": "seed",
+    "angle": "돈으로 환산하면 얼마나 큰 일인가",
+    "score": 0.8358,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 2.229,
+      "stimulus": 0.35,
+      "explore": 0.283
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 2.23(n=2) · 탐색 0.28 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.8918,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 2.229,
+        "stimulus": 0.35,
+        "explore": 0.283
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 2.23(n=2) · 탐색 0.28 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-10T16:05:12Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-10T16:05:12Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-10T16:06:16Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "NEEDS_REVIEW",
+      "at": "2026-12-10T16:08:57Z",
+      "note": "script: LLMValidationError: JSON 응답을 얻지 못했습니다: 근거 자료에 없는 숫자 ['244'] (나레이션: 실제 건설비는 244억 달러까지 늘었지만 60년 운영 계약 54조 원으로) — 자료에 있는 사실"
+    }
+  ],
+  "attempts": {
+    "script": 1
+  },
+  "error": {
+    "stage": "script",
+    "class": "content_quality",
+    "message": "LLMValidationError: JSON 응답을 얻지 못했습니다: 근거 자료에 없는 숫자 ['244'] (나레이션: 실제 건설비는 244억 달러까지 늘었지만 60년 운영 계약 54조 원으로) — 자료에 있는 사실로 바꿔라",
+    "at": "2026-12-10T16:08:57Z"
+  },
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "who_wins",
+      "first_line": "UAE가 농축·재처리 포기하고 한국 기술을 선택한 이유",
+      "screen_text": "농축 포기하고 APR-1400 선택",
+      "title": "미국 123협정에도 한국 원전을 고른 이유",
+      "promise": "UAE가 핵연료 주권까지 포기하면서까지 한국형 원전을 선택할 수밖에 없었던 경제적 계산을 공개합니다",
+      "evidence_quote": "2009년 1월 15일, UAE-미국 원자력협정 체결, 영구적으로 우라늄 농축과 플루토늄 재처리 금지 / 2009년 12월, UAE 원자력 공사(Emirates Nuclear Energy Corporation, ENEC)는 한국전력의 APR-1400 원전을 선정했다",
+      "eval": {
+        "score": 0.9938,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.94,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "who_wins",
+        "first_line": "UAE가 농축·재처리 포기하고 한국 기술을 선택한 이유",
+        "screen_text": "농축 포기하고 APR-1400 선택",
+        "title": "미국 123협정에도 한국 원전을 고른 이유",
+        "promise": "UAE가 핵연료 주권까지 포기하면서까지 한국형 원전을 선택할 수밖에 없었던 경제적 계산을 공개합니다",
+        "evidence_quote": "2009년 1월 15일, UAE-미국 원자력협정 체결, 영구적으로 우라늄 농축과 플루토늄 재처리 금지 / 2009년 12월, UAE 원자력 공사(Emirates Nuclear Energy Corporation, ENEC)는 한국전력의 APR-1400 원전을 선정했다",
+        "eval": {
+          "score": 0.9938,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "프랑스 아레바가 우선협상자였는데 한국이 뒤집어 수주했습니다",
+        "screen_text": "프랑스 제치고 한국 선정",
+        "title": "프랑스 원전 강국을 제치고 따낸 비결",
+        "promise": "이미 프랑스 수주 통보까지 났던 사업을 한국이 어떻게 역전시켰는지 결정적 차이를 비교합니다",
+        "evidence_quote": "2009년 11월 초, UAE가 프랑스 원전 수주 공식 통보 / 2009년 12월 26일, 이명박 대통령 UAE 방문, UAE 할리파 빈 자이드 나하얀 대통령과 정상회담. 칼리파 대통령이 정상회담에서 원전 건설을 한국에 맡기는 수주 결정을 발표",
+        "eval": {
+          "score": 0.9617,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "아랍 최초 원전 4기 모두 한국 기술로 상업운전 중입니다",
+        "screen_text": "아랍 최초 원전 4기 완공",
+        "title": "사막에 지은 5600MW, UAE 전력 25% 담당",
+        "promise": "단일 사업 최대 해외 수주가 어떻게 아랍권 첫 원전 4기 동시 완공으로 이어졌는지 과정과 결과를 보여드립니다",
+        "evidence_quote": "It is the first nuclear power station in the UAE, and the first commercial nuclear power station in the Arab World. / Unit 4 was 100% complete as of July 2022. It started electricity generation in March 2024 and entered commercial service in September 2024.",
+        "eval": {
+          "score": 0.9427,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 0.3
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "건설비 200억 달러가 60년 운영 계약으로 540억 달러가 됐습니다",
+        "screen_text": "건설 20조 → 운영 54조",
+        "title": "건설비 2배 넘는 운영권, 어떻게 가능했나",
+        "promise": "원전 수명 60년 동안 한국이 가져갈 운영·부품 수익이 건설비를 압도하는 구조를 보여드립니다",
+        "evidence_quote": "원전 4기 건설계약 20조원, 60년간 운영계약 54조원, 부품수출을 합치면 90조원 규모의 사업이다",
+        "eval": {
+          "score": 0.8785,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "한국 독자 모델 APR-1400, 미국 설계인증까지 받은 유일한 수출형 원전",
+        "screen_text": "미국 NRC 설계인증 획득",
+        "title": "세계가 인정한 한국형 원전 기술력",
+        "promise": "미국 원자력규제위원회 설계인증 획득으로 기술 검증을 마친 APR-1400이 왜 UAE 첫 원전으로 선택됐는지 기술적 근거를 짚어드립니다",
+        "evidence_quote": "UAE 원자력 공사(Emirates Nuclear Energy Corporation, ENEC)는 한국전력의 APR-1400 원전을 선정했다. 4기에 200억 달러 규모 계약이다 / Its total nameplate capacity is 5600 MW which is intended to supply up to 25% of UAE's electricity needs.",
+        "eval": {
+          "score": 0.8539,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.98,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "원전 수주 하나로 군사협정·파병·특수부대 주둔까지 따라왔습니다",
+        "screen_text": "원전 수주 → 군사동맹 확장",
+        "title": "200억 달러 계약이 만든 안보 패키지",
+        "promise": "단순 건설 계약을 넘어 60년 운영권, 부품 수출, 군수지원협정, 아크부대 파병까지 연쇄적으로 연결된 전방위 협력 구조를 설명합니다",
+        "evidence_quote": "2011년 1월 11일, 아크 부대 파병 / 2013년 12월 10일, 아크부대의 군수물자를 전평시에 용이하게 보급하기 위해, 한국과 UAE의 군수분야 국장급이 만나 비공개 상호군수지원협정(MLSA) 체결 / 원전 4기 건설계약 20조원, 60년간 운영계약 54조원, 부품수출을 합치면 90조원 규모의 사업이다",
+        "eval": {
+          "score": 0.8255,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": null,
+  "claims": [],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "result_first"
+  },
+  "updated_at": "2026-12-10T16:08:57Z",
+  "pack": {
+    "topic": {
+      "title": "바라카 원자력 발전소",
+      "wiki_title": "바라카 원자력 발전소",
+      "category": "첨단기술",
+      "source": "seed",
+      "angle": "돈으로 환산하면 얼마나 큰 일인가",
+      "score": 0.8358,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 2.229,
+        "stimulus": 0.35,
+        "explore": 0.283
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 2.23(n=2) · 탐색 0.28 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.8918,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 2.229,
+          "stimulus": 0.35,
+          "explore": 0.283
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 2.23(n=2) · 탐색 0.28 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 바라카 원자력 발전소",
+        "url": "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%9D%BC%EC%B9%B4_%EC%9B%90%EC%9E%90%EB%A0%A5_%EB%B0%9C%EC%A0%84%EC%86%8C",
+        "published": "2026-10-06",
+        "fetched_at": "2026-12-10",
+        "text": "바라카 원자력 발전소(Barakah nuclear power plant)는 아랍에미리트의 첫번째 원자력 발전소이다.\n\n역사\n2009년 12월, UAE 원자력 공사(Emirates Nuclear Energy Corporation, ENEC)는 한국전력의 APR-1400 원전을 선정했다. 4기에 200억 달러 규모 계약이다. 2017년 전기 공급을 시작하는 것으로 계획되었다.\nUAE 원자력 공사 이사회 의장은 칼둔 알무바라크 아랍에미리트 아부다비 행정청장이다. 칼둔 청장은 UAE 실권자인 무하마드 빈 자이드 알 나하얀(57) 아부다비 에미리트 왕세제의 최측근이다.\n바라카 원전은 UAE의 수도 아부다비에서 서쪽으로 약 230km 떨어진 루와이스에서 다시 50 km 서쪽에 위치해 있다.\n한국 정부와 한국전력은 아랍에미리트의 원전 수주액은 건설부문이 200억달러, 기술지원과 운전요원교육 등 운영권을 합쳐 400억 달러에 달한다고 밝혔다.\n2018년 3월 26일, 문재인 대통령이 무하마드 왕세제와 함께 1호기 준공식에 참석했다.\n\n연표\n2009년 1월 15일, UAE-미국 원자력협정(en:U.S.–UAE 123 Agreement for Peaceful Civilian Nuclear Energy Cooperation) 체결, 영구적으로 우라늄 농축과 플루토늄 재처리 금지\n2009년 11월 초, UAE가 프랑스 원전 수주 공식 통보\n2009년 11월 6일, 이명박 대통령이 무함마드 왕세제와 통화. 형제 국가 관계를 제안하자 긍정적 반응\n2009년 11월 11일, 무함마드 왕세제가 \"입찰을 연기했다\"고 전화로 통보\n2009년 12월 26일, 이명박 대통령 UAE 방문, UAE 할리파 빈 자이드 나하얀 대통령과 정상회담. 칼리파 대통령이 정상회담에서 원전 건설을 한국에 맡기는 수주 결정을 발표\n2009년 12월 29일, 원전 수주로 이명박 대통령 지지율 53.1% 돌파\n2011년 1월 11일, 아크 부대 파병\n2012년 11월 21일, 이명박 대통령 UAE 원전 착공식에 참석, 무함마드 왕세제가 이명박 대통령 연임시 대선 지원 약속\n2013년 2월 25일, 박근혜 제18대 대통령 취임\n2013년 12월 10일, 아크부대의 군수물자를 전평시에 용이하게 보급하기 위해, 한국과 UAE의 군수분야 국장급이 만나 비공개 상호군수지원협정(MLSA) 체결\n2016년 2월 24일, 아크 부대를 그린 태양의 후예 1회 방송\n2016년 10월 20일, UAE 아부다비에서 한국전력과 UAE 원자력공사(ENEC)와 UAE원전 수명기간인 60년 동안 운영을 담당하는 사업에 대한 투자계약을 체결. 조환익 한전 사장과 무하메드 알 하마디 ENEC 사장은 이날 주형환 산업통상자원부 장관과 칼둔 칼리파 알 무바락 아부다비 행정청 장관 겸 ENEC이사회 의장이 배석한 가운데 투자계약서에 서명했다. 원전 4기 건설계약 20조원, 60년간 운영계약 54조원, 부품수출을 합치면 90조원 규모의 사업이다.\n2017년 12월 9일, 임종석 청와대 비서실장이 UAE에 문재인 대통령 특사로 방문, 대한민국-아랍에미리트 외교 갈등 논란\n2018년 3월 26일, 문재인 대통령이 바라카 원전 1호기 준공식 참석\n\n같이 보기\n아랍에미리트의 원자력 발전\n사우디아라비아의 원자력 발전\n대한민국-아랍에미리트 외교 갈등 논란\n한-UAE 군사협력협정\n\n각주",
+        "lang": "ko",
+        "wiki_title": "바라카 원자력 발전소",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Barakah nuclear power plant",
+        "url": "https://en.wikipedia.org/wiki/Barakah_nuclear_power_plant",
+        "published": "2026-12-08",
+        "fetched_at": "2026-12-10",
+        "text": "The Barakah nuclear power plant (Arabic: محطة براكة للطاقة النووية) (BNPP) is a nuclear power station in the United Arab Emirates (UAE). The site is in the Al Dhafra region of the Emirate of Abu Dhabi, approximately 53 km west-southwest of Al Dhannah City, on the coastline between the Persian Gulf and the E11 highway. It consists of four APR-1400 nuclear reactors. Its total nameplate capacity is 5600 MW which is intended to supply up to 25% of UAE's electricity needs.  It is the first nuclear power station in the UAE, and the first commercial nuclear power station in the Arab World. \nA drone strike against the nuclear facility caused a fire at the perimeter on May 17, 2026. The Ministry of Defense later reported the drone originated in Iraqi territory.\n\nHistory\n\nContracting\nIn December 2009, Emirates Nuclear Energy Corporation (ENEC) awarded a coalition led by Korea Electric Power Corporation (KEPCO) a $20 billion bid to build the first nuclear power plant in the UAE. Barakah was chosen as the site to build four APR-1400 nuclear reactors successively, with the first scheduled to start supplying electricity in 2017.\nIn 2011, Bloomberg reported that following detailed finance agreements, the build cost was put at $30 billion and financed with $10 billion equity, $10 billion export-credit agency debt, and $10 billion from bank and sovereign debt. South Korea may earn a further $20 billion from operation, maintenance and fuel supply contracts. A later Bloomberg report indicates the price as $25 billion.\nAs of 22 March 2018, the project's total cost was refined to $24.4 billion to complete. However, by April 9, 2020, Power Technology reported that the project cost was $32 billion. Startup of Unit 1 was delayed to late 2018. The project was then further delayed, with commercial operation of the first reactor only achieved in April 2021. \n\nTimeline\n\nThe plant's ground-breaking ceremony was held on 14 March 2011, including Korean President Lee Myung-bak. It has four units.\nConstruction of the first unit was begun in the afternoon of 18 July 2012, ahead of its scheduled date in late 2012. This happened despite delays being mooted in the wake of the Fukushima Daiichi nuclear disaster. \nIn May 2013, construction started on the second unit, which was  then expected to take five years. The first safety-related concrete was poured for Unit 3 in September 2014. Unit 4  started construction in September 2015.\nIn 2014, the Barakah 1 reactor vessel was delivered onsite and site preparation works for Barakah 3 and 4 started. Meanwhile, the concrete-and-steel reactor containment building for Barakah 1 was completed in January 2015.\nIn March 2015, ENEC applied to Federal Authority for Nuclear Regulation (FANR) for operating licences for Units 1 and 2.\nIn September 2015, first concrete was poured for Unit 4. More than 18,000 staff were then working on the construction of all 4 units.\nIn December 2017, the rebel Houthis group claimed to have fired a cruise missile in the direction of the Barakah plant, but the Emirati authorities said that no missiles had actually reached the UAE.\nIn December 2018, it was reported that voids were found in the concrete containment buildings for units 2 & 3. Grease was found to have leaked through the unit 3 containment, which may have been due to a crack in the concrete.\nUnit 1 was declared complete in 2018. However it was not expected to begin operations until late 2019 or early 2020. In January 2020 it was announced that fuel loading would commence that quarter, about 2.5 years later than the original planned date of August 2017. FANR had raised 400 adverse findings in a review requiring rectification of various technical, organisational and management issues.\nIn March 2020, ENEC announced the completion of the fuel assemblies loading into the Unit 1 reactor. The reactor started generating electricity in August 2020 and entered commercial operation in 2021.\n\nCompletion\nUnit 1 was 100% complete as of December 2018. It entered commercial service in April 2021.\nUnit 2 was 100% complete as of April 2021. It entered commercial service in March 2022.\nUnit 3 was 100% complete as of November 2021. It entered commercial service in February 2023.\nUnit 4 was 100% complete as of July 2022. It started electricity generation in March 2024 and entered commercial service in September 2024.\n\nCooperation\nOn September 9, 2024, the United Arab Emirates and India signed a Memorandum of Understanding (MoU) involving BNPP for civil nuclear cooperation between ENEC and Nuclear Power Corporation of India Limited.\n\n2026 drone strikes\nOn 17 May 2026, the area near the Baraka nuclear power plant was struck by an Unmanned Aerial Vehicle (UAV) originating from Iraq, causing a fire in an electrical generator outside the plant's inner perimeter requiring emergency diesel generators to provide power to unit 3. No injuries were reported, and no radioactive material was released. Anwar Gargash, an Emirati presidential adviser, explicitly blamed Iran or its regional proxies for the attack.\nWarning of an \"untold and unprecedented humanitarian and environmental crisis,\" US Ambassador Mike Waltz stated the world should be thankful the strike did not trigger a catastrophic nuclear meltdown. Speaking to the Security Council, Waltz accused Tehran of trying to \"weaponize\" a civilian nuclear power plant after failing to develop nuclear weapons, branding Iran's actions as both \"outrageous and unacceptable.\"\n\nCriticism\nIn March 2019, Qatar lodged a letter of complaint to the IAEA regarding the Barakah nuclear power plant, stating concerns about its safety and lack of co-operation with regional states on the project as well as that it poses a serious threat to regional stability and the environment. The UAE denied that there are safety issues with the plant stating that Barakah adheres to the highest standards of nuclear safety and security.\n\nSee also\n\nList of commercial nuclear reactors § United Arab Emirates\nEnergy in the United Arab Emirates\nNuclear power in the United Arab Emirates\n\nReferences\n\nExternal links\n Media related to Barakah Nuclear Power Plant at Wikimedia Commons\n\nConstruction photo album",
+        "lang": "en",
+        "wiki_title": "Barakah nuclear power plant",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Siege BNPP rue Taitbout.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Siege_BNPP_rue_Taitbout.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Siege_BNPP_rue_Taitbout.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Siege_BNPP_rue_Taitbout.jpg",
+        "width": 1533,
+        "height": 1149,
+        "license": "Public domain",
+        "artist": "Tangopaso",
+        "caption": "BNP-Paribas headquarters on boulevard des Italiens, Paris",
+        "id": "P1"
+      },
+      {
+        "file": "File:Siege BNPP rue Laffitte.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Siege_BNPP_rue_Laffitte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Siege_BNPP_rue_Laffitte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Siege_BNPP_rue_Laffitte.jpg",
+        "width": 1517,
+        "height": 1137,
+        "license": "Public domain",
+        "artist": "Tangopaso",
+        "caption": "BNP-Paribas headquarters on boulevard des Italiens, Paris",
+        "id": "P2"
+      },
+      {
+        "file": "File:Virtual Meeting UAE (01119876) (50371868226).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Virtual_Meeting_UAE_%2801119876%29_%2850371868226%29.jpg/1920px-Virtual_Meeting_UAE_%2801119876%29_%2850371868226%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Virtual_Meeting_UAE_%2801119876%29_%2850371868226%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Virtual_Meeting_UAE_(01119876)_(50371868226).jpg",
+        "width": 5405,
+        "height": 3603,
+        "license": "CC BY 2.0",
+        "artist": "IAEA Imagebank",
+        "caption": "Rafael Mariano Grossi, IAEA Director General participated in a virtual meeting with HE Mr. Hamad Al-Kaabi, Resident Representative of the United Arab Emirates t",
+        "id": "P3"
+      },
+      {
+        "file": "File:Virtual Meeting UAE (01119870) (50371167518).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Virtual_Meeting_UAE_%2801119870%29_%2850371167518%29.jpg/1920px-Virtual_Meeting_UAE_%2801119870%29_%2850371167518%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Virtual_Meeting_UAE_%2801119870%29_%2850371167518%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Virtual_Meeting_UAE_(01119870)_(50371167518).jpg",
+        "width": 5161,
+        "height": 3441,
+        "license": "CC BY 2.0",
+        "artist": "IAEA Imagebank",
+        "caption": "Rafael Mariano Grossi, IAEA Director General participated in a virtual meeting with HE Mr. Hamad Al-Kaabi, Resident Representative of the United Arab Emirates t",
+        "id": "P4"
+      },
+      {
+        "file": "File:Virtual Meeting UAE (01119868) (50371168008).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Virtual_Meeting_UAE_%2801119868%29_%2850371168008%29.jpg/1920px-Virtual_Meeting_UAE_%2801119868%29_%2850371168008%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Virtual_Meeting_UAE_%2801119868%29_%2850371168008%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Virtual_Meeting_UAE_(01119868)_(50371168008).jpg",
+        "width": 5499,
+        "height": 3666,
+        "license": "CC BY 2.0",
+        "artist": "IAEA Imagebank",
+        "caption": "Rafael Mariano Grossi, IAEA Director General participated in a virtual meeting with HE Mr. Hamad Al-Kaabi, Resident Representative of the United Arab Emirates t",
+        "id": "P5"
+      },
+      {
+        "file": "File:Virtual Meeting UAE (01119865) (50371168528).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Virtual_Meeting_UAE_%2801119865%29_%2850371168528%29.jpg/1920px-Virtual_Meeting_UAE_%2801119865%29_%2850371168528%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Virtual_Meeting_UAE_%2801119865%29_%2850371168528%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Virtual_Meeting_UAE_(01119865)_(50371168528).jpg",
+        "width": 5463,
+        "height": 3642,
+        "license": "CC BY 2.0",
+        "artist": "IAEA Imagebank",
+        "caption": "Rafael Mariano Grossi, IAEA Director General participated in a virtual meeting with HE Mr. Hamad Al-Kaabi, Resident Representative of the United Arab Emirates t",
+        "id": "P6"
+      },
+      {
+        "file": "File:NRC Chair Christopher Hanson, EDO Dan Dorman and CNSC President and CEO Rumina Velshi at the Barakah Nuclear Plant in United Arab Emirates. (52704961343).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/NRC_Chair_Christopher_Hanson%2C_EDO_Dan_Dorman_and_CNSC_President_and_CEO_Rumina_Velshi_at_the_Barakah_Nuclear_Plant_in_United_Arab_Emirates._%2852704961343%29.jpg/1920px-NRC_Chair_Christopher_Hanson%2C_EDO_Dan_Dorman_and_CNSC_President_and_CEO_Rumina_Velshi_at_the_Barakah_Nuclear_Plant_in_United_Arab_Emirates._%2852704961343%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/NRC_Chair_Christopher_Hanson%2C_EDO_Dan_Dorman_and_CNSC_President_and_CEO_Rumina_Velshi_at_the_Barakah_Nuclear_Plant_in_United_Arab_Emirates._%2852704961343%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:NRC_Chair_Christopher_Hanson,_EDO_Dan_Dorman_and_CNSC_President_and_CEO_Rumina_Velshi_at_the_Barakah_Nuclear_Plant_in_United_Arab_Emirates._(52704961343).jpg",
+        "width": 4032,
+        "height": 3024,
+        "license": "CC BY 2.0",
+        "artist": "Nuclear Regulatory Commission from US",
+        "caption": "NRC Chair Christopher Hanson (right) is with NRC Executive Director for Operations Dan Dorman and Canadian Nuclear Safety Commission President and CEO Rumina Ve",
+        "id": "P7"
+      },
+      {
+        "file": "File:Marsekal Madya M. Syaugi, Kepala BNPP (2017).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Marsekal_Madya_M._Syaugi%2C_Kepala_BNPP_%282017%29.jpg/1920px-Marsekal_Madya_M._Syaugi%2C_Kepala_BNPP_%282017%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Marsekal_Madya_M._Syaugi%2C_Kepala_BNPP_%282017%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Marsekal_Madya_M._Syaugi,_Kepala_BNPP_(2017).jpg",
+        "width": 6300,
+        "height": 7387,
+        "license": "Public domain",
+        "artist": "Badan Nasional Pencarian dan Pertolongan",
+        "caption": "Marsekal Madya M. Syaugi, Kepala BNPP (2017)",
+        "id": "P8"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-10T16:05:12Z"
+  }
+}

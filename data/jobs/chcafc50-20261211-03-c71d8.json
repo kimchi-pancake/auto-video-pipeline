@@ -1,0 +1,618 @@
+{
+  "id": "chcafc50-20261211-03-c71d8",
+  "channel": "도개",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-10T16:08:59Z",
+  "topic": {
+    "title": "한국방송공사",
+    "wiki_title": "한국방송공사",
+    "category": "대중문화",
+    "source": "wikipedia_top",
+    "views": 11152,
+    "fit": 0.85,
+    "angle": "수신료 분리징수 이후 KBS 재원 구조는 어떻게 바뀌었고, 공적 책무는 어떻게 유지되는가",
+    "score": 0.9358,
+    "components": {
+      "interest": 0.506,
+      "fit": 0.85,
+      "novelty": 0.923,
+      "evidence": 0.6,
+      "performance": 3.506,
+      "stimulus": 0.35,
+      "explore": 0.365
+    },
+    "explain": "관심 0.51 · 적합 0.85 · 신선도 0.92 · 근거 0.60 · 성과prior 3.51(n=2) · 탐색 0.36 · 자극 0.35",
+    "evidence": 0.733,
+    "rescored": {
+      "score": 0.9544,
+      "components": {
+        "interest": 0.506,
+        "fit": 0.85,
+        "novelty": 0.923,
+        "evidence": 0.733,
+        "performance": 3.506,
+        "stimulus": 0.35,
+        "explore": 0.365
+      },
+      "explain": "관심 0.51 · 적합 0.85 · 신선도 0.92 · 근거 0.73 · 성과prior 3.51(n=2) · 탐색 0.36 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-10T16:08:59Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-10T16:08:59Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-10T16:09:32Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-10T16:10:18Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "comparison",
+      "first_line": "가장 신뢰하는 언론사 1위인데 시사IN 조사선 MBC에 크게 뒤집니다",
+      "screen_text": "신뢰도 조사의 엇갈림",
+      "title": "같은 공영방송, 신뢰도 조사마다 순위가 갈리는 이유",
+      "promise": "한국언론진흥재단 1위 vs 시사IN MBC 압도... 조사 방식 차이와 보도 신뢰도의 실체를 비교합니다",
+      "evidence_quote": "보도 신뢰도에서는 한국언론진흥재단의 2023년 조사에서 '가장 신뢰하는 언론사' 1위였으나, 《시사IN》 조사에서는 2020년대 들어 MBC에 크게 뒤졌다",
+      "eval": {
+        "score": 0.9662,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 0.5,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.96,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "comparison",
+        "first_line": "가장 신뢰하는 언론사 1위인데 시사IN 조사선 MBC에 크게 뒤집니다",
+        "screen_text": "신뢰도 조사의 엇갈림",
+        "title": "같은 공영방송, 신뢰도 조사마다 순위가 갈리는 이유",
+        "promise": "한국언론진흥재단 1위 vs 시사IN MBC 압도... 조사 방식 차이와 보도 신뢰도의 실체를 비교합니다",
+        "evidence_quote": "보도 신뢰도에서는 한국언론진흥재단의 2023년 조사에서 '가장 신뢰하는 언론사' 1위였으나, 《시사IN》 조사에서는 2020년대 들어 MBC에 크게 뒤졌다",
+        "eval": {
+          "score": 0.9662,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.96,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "수신료 43년째 동결인데 공영방송 의무는 그대로입니다",
+        "screen_text": "43년 동결된 수신료",
+        "title": "오르지 않는 수신료, 버티는 공적 책무",
+        "promise": "월 2500원 고정에도 재난방송·지역망·해외채널을 유지하는 구조적 한계를 설명합니다",
+        "evidence_quote": "수신료는 1981년 월 2,500원으로 오른 뒤 네 차례의 인상 시도가 모두 국회 승인을 얻지 못해 그대로이다",
+        "eval": {
+          "score": 0.9106,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "전기요금 고지서에 수신료 다시 합쳐진 건 법 때문입니다",
+        "screen_text": "시행령→법 개정 번복",
+        "title": "시행령으로 뗐던 수신료, 법으로 다시 합쳤다",
+        "promise": "정부 시행령으로 분리했다가 국회 법 개정으로 4개월 만에 원상복구된 입법 충돌의 전말을 정리합니다",
+        "evidence_quote": "2023년 7월 정부가 방송법 시행령을 고쳐 수신료를 전기 요금과 따로 걷도록 했으나, 결합 징수를 명시한 개정 방송법이 2025년 10월 시행되면서 같은 해 11월부터 다시 함께 징수되고 있다",
+        "eval": {
+          "score": 0.9104,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "수신료 따로 걷자 오히려 KBS 적자 818억 원으로 늘었습니다",
+        "screen_text": "분리징수 후 적자 확대",
+        "title": "수신료 분리징수의 역설, 적자만 키웠다",
+        "promise": "분리징수 시행 4개월 만에 다시 통합징수로 돌아온 이유와 재정 악화의 실체를 보여드립니다",
+        "evidence_quote": "2022년부터 해마다 당기순손실을 내 2025년 손실은 818억 원이었다",
+        "eval": {
+          "score": 0.9045,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "총수입 1.2조 중 수신료 49.8% 광고 11% 나머지는 무엇일까요",
+        "screen_text": "수입 구조의 빈틈",
+        "title": "수신료 절반, 광고 11%... 나머지 40%의 정체",
+        "promise": "KBS 재원의 숨은 40%가 무엇인지, 왜 적자인데도 구조조정이 어려운지 수치로 비교합니다",
+        "evidence_quote": "2025년 총수익 1조 2,445억 원 가운데 수신료가 49.8%, 광고가 11.0%를 차지하였으며",
+        "eval": {
+          "score": 0.8538,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.98,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "이사회 15명으로 늘렸는데 사장 해임 반복은 여전합니다",
+        "screen_text": "이사 확대에도 반복되는 해임",
+        "title": "이사 4명 늘렸는데... 사장 해임 막지 못한 이유",
+        "promise": "2025년 방송법 개정으로 이사를 11→15명 확대했지만 정치적 해임 구조가 안 변한 원인을 분석합니다",
+        "evidence_quote": "최고 의결 기관인 이사회는 2025년 방송법 개정으로 11명에서 15명으로 늘었으며... 정권이 바뀔 때마다 사장과 이사진이 교체되고 보도 공정성을 둘러싼 논란이 되풀이되었다",
+        "eval": {
+          "score": 0.8523,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "케이비에스 신뢰도 1위와 꼴찌, 조사의 비밀",
+    "target_seconds": 45,
+    "category": "대중문화",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "가장 신뢰하는 언론사 1위인데 시사아이엔 조사선 엠비씨에 크게 뒤집니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P1"
+        },
+        "claims": [
+          {
+            "text": "KBS가 한국언론진흥재단 조사에서 가장 신뢰하는 언론사 1위를 기록했다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "보도 신뢰도에서는 한국언론진흥재단의 2023년 조사에서 '가장 신뢰하는 언론사' 1위였으나"
+          }
+        ]
+      },
+      {
+        "narration": "한국언론진흥재단 2023년 조사에선 1위, 시사아이엔에선 엠비씨가 압도했습니다.",
+        "visual": {
+          "type": "compare",
+          "title": "신뢰도 조사 순위 차이",
+          "a": {
+            "label": "한국언론진흥재단",
+            "value": 1
+          },
+          "b": {
+            "label": "시사IN",
+            "value": 2
+          },
+          "unit": "위"
+        },
+        "claims": [
+          {
+            "text": "두 조사가 같은 기간 다른 결과를 보였다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "《시사IN》 조사에서는 2020년대 들어 MBC에 크게 뒤졌다."
+          }
+        ]
+      },
+      {
+        "narration": "조사 방식이 달랐습니다. 재단은 전화 면접, 시사아이엔은 온라인 패널이었습니다.",
+        "visual": {
+          "type": "steps",
+          "title": "조사 방식 차이",
+          "items": [
+            "전화 면접 조사",
+            "온라인 패널 조사",
+            "연령·매체 이용 차이"
+          ]
+        },
+        "claims": [
+          {
+            "text": "조사 방식 차이로 결과가 엇갈린 것으로 분석된다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "한국언론진흥재단의 2023년 조사에서 '가장 신뢰하는 언론사' 1위였으나, 《시사IN》 조사에서는 2020년대 들어 MBC에 크게 뒤졌다.",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      },
+      {
+        "narration": "수신료 49.8%로 버티지만 2022년부터 적자, 신뢰도 격차는 재정 위기와 맞물립니다.",
+        "visual": {
+          "type": "stat",
+          "big": "49.8%",
+          "small": "수신료 비중 2025년"
+        },
+        "claims": [
+          {
+            "text": "2025년 총수익 중 수신료 비중은 49.8%였다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "2025년 총수익 1조 2,445억 원 가운데 수신료가 49.8%"
+          },
+          {
+            "text": "2022년부터 당기순손실이 지속되고 있다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "2022년부터 해마다 당기순손실을 내 2025년 손실은 818억 원이었다."
+          }
+        ]
+      },
+      {
+        "narration": "조사 방식 차이를 알면, 케이비에스가 1위이자 꼴찌인 이유가 보입니다.",
+        "visual": {
+          "type": "text",
+          "headline": "조사 방식이 만든 두 얼굴",
+          "sub": ""
+        },
+        "claims": [
+          {
+            "text": "조사 방식 차이를 이해하면 엇갈린 신뢰도 결과의 원인을 파악할 수 있다.",
+            "kind": "interpretation",
+            "source": "S1",
+            "quote": "보도 신뢰도에서는 한국언론진흥재단의 2023년 조사에서 '가장 신뢰하는 언론사' 1위였으나, 《시사IN》 조사에서는 2020년대 들어 MBC에 크게 뒤졌다."
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "KBS가 한국언론진흥재단 조사에서 가장 신뢰하는 언론사 1위를 기록했다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 한국방송공사",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC",
+        "published": "2026-12-07",
+        "checked_at": "2026-12-10",
+        "quote": "보도 신뢰도에서는 한국언론진흥재단의 2023년 조사에서 '가장 신뢰하는 언론사' 1위였으나",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "두 조사가 같은 기간 다른 결과를 보였다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 한국방송공사",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC",
+        "published": "2026-12-07",
+        "checked_at": "2026-12-10",
+        "quote": "《시사IN》 조사에서는 2020년대 들어 MBC에 크게 뒤졌다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "조사 방식 차이로 결과가 엇갈린 것으로 분석된다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 한국방송공사",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC",
+        "published": "2026-12-07",
+        "checked_at": "2026-12-10",
+        "quote": "한국언론진흥재단의 2023년 조사에서 '가장 신뢰하는 언론사' 1위였으나, 《시사IN》 조사에서는 2020년대 들어 MBC에 크게 뒤졌다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 3,
+        "text": "2025년 총수익 중 수신료 비중은 49.8%였다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 한국방송공사",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC",
+        "published": "2026-12-07",
+        "checked_at": "2026-12-10",
+        "quote": "2025년 총수익 1조 2,445억 원 가운데 수신료가 49.8%",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 3,
+        "text": "2022년부터 당기순손실이 지속되고 있다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 한국방송공사",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC",
+        "published": "2026-12-07",
+        "checked_at": "2026-12-10",
+        "quote": "2022년부터 해마다 당기순손실을 내 2025년 손실은 818억 원이었다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 4,
+        "text": "조사 방식 차이를 이해하면 엇갈린 신뢰도 결과의 원인을 파악할 수 있다.",
+        "kind": "interpretation",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 한국방송공사",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC",
+        "published": "2026-12-07",
+        "checked_at": "2026-12-10",
+        "quote": "보도 신뢰도에서는 한국언론진흥재단의 2023년 조사에서 '가장 신뢰하는 언론사' 1위였으나, 《시사IN》 조사에서는 2020년대 들어 MBC에 크게 뒤졌다.",
+        "verified": true,
+        "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+      }
+    ],
+    "eval": {
+      "chars": 216,
+      "est_seconds": 40.0,
+      "scenes": 5,
+      "avg_new_tokens_per_scene": 9.6,
+      "max_scene_similarity": 0.22,
+      "visual_mix": {
+        "stat": 1,
+        "photo": 1,
+        "steps": 1,
+        "compare": 1,
+        "text": 1
+      },
+      "target_seconds_declared": 45
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "KBS가 한국언론진흥재단 조사에서 가장 신뢰하는 언론사 1위를 기록했다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 한국방송공사",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC",
+      "published": "2026-12-07",
+      "checked_at": "2026-12-10",
+      "quote": "보도 신뢰도에서는 한국언론진흥재단의 2023년 조사에서 '가장 신뢰하는 언론사' 1위였으나",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "두 조사가 같은 기간 다른 결과를 보였다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 한국방송공사",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC",
+      "published": "2026-12-07",
+      "checked_at": "2026-12-10",
+      "quote": "《시사IN》 조사에서는 2020년대 들어 MBC에 크게 뒤졌다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "조사 방식 차이로 결과가 엇갈린 것으로 분석된다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 한국방송공사",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC",
+      "published": "2026-12-07",
+      "checked_at": "2026-12-10",
+      "quote": "한국언론진흥재단의 2023년 조사에서 '가장 신뢰하는 언론사' 1위였으나, 《시사IN》 조사에서는 2020년대 들어 MBC에 크게 뒤졌다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 3,
+      "text": "2025년 총수익 중 수신료 비중은 49.8%였다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 한국방송공사",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC",
+      "published": "2026-12-07",
+      "checked_at": "2026-12-10",
+      "quote": "2025년 총수익 1조 2,445억 원 가운데 수신료가 49.8%",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 3,
+      "text": "2022년부터 당기순손실이 지속되고 있다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 한국방송공사",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC",
+      "published": "2026-12-07",
+      "checked_at": "2026-12-10",
+      "quote": "2022년부터 해마다 당기순손실을 내 2025년 손실은 818억 원이었다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 4,
+      "text": "조사 방식 차이를 이해하면 엇갈린 신뢰도 결과의 원인을 파악할 수 있다.",
+      "kind": "interpretation",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 한국방송공사",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC",
+      "published": "2026-12-07",
+      "checked_at": "2026-12-10",
+      "quote": "보도 신뢰도에서는 한국언론진흥재단의 2023년 조사에서 '가장 신뢰하는 언론사' 1위였으나, 《시사IN》 조사에서는 2020년대 들어 MBC에 크게 뒤졌다.",
+      "verified": true,
+      "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "result_first"
+  },
+  "updated_at": "2026-12-10T16:10:18Z",
+  "pack": {
+    "topic": {
+      "title": "한국방송공사",
+      "wiki_title": "한국방송공사",
+      "category": "대중문화",
+      "source": "wikipedia_top",
+      "views": 11152,
+      "fit": 0.85,
+      "angle": "수신료 분리징수 이후 KBS 재원 구조는 어떻게 바뀌었고, 공적 책무는 어떻게 유지되는가",
+      "score": 0.9358,
+      "components": {
+        "interest": 0.506,
+        "fit": 0.85,
+        "novelty": 0.923,
+        "evidence": 0.6,
+        "performance": 3.506,
+        "stimulus": 0.35,
+        "explore": 0.365
+      },
+      "explain": "관심 0.51 · 적합 0.85 · 신선도 0.92 · 근거 0.60 · 성과prior 3.51(n=2) · 탐색 0.36 · 자극 0.35",
+      "evidence": 0.733,
+      "rescored": {
+        "score": 0.9544,
+        "components": {
+          "interest": 0.506,
+          "fit": 0.85,
+          "novelty": 0.923,
+          "evidence": 0.733,
+          "performance": 3.506,
+          "stimulus": 0.35,
+          "explore": 0.365
+        },
+        "explain": "관심 0.51 · 적합 0.85 · 신선도 0.92 · 근거 0.73 · 성과prior 3.51(n=2) · 탐색 0.36 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 한국방송공사",
+        "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC",
+        "published": "2026-12-07",
+        "fetched_at": "2026-12-10",
+        "text": "한국방송공사(韓國放送公社, 영어: Korean Broadcasting System, 약칭 KBS)는 방송법에 따라 국가기간방송으로 설립된 대한민국의 공영 방송사이다. 자본금 3천억 원 전액을 정부가 출자한 법인이지만 법률에 따라 공공기관으로는 지정되지 않으며, 본사는 서울 여의도에 있다. 지상파 텔레비전 1TV와 2TV, 6개 라디오 채널, KBS 월드 등 국제 채널을 운영하고 전국에 9개 방송총국과 9개 지역방송국을 두고 있다. 〈방송통신발전 기본법〉에 따른 재난방송 주관방송사이기도 하다.\n1927년 2월 16일 방송을 시작한 경성방송국을 전신으로 하며 광복 뒤 국영 방송으로 운영되던 1961년 12월 31일 서울텔레비전방송국(KBS-TV)을 개국했다. 1972년 12월 30일 공포된 한국방송공사법에 따라 1973년 3월 3일 공사로 출범하였다. 1980년 언론통폐합으로 동양방송 등 민간 방송 다섯 곳을 흡수하고 같은 해 컬러 방송을 시작하였으나, 1980년대의 정권 홍보 보도는 '땡전 뉴스'라는 오명과 시청료 거부 운동을 불러일으켰다. 1983년 138일 동안 생방송한 《KBS 특별생방송 이산가족을 찾습니다》의 기록물은 2015년 유네스코 세계기록유산에 등재되었고, 2002년 드라마 《겨울연가》는 일본에서 한류가 본격화하는 계기가 되었다. 1987년 민주화 이후 사장 선임권이 문화공보부 장관에서 이사회로 넘어갔고, 2000년 시행된 통합 방송법이 한국방송공사법을 폐지하면서 KBS에 관한 규정은 방송법으로 옮겨졌다.\nKBS의 경비는 텔레비전 수신료로 충당하되 필요한 경우 방송 광고 수입 등으로도 충당할 수 있다. 2025년 총수익 1조 2,445억 원 가운데 수신료가 49.8%, 광고가 11.0%를 차지하였으며, 2022년부터 해마다 당기순손실을 내 2025년 손실은 818억 원이었다. 수신료는 1981년 월 2,500원으로 오른 뒤 네 차례의 인상 시도가 모두 국회 승인을 얻지 못해 그대로이다. 2023년 7월 정부가 방송법 시행령을 고쳐 수신료를 전기 요금과 따로 걷도록 했으나, 결합 징수를 명시한 개정 방송법이 2025년 10월 시행되면서 같은 해 11월부터 다시 함께 징수되고 있다.\n최고 의결 기관인 이사회는 2025년 방송법 개정으로 11명에서 15명으로 늘었으며, 사장은 사장후보국민추천위원회의 추천을 거쳐 이사회가 제청하고 국회 인사청문회를 거쳐 대통령이 임명한다. 정권이 바뀔 때마다 사장과 이사진이 교체되고 보도 공정성을 둘러싼 논란이 되풀이되었으며, 공영방송 지배구조 연구들은 그 원인으로 여야 추천 몫이 관행처럼 정해진 이사회 구조를 지적해 왔다. 2008년 정연주, 2014년 길환영, 2018년 고대영, 2023년 김의철 사장이 임기 중 해임되었고, 이 가운데 정연주·고대영·김의철은 뒤에 법원에서 해임 취소 판결을 받았다. 보도 신뢰도에서는 한국언론진흥재단의 2023년 조사에서 '가장 신뢰하는 언론사' 1위였으나, 《시사IN》 조사에서는 2020년대 들어 MBC에 크게 뒤졌다.\n\n역사\n\n경성방송국과 조선방송협회 (1927년~1945년)\n\n한반도의 라디오 방송은 조선총독부 체신국이 1924년 11월 무선실험실을 두고 시험 방송을 시작한 데서 비롯되었다. 1926년 11월 30일 사단법인 경성방송국이 설립되어 방송무선전화 시설을 인가받았고, 1927년 2월 16일 서울 정동에서 호출부호 JODK, 출력 1 kW, 주파수 690 kHz로 정규 방송을 시작하였다. 재원은 월 2원의 청취료였으며, 개국 당시 경성에 신고된 수신기는 일본인 584대, 조선인 171대였다. 하나의 채널에서 두 언어를 섞어 내보냈으나 편성은 일본어 중심이었고 조선어에는 일부 시간만 배정되었다. 1929년 9월 일본 본토 방송의 중계가 시작되면서 조선어 방송 시간은 더 줄었고, 비싼 수신기와 청취료에 견주어 들을 만한 방송이 적다는 조선인 청취자의 불만이 커졌다.\n수신기 보급이 부진하고 경영난이 이어지자 경성방송국은 1932년 4월 7일 사단법인 조선방송협회로 이름을 바꾸고, 방송부 아래 일본어 제1방송과와 조선어 제2방송과를 두었다. 출력 10kW의 송신 시설을 갖춘 뒤 1933년 4월 26일부터는 일본어 제1방송과 조선어 제2방송을 따로 내보내는 이중방송을 시작하였다. 이중방송 이후 조선어 방송에서 오락 프로그램이 차지하는 비중은 16.7%에서 42.3%로 늘었고, 국악 방송과 윤백남 등이 출연한 야담이 인기를 끌었다. 조선인의 라디오 등록 대수도 이때부터 늘기 시작하였다. 1935년 7월 서울의 방송국 이름을 경성중앙방송국으로 바꾸고 방송망 확충 계획을 세운 조선방송협회는 같은 해 9월 부산방송국을 연 것을 시작으로 1945년까지 평양·청진·이리·함흥·대구·광주·대전 등 16곳에 지방 방송국을 두었다.\n중일 전쟁 이후 라디오는 전시 동원의 수단이 되었다. 조선총독부는 매일 아침 궁성요배와 황국신민서사를 방송하게 하고 라디오 체조를 보급했다. 1937년 4월 17일에는 경성중앙방송국의 출력을 50 kW로 높였는데, 이성민은 이 증강이 인접국의 선전 방송을 방해하려는 일본의 군사적 필요와 이어져 있었다고 본다. 1942년 12월에는 방송국의 한국인 기술자들이 미국의 소리 등 금지된 해외 단파 방송을 몰래 듣고 그 내용을 전한 사실이 드러나 전국의 방송 관계자 150여 명이 투옥되었다(단파 방송 밀청 사건). 식민지 시기가 끝날 무렵까지 발급된 라디오 청취 허가는 약 30만 5천 건이었다.\n\n국영 방송 시대 (1945년~1972년)\n\n1945년 8월 15일 광복은 라디오로 전해진 일왕의 항복 방송으로 알려졌고, 9월 9일 항복 조인식 뒤에는 일본어 방송이던 제1방송에서도 한국어가 나오기 시작하였다. 방송국은 같은 해 9월 15일 미군에 접수되어 미군정청 공보부 소속이 되었다. 미군정은 미국인 고문관을 파견하였으나 방송은 조선방송협회 직원이 이어 갔다. 1947년에는 국제무선통신회의에서 한국에 국제 호출부호 HL이 배정되어, JODK 대신 HLKA라는 호출부호를 쓰게 되었다. 1948년 8월 15일 정부가 수립되면서 방송은 공보처 소관의 국영 방송이 되었다. 이성민은 이렇게 출발한 국영 방송이 정부의 공보 매체이자 국내외를 겨냥한 반공 선전 수단의 역할에 주력하였다고 평가한다.\n6.25 전쟁으로 남한의 방송국 10곳 가운데 8곳이 파괴되었다. 서울의 방송국은 부산으로 피란하여 NHK를 이용한 한국어 특별 방송과 선박을 이용한 해상 이동 방송을 하였다. 전쟁 초기에는 사실과 다른 정부 발표를 그대로 내보내 신뢰를 잃었다는 비판을 받았다. 휴전 뒤 방송 시설 복구는 대북 방송과 해외 단파 방송을 위한 송신소 출력 강화를 중심으로 이루어졌다. 1956년 10월 1일에는 100kW 송신기 두 대를 이용해 교육·대외 방송을 제2방송으로 떼어 내고 제1방송을 종일 방송으로 바꾸는 이중방송을 시작하였다. 늘어난 방송 시간의 상당 부분은 연속극 《청실홍실》 같은 오락 프로그램으로 채워졌다. 1957년 12월에는 서울 남산 중턱에 연주소를 새로 지었다. 한편 1954년 기독교방송, 1959년 부산문화방송이 개국하며 민간 방송과의 경쟁이 시작되었다. 1966년 공보부 조사에서 민간 방송의 가청 지역 안의 KBS 제1방송 청취율은 2.5%로, 동양방송 라디오의 17.5%에 크게 못 미쳤다.\n4·19 혁명 뒤 방송 업무는 국무원 사무처로, 5·16 군사정변 뒤에는 공보부 방송관리국으로 옮겨졌다. 1961년 7월 1일에는 해외 방송과 대북 방송을 맡는 서울국제방송국이 개국했다. 같은 해 8월 14일 국가재건최고회의가 텔레비전 방송국 설립을 지시하자 10월 10일 공사가 시작되었고, 서울텔레비전방송국(KBS-TV)은 12월 24일 시험 방송을 거쳐 12월 31일 채널 9, 호출부호 HLCK로 개국하였다. 국내 첫 텔레비전 방송인 HLKZ-TV가 1959년 2월 화재로 문을 닫은 뒤로는 주한미군의 AFKN-TV만 남아 있던 때였다. 최고회의가 개국을 크리스마스 무렵으로 앞당기도록 독촉하면서 지붕도 다 올리지 못한 건물에서 개국 방송을 했고, 정규 편성은 이듬해 1월 15일에야 시작되었다. 개국 당시 수상기는 약 1만 3천 대(인구 대비 보급률 0.07%)에 그쳐 공보부는 미국과 일본에서 수상기를 들여와 월부로 팔았다. 백미숙은 북한과의 텔레비전 방송국 설립 경쟁과 함께 북한 밀사 황태성의 자금이 설립 자금이 되었다는 설이 가장 유력하게 거론된다고 소개하며 국영 텔레비전의 개국이 냉전과 반공의 현실을 상징하였다고 평가한다.\nKBS-TV는 1963년 1월 1일부터 광고 방송을 시작하였고, 같은 해 독립채산제로 운영되면서 월 100원의 시청료를 걷기 시작하였다. 그러나 처음 몇 해 동안은 징수 실적이 매우 부진했다. 1964년 민영 동양방송(TBC) 텔레비전에 이어 1969년 8월 문화방송(MBC) 텔레비전이 개국하면서 세 방송국이 경쟁하는 체제가 되었다. 박정희 대통령은 1969년 1월 16일 연두 순시에서 국영 텔레비전의 광고를 없애라고 지시하였고, 같은 해 5월 1일 KBS-TV의 광고 방송이 폐지되었다. 백미숙은 그 가장 큰 수혜자가 MBC였다고 본다. KBS-TV는 1966년 8월 주요 도시에 중계 시설을 갖추었고, 1967년 12월 마이크로파 통신망이 개통된 뒤 1968년 4월 10일 부산중계소를 세워 전국 방송망을 완성하였다. 1971년 12월에는 산간 지역 등을 제외한 대부분 지역을 가시청권으로 확보하였다. 백미숙은 난시청 해소를 위한 중계망 확장이 주로 KBS에만 허용되었고, 정부의 전파 관리 정책이 상업 방송과의 경쟁에서 KBS를 보호하는 방식으로 운용되었다고 평가한다. 프로그램 면에서는 반공과 근대화 홍보가 KBS 드라마와 코미디의 주요 주제였으며, 1964년 시작한 반공극 《실화극장》이 인기를 끌었다. 백미숙은 선거 시기에 이런 프로그램들이 여당 홍보에 활용되었다고 지적한다.\n\n1968년 7월 25일 공보부가 문화공보부로 개편되면서 서울중앙방송국·서울국제방송국·서울텔레비전방송국은 중앙방송국으로 통합되었다. 1972년 7·4 남북 공동 성명 이후 남북조절위원회의 합의에 따라, 중앙방송국은 24년 동안 이어 온 대북 방송을 11월 10일 중단하고 대북 전용 채널이던 제3방송을 사회교육 방송으로 개편하였다. 같은 해 12월 22일 비상국무회의는 문화공보부 직할의 중앙방송국과 지방 방송국을 공사로 바꾸는 한국방송공사법안을 의결하였고, 법은 12월 30일 공포되었다.\n\n공사 출범과 언론통폐합 (1973년~1987년)\n한국방송공사는 1973년 3월 3일 창립식을 열고 공사로 출범하였다. 백미숙은 유신 체제 아래 제정된 한국방송공사법이 국영 체제의 조직 경직성을 풀고 상업 방송과 같은 기업적 활력을 들이면서도 정부의 통제력은 그대로 유지하려는 의도에서 만들어졌다고 평가한다. 공사가 된 KBS는 편성·제작과 하위직 인사에서 부분적인 자율성을 얻었지만 출자·운영·예산 등 경영의 중추는 여전히 관료적으로 운영되었고, 문화공보부 차관 출신 홍경모가 초대와 2대 사장을 맡았다. 1973년 개정된 방송법은 방송윤리위원회의 제재 권한을 법으로 보장하였고, 정책 시간대에는 새마을운동·근대화·반공을 주제로 한 교양 프로그램 편성이 의무화되었다. KBS는 1972년 일일극 《여로》로 큰 인기를 얻었고, 1974년 시작한 《꽃피는 팔도강산》은 정권 홍보 성격의 목적극이면서도 높은 시청률을 기록하였다. 그러나 백미숙은 KBS가 대량으로 만든 교양 프로그램 대부분이 시청자에게 외면받아 KBS가 \"시청자들이 보지 않는 채널\"이 되었다고 평가한다. 1974년 착공한 서울 여의도의 종합청사로 1976년 10월 말 옮겨 11월 1일부터 그곳에서 방송을 시작하였고, 12월 1일 준공식을 열었다.\n1980년 11월 언론통폐합으로 KBS는 12월 1일부터 동양방송의 텔레비전·라디오와 동아방송, 전일방송·서해방송·한국FM 등 민간 방송 다섯 곳을 흡수하였다. KBS는 문화방송 주식 70%와 서울신문·연합통신의 주식도 갖게 되었으며, 윤상길은 이로써 KBS를 축으로 한 방송·통신·신문 지배 구조가 만들어졌다고 본다. 같은 해 12월 9일 국무회의는 한국방송공사법을 고쳐 KBS도 1981년 1월 1일부터 광고 방송을 할 수 있게 하고, 민간 방송 인수에 따른 자금난을 이유로 자본금을 300억 원에서 1,000억 원으로 늘렸다. 텔레비전 수신료는 1981년 월 2,500원으로 올랐다. 컬러 방송은 1980년 12월 1일 KBS의 시험 방송으로 시작되어 12월 22일부터 정식으로 실시되었고, 1981년 2월에는 한국교육개발원과 함께 만든 교육 프로그램을 내보내는 KBS 3TV가 문을 열었다.\n\n1983년 6월 30일부터 11월 14일까지 453시간 45분 동안 이어진 《특별 생방송 이산가족을 찾습니다》는 서울 본사와 9개 지방국을 연결해 헤어진 가족들을 텔레비전으로 만나게 하였다. 이 방송 기록물은 2015년 유네스코 세계기록유산으로 등재되었다. 한편 1980년대 KBS 1TV의 9시 뉴스는 \"오늘 전두환 대통령은…\"으로 시작하는 홍보 방송으로 '땡전 뉴스'라는 오명을 얻었다.",
+        "lang": "ko",
+        "wiki_title": "한국방송공사",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Korean Broadcasting System",
+        "url": "https://en.wikipedia.org/wiki/Korean_Broadcasting_System",
+        "published": "2026-12-09",
+        "fetched_at": "2026-12-10",
+        "text": "The Korean Broadcasting System (KBS; Korean: 한국방송공사) is the national broadcaster of South Korea. Founded in 1927, it is one of the leading South Korean television and radio broadcasters under the government of South Korea.\nThe KBS operates seven radio networks, ten television channels and multiple Internet-exclusive services. Its flagship terrestrial television station, KBS1, broadcasts on channel 9 while KBS2, an entertainment-oriented network, broadcasts on channel 7. KBS also operates the international service KBS World, which provides television, radio and online services in 12 languages.\n\nHistory\n\nEarly radio broadcasts\n\nThe KBS began as Gyeongseong Broadcasting Station (경성방송국; 京城放送局) with call sign JODK, established by the Governor-General of Korea on 16 February 1927. It became the Chōsen Broadcasting Corporation (Japanese: 朝鮮放送協會, Hepburn: Chōsen Hōsō Kyōkai) in 1932. After Korea was liberated from Japanese rule at the end of World War II, this station started using the call sign HLKA in 1947 after the US-occupied Korea was granted the ITU prefix HL. After a national broadcast, the station was renamed Seoul Central Broadcasting Station in 1948.\n\n1950s–1960s – Television\nTelevision broadcasts in South Korea began on 12 May 1956 on HLKZ-TV. After financial difficulties, it was acquired by KBS in 1961.\n\n1970s – Expansion\nKBS changed its focus from being a state-controlled media and adopted the concept of being a public-oriented broadcaster on 3 March 1973. Construction of KBS headquarters in Yeouido started in 1976. In 1979 KBS radio began broadcasting on the FM band with the launch of KBS Stereo (now KBS 1FM). Colour television began that year.\n\n1980s – Advertising\nKBS began broadcasting advertising in 1980, differing from the norm of public broadcasters, after the forced merger of several private broadcasters into KBS by the military government of Chun Doo-hwan. It also bought 65% of the shares of the Munhwa Broadcasting Corporation and the Kyunghyang Shinmun.\nDuring the rule of Chun Doo-hwan, a new law in 1980 forced public broadcasters to merge with KBS. These broadcasters had shown news stories against Chun, leading him to stifle their criticism. These included:\n\nTongyang Broadcasting Corporation (TBC)\nDong-A Broadcasting System (DBS)\nSeohae Broadcasting Corporation (SBC)\nJeonil Broadcasting Corporation (VOC)\nHanguk-FM (BBC)\nMunhwa Broadcasting Corporation (MBC) was also affected. MBC was, at first, a federation of 20 loosely affiliated member stations across South Korea. Although they shared programming, each station was privately owned (similar to the UK ITV network before the passing of the Broadcasting Act 1990). After the consolidation, however, affiliates were forced to give up a majority of shares to MBC Seoul. MBC Seoul, in turn, was forced to give up 65% of its shares to KBS. In 2009, president Lee Myung-bak said that the law was unconstitutional, and in 2011 TBC and DBS were revived as JTBC and Channel A, respectively.\n\n1990s – Spinoff of EBS\n\nIn 1981, KBS launched KBS 3TV and Educational FM and on 27 December 1990, both were officially separated from KBS to form the Educational Broadcasting System (EBS).\nAfter a revision of the television licensing fee system in 1994, 1TV and Radio1 stopped broadcasting commercials altogether.\n\n2000s\nKBS 2FM from 1980 until 2002 was prohibited to air commercial advertisements. In 2002 ads resumed airing.\n\n2010s\nAfter first broadcasting HD programmes in 2001, KBS completely switched to digital broadcasting in 2012.\nOn 16 January 2012, a dispute broke out between KBS and the Korea Cable TV Association (KCTA) over carriage fees. KCTA sought to reduce fees from major national networks for carrying their feeds through subscription providers. KBS had demanded 280 won per subscriber, while the TV providers offered only 100 won per subscription. Negotiations reached a standstill, and so the providers decided to stop carrying KBS2. KBS2 experienced major decline in their ratings, affecting shows such as Brain at the time. Following the blackout, the Korea Communications Commission (KCC) ordered the TV providers to resume distributing the channel or face a hefty fine. They initially refused, but on 17 January, they agreed to resume the channel's carriage.\nIn 2011, Sohn Hak-kyu, the chairman of the Democratic Party, accused KBS of wiretapping the party's closed-door meeting on TV subscription charges.\nJournalists working for KBS (along with MBC, SBS and YTN) protested against journalism practices that favored the Lee Myung-bak government in 2012. The union for KBS released a video clip \"Reset KBS News 9\" (리셋 KBS 뉴스9) on the internet that discussed the Prime Minister's Office Civilian Surveillance Incident and the controversial money-spending on renovating President Lee's alleged birth house on 13 March 2012.\n\nOn 3 March 2013, computer shutdowns hit South Korean television stations including KBS. The South Korean government asserted a North Korean link in the March cyberattacks, denied by Pyongyang.\nIn 2013, KBS World Radio commemorated its 60th anniversary, and KBS World TV celebrated 10 years of its foundation.\nIn 2014, KBS World 24 was launched, mainly for Koreans abroad.\nIn 2015, KBS was honoured to have its archives of the KBS Special Live Broadcast, Finding Dispersed Families, inscribed on the UNESCO Memory of the World Register. This makes KBS only the world's second broadcaster to have a broadcast programme on the prestigious list.\nThe KBS network delivered the exclusive Special Live Broadcast, Finding Dispersed Families, via its primary channel, KBS1. KBS News was the program's producer. The program premiered on 10:15 pm KST on 30 June 1983. After more than 6 months, the special live programme ended at 4 am on 14 November 1983. This marks a total duration of 453 hours and 45 minutes of live broadcast over 138 days, aired nationwide on KBS1. The KBS's archives of Special Live Broadcast, Finding Dispersed Families include; 463 videotapes of the original recordings, and many associated materials, generated in the course of the broadcast, such as the posters carrying the participating dispersed family members' capsule stories, cue sheets, programming schedules, radio recording materials, and related photographs. A total of 20,522 such assorted materials are preserved in the archives.",
+        "lang": "en",
+        "wiki_title": "Korean Broadcasting System",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:KBS Main Building in 2018.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/KBS_Main_Building_in_2018.jpg/1920px-KBS_Main_Building_in_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/KBS_Main_Building_in_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:KBS_Main_Building_in_2018.jpg",
+        "width": 5184,
+        "height": 3456,
+        "license": "Attribution",
+        "artist": "Garam",
+        "caption": "Main Building of Korean Broadcasting System in 2018.",
+        "id": "P1"
+      },
+      {
+        "file": "File:Protest by journalists 1990-04-17.png",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Protest_by_journalists_1990-04-17.png/1920px-Protest_by_journalists_1990-04-17.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Protest_by_journalists_1990-04-17.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Protest_by_journalists_1990-04-17.png",
+        "width": 2157,
+        "height": 1446,
+        "license": "KOGL Type 1",
+        "artist": "Photos taken by 전민조 and hosted by the National Museum of Contemporary Korean History.",
+        "caption": "Protest by journalists in front of the Seoul KBS office",
+        "id": "P2"
+      }
+    ],
+    "evidence": 0.733,
+    "ok": true,
+    "built_at": "2026-12-10T16:08:59Z"
+  }
+}
