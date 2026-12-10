@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261209-01-47404",
   "channel": "웃짬",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-08T16:04:22Z",
   "topic": {
     "title": "페트로달러",
@@ -85,6 +85,11 @@
       "status": "SCHEDULED",
       "at": "2026-12-08T16:14:50Z",
       "note": "예약공개 12-09 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-10T03:06:36Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -833,7 +838,7 @@
     "variable": "hook_pref",
     "arm": "result_first"
   },
-  "updated_at": "2026-12-08T16:14:50Z",
+  "updated_at": "2026-12-10T03:06:36Z",
   "pack": {
     "topic": {
       "title": "페트로달러",

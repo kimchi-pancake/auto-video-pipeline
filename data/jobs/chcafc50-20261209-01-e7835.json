@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20261209-01-e7835",
   "channel": "도개",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-08T16:02:03Z",
   "topic": {
     "title": "커피빈",
@@ -87,6 +87,11 @@
       "status": "SCHEDULED",
       "at": "2026-12-08T16:15:26Z",
       "note": "예약공개 12-09 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-10T03:06:35Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -741,7 +746,7 @@
     "variable": "hook_pref",
     "arm": "result_first"
   },
-  "updated_at": "2026-12-08T16:15:26Z",
+  "updated_at": "2026-12-10T03:06:35Z",
   "pack": {
     "topic": {
       "title": "커피빈",
