@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261210-01-ba164",
   "channel": "웃짬",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-09T16:09:01Z",
   "topic": {
     "title": "기축통화",
@@ -85,6 +85,11 @@
       "status": "SCHEDULED",
       "at": "2026-12-09T16:18:18Z",
       "note": "예약공개 12-10 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-10T22:49:56Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -686,7 +691,7 @@
     "variable": "hook_pref",
     "arm": "surprising_fact"
   },
-  "updated_at": "2026-12-09T16:18:18Z",
+  "updated_at": "2026-12-10T22:49:56Z",
   "pack": {
     "topic": {
       "title": "기축통화",

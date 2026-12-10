@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20261210-02-a5ff1",
   "channel": "도개",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-09T16:05:55Z",
   "topic": {
     "title": "기소",
@@ -87,6 +87,11 @@
       "status": "SCHEDULED",
       "at": "2026-12-09T16:18:54Z",
       "note": "예약공개 12-10 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-10T22:49:54Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -751,7 +756,7 @@
     "variable": "hook_pref",
     "arm": "surprising_fact"
   },
-  "updated_at": "2026-12-09T16:18:54Z",
+  "updated_at": "2026-12-10T22:49:54Z",
   "pack": {
     "topic": {
       "title": "기소",
