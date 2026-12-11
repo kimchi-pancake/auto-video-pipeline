@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261211-01-90058",
   "channel": "웃짬",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-10T16:11:43Z",
   "topic": {
     "title": "관세",
@@ -85,6 +85,11 @@
       "status": "SCHEDULED",
       "at": "2026-12-10T16:16:33Z",
       "note": "예약공개 12-11 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-11T15:11:11Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -791,7 +796,7 @@
     "variable": "hook_pref",
     "arm": "result_first"
   },
-  "updated_at": "2026-12-10T16:16:33Z",
+  "updated_at": "2026-12-11T15:11:11Z",
   "pack": {
     "topic": {
       "title": "관세",

@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20261211-03-c71d8",
   "channel": "도개",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-10T16:08:59Z",
   "topic": {
     "title": "한국방송공사",
@@ -87,6 +87,11 @@
       "status": "SCHEDULED",
       "at": "2026-12-10T16:17:11Z",
       "note": "예약공개 12-11 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-11T15:11:10Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -671,7 +676,7 @@
     "variable": "hook_pref",
     "arm": "result_first"
   },
-  "updated_at": "2026-12-10T16:17:11Z",
+  "updated_at": "2026-12-11T15:11:10Z",
   "pack": {
     "topic": {
       "title": "한국방송공사",
