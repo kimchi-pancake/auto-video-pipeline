@@ -1,0 +1,670 @@
+{
+  "id": "ch9ede5c-20261212-01-c23f2",
+  "channel": "웃짬",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-11T16:05:15Z",
+  "topic": {
+    "title": "국가 부도",
+    "wiki_title": "국가 부도",
+    "category": "국가부채",
+    "source": "seed",
+    "angle": "공식 설명이 말하지 않는 것",
+    "score": 0.7091,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.5,
+      "stimulus": 0.65,
+      "explore": 0.452
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.50(n=0) · 탐색 0.45 · 자극 0.65",
+    "evidence": 0.966,
+    "rescored": {
+      "score": 0.7603,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.966,
+        "performance": 0.5,
+        "stimulus": 0.65,
+        "explore": 0.452
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.97 · 성과prior 0.50(n=0) · 탐색 0.45 · 자극 0.65"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-11T16:05:15Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-11T16:05:15Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-11T16:05:40Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-11T16:06:53Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "surprising_fact",
+      "first_line": "국가는 파산해도 법적으로 처벌받지 않습니다",
+      "screen_text": "국가는 파산 면책",
+      "title": "국가부도, 처벌 없는 파산의 비밀",
+      "promise": "국가가 빚을 안 갚아도 법적으로 제재할 수 없는 구조적 이유",
+      "evidence_quote": "Since a sovereign government, by definition, controls its own affairs, it cannot be obliged to pay back its debt.",
+      "eval": {
+        "score": 1.0575,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.93,
+          "type_variety": 0.3
+        },
+        "experiment_bonus": 0.12
+      }
+    },
+    "candidates": [
+      {
+        "type": "surprising_fact",
+        "first_line": "국가는 파산해도 법적으로 처벌받지 않습니다",
+        "screen_text": "국가는 파산 면책",
+        "title": "국가부도, 처벌 없는 파산의 비밀",
+        "promise": "국가가 빚을 안 갚아도 법적으로 제재할 수 없는 구조적 이유",
+        "evidence_quote": "Since a sovereign government, by definition, controls its own affairs, it cannot be obliged to pay back its debt.",
+        "eval": {
+          "score": 1.0575,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 0.3
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "채권단이 50% 손실 봐야 국가가 살아납니다",
+        "screen_text": "채권단 헤어컷 현실",
+        "title": "국가부도 때 진짜 손해 보는 쪽은 누구인가",
+        "promise": "디폴트 협상 테이블에서 채권단과 국민 중 누가 얼마나 잃는지",
+        "evidence_quote": "they often enter into negotiations with their bondholders to agree on a delay (debt restructuring) or partial reduction of their debt (a 'haircut or write-off').",
+        "eval": {
+          "score": 0.9357,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "problem_solution",
+        "first_line": "단기 채권만 믿다 망한 나라들, 이유가 있습니다",
+        "screen_text": "만기불일치 함정",
+        "title": "단기 차입 장투자, 국가부도의 숨은 방아쇠",
+        "promise": "만기 구조 불일치와 외화 채권 비중이 위기를 부르는 메커니즘",
+        "evidence_quote": "Governments may be especially vulnerable to a sovereign debt crisis when they rely on financing through short-term bonds, since this creates a maturity mismatch... vulnerable to a sovereign debt crisis due to currency mismatch",
+        "eval": {
+          "score": 0.9199,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 0.4,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "선진국도 금리 1%p 오르면 이자만 수십조 늘어납니다",
+        "screen_text": "금리 1% 이자 폭증",
+        "title": "금리 인상이 국가부채를 폭탄으로 만드는 수치",
+        "promise": "이자율 작은 변동이 국가 예산을 집어삼키는 임계점 계산법",
+        "evidence_quote": "If potential lenders or bond purchasers begin to suspect that a government may fail to pay back its debt, they may demand a high interest rate... A dramatic rise in the interest rate faced by a government due to fear that it will fail to honor its debt is sometimes called a sovereign debt crisis.",
+        "eval": {
+          "score": 0.9111,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "19세기엔 빚 안 갚으면 군함이 왔습니다",
+        "screen_text": "포함외교의 역사",
+        "title": "과거엔 전쟁, 지금은 신용봉쇄로 회수",
+        "promise": "무력 침공에서 해외 자산 압류·자본시장 퇴출로 바뀐 채권 회수 수단",
+        "evidence_quote": "in 1882, the United Kingdom invaded Egypt. Other examples are the United States' \"gunboat diplomacy\" in Venezuela... Today, a government that defaults may be widely excluded from further credit; some of its overseas assets may be seized",
+        "eval": {
+          "score": 0.9093,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "돈을 더 찍어 갚으면 국가부도가 아니랍니다",
+        "screen_text": "인플레는 디폴트 아님",
+        "title": "돈 찍어 갚는 건 디폴트가 아닙니다",
+        "promise": "채무 불이행과 화폐가치 하락의 결정적 차이, 공식 정의가 숨긴 진실",
+        "evidence_quote": "Countries have at times escaped some of the real burden of their debt through inflation. This is not \"default\" in the usual sense because the debt is honored, albeit with currency of lesser real value.",
+        "eval": {
+          "score": 0.8383,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 0.4,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "국가부도, 파산 면책의 구조",
+    "target_seconds": 35,
+    "category": "국가부채",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "국가는 파산해도 법적으로 처벌받지 않습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P2"
+        },
+        "claims": [
+          {
+            "text": "국가부도는 정부의 채무 불이행을 뜻함",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "국가부도(國家不渡, 영어: sovereign default)는 국가가 자신의 채무를 상환하지 못하게 되는 사태를 말한다"
+          }
+        ]
+      },
+      {
+        "narration": "주권 국가는 스스로를 법정에 세울 수 없기 때문입니다.",
+        "visual": {
+          "type": "text",
+          "headline": "주권 면제 원칙",
+          "sub": "국가를 강제할 상위 법원 없음"
+        },
+        "claims": [
+          {
+            "text": "주권 정부는 채무 상환을 강제당하지 않음",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "Since a sovereign government, by definition, controls its own affairs, it cannot be obliged to pay back its debt"
+          }
+        ]
+      },
+      {
+        "narration": "1882년 영국은 이집트 채권 회수를 위해 군대를 보냈습니다.",
+        "visual": {
+          "type": "compare",
+          "title": "과거 채권 강제 수단",
+          "a": {
+            "label": "1882년",
+            "value": 1882
+          },
+          "b": {
+            "label": "1915년",
+            "value": 1915
+          },
+          "unit": "년"
+        },
+        "claims": [
+          {
+            "text": "1882년 영국이 이집트 침공해 채권 회수",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "in 1882, the United Kingdom invaded Egypt"
+          }
+        ]
+      },
+      {
+        "narration": "현재는 유엔 헌장으로 무력 사용이 금지되어 있습니다.",
+        "visual": {
+          "type": "stat",
+          "big": "유엔 헌장",
+          "small": "제2조 4항 무력 사용 금지"
+        },
+        "claims": [
+          {
+            "text": "UN 헌장 제2조 4항으로 국가 간 무력 사용 금지",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "before the establishment of the UN Charter Article 2 (4) prohibiting use of force by states"
+          }
+        ]
+      },
+      {
+        "narration": "대신 채무국은 신용 등급 하락과 자산 압류 압박을 받습니다.",
+        "visual": {
+          "type": "steps",
+          "title": "현대적 제재 수단",
+          "items": [
+            "신용등급 하락",
+            "해외 자산 압류",
+            "국내 정치 압박"
+          ]
+        },
+        "claims": [
+          {
+            "text": "디폴트 시 신용 배제와 해외 자산 압류 등 제재 발생",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "a government that defaults may be widely excluded from further credit; some of its overseas assets may be seized"
+          }
+        ]
+      },
+      {
+        "narration": "그래서 대부분 전액 거부 대신 재협상, 채무 재조정을 선택합니다.",
+        "visual": {
+          "type": "text",
+          "headline": "채무 재조정 선택",
+          "sub": "헤어컷·만기 연장 등 협상"
+        },
+        "claims": [
+          {
+            "text": "전액 디폴트보다 재협상·채무 재조정을 선호",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "governments rarely default on the entire value of their debt. Instead, they often enter into negotiations with their bondholders to agree on a delay (debt restructuring) or partial reduction of their debt"
+          }
+        ]
+      },
+      {
+        "narration": "국가부도는 법적 처벌 대신 신용과 협상력 상실이라는 대가를 치릅니다.",
+        "visual": {
+          "type": "text",
+          "headline": "구조적 귀결",
+          "sub": "법적 면책 → 신용 제재"
+        },
+        "claims": [
+          {
+            "text": "국가부도는 법적 면책 하에서 신용 제재로 귀결됨",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "Since a sovereign government, by definition, controls its own affairs, it cannot be obliged to pay back its debt",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "국가부도는 정부의 채무 불이행을 뜻함",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 국가부도",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EA%B0%80%EB%B6%80%EB%8F%84",
+        "published": "2026-07-27",
+        "checked_at": "2026-12-11",
+        "quote": "국가부도(國家不渡, 영어: sovereign default)는 국가가 자신의 채무를 상환하지 못하게 되는 사태를 말한다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "주권 정부는 채무 상환을 강제당하지 않음",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Sovereign default",
+        "source_url": "https://en.wikipedia.org/wiki/Sovereign_default",
+        "published": "2026-12-08",
+        "checked_at": "2026-12-11",
+        "quote": "Since a sovereign government, by definition, controls its own affairs, it cannot be obliged to pay back its debt",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "1882년 영국이 이집트 침공해 채권 회수",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Sovereign default",
+        "source_url": "https://en.wikipedia.org/wiki/Sovereign_default",
+        "published": "2026-12-08",
+        "checked_at": "2026-12-11",
+        "quote": "in 1882, the United Kingdom invaded Egypt",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 3,
+        "text": "UN 헌장 제2조 4항으로 국가 간 무력 사용 금지",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Sovereign default",
+        "source_url": "https://en.wikipedia.org/wiki/Sovereign_default",
+        "published": "2026-12-08",
+        "checked_at": "2026-12-11",
+        "quote": "before the establishment of the UN Charter Article 2 (4) prohibiting use of force by states",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 4,
+        "text": "디폴트 시 신용 배제와 해외 자산 압류 등 제재 발생",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Sovereign default",
+        "source_url": "https://en.wikipedia.org/wiki/Sovereign_default",
+        "published": "2026-12-08",
+        "checked_at": "2026-12-11",
+        "quote": "a government that defaults may be widely excluded from further credit; some of its overseas assets may be seized",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 5,
+        "text": "전액 디폴트보다 재협상·채무 재조정을 선호",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Sovereign default",
+        "source_url": "https://en.wikipedia.org/wiki/Sovereign_default",
+        "published": "2026-12-08",
+        "checked_at": "2026-12-11",
+        "quote": "governments rarely default on the entire value of their debt. Instead, they often enter into negotiations with their bondholders to agree on a delay (debt restructuring) or partial reduction of their debt",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C7",
+        "scene": 6,
+        "text": "국가부도는 법적 면책 하에서 신용 제재로 귀결됨",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Sovereign default",
+        "source_url": "https://en.wikipedia.org/wiki/Sovereign_default",
+        "published": "2026-12-08",
+        "checked_at": "2026-12-11",
+        "quote": "Since a sovereign government, by definition, controls its own affairs, it cannot be obliged to pay back its debt",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 224,
+      "est_seconds": 41.5,
+      "scenes": 7,
+      "avg_new_tokens_per_scene": 7.7,
+      "max_scene_similarity": 0.12,
+      "visual_mix": {
+        "photo": 1,
+        "stat": 1,
+        "compare": 1,
+        "text": 3,
+        "steps": 1
+      },
+      "target_seconds_declared": 35
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "국가부도는 정부의 채무 불이행을 뜻함",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 국가부도",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EA%B0%80%EB%B6%80%EB%8F%84",
+      "published": "2026-07-27",
+      "checked_at": "2026-12-11",
+      "quote": "국가부도(國家不渡, 영어: sovereign default)는 국가가 자신의 채무를 상환하지 못하게 되는 사태를 말한다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "주권 정부는 채무 상환을 강제당하지 않음",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Sovereign default",
+      "source_url": "https://en.wikipedia.org/wiki/Sovereign_default",
+      "published": "2026-12-08",
+      "checked_at": "2026-12-11",
+      "quote": "Since a sovereign government, by definition, controls its own affairs, it cannot be obliged to pay back its debt",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "1882년 영국이 이집트 침공해 채권 회수",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Sovereign default",
+      "source_url": "https://en.wikipedia.org/wiki/Sovereign_default",
+      "published": "2026-12-08",
+      "checked_at": "2026-12-11",
+      "quote": "in 1882, the United Kingdom invaded Egypt",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 3,
+      "text": "UN 헌장 제2조 4항으로 국가 간 무력 사용 금지",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Sovereign default",
+      "source_url": "https://en.wikipedia.org/wiki/Sovereign_default",
+      "published": "2026-12-08",
+      "checked_at": "2026-12-11",
+      "quote": "before the establishment of the UN Charter Article 2 (4) prohibiting use of force by states",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 4,
+      "text": "디폴트 시 신용 배제와 해외 자산 압류 등 제재 발생",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Sovereign default",
+      "source_url": "https://en.wikipedia.org/wiki/Sovereign_default",
+      "published": "2026-12-08",
+      "checked_at": "2026-12-11",
+      "quote": "a government that defaults may be widely excluded from further credit; some of its overseas assets may be seized",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 5,
+      "text": "전액 디폴트보다 재협상·채무 재조정을 선호",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Sovereign default",
+      "source_url": "https://en.wikipedia.org/wiki/Sovereign_default",
+      "published": "2026-12-08",
+      "checked_at": "2026-12-11",
+      "quote": "governments rarely default on the entire value of their debt. Instead, they often enter into negotiations with their bondholders to agree on a delay (debt restructuring) or partial reduction of their debt",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C7",
+      "scene": 6,
+      "text": "국가부도는 법적 면책 하에서 신용 제재로 귀결됨",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Sovereign default",
+      "source_url": "https://en.wikipedia.org/wiki/Sovereign_default",
+      "published": "2026-12-08",
+      "checked_at": "2026-12-11",
+      "quote": "Since a sovereign government, by definition, controls its own affairs, it cannot be obliged to pay back its debt",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "surprising_fact"
+  },
+  "updated_at": "2026-12-11T16:06:53Z",
+  "pack": {
+    "topic": {
+      "title": "국가 부도",
+      "wiki_title": "국가 부도",
+      "category": "국가부채",
+      "source": "seed",
+      "angle": "공식 설명이 말하지 않는 것",
+      "score": 0.7091,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.5,
+        "stimulus": 0.65,
+        "explore": 0.452
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.50(n=0) · 탐색 0.45 · 자극 0.65",
+      "evidence": 0.966,
+      "rescored": {
+        "score": 0.7603,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 0.966,
+          "performance": 0.5,
+          "stimulus": 0.65,
+          "explore": 0.452
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.97 · 성과prior 0.50(n=0) · 탐색 0.45 · 자극 0.65"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 국가부도",
+        "url": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EA%B0%80%EB%B6%80%EB%8F%84",
+        "published": "2026-07-27",
+        "fetched_at": "2026-12-11",
+        "text": "국가부도(國家不渡, 영어: sovereign default)는 국가가 자신의 채무를 상환하지 못하게 되는 사태를 말한다. 국가부도 위기에 직면한 상황을  국가부채위기(sovereign debt crisis) 또는 디폴트 위기라고도 표현한다.\n\n국가부채위기의 사례들\n라틴아메리카 국가부채위기 (1980년대)\n1994년 멕시코 국가부채위기\n대한민국의 IMF 구제금융 요청\n1998년 러시아 국가부채위기\n2001년 아르헨티나 경제위기\n2007–08년 세계 금융 위기\n2010년 유럽 국가 부채 위기\n\n같이 보기\n국가채무에 따른 나라 목록",
+        "lang": "ko",
+        "wiki_title": "국가부도",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Sovereign default",
+        "url": "https://en.wikipedia.org/wiki/Sovereign_default",
+        "published": "2026-12-08",
+        "fetched_at": "2026-12-11",
+        "text": "A sovereign default is the failure or refusal of the government of a sovereign state to pay back its debt in full when due. Cessation of due payments (or receivables) may either be accompanied by that government's formal declaration that it will not pay (or only partially pay) its debts (repudiation), or it may be unannounced. A credit rating agency will take into account in its gradings capital, interest, extraneous and procedural defaults, and failures to abide by the terms of bonds or other debt instruments.\nCountries have at times escaped some of the real burden of their debt through inflation. This is not \"default\" in the usual sense because the debt is honored, albeit with currency of lesser real value.  Sometimes governments devalue their currency. This can be done by printing more money to apply toward their own debts, or by ending or altering the convertibility of their currencies into precious metals or foreign currency at fixed rates. Harder to quantify than an interest or capital default, this often is defined as an extraneous or procedural default (breach) of terms of the contracts or other instruments.\nIf potential lenders or bond purchasers begin to suspect that a government may fail to pay back its debt, they may demand a high interest rate in compensation for the risk of default. A dramatic rise in the interest rate faced by a government due to fear that it will fail to honor its debt is sometimes called a sovereign debt crisis. Governments may be especially vulnerable to a sovereign debt crisis when they rely on financing through short-term bonds, since this creates a maturity mismatch between their short-term bond financing and the long-term asset value of their tax base.\nThey may also be vulnerable to a sovereign debt crisis due to currency mismatch: if few bonds in their own currency are accepted abroad, and so the country issues mainly foreign currency-denominated bonds, a decrease in the value of their own currency can make it prohibitively expensive to pay back those bonds (see original sin).\nSince a sovereign government, by definition, controls its own affairs, it cannot be obliged to pay back its debt. Nonetheless, governments may face severe pressure from lending countries. In a few extreme cases, a major creditor nation, before the establishment of the UN Charter Article 2 (4) prohibiting use of force by states, made threats of war or waged war against a debtor nation for failing to pay back debt to seize assets to enforce its creditor's rights. For example, in 1882, the United Kingdom invaded Egypt. Other examples are the United States' \"gunboat diplomacy\" in Venezuela in the mid-1890s and the United States occupation of Haiti beginning in 1915. Today, a government that defaults may be widely excluded from further credit; some of its overseas assets may be seized; and it may face political pressure from its own domestic bondholders to pay back its debt. Therefore, governments rarely default on the entire value of their debt. Instead, they often enter into negotiations with their bondholders to agree on a delay (debt restructuring) or partial reduction of their debt (a 'haircut or write-off'). Some economists have argued that, in the case of acute insolvency crises, it can be advisable for regulators and supranational lenders to preemptively engineer the orderly restructuring of a nation's public debt – also called \"orderly default\" or \"controlled default\". In the case of Greece, economists generally believed that a delay in organising an orderly default would hurt the rest of Europe even more.\nThe International Monetary Fund often lends for sovereign debt restructuring. To ensure that funds will be available to pay the remaining part of the sovereign debt, it has made such loans conditional on action such as reducing corruption, imposing austerity measures such as reducing non-profitable public sector services, raising the tax take (revenue) or more rarely suggesting other forms of revenue raising such as nationalization of inept or corrupt but lucrative economic sectors. A recent example is the Greek bailout agreement of May 2010. After the 2008 financial crisis, to avoid a sovereign default, Spain and Portugal, among other countries, turned their trade and current account deficits into surpluses.\n\nCauses\nAccording to financial historian Edward Chancellor, past instances of sovereign default have tended to occur under some or all of the following circumstances:\n\nA reversal of global capital flows\nUnwise lending\nFraudulent lending\nExcessive foreign debts\nA poor credit history\nUnproductive lending\nRollover risk\nWeak revenues\nRising interest rates\nTerminal debt\nA significant factor in sovereign default is the presence of significant debts owed to foreign investors such as banks who are unable to obtain timely payment via political support from governments, supranational courts or negotiation; the enforcement of creditors' rights against sovereign states is frequently difficult. Such willful defaults (the equivalent of strategic bankruptcy by a company or strategic default by a mortgager, except without the possibility of the exercise of normal creditors' rights such as asset seizure and sale) can be considered a variety of sovereign theft; this is similar to expropriation (including inadequate repayment for the exercise of eminent domain).\n\nInsolvency/over-indebtedness of the state\nIf a state, for economic reasons, defaults on its treasury obligations, or is no longer able or willing to handle its debt, liabilities, or to pay the interest on this debt, it faces sovereign default. To declare insolvency, it is sufficient if the state is only able (or willing) to pay part of its due interest or to clear off only part of the debt.\nReasons for this include:\n\nmassive increases in public debt\ndeclines in employment and therefore tax revenue\ngovernment regulation or perceived threats of regulation of financial markets\npopular unrest at austerity measures to repay debt fully\nSovereign default caused by insolvency historically has always appeared at the end of long years or decades of budget emergency (overspending), in which the state has spent more money than it received. This budget balance/margin was covered through new indebtedness with national and foreign citizens, banks and states.\n\nIlliquidity\nThere is an important distinction between illiquidity and insolvency.",
+        "lang": "en",
+        "wiki_title": "Sovereign default",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:2001 Events montage 16-grid version.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/2001_Events_montage_16-grid_version.jpg/1920px-2001_Events_montage_16-grid_version.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/2001_Events_montage_16-grid_version.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:2001_Events_montage_16-grid_version.jpg",
+        "width": 4096,
+        "height": 3701,
+        "license": "CC BY 4.0",
+        "artist": "From a variety of images credited above.",
+        "caption": "16 major events of 2001. From top to bottom, left to right: 1998–2002 Argentine great depression / December 2001 riots in Argentina 2001 insurgency in Macedonia",
+        "id": "P1"
+      },
+      {
+        "file": "File:Announcement of national bankruptcy (Austria), 1811.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Announcement_of_national_bankruptcy_%28Austria%29%2C_1811.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Announcement_of_national_bankruptcy_%28Austria%29%2C_1811.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Announcement_of_national_bankruptcy_(Austria),_1811.jpg",
+        "width": 1064,
+        "height": 1373,
+        "license": "Public domain",
+        "artist": "Unknown authorUnknown author",
+        "caption": "Announcement of national bankruptcy (Austria), 1811",
+        "id": "P2"
+      }
+    ],
+    "evidence": 0.966,
+    "ok": true,
+    "built_at": "2026-12-11T16:05:15Z"
+  }
+}

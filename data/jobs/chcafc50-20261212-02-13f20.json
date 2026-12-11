@@ -1,0 +1,573 @@
+{
+  "id": "chcafc50-20261212-02-13f20",
+  "channel": "도개",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-11T16:04:01Z",
+  "topic": {
+    "title": "문화방송",
+    "wiki_title": "문화방송",
+    "category": "대중문화",
+    "source": "wikipedia_top",
+    "views": 13839,
+    "fit": 0.9,
+    "angle": "'주식회사' 형태지만 공영방송 의무를 지는 독특한 지배구조가 프로그램 편성 자율성과 재정 압박 사이에서 어떻게 작동해왔나?",
+    "score": 0.8762,
+    "components": {
+      "interest": 0.518,
+      "fit": 0.9,
+      "novelty": 0.857,
+      "evidence": 0.6,
+      "performance": 2.951,
+      "stimulus": 0.35,
+      "explore": 0.287
+    },
+    "explain": "관심 0.52 · 적합 0.90 · 신선도 0.86 · 근거 0.60 · 성과prior 2.95(n=2) · 탐색 0.29 · 자극 0.35",
+    "evidence": 0.667,
+    "rescored": {
+      "score": 0.8856,
+      "components": {
+        "interest": 0.518,
+        "fit": 0.9,
+        "novelty": 0.857,
+        "evidence": 0.667,
+        "performance": 2.951,
+        "stimulus": 0.35,
+        "explore": 0.287
+      },
+      "explain": "관심 0.52 · 적합 0.90 · 신선도 0.86 · 근거 0.67 · 성과prior 2.95(n=2) · 탐색 0.29 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-11T16:04:01Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-11T16:04:01Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-11T16:04:33Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-11T16:04:55Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "surprising_fact",
+      "first_line": "주식회사인데 주주가 국민 150명이라니",
+      "screen_text": "주식회사인데 국민추천",
+      "title": "MBC 사장, 주식회사인데 국민 150명이 뽑는다",
+      "promise": "공익법인·장학회가 100% 지분 가진 주식회사가 시민추천위로 사장을 선임하게 된 구조적 이유",
+      "evidence_quote": "2025년 개정 방송문화진흥회법에 따라, 2026년에는 시민 150명으로 구성된 사장후보 국민추천위원회를 거쳐 사장이 선임되었다.",
+      "eval": {
+        "score": 0.9772,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 0.3,
+          "no_greeting": 1.0,
+          "novel": 0.97,
+          "type_variety": 0.3
+        },
+        "experiment_bonus": 0.12
+      }
+    },
+    "candidates": [
+      {
+        "type": "surprising_fact",
+        "first_line": "주식회사인데 주주가 국민 150명이라니",
+        "screen_text": "주식회사인데 국민추천",
+        "title": "MBC 사장, 주식회사인데 국민 150명이 뽑는다",
+        "promise": "공익법인·장학회가 100% 지분 가진 주식회사가 시민추천위로 사장을 선임하게 된 구조적 이유",
+        "evidence_quote": "2025년 개정 방송문화진흥회법에 따라, 2026년에는 시민 150명으로 구성된 사장후보 국민추천위원회를 거쳐 사장이 선임되었다.",
+        "eval": {
+          "score": 0.9772,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.97,
+            "type_variety": 0.3
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "정동 사옥 8년, 여의도 32년, 상암 10년째",
+        "screen_text": "사옥 이동 3번의 기술사",
+        "title": "인사동 임대→정동→여의도→상암, 사옥 이동에 숨은 방송 기술사",
+        "promise": "1961년 인사동 임대 사옥에서 2014년 상암 디지털미디어시티까지 53년간 사옥 이전이 방송 송출 기술과 제작 인프라 확장에 미친 영향",
+        "evidence_quote": "방송은 인사동의 임대 사옥에서 이루어졌으며, 이 사옥은 1969년 중구 정동 신사옥으로 옮길 때까지 8년 간 쓰였다. 2014년 여의도에서 서울 마포구 상암동의 상암 MBC 사옥으로 옮겼다.",
+        "eval": {
+          "score": 0.9377,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 0.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.98,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "170일 파업 뒤 뉴스 신뢰도 1위, 어떻게 가능했나",
+        "screen_text": "170일 파업→신뢰도 1위",
+        "title": "최장 170일 파업 겪고 2023년 뉴스 신뢰도 1위 오른 반전",
+        "promise": "2012년 170일·2017년 72일 파업 이후 시사 프로그램 위상 저하에서 로이터 조사 최고 신뢰 브랜드가 되기까지 내부 변화",
+        "evidence_quote": "2008년 이후 정부와의 갈등 속에서 2012년 170일, 2017년 72일 동안 노동조합 파업을 겪었다. 2017년 이후 뉴스 신뢰도가 회복되어 로이터 저널리즘 연구소의 조사에서 2023년 가장 신뢰받는 뉴스 브랜드로 꼽혔다.",
+        "eval": {
+          "score": 0.9346,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 0.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "교육방송 허가받고 상업방송으로 개국했습니다",
+        "screen_text": "교육방송→상업방송",
+        "title": "교육방송으로 허가받고 광고하는 상업방송이 된 이유",
+        "promise": "교육방송 제한을 받던 MBC가 1년 만에 상업방송을 선언하고 오락 편성으로 바꾼 배경",
+        "evidence_quote": "MBC가 사실상 박정희 정부에서 운영한 장학재단인 5.16 장학회 소유의 민영방송이어서 광고를 하지 않는 교육 방송으로 허가를 받았지만 MBC TV는 상업방송국으로 개국했다.",
+        "eval": {
+          "score": 0.9035,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.88,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "김지태 지분 70%가 하루아침에 장학회로 넘어갔죠",
+        "screen_text": "지분 70% 강제 이전",
+        "title": "창업주 지분 70%가 5·16장학회로 넘어간 1962년의 기록",
+        "promise": "중앙정보부 구속과 포기각서 날인 이틀 뒤 석방, 주식 양도 추인까지 1962년 3~9월 사이 벌어진 지분 이동의 전말",
+        "evidence_quote": "포기각서에 포함된 주식은 문화방송 주식 2만 주와 부산문화방송 주식 1만 3,100주였다. 이로써 부산일보·부산문화방송·한국문화방송과 김지태가 1958년 세운 부일장학회의 재산이 새로 만들어진 5·16장학회로 넘어갔다.",
+        "eval": {
+          "score": 0.7976,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 0.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.98,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "KBS는 수신료, MBC는 광고인데 둘 다 공영",
+        "screen_text": "수신료 vs 광고, 같은 공영",
+        "title": "수신료 없는 공영방송 MBC, 재정 자립이 만든 편성의 차이",
+        "promise": "수신료 대신 광고로 운영되는 공영방송이 편성 자율성과 재정 압박 사이에서 겪은 구체적 작동 원리",
+        "evidence_quote": "공익법인인 방송문화진흥회가 주식의 70%를, 정수장학회가 30%를 보유한 주식회사이다. 공적 소유 구조 때문에 한국의 공영 방송으로 분류되지만, 공영방송 가운데 공적 정체성이 가장 약하다는 평가도 받는다.",
+        "eval": {
+          "score": 0.7933,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 0.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "주식회사 엠비씨, 주주는 국민 150명",
+    "target_seconds": 45,
+    "category": "대중문화",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "주식회사인데 주주가 국민 150명이라니",
+        "visual": {
+          "type": "stat",
+          "big": "주식회사",
+          "small": "공익법인 100% 지분"
+        },
+        "claims": [
+          {
+            "text": "MBC는 주식회사 형태이나 공익법인 2곳이 지분 100%를 보유한다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "공익법인인 방송문화진흥회가 주식의 70%를, 정수장학회가 30%를 보유한 주식회사이다"
+          }
+        ]
+      },
+      {
+        "narration": "방송문화진흥회 70%, 정수장학회 30% 지분 구조",
+        "visual": {
+          "type": "compare",
+          "title": "지분 구조",
+          "a": {
+            "label": "방송문화진흥회",
+            "value": 70
+          },
+          "b": {
+            "label": "정수장학회",
+            "value": 30
+          },
+          "unit": "%"
+        },
+        "claims": [
+          {
+            "text": "대주주는 방송문화진흥회 70%, 정수장학회 30%다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "방송문화진흥회가 주식의 70%를, 정수장학회가 30%를 보유한 주식회사이다"
+          }
+        ]
+      },
+      {
+        "narration": "사장은 진흥회 이사회가 내정, 주총에서 선임하던 방식",
+        "visual": {
+          "type": "steps",
+          "title": "기존 선임 절차",
+          "items": [
+            "진흥회 이사회 내정",
+            "주주총회 선임"
+          ]
+        },
+        "claims": [
+          {
+            "text": "사장은 방송문화진흥회 이사회가 내정하고 주주총회에서 선임했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "사장은 방송문화진흥회 이사회가 내정하고 주주총회에서 선임하는데"
+          }
+        ]
+      },
+      {
+        "narration": "2025년 법 개정으로 시민추천위 150명이 후보 추천",
+        "visual": {
+          "type": "stat",
+          "big": "시민 150명",
+          "small": "사장후보 국민추천위"
+        },
+        "claims": [
+          {
+            "text": "2025년 개정법에 따라 2026년 시민 150명 국민추천위를 거쳐 사장 선임",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "2025년 개정 방송문화진흥회법에 따라, 2026년에는 시민 150명으로 구성된 사장후보 국민추천위원회를 거쳐 사장이 선임되었다"
+          }
+        ]
+      },
+      {
+        "narration": "공적 소유 주식회사, 시민 추천으로 사장 뽑는 구조 완성",
+        "visual": {
+          "type": "text",
+          "headline": "공적소유·시민추천",
+          "sub": "주식회사 엠비씨의 새로운 지배구조"
+        },
+        "claims": [
+          {
+            "text": "공익법인 100% 지분의 주식회사가 시민추천위로 사장을 선임하는 구조가 마련됨",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "공익법인인 방송문화진흥회가 주식의 70%를, 정수장학회가 30%를 보유한 주식회사이다. 2025년 개정 방송문화진흥회법에 따라, 2026년에는 시민 150명으로 구성된 사장후보 국민추천위원회를 거쳐 사장이 선임되었다",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "MBC는 주식회사 형태이나 공익법인 2곳이 지분 100%를 보유한다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 문화방송",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1",
+        "published": "2026-12-07",
+        "checked_at": "2026-12-11",
+        "quote": "공익법인인 방송문화진흥회가 주식의 70%를, 정수장학회가 30%를 보유한 주식회사이다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "대주주는 방송문화진흥회 70%, 정수장학회 30%다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 문화방송",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1",
+        "published": "2026-12-07",
+        "checked_at": "2026-12-11",
+        "quote": "방송문화진흥회가 주식의 70%를, 정수장학회가 30%를 보유한 주식회사이다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "사장은 방송문화진흥회 이사회가 내정하고 주주총회에서 선임했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 문화방송",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1",
+        "published": "2026-12-07",
+        "checked_at": "2026-12-11",
+        "quote": "사장은 방송문화진흥회 이사회가 내정하고 주주총회에서 선임하는데",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 3,
+        "text": "2025년 개정법에 따라 2026년 시민 150명 국민추천위를 거쳐 사장 선임",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 문화방송",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1",
+        "published": "2026-12-07",
+        "checked_at": "2026-12-11",
+        "quote": "2025년 개정 방송문화진흥회법에 따라, 2026년에는 시민 150명으로 구성된 사장후보 국민추천위원회를 거쳐 사장이 선임되었다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 4,
+        "text": "공익법인 100% 지분의 주식회사가 시민추천위로 사장을 선임하는 구조가 마련됨",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 문화방송",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1",
+        "published": "2026-12-07",
+        "checked_at": "2026-12-11",
+        "quote": "공익법인인 방송문화진흥회가 주식의 70%를, 정수장학회가 30%를 보유한 주식회사이다. 2025년 개정 방송문화진흥회법에 따라, 2026년에는 시민 150명으로 구성된 사장후보 국민추천위원회를 거쳐 사장이 선임되었다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 139,
+      "est_seconds": 25.7,
+      "scenes": 5,
+      "avg_new_tokens_per_scene": 6.8,
+      "max_scene_similarity": 0.11,
+      "visual_mix": {
+        "text": 1,
+        "steps": 1,
+        "stat": 2,
+        "compare": 1
+      },
+      "target_seconds_declared": 45
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "MBC는 주식회사 형태이나 공익법인 2곳이 지분 100%를 보유한다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 문화방송",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1",
+      "published": "2026-12-07",
+      "checked_at": "2026-12-11",
+      "quote": "공익법인인 방송문화진흥회가 주식의 70%를, 정수장학회가 30%를 보유한 주식회사이다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "대주주는 방송문화진흥회 70%, 정수장학회 30%다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 문화방송",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1",
+      "published": "2026-12-07",
+      "checked_at": "2026-12-11",
+      "quote": "방송문화진흥회가 주식의 70%를, 정수장학회가 30%를 보유한 주식회사이다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "사장은 방송문화진흥회 이사회가 내정하고 주주총회에서 선임했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 문화방송",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1",
+      "published": "2026-12-07",
+      "checked_at": "2026-12-11",
+      "quote": "사장은 방송문화진흥회 이사회가 내정하고 주주총회에서 선임하는데",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 3,
+      "text": "2025년 개정법에 따라 2026년 시민 150명 국민추천위를 거쳐 사장 선임",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 문화방송",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1",
+      "published": "2026-12-07",
+      "checked_at": "2026-12-11",
+      "quote": "2025년 개정 방송문화진흥회법에 따라, 2026년에는 시민 150명으로 구성된 사장후보 국민추천위원회를 거쳐 사장이 선임되었다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 4,
+      "text": "공익법인 100% 지분의 주식회사가 시민추천위로 사장을 선임하는 구조가 마련됨",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 문화방송",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1",
+      "published": "2026-12-07",
+      "checked_at": "2026-12-11",
+      "quote": "공익법인인 방송문화진흥회가 주식의 70%를, 정수장학회가 30%를 보유한 주식회사이다. 2025년 개정 방송문화진흥회법에 따라, 2026년에는 시민 150명으로 구성된 사장후보 국민추천위원회를 거쳐 사장이 선임되었다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "surprising_fact"
+  },
+  "updated_at": "2026-12-11T16:04:55Z",
+  "pack": {
+    "topic": {
+      "title": "문화방송",
+      "wiki_title": "문화방송",
+      "category": "대중문화",
+      "source": "wikipedia_top",
+      "views": 13839,
+      "fit": 0.9,
+      "angle": "'주식회사' 형태지만 공영방송 의무를 지는 독특한 지배구조가 프로그램 편성 자율성과 재정 압박 사이에서 어떻게 작동해왔나?",
+      "score": 0.8762,
+      "components": {
+        "interest": 0.518,
+        "fit": 0.9,
+        "novelty": 0.857,
+        "evidence": 0.6,
+        "performance": 2.951,
+        "stimulus": 0.35,
+        "explore": 0.287
+      },
+      "explain": "관심 0.52 · 적합 0.90 · 신선도 0.86 · 근거 0.60 · 성과prior 2.95(n=2) · 탐색 0.29 · 자극 0.35",
+      "evidence": 0.667,
+      "rescored": {
+        "score": 0.8856,
+        "components": {
+          "interest": 0.518,
+          "fit": 0.9,
+          "novelty": 0.857,
+          "evidence": 0.667,
+          "performance": 2.951,
+          "stimulus": 0.35,
+          "explore": 0.287
+        },
+        "explain": "관심 0.52 · 적합 0.90 · 신선도 0.86 · 근거 0.67 · 성과prior 2.95(n=2) · 탐색 0.29 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 문화방송",
+        "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1",
+        "published": "2026-12-07",
+        "fetched_at": "2026-12-11",
+        "text": "주식회사 문화방송(株式會社 文化放送, 영어: Munhwa Broadcasting Corporation, 약칭 MBC)은 서울특별시에 본사를 둔 대한민국의 지상파 방송사이다. 1961년 12월 2일 서울에서 라디오 방송을 시작했고, 1969년 8월 8일 텔레비전 방송을 개시하였다. 텔레비전 채널 MBC TV와 라디오 채널 표준FM·FM4U를 운영하며, 전국 16개 지역 계열사와 함께 방송망을 구성한다. 자회사 MBC 플러스와 아이엠비씨를 통해 유료 방송 채널과 인터넷 사업도 한다. 본사는 2014년 여의도에서 서울 마포구 상암동의 상암 MBC 사옥으로 옮겼다.\n공익법인인 방송문화진흥회가 주식의 70%를, 정수장학회가 30%를 보유한 주식회사이다. 공적 소유 구조 때문에 한국의 공영 방송으로 분류되지만, 공영방송 가운데 공익적 정체성이 가장 약하다는 평가도 받는다. 이 같은 성격은 MBC의 법적 지위와 정체성을 둘러싼 논쟁의 배경이 되어 왔다. 사장은 방송문화진흥회 이사회가 내정하고 주주총회에서 선임하는데, 정치적 갈등 속에 임기를 채우지 못하고 물러난 사장이 많았다.\n1962년 창업주 김지태의 지분이 5·16장학회(현 정수장학회)로 넘어갔고, 1980년 언론통폐합을 거쳐 1981년 정부가 민간 기업으로부터 헌납받은 주식 70%를 한국방송공사에 현물 출자하면서 공영 체제에 편입되었다. 1988년 12월 방송문화진흥회법 제정에 따라 방송문화진흥회가 설립되어 한국방송공사의 지분을 넘겨받아 대주주가 되었다. 2008년 이후 정부와의 갈등 속에서 2012년 170일, 2017년 72일 동안 노동조합 파업을 겪었다. 2025년 개정 방송문화진흥회법에 따라, 2026년에는 시민 150명으로 구성된 사장후보 국민추천위원회를 거쳐 사장이 선임되었다.\nMBC는 보도 프로그램 《뉴스데스크》, 시사 프로그램 《PD수첩》과 함께 1990년대 이후 '드라마 왕국'으로 불린 드라마, '국민 예능'으로 불린 《무한도전》 등의 예능 프로그램으로 알려졌다. 《사랑이 뭐길래》는 중국 한류의 계기로 꼽히고, 《대장금》은 91개국에 수출되었으며, 2010년대 이후에는 《복면가왕》 등 예능 프로그램의 포맷 수출이 늘었다. 2010년대 중반에는 장기 파업 속에 시사 프로그램의 위상이 낮아지고 드라마도 침체했으나, 2017년 이후 뉴스 신뢰도가 회복되어 로이터 저널리즘 연구소의 조사에서 2023년 가장 신뢰받는 뉴스 브랜드로 꼽혔다.\nMBC의 보도는 집권 세력이 바뀔 때마다 서로 다른 방향에서 정치적 편향 비판을 받아 왔다. 2008년부터 2017년까지 보수 정부 시기에는 노동조합과 언론 단체가 경영진의 정권 편향을 비판했고, 2017년 이후에는 보수 정당과 일부 언론학자가 친민주당 편향을 비판하였다. 윤석열 정부 시기에는 방송통신심의위원회 등의 법정 제재가 MBC에 집중되었으나, 이후 제재 취소 소송에서 규제 기관이 잇따라 패소하였다.\n\n역사\n\n설립과 라디오 시대 (1959년~1968년)\n\nMBC 계열의 출발점은 1959년 4월 15일 부산에서 개국한 부산문화방송(호출부호 HLKU, 현 부산문화방송)이다. 사업가 김상용(金相用)과 방송 기술인 정환옥(鄭煥玉)이 설립을 추진해 1958년 7월 14일 정부로부터 상업 방송 허가를 받았고, 이듬해 주파수 1035kHz, 출력 1kW로 개국하였다. 1954년 12월 종교 방송으로 문을 연 기독교방송과 달리 부산문화방송은 국내 최초의 민간 상업 라디오 방송이었다. 개국 뒤 자본 부족과 광고 수입 부진으로 경영난을 겪자 김상용과 정환옥은 부산일보 사주 김지태에게 인수를 제안했고, 김지태는 1959년 9월 23일 부산문화방송의 경영권을 인수하였다.\n정환옥은 김지태의 지원을 받아 서울에 새 상업 방송국을 세우는 일을 맡았다. 1959년 체신부가 민간 방송 허가 4건을 내준 뒤 추가 허가가 어려워지자, 정환옥은 허가를 받은 화가 고희동(高羲東)과 교섭해 허가권을 넘겨받았다. 1961년 1월 16일 서울 종로구 인사동 15번지의 동일가구점 4층을 사무실 겸 연주소로 계약하였고, 1월 28일 체신부로부터 서울민간방송주식회사 설립 허가를 받았다. 김지태는 2월 21일 자본금 2억 환으로 서울민간방송주식회사를 설립하고 대표 취체역 사장에 올랐으며, 회장은 고희동이 맡았다.\n회사 이름과 주파수는 개국 전까지 여러 번 바뀌었다. 3월 8일 상호를 '한국방송주식회사'로 바꾸면서 주파수를 1380kHz에서 1004kHz로 옮겼고, 10월 20일 상호를 '한국문화방송주식회사'로 확정하였다. 이때 주파수는 900kHz로, 호출명칭은 'HLKV 라디오서울'에서 'HLKV 문화방송'으로 바뀌었다. 미국 콜린스사에 주문한 송신기의 도입이 늦어져 개국일은 9월 30일에서 11월 25일로, 다시 12월 2일로 미뤄졌다. 한국문화방송은 1961년 12월 2일 오전 6시 호출부호 HLKV, 주파수 900kHz, 출력 10kW로 라디오 방송을 시작하였다. 방송은 인사동의 임대 사옥에서 이루어졌으며, 이 사옥은 1969년 중구 정동 신사옥으로 옮길 때까지 8년 간 쓰였다.\n5·16 군사 정변 이후 중앙정보부 부산지부는 국가재건최고회의의 승인을 받아 1962년 3월 27일 김지태 회사의 임원 8명을 구속했고, 이어 김지태 본인과 그의 아내도 구속하였다. 김지태가 구속된 것은 1962년 4월이었으며, 관세법 위반과 부정축재 등 9개 혐의가 적용되었다. 군법회의는 5월 24일 징역 7년을 구형했고, 김지태는 이튿날 국가재건최고회의 의장의 법률고문이 요구한 재산 포기각서에 날인하였다. 이어 6월 20일 재산 양도 서류에 날인한 지 이틀 뒤 석방되었다. 포기각서에 포함된 주식은 문화방송 주식 2만 주와 부산문화방송 주식 1만 3,100주였다. 이로써 부산일보·부산문화방송·한국문화방송과 김지태가 1958년 세운 부일장학회의 재산이 새로 만들어진 5·16장학회로 넘어갔다. 5·16장학회는 1962년 7월 7일 설립되어 7월 14일 법인 등기를 마쳤다. 문화방송은 7월 18일 임시 주주총회에서 5·16장학회로의 주권 양도를 추인했고, 7월 22일 고원증(高元增)을 2대 사장으로 선임하였다. 주식의 양수 절차는 9월 4일 모두 끝났다. 5·16장학회는 1982년 1월 박정희와 육영수의 이름에서 한 글자씩 따 정수장학회로 이름을 바꾸었으며 2025년 말 기준으로도 문화방송 주식의 30%를 보유하고 있다.\n이 주식 이전은 뒤에 국가 기관의 조사 대상이 되었다. 2005년 7월 국정원 과거사건 진실규명위원회는 박정희 정권이 중앙정보부를 시켜 김지태를 구속한 뒤 처벌을 면해 주는 조건으로 언론 3사의 주식 등을 헌납받았다고 결론지었다. 2007년 5월 29일 진실·화해를위한과거사정리위원회도 부일장학회 헌납이 \"공권력에 의해 강요된 행위로서 의사결정권 및 재산권을 침해한 것\"이라고 결정하고, 언론 3사에 대해서는 언론의 공공성과 중립성 등 언론의 자유를 중대하게 침해한 것이라고 보았다. 위원회는 국가가 김지태와 부일장학회에 사과하고, 헌납 주식은 원상회복을 원칙으로 하되 정수장학회가 반환하지 않으면 국가가 유족에게 손해를 배상하라고 권고하였다. 반면 박근혜 새누리당 대통령 후보는 2012년 제18대 대통령 선거 운동 중에 정수장학회가 새로 설립된 공익 재단이라고 주장하고, 김지태가 \"처벌받지 않기 위해 먼저 재산 헌납의 뜻을 밝힌 것\"이라고 말했다. 강압이 법원에서 인정되지 않았다는 발언은 뒤에 정정하였다. 정수장학회 측은 유족과의 소송에서 김지태가 헌납 이후 정부로부터 해외 차관과 은행 차입 등에서 많은 혜택을 받았다고 주장하였다.\n김지태의 유족은 진실화해위원회의 결정 이후인 2010년 6월 정수장학회와 국가를 상대로 주식 양도 등을 청구하는 소송을 냈다. 2012년 2월 서울중앙지방법원은 중앙정보부 부산지부장의 위협과, 기부 승낙서 날인 뒤 군 검찰이 공소를 취소한 정황 등을 근거로 증여가 강박에 의한 것이었다고 인정하였다. 그러나 강박의 정도가 의사 결정의 자유를 완전히 빼앗을 정도는 아니어서 증여가 무효는 아니고 취소할 수 있을 뿐이라고 보았다. 또 1962년 6월 20일 증여 시점부터 10년의 제척기간이 지나 취소권이 소멸했다며 청구를 기각하였다. 2013년 10월 서울고등법원도 같은 이유로 항소를 기각하였고, 국가에 대한 손해 배상 청구권도 소멸시효가 지났다고 판단하였다. 2014년 2월 대법원은 심리불속행으로 상고를 기각하였다.\n한국문화방송은 1963년 4월 12일 정부로부터 지방 라디오국 4곳의 설치 허가를 받아 제1차 지방망 확장 사업에 들어갔다. 첫 직할국인 대구(HLCT)가 1963년 8월 개국했고, 이어 광주(HLCN)가 1964년 6월 13일, 대전(HLCQ)이 1964년 9월 26일, 전주(HLCX)가 1965년 2월 20일 개국하였다. 이로써 서울과 부산을 포함한 6대 도시에 방송망을 갖추었다. 1966년 1월에는 서울 방송의 송신 출력을 10kW에서 50kW로 높였고, 1968년에는 직할 지방국 4곳의 출력도 높였다. 같은 해부터 1971년까지는 제2차 전국 방송망 확장 사업으로 지역 민영 방송사 13곳과 제휴를 맺어, 텔레비전 7개사와 라디오 20개사로 이루어진 21개 지방사 네트워크를 만들었다.\n\n텔레비전 개국과 상업 방송 경쟁 (1969년~1979년)\n\n문화방송은 1966년 5월 11일 텔레비전 방송국 개설 허가를 신청해 6월 11일 가허가를 받았고, 1967년 9월 20일 서울 중구 정동 22번지에 새 사옥을 착공했다. 텔레비전 설비는 1967년 영국 파이(Pye)사와 미국 암펙스사에서 들여온 500만 달러의 차관으로 마련하였다. 1969년 8월 8일 정동 사옥에서 호출부호 HLAC, 채널 11, 영상 출력 2kW로 텔레비전 방송을 시작하였다. HLKZ-TV, KBS TV, TBC TV에 이은 국내 네 번째 텔레비전 방송국이자 두 번째 민간 상업 텔레비전이다. 이로써 국영 KBS와 상업 방송 TBC·MBC가 경쟁하는 3사 체제가 본격화하였다. MBC가 사실상 박정희 정부에서 운영한 장학재단인 5.16 장학회 소유의 민영방송이어서 광고를 하지 않는 교육 방송으로 허가를 받았지만 MBC TV는 상업방송국으로 개국했다. 교육방송 제한은 유효해 교육 프로그램을 편성하기도 했으나 1970년 상업 방송을 완전히 선언하고 오락 위주 편성으로 바꾸었다. 언론학자 백미숙은 MBC가 TBC보다 늦게 출발했지만 \"노골적인 정치적 배려와 특혜 속에서\" 전국망을 빠르게 넓혔다고 평가하였다.\n라디오 부문에서는 1969년 8월 5일 교육 방송국(호출부호 HLAQ, 88.5MHz)으로 FM 방송 가허가를 받았다. 이어 1970년 3월 3일 상업 방송국(HLKV-FM, 91.9MHz)으로 변경 허가를 받아 1971년 9월 19일 FM 스테레오 방송을 시작하였다. 같은 해 7월 체신부가 전국을 잇는 마이크로웨이브 회선을 개통하자, MBC는 지역 계열사를 연결해 전국 동시 생방송을 할 수 있게 되었다. 텔레비전 개국을 위한 설비 투자를 차입금에 의존한 탓에 1970년 무렵에는 과중한 타인 자본과 이자 부담이 경영 문제로 떠올랐다. 1971년 6월 취임한 이환의 사장은 자본금을 3억 원에서 10억 원으로 늘리고 직할 지방국 5곳의 영업권을 넘겨 단기 부채를 정리하였다. 또한 문화방송의 주식을 박정희 정권이 대기업에게 명의신탁으로 매각시켜 5.16 장학회가 100% 지분으로 소유하던 문화방송의 주식 70%를 민간기업이 소유하게 해 경영난을 해결했고, 이후 주식 70%는 의결권은 없지만 그대로 민간기업의 몫이었다.\n프로그램에서는 보도와 드라마가 MBC의 주력이 되었다. 1970년 10월 5일 시작한 《MBC 뉴스데스크》는 아나운서가 원고를 읽는 대신 기자가 현장에서 보도하는 형식을 도입했다. 개국 첫해의 일일극 《개구리 남편》은 기혼 남성과 신입 여사원의 연애를 다뤄 사회적 논란이 되었고 외압으로 중도에 끝났다. 코미디 프로그램 《웃으면 복이와요》도 1969년에 시작하였다. 1971년 3월 6일에는 수사실화극 《수사반장》이 시작되었다. 김수현이 극본을 쓴 일일극 《새엄마》는 1972년 8월 30일부터 1973년 12월 28일까지 411회 방송되어 당시 최장수 일일극이 되었다. 1977년 9월에는 대학생 창작 가요 경연인 《MBC 대학가요제》를 시작했으며, 제1회 대상은 서울대학교 밴드 동아리 샌드 페블즈의 〈나 어떡해〉였다. 1979년에는 FM 프로그램 《강변축제》에서 출발한 《MBC 강변가요제》가 시작되었으며, 2001년 제22회를 끝으로 중단되었다.\n1972년 10월 유신 이후 정부의 방송 통제는 더 강해졌다. 1973년 2월 16일 개정된 방송법은 방송윤리위원회의 권한을 강화하고, 각 방송국이 자체 심의실을 두어 방송 전에 사전 심의를 하고 그 결과를 문화공보부에 보고하게 하였다. 광고의 시간과 횟수도 대통령령으로 제한하였다. 같은 해 3월에는 국영 KBS가 한국방송공사로 바뀌었다. 유신 정부는 정책 시간대에 새마을 운동·근대화·반공을 주제로 한 교양 프로그램 편성을 의무화했고, 불륜과 선정성을 이유로 일일극을 중도 하차시킨 바 있다. 1973년 12월 3일에는 석유 파동에 따른 에너지 절약 조치로 텔레비전 아침 방송이 중단되었으며, 아침 방송은 1981년 5월에야 재개되었다.\n1974년 7월 문화방송은 신진 계열이 운영하던 경향신문을 흡수 통합하기로 하였다.",
+        "lang": "ko",
+        "wiki_title": "문화방송",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Munhwa Broadcasting Corporation",
+        "url": "https://en.wikipedia.org/wiki/Munhwa_Broadcasting_Corporation",
+        "published": "2026-12-09",
+        "fetched_at": "2026-12-11",
+        "text": "Munhwa Broadcasting Corporation (MBC; Korean: 문화방송; lit. 'Cultural Broadcasting Corporation') is one of the leading South Korean television and radio broadcasters. Its flagship terrestrial television station MBC TV broadcasts as channel 11, while MBC News Now broadcasts as channel 12.\nEstablished on 2 December 1961, MBC's terrestrial operations have a nationwide network of 17 regional stations. Although financed by advertising, MBC is classified as a public broadcaster, as its largest shareholder is a public organization, the Foundation of Broadcast Culture. MBC is a multimedia group with one terrestrial TV channel, three radio channels, five cable channels, five satellite channels and four DMB channels.\nHeadquartered in Digital Media City (DMC), Mapo District, Seoul, MBC has the largest broadcast production facilities in Korea, including a digital production centre, Dream Center, in Ilsan, indoor and outdoor sets in Yongin Daejanggeum Park.\n\nHistory\n\nRadio era (1961–1968)\nBroadcasting from Seoul (call sign: HLKV, frequency: 900 kHz, output: 10 kW), MBC started as the first non-governmental commercial broadcaster in Korea. On 12 April 1963, it obtained a license from the government for operating regional stations in major cities (Daegu, Gwangju, Daejeon, Jeonju) in Korea and established a broadcast network which connects six cities including Seoul and Busan.\n\nBlack and white TV era (1969–1979)\nMBC launched TV broadcasting on 8 August 1969 (call sign: HLAC-TV, output: 2 kW), and started to broadcast its main news program, MBC Newsdesk, on 5 October 1970. It reached an affiliation deal with 7 commercial stations (in Ulsan, Jinju, Gangnueng, Chuncheon, Mokpo, Jeju, Masan) between 1968 and 1969, and started nationwide TV broadcasting through its 13 affiliated or regional stations. In 1974, FM radio was launched, and MBC took over Kyunghyang Shinmun, a daily newspaper.\n\nColour TV era (1980–1989)\nOn 11 December 1980, the Korean Broadcasting System acquired 65% of the shares. The first colour TV broadcast was started on 22 December 1980. MBC was separated from the Kyunghyang Shinmun newspaper due to the 1981 Basic Press Act. In 1982, MBC moved into the Yeouido headquarters. That same year, the network founded its baseball team, MBC Cheong-ryong (Blue Dragon), which entered the KBO League as a charter team, in addition to the network being the first home of the league's TV broadcasts. With the live coverage of the 1986 Seoul Asian Games and the 1988 Seoul Olympic Games, MBC made a great advancement in scale and technology.\nOwnership of the Blue Dragon baseball team was passed to LG Corporation in 1989.\n\nMultimedia era (1990–1999)\nAfter rapidly growing into a large corporation covering major international events, MBC established specialized companies for each value chain (MBC Production, MBC Media Tech, MBC Broadcast Culture Center, MBC Arts Company, MBC Arts Center) and spun them off as subsidiaries to become a more efficient corporation amid fiercer competition in the multimedia era. MBC Production and MBC Media Tech were merged into MBC C&I in August 2011.\n\nDigital era (2000–present)\nIn 2000, MBC made its subsidiary iMBC (internet MBC) an independent corporation to pursue various internet-related business. Furthermore, it started cable TV (MBC Plus Media,) satellite TV, new DMB broadcasting and full daytime broadcasting on terrestrial television. In 2007, MBC established Ilsan Dream Center, a digital production centre. In September 2014, it completed the construction of a new headquarters building and moved from Yeouido to Sangam-dong.\nIn 2001, MBC launched satellite and cable television broadcasting. As part of this expansion, it created MBC America, a subsidiary based in Los Angeles, United States, to distribute its programming throughout the Americas. On 1 August 2008, MBC America launched MBC-D, a television network carried on the digital subchannels of KSCI-TV, KTSF-TV, and WMBC-TV. The service was planned to be launched in Atlanta, Chicago, and Washington, D.C. by the end of the year. In northeast metro Atlanta, it aired on WKTB-CD channel 47.3 (now a Telemundo affiliate), but as of 2011 is on WSKC-CD channel 22.1.\nIn March 2013, computer shutdowns hit South Korean television stations, including MBC. The South Korean government asserted a North Korean link in the March cyberattacks, which has been denied by Pyongyang.\nDuring the opening of the 2020 Summer Olympics in Tokyo, Japan, MBC accidentally depicted stereotypes about specific countries like Italy for pizzas.\n\nInternational relations\nMBC is an active member of international organizations such as ABU (Asia-Pacific Broadcasting Union), IATAS (International Academy of Television Arts & Science) and INPUT (International Public Television Screening Conference), and is affiliated with 21 broadcasters in 13 countries.\nIt is engaged in various global businesses through subsidiaries in Los Angeles and Shanghai, and bureaus in North America, Latin America, Europe, the Middle East, as well as Asia, in close cooperation with major global media groups.\nIt maintains a close relationship with foreign buyers by participating in major content markets every year, such as MIP-TV, MIPCOM, NATPE, BCWW and ATF. It also operates an English website that introduces MBC content to overseas buyers and viewers.\nMBC drama What on Earth Is Love? was the first Korean Wave drama, sparking the K-drama boom across China when it was aired on CCTV in 1997. Since then, numerous MBC dramas, entertainment shows, and documentaries have been exported to different countries. The drama Dae Jang Geum was shown in as many as 91 countries around the world. More recently, MBC has been widening its content business by exporting show formats such as I Am a Singer, We Got Married and Dad! Where Are We Going?.\n\nCEOs\n\nChannels\nOne terrestrial TV (MBC TV—channel 11ㆍMBC News Now—channel 12)\nThree radio stations:\n\nFive cable/satellite (MBC Drama, MBC Sports+, MBC M, MBC every1 and MBC ON)\nThree terrestrial DMB (TV, radio, data)\nTwo satellite DMB (MBC Drama, MBC Sports+)\nMBC Voice Acting Division (Korean: 문화방송 성우극회), a voice acting company known for its work on movies, anime, documentaries, among other media.\n\nLogos\n\nFlag\n\nHeadquarters\n\nSee also\n\nList of programs broadcast by Munhwa Broadcasting Corporation\nKorean Broadcasting System\nSeoul Broadcasting System\nEducational Broadcasting System\nList of South Korean broadcasting networks\nContemporary culture of South Korea\n\nNotes\n\n",
+        "lang": "en",
+        "wiki_title": "Munhwa Broadcasting Corporation",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:부산문화방송국 전경.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/%EB%B6%80%EC%82%B0%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1%EA%B5%AD_%EC%A0%84%EA%B2%BD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/%EB%B6%80%EC%82%B0%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1%EA%B5%AD_%EC%A0%84%EA%B2%BD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:%EB%B6%80%EC%82%B0%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1%EA%B5%AD_%EC%A0%84%EA%B2%BD.jpg",
+        "width": 1024,
+        "height": 806,
+        "license": "Public domain",
+        "artist": "공보처 홍보국 사진담당관",
+        "caption": "국가기록원 [1]",
+        "id": "P1"
+      }
+    ],
+    "evidence": 0.667,
+    "ok": true,
+    "built_at": "2026-12-11T16:04:01Z"
+  }
+}

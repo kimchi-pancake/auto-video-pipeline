@@ -1,0 +1,368 @@
+{
+  "id": "chcafc50-20261212-01-dccb9",
+  "channel": "도개",
+  "status": "NEEDS_REVIEW",
+  "created_at": "2026-12-11T16:01:19Z",
+  "topic": {
+    "title": "HD현대중공업",
+    "wiki_title": "HD현대중공업",
+    "category": "제조산업",
+    "source": "seed",
+    "angle": "외국이 따라 하지 못하는 이유",
+    "score": 0.6736,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.553,
+      "stimulus": 0.35,
+      "explore": 0.371
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.55(n=1) · 탐색 0.37 · 자극 0.35",
+    "evidence": 0.933,
+    "rescored": {
+      "score": 0.7202,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.933,
+        "performance": 0.553,
+        "stimulus": 0.35,
+        "explore": 0.371
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.93 · 성과prior 0.55(n=1) · 탐색 0.37 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-11T16:01:19Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-11T16:01:19Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-11T16:02:06Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "NEEDS_REVIEW",
+      "at": "2026-12-11T16:03:58Z",
+      "note": "script: LLMValidationError: JSON 응답을 얻지 못했습니다: 시각 자료의 숫자 ['100000000']가 근거 자료에 없음"
+    }
+  ],
+  "attempts": {
+    "script": 1
+  },
+  "error": {
+    "stage": "script",
+    "class": "content_quality",
+    "message": "LLMValidationError: JSON 응답을 얻지 못했습니다: 시각 자료의 숫자 ['100000000']가 근거 자료에 없음",
+    "at": "2026-12-11T16:03:58Z"
+  },
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "surprising_fact",
+      "first_line": "이 조선소, 처음엔 배 한 척도 없던 곳이었습니다",
+      "screen_text": "무(無)에서 세계 1위",
+      "title": "아무것도 없던 벌판, 세계 1위 조선소가 된 과정",
+      "promise": "기술도 자본도 없던 1972년, 첫 수주 한 장으로 세계 최대 조선소를 만든 비결을 알 수 있습니다.",
+      "evidence_quote": "The early establishment of the company was based on the South Korean government's strong support and Chung's ability to convince partners and clients.",
+      "eval": {
+        "score": 1.1117,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.92,
+          "type_variety": 1.0
+        },
+        "experiment_bonus": 0.12
+      }
+    },
+    "candidates": [
+      {
+        "type": "surprising_fact",
+        "first_line": "이 조선소, 처음엔 배 한 척도 없던 곳이었습니다",
+        "screen_text": "무(無)에서 세계 1위",
+        "title": "아무것도 없던 벌판, 세계 1위 조선소가 된 과정",
+        "promise": "기술도 자본도 없던 1972년, 첫 수주 한 장으로 세계 최대 조선소를 만든 비결을 알 수 있습니다.",
+        "evidence_quote": "The early establishment of the company was based on the South Korean government's strong support and Chung's ability to convince partners and clients.",
+        "eval": {
+          "score": 1.1117,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "조선소 짓는 데 2년, 경쟁국은 10년 걸렸습니다",
+        "screen_text": "2년 vs 10년 속도전",
+        "title": "울산 조선소 2년 만에 준공, 일본·유럽은 왜 못 따라왔나",
+        "promise": "현대건설의 토목 역량이 조선소 건설 기간을 압축해, 후발 주자가 선발 주자의 진입 장벽을 넘은 비결을 설명합니다.",
+        "evidence_quote": "After two years, in 1974, HSHI delivered its first ship... Hyundai Construction... constructed a shipyard in Ulsan.",
+        "eval": {
+          "score": 0.9045,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "한국 로켓 발사대, 이 조선소가 만들었습니다",
+        "screen_text": "나로·누리 발사대 제조",
+        "title": "배 만드는 기술로 우주 발사대까지, 조선소의 숨은 역량",
+        "promise": "초대형 구조물 정밀 제조·제어 기술이 나로호(KSLV-I)와 누리호(KSLV-II) 발사대 시스템 구축으로 이어진 기술 이식 사례를 확인합니다.",
+        "evidence_quote": "The company built the launch pad system for South Korea's rocket Naro-1 (KSLV-I) in 2013. It later manufactured the Nuri (KSLV-II) launch pad.",
+        "eval": {
+          "score": 0.8913,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 0.5,
+            "specific": 0.4,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "problem_solution",
+        "first_line": "미 해군 함정 수리 시장, 한국 최초로 문 열었습니다",
+        "screen_text": "미 해군 MRO 첫 진입",
+        "title": "MSRA 체결로 미 해군 함정 수리 시장 진입, 그 의미는",
+        "promise": "2024년 7월 체결한 MSRA가 단순한 수주 계약을 넘어, 동맹국 조선소로서 기술 검증과 공급망 진입 장벽을 어떻게 뚫었는지 설명합니다.",
+        "evidence_quote": "On 11 July 2024, Hyundai Heavy Industries became the first Korean shipbuilder to sign a master ship repair agreement (MSRA) with Naval Supply Systems Command (NAVSUP)",
+        "eval": {
+          "score": 0.8796,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "현대중공업은 설계도 없이 배를 짓기 시작했습니다",
+        "screen_text": "도면 없는 첫 건조",
+        "title": "설계도 없이 그리스 선주 설득해 26만 톤 수주한 비결",
+        "promise": "자체 기술이 없던 시절, 영국 컨설턴트 추천서 한 장으로 4,300만 달러 차관과 첫 건조 계약을 따낸 과정을 보여드립니다.",
+        "evidence_quote": "Chung met Charles Longbottom of A&P Appledore... and secured a recommendation letter to obtain a US$43 million loan from Barclays.",
+        "eval": {
+          "score": 0.8774,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "선박용 엔진 누적 2억 마력, 이 숫자가 의미하는 것",
+        "screen_text": "엔진 2억 마력 돌파",
+        "title": "독자 모델 '힘센' 엔진으로 2억 마력 달성, 기술 자립의 증거",
+        "promise": "2000년 독자 모델 개발 후 23년 만에 2억 마력을 돌파하며, 엔진 핵심 기술 내재화가 조선소 경쟁력을 어떻게 바꿨는지 알 수 있습니다.",
+        "evidence_quote": "2023년 3월 - 대형엔진 생산 누계 2억 마력 돌파",
+        "eval": {
+          "score": 0.8537,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 0.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.98,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": null,
+  "claims": [],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "surprising_fact"
+  },
+  "updated_at": "2026-12-11T16:03:58Z",
+  "pack": {
+    "topic": {
+      "title": "HD현대중공업",
+      "wiki_title": "HD현대중공업",
+      "category": "제조산업",
+      "source": "seed",
+      "angle": "외국이 따라 하지 못하는 이유",
+      "score": 0.6736,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.553,
+        "stimulus": 0.35,
+        "explore": 0.371
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.55(n=1) · 탐색 0.37 · 자극 0.35",
+      "evidence": 0.933,
+      "rescored": {
+        "score": 0.7202,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 0.933,
+          "performance": 0.553,
+          "stimulus": 0.35,
+          "explore": 0.371
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.93 · 성과prior 0.55(n=1) · 탐색 0.37 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — HD현대중공업",
+        "url": "https://ko.wikipedia.org/wiki/HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85",
+        "published": "2026-12-10",
+        "fetched_at": "2026-12-11",
+        "text": "HD현대중공업(HD現代重工業, 한국: 329180)은 대한민국의 조선 회사로, HD현대의 자회사이다. 본사는 울산광역시 동구 방어진순환도로 1000 (전하동)에 있다.\n2023년 3월 현대중공업에서 HD현대중공업으로 사명을 변경하였으며, 2025년 12월 1일 HD현대미포를 흡수합병하였다. 세계 최대 LNG운반선 건조업체이다.\n\n사업 부문\n조선사업부\n함정·중형선사업부\n해양에너지사업본부\n엔진기계 사업부\n\n연혁\n1970년 12월 - 그리스 26만톤급 유조선 건조 계약\n1972년 3월 - 조선소 기공\n1973년 12월 - 현대중공업 설립\n1974년 6월 - 조선소 준공 및 1·2호선\n1976년 7월 - 사우디 주베일 산업항(OSTT)공사 계약\n1985년 3월 - 현대중공업 건설장비 사업부 설립\n1986년 11월 - 산업기술연구소 준공, 10억불 수출탑 수상\n1992년 6월 - 방문객 누계 1천만명 돌파\n1994년 6월 - 국내 최초 LNG선 인도\n2000년 6월 - ISO 9001 통합인증\n2000년 9월 - 선박용 디젤엔진 독자모델 현대힘센 엔진 개발\n2007년 12월 - 100억불 수출탑 수상\n2008년 5월 - 군산조선소 기공식, 태양전지 생산공장 준공(충북 음성)\n2009년 12월 - 현대종합상사 인수\n2010년 8월 - 현대오일뱅크 인수\n2010년 9월 - 대형엔진 생산 1억마력 달성\n2011년 1월 - 그린에너지사업본부 신설\n2011년 4월 - 현대자원개발 설립\n2012년 3월 - 선박 1억GT 달성\n2017년 4월 - 현대로보틱스, 현대건설기계, 현대일렉트릭&에너지시스템, 현대그린에너지 분리\n2019년 6월 - 기업 분할로 신규 설립 (지주회사명: 한국조선해양 주식회사, 사업회사명: 현대중공업 주식회사)\n2023년 3월 - HD현대중공업으로 사명 변경\n2023년 3월 - 대형엔진 생산 누계 2억 마력 돌파\n2025년 12월 - HD현대미포와 합병\n\n임원\n회장\n최길선 (2016~2017년)\n대표이사 회장\n정주영 (1973~1976년)\n이춘림 (1982~1987년)\n정몽준 (1987~1989년)\n김형벽 (1999~2002년)\n민계식 (2010~2011년)\n이재성 (2013~2014년)\n최길선 (2014~2016년)\n부회장\n이상균 (2025~현재)\n대표이사 사장\n김영주 (1976~1978년)\n이춘림 (1978~1982년)\n정몽준 (1982~1987년)\n박영욱 (1987~1989년)\n박재면 (1989~1991년)\n최수일 (1991~1993년)\n김정국 (1993~1997년)\n김형벽 (1998년)\n조충휘 (1999~2001년)\n최길선 (2001~2004년, 2006~2009년)\n민계식 (20012004년)\n유관홍 (2004~2005년)\n이재성 (2009~2013년)\n김외현 (2013~2014년)\n권오갑 (2014~2016년)\n강환구 (2016~2018년)\n한영석 (2018~2021년)\n이상균 (2021~2025년)\n금석호, 조민수 (2025~현재)\n\n경쟁사\n한화오션\n\n각주\n\n같이 보기\nHD현대 - 모기업\n뉴포트 뉴스 조선소 - 미국 최대의 조선소\n\n외부 링크\nHD현대중공업 - 공식 웹사이트\nHD Hyundai Heavy Industries의 비즈니스 데이터:",
+        "lang": "ko",
+        "wiki_title": "HD현대중공업",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — HD Hyundai Heavy Industries",
+        "url": "https://en.wikipedia.org/wiki/HD_Hyundai_Heavy_Industries",
+        "published": "2026-12-09",
+        "fetched_at": "2026-12-11",
+        "text": "HD Hyundai Heavy Industries Co., Ltd. (HHI; Korean: 에이치디현대중공업 주식회사; RR: Eichidi Hyeondae Junggongeop Jusik Hoesa) is the world's largest shipbuilding company and a major heavy equipment manufacturer. Its headquarters are in Ulsan, South Korea. It is one of the \"Big Three\" shipbuilders of South Korea, along with Hanwha and Samsung.\n\nHistory\n\nFoundation\n\nHyundai Shipbuilding & Heavy Industries (Korean: 현대조선중공업) was established in 1972 by Chung Ju-yung, founder of the Hyundai Group. The early establishment of the company was based on the South Korean government's strong support and Chung's ability to convince partners and clients. The government had a motive to develop the country's industry, moving beyond light manufacturing exports. The government's support included guarantees for foreign loans and investment in the construction of industrial complexes.\nIn the meantime, Chung played a large role in securing technological assistance and convincing lenders. Chung met Charles Longbottom of A&P Appledore, a British ship consulting firm, and secured a recommendation letter to obtain a US$43 million loan from Barclays. Afterwards, Chung had to secure an actual ship order to obtain a loan approval from Britain's Export Credit Guarantee Department. Chung then successfully won the first order from the Greek shipping magnate George Livanos in 1971. The first order was two Very Large Crude Carriers (VLCCs), each with a capacity of 259,000 deadweight tons (DWT).\nThe initial development of the company was managed by Hyundai Construction, a Hyundai Group subsidiary, which also constructed a shipyard in Ulsan. Hyundai Construction established Hyundai Shipbuilding & Heavy Industries (HSHI) in 1972.\nAfter two years, in 1974, HSHI delivered its first ship, Atlantic Baron, to Livanos. HSHI became the world's largest shipbuilding company in 1983.\n\nSeparation and Restructuring\nIn the early 2000s, a succession battle occurred among the sons of the Hyundai group founder, Chung Ju-yung. Although the primary feud was between the second son, Chung Mong-koo, and the fifth son, Chung Mong-hun, the sixth son, Chung Mong-joon, separated himself from the group, taking its heavy industries business arm.\nIn 2002, the company was spun off from the Hyundai Group and formed the Hyundai Heavy Industries Group. In the same year, HHI acquired Samho Heavy Industries from Halla Group, subsequently renaming it Hyundai Samho Heavy Industries. In 2016, HHI was split into four companies as part of its restructuring plan submitted to its creditors to cope with heavy losses in the business. The restructuring resulted in HHI retaining shipbuilding, offshore, and industrial plants as its core business, with the electric systems, construction equipment, and robot divisions being spun off into separate entities.\nIn 2019, HHI signed a deal with the Korea Development Bank to acquire Daewoo Shipbuilding & Marine Engineering (DSME), one of the world's largest shipbuilding companies and HHI's biggest competitor. For this acquisition, HHI launched Korea Shipbuilding & Offshore Engineering (KSOE), an intermediate holding company. KSOE became HHI's surviving entity, while the shipbuilding business itself was spun off into a new entity. The deal required antitrust approval from various countries, including China, the European Union, Japan, Kazakhstan, Singapore, and South Korea. Although KSOE successfully obtained approval from China, Kazakhstan, and Singapore, the deal ultimately collapsed after receiving a veto from the EU. KSOE remains the intermediate holding company today, overseeing HHI, HD Hyundai Mipo, and HD Hyundai Samho.\nIn late 2025, HD Hyundai Heavy Industries (HHI) merged with HD Hyundai Mipo (HMD) to create a unified entity aimed at solidifying its position as the world's top shipbuilder. The merger, approved in August 2025 and completed by December 2025, makes HHI the surviving company, combining HMD's mid-sized vessel expertise with HHI's large ship production.\n\nBusinesses\nHHI produces a wide array of vessels, including crude oil carriers, LNG carriers, and container ships. Building on this expertise, the company has successfully evolved into a key producer of naval vessels.\nOn 11 July 2024, Hyundai Heavy Industries became the first Korean shipbuilder to sign a master ship repair agreement (MSRA) with Naval Supply Systems Command (NAVSUP), qualifying to participate in the U.S. Navy's MRO business. The company has a partnership with Capital Product Partners to create four specialized ships with equipment for ocean-based carbon capture and storage to be delivered in 2025 and 2026 and at a cost of $300 million.\nThe company built the launch pad system for South Korea's rocket Naro-1 (KSLV-I) in 2013. It later manufactured the Nuri (KSLV-II) launch pad.\n\nCriticism and controversies\nHD Hyundai was alleged by a June 2025 UN expert's report to have provided heavy machinery that has been used to destroy property in the occupied Palestinian territories. Amnesty International Korea documented the use of HD Hyundai machinery during the demolitions of Palestinian homes and property in the occupied West Bank.\n\nSee also\n\nList of shipbuilders and shipyards\nDefense industry of South Korea\nUlsan HD FC, a South Korean football club owned by HD Hyundai Heavy Industries\nNorth Ocean Shipping Co. Ltd. v Hyundai Construction Co., Ltd.\nHyundai and unions\n\nReferences\n\nExternal links\n\nOfficial website\nBusiness data for HD Hyundai Heavy Industries:",
+        "lang": "en",
+        "wiki_title": "HD Hyundai Heavy Industries",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Deepwater Champion (5443740072).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Deepwater_Champion_%285443740072%29.jpg/1920px-Deepwater_Champion_%285443740072%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Deepwater_Champion_%285443740072%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Deepwater_Champion_(5443740072).jpg",
+        "width": 4288,
+        "height": 2848,
+        "license": "CC BY 2.0",
+        "artist": "Michael Elleray from England, United Kingdom",
+        "caption": "The Transocean ultra-deepwater drillship holding position off Cape Town, South Africa in February 2011.",
+        "id": "P1"
+      },
+      {
+        "file": "File:울산 현대조선소 전경 1976.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/%EC%9A%B8%EC%82%B0_%ED%98%84%EB%8C%80%EC%A1%B0%EC%84%A0%EC%86%8C_%EC%A0%84%EA%B2%BD_1976.jpg/1920px-%EC%9A%B8%EC%82%B0_%ED%98%84%EB%8C%80%EC%A1%B0%EC%84%A0%EC%86%8C_%EC%A0%84%EA%B2%BD_1976.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%EC%9A%B8%EC%82%B0_%ED%98%84%EB%8C%80%EC%A1%B0%EC%84%A0%EC%86%8C_%EC%A0%84%EA%B2%BD_1976.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:%EC%9A%B8%EC%82%B0_%ED%98%84%EB%8C%80%EC%A1%B0%EC%84%A0%EC%86%8C_%EC%A0%84%EA%B2%BD_1976.jpg",
+        "width": 2449,
+        "height": 2482,
+        "license": "Public domain",
+        "artist": "대한민국 정부",
+        "caption": "촬영일 : 1976년 12월 06일 촬영장소 : 대한민국 울산 현대조선소 참석자 : 없음 Atlantic Baron (IMO 7355882) 건조 중.",
+        "id": "P2"
+      },
+      {
+        "file": "File:Hyundai heavy industries.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Hyundai_heavy_industries.jpg/1920px-Hyundai_heavy_industries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Hyundai_heavy_industries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Hyundai_heavy_industries.jpg",
+        "width": 2048,
+        "height": 1301,
+        "license": "CC BY 2.0",
+        "artist": "SarahTz",
+        "caption": "Hyundai Heavy Industries cranes and ship yard",
+        "id": "P3"
+      },
+      {
+        "file": "File:KSLV-II at the launch pad CGI Render 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/KSLV-II_at_the_launch_pad_CGI_Render_02.jpg/1920px-KSLV-II_at_the_launch_pad_CGI_Render_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/KSLV-II_at_the_launch_pad_CGI_Render_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:KSLV-II_at_the_launch_pad_CGI_Render_02.jpg",
+        "width": 3840,
+        "height": 2160,
+        "license": "KOGL Type 1",
+        "artist": "한국항공우주연구원 (Korea Aerospace Research Institute)",
+        "caption": "CGI Render of a KSLV-II rocket at the launch pad",
+        "id": "P4"
+      },
+      {
+        "file": "File:ROKS Yun Bonggil (SS 077) 190605-N-SS370-0143.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/ROKS_Yun_Bonggil_%28SS_077%29_190605-N-SS370-0143.jpg/1920px-ROKS_Yun_Bonggil_%28SS_077%29_190605-N-SS370-0143.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/ROKS_Yun_Bonggil_%28SS_077%29_190605-N-SS370-0143.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:ROKS_Yun_Bonggil_(SS_077)_190605-N-SS370-0143.jpg",
+        "width": 4928,
+        "height": 3280,
+        "license": "Public domain",
+        "artist": "U.S. Navy photo by Mass Communication Specialist Seaman Chase Stephens",
+        "caption": "SANTA RITA, Guam (June 5, 2019) - Republic of Korea Navy sailors aboard the Sohn Wonyil class diesel-electric submarine ROKS Yun Bonggil (SS 077), prepare to co",
+        "id": "P5"
+      }
+    ],
+    "evidence": 0.933,
+    "ok": true,
+    "built_at": "2026-12-11T16:01:19Z"
+  }
+}
