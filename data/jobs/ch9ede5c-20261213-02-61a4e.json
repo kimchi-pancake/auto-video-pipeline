@@ -1,0 +1,416 @@
+{
+  "id": "ch9ede5c-20261213-02-61a4e",
+  "channel": "웃짬",
+  "status": "NEEDS_REVIEW",
+  "created_at": "2026-12-12T16:04:30Z",
+  "topic": {
+    "title": "보호무역주의",
+    "wiki_title": "보호무역주의",
+    "category": "무역제재",
+    "source": "seed",
+    "angle": "그때 국민이 실제로 잃은 것",
+    "score": 0.7581,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 0.889,
+      "evidence": 0.6,
+      "performance": 1.629,
+      "stimulus": 0.35,
+      "explore": 0.321
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 0.89 · 근거 0.60 · 성과prior 1.63(n=2) · 탐색 0.32 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.8141,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.889,
+        "evidence": 1.0,
+        "performance": 1.629,
+        "stimulus": 0.35,
+        "explore": 0.321
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.89 · 근거 1.00 · 성과prior 1.63(n=2) · 탐색 0.32 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-12T16:04:30Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-12T16:04:30Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-12T16:04:57Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "NEEDS_REVIEW",
+      "at": "2026-12-12T16:06:35Z",
+      "note": "script: LLMValidationError: JSON 응답을 얻지 못했습니다: 나레이션 총 422자 — 80~420자여야 함"
+    }
+  ],
+  "attempts": {
+    "script": 1
+  },
+  "error": {
+    "stage": "script",
+    "class": "content_quality",
+    "message": "LLMValidationError: JSON 응답을 얻지 못했습니다: 나레이션 총 422자 — 80~420자여야 함",
+    "at": "2026-12-12T16:06:35Z"
+  },
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "result_first",
+      "first_line": "경제학자 대다수가 '보호무역은 성장과 후생을 깎는다'는 합의를 이미 내렸습니다",
+      "screen_text": "전문가 합의: 부정적 효과",
+      "title": "경제학계가 보호무역을 반대하는 결정적 근거",
+      "promise": "성장률·후생·자원 배분 효율성 지표로 본 보호무역의 실증적 성적표를 보여드립니다",
+      "evidence_quote": "There is a consensus among economists that protectionism has a negative effect on economic growth and economic welfare",
+      "eval": {
+        "score": 0.9942,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 0.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.9,
+          "type_variety": 0.3
+        },
+        "experiment_bonus": 0.12
+      }
+    },
+    "candidates": [
+      {
+        "type": "result_first",
+        "first_line": "경제학자 대다수가 '보호무역은 성장과 후생을 깎는다'는 합의를 이미 내렸습니다",
+        "screen_text": "전문가 합의: 부정적 효과",
+        "title": "경제학계가 보호무역을 반대하는 결정적 근거",
+        "promise": "성장률·후생·자원 배분 효율성 지표로 본 보호무역의 실증적 성적표를 보여드립니다",
+        "evidence_quote": "There is a consensus among economists that protectionism has a negative effect on economic growth and economic welfare",
+        "eval": {
+          "score": 0.9942,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 0.3
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "자국 산업을 지키려다 수출 기업과 노동자가 더 큰 타격을 입었습니다",
+        "screen_text": "지키려다 잃은 것들",
+        "title": "보호무역, 지키려다 수출 일자리까지 잃는 이유",
+        "promise": "수입 대체 산업 보호가 왜 수출 부문 일자리와 성장을 갉아먹는지 설명합니다",
+        "evidence_quote": "producers and workers in export sectors, both in the country implementing protectionist policies",
+        "eval": {
+          "score": 0.9042,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "관세 수익은 정부가 챙기고, 경쟁력 잃은 기업은 보조금 받고, 손해는 소비자 몫입니다",
+        "screen_text": "이익은 정부·기업, 손해는 국민",
+        "title": "보호무역의 손익 계산서: 누가 얻고 누가 잃었나",
+        "promise": "관세·쿼터·보조금 뒤 숨은 이해관계자와 최종 청구서를 낱낱이 공개합니다",
+        "evidence_quote": "raise government revenue... Direct subsidies: Government subsidies... are sometimes given to local firms",
+        "eval": {
+          "score": 0.8623,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 0.4,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "식품 안전·환경 기준·특허 제도가 사실은 보이지 않는 관세 장벽으로 쓰입니다",
+        "screen_text": "규제 속에 숨은 보호무역",
+        "title": "관세 없는 보호무역, '비관세 장벽'의 정체",
+        "promise": "행정 규제·표준·지재권이 어떻게 수입을 막는 수단으로 변질되는지 메커니즘을 공개합니다",
+        "evidence_quote": "Countries are sometimes accused of using their various administrative rules... as a way to introduce barriers to imports",
+        "eval": {
+          "score": 0.8496,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "19세기 독일은 보호무역으로 컸는데 1930년대 세계는 대공황으로 무너졌습니다",
+        "screen_text": "같은 정책, 다른 결말",
+        "title": "보호무역, 언제 '성장 사다리'고 언제 '독약'이었나",
+        "promise": "유치 산업 보호가 성공과 실패로 갈린 결정적 조건 차이를 비교해 드립니다",
+        "evidence_quote": "독일의 경제학자 프리드리히 리스트는 19세기 중반 독일의 경제 발전을 위해서는 보호무역 정책을 실현해야 한다고 역설하였다",
+        "eval": {
+          "score": 0.8147,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "수입 관세를 내고 가격이 오른 건 외국 기업이 아니라 우리 지갑이었습니다",
+        "screen_text": "관세, 결국 내가 낸다",
+        "title": "보호무역의 숨은 청구서, 국민이 낸 진짜 비용",
+        "promise": "관세와 비관세 장벽이 소비자 물가를 어떻게 올렸는지 구조적으로 보여드립니다",
+        "evidence_quote": "adversely affect consumers in general (by raising the cost of imported goods)",
+        "eval": {
+          "score": 0.7953,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 0.4,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.83,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": null,
+  "claims": [],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "result_first"
+  },
+  "updated_at": "2026-12-12T16:06:35Z",
+  "pack": {
+    "topic": {
+      "title": "보호무역주의",
+      "wiki_title": "보호무역주의",
+      "category": "무역제재",
+      "source": "seed",
+      "angle": "그때 국민이 실제로 잃은 것",
+      "score": 0.7581,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.889,
+        "evidence": 0.6,
+        "performance": 1.629,
+        "stimulus": 0.35,
+        "explore": 0.321
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.89 · 근거 0.60 · 성과prior 1.63(n=2) · 탐색 0.32 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.8141,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 0.889,
+          "evidence": 1.0,
+          "performance": 1.629,
+          "stimulus": 0.35,
+          "explore": 0.321
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 0.89 · 근거 1.00 · 성과prior 1.63(n=2) · 탐색 0.32 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 보호무역",
+        "url": "https://ko.wikipedia.org/wiki/%EB%B3%B4%ED%98%B8%EB%AC%B4%EC%97%AD",
+        "published": "2026-11-22",
+        "fetched_at": "2026-12-12",
+        "text": "보호무역(保護貿易)은 자국의 산업을 보호하기 위해 국제 무역에 정부가 개입하는 무역 제도이다. 재화, 용역 등 교역되는 상품에 대해 관세, 특별소비세와 같은 세금을 부과 하여 수입품의 가격을 올리거나, 수입량을 제한하는 수입 할당제 또는 특정 품목의 수입을 제한하는 방법과 같은 비관세 장벽 등이 보호무역을 위한 정부의 정책이 될 수 있다.\n\n개요\n보호무역 정책은 주로 한 국가가 육성하고자 하는 유치 산업이 국제 무역에서 경쟁력이 없을 때 시행되는 정부의 무역 정책이다. 독일의 경제학자 프리드리히 리스트는 19세기 중반 독일의 경제 발전을 위해서는 보호무역 정책을 실현해야 한다고 역설하였다.\n\n보호무역을 위해 정부가 실시하는 일반적인 방법은 다음과 같다.\n\n관세: 수입품에 대하여 일정한 관세를 부과하면 국내 시장에서 가격 상승을 가져와 수입 억제 효과를 볼 수 있다. 이러한 수입 억제를 관세 장벽이라 한다.\n비관세 장벽: 관세 이외의 방법으로 수입을 억제하는 것을 비관세 장벽이라 한다.\n수입 허가제: 수입하는 품목에 제한을 두어 특정 상품의 수입을 금지시키거나 제한하는 방법이다.\n수입 할당제: 특정 상품의 수입량을 제한하는 방법이다.\n수입 과징금: 수입품에 대해 관세 이외의 일정액을 추가적으로 부담하게 하는 것이다.\n수입 담보금: 수입업자가 수입신청액의 일정 비율을 은행에 적립하도록 하는 것이다.\n수출입 링크제: 가공 후 다시 수출할 것을 전제로 원자재의 수입을 허가하는 제도이다.\n국영 무역: 특정 상품의 수입 권한을 정부가 독점하는 것이다. 정부 이외에는 수입할 수 없으므로 국영 무역을 통한 수입량과 가격을 정부가 결정할 수 있다.\n\n비판\n19세기 고전경제학자들은 영국의 곡물법에 의한 곡물 수입 제한에 대해 비교 우위론을 들어 비판하였다. 20세기의 신고전경제학과 신자유주의 역시 보호무역이 세계 경제에 악영향을 준다고 비판하였다.\n\n각주\n\n참고 문헌\n김대식 외, 《현대 경제학 원론》,제11편 국제경제이론, 박영사, ISBN 89-7189-483-0\n장하준(2002). 《사다리 걷어차기》: 선진국들의 성장 신화 속에 숨겨진 은밀한 역사, 부키, ISBN 978-89-85989-69-5.\n\n같이 보기\n자유무역",
+        "lang": "ko",
+        "wiki_title": "보호무역",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Protectionism",
+        "url": "https://en.wikipedia.org/wiki/Protectionism",
+        "published": "2026-12-10",
+        "fetched_at": "2026-12-12",
+        "text": "Protectionism, sometimes referred to as trade protectionism, is the economic policy of restricting imports from other countries through methods such as tariffs on imported goods, import quotas, and a variety of other government regulations. Proponents argue that protectionist policies shield the producers, businesses, and workers of the import-competing sector in the country from foreign competitors and raise government revenue. Opponents argue that protectionist policies reduce trade, and adversely affect consumers in general (by raising the cost of imported goods) as well as the producers and workers in export sectors, both in the country implementing protectionist policies and in the countries against which the protections are implemented.\nProtectionism has been advocated mainly by parties that hold economic nationalist positions, while economically liberal political parties generally support free trade.\nThere is a consensus among economists that protectionism has a negative effect on economic growth and economic welfare, while free trade and the reduction of trade barriers have a significantly positive effect on economic growth. Many mainstream economists, such as Douglas Irwin, have implicated protectionism as an important contributing factor in some economic crises, most notably the Great Depression. A more reserved perspective is offered by New Keynesian economist Paul Krugman, who argues that tariffs were not the main cause of the Great Depression but rather a response to it, and that protectionism is a minor source of allocative inefficiency. Although trade liberalization can sometimes result in unequally distributed losses and gains, and can, in the short run, cause economic dislocation of workers in import-competing sectors, free trade lowers the costs of goods and services for both producers and consumers.\n\nProtectionist policies\n\nA variety of policies have been used to achieve protectionist goals. These include:\n\nTariffs and import quotas are the most common types of protectionist policies. A tariff is an excise tax levied on imported goods. Originally imposed to raise government revenue, modern tariffs are now used primarily to protect domestic producers and wage rates from lower-priced importers. An import quota is a limit on the volume of a good that may be legally imported, usually established through an import licensing regime.\nProtection of technologies, patents, technical and scientific knowledge\nRestrictions on foreign direct investment, such as restrictions on the acquisition of domestic firms by foreign investors.\nAdministrative barriers: Countries are sometimes accused of using their various administrative rules (e.g., regarding food safety, environmental standards, electrical safety, etc.) as a way to introduce barriers to imports.\nAnti-dumping legislation: \"Dumping\" is the practice of firms selling to export markets at lower prices than are charged in domestic markets. Supporters of anti-dumping laws argue that they prevent the import of cheaper foreign goods that would cause local firms to close down. However, in practice, anti-dumping laws are usually used to impose trade tariffs on foreign exporters.\nDirect subsidies: Government subsidies (in the form of lump-sum payments or cheap loans) are sometimes given to local firms that cannot compete well against imports. These subsidies are purported to \"protect\" local jobs and to help local firms adjust to the world markets.\nExport control: Export controls are often used by governments to regulate the export of goods, software and technology.\nExport subsidies: Export subsidies are often used by governments to increase exports. Export subsidies have the opposite effect of export tariffs because exporters get payment, which is a percentage or proportion of the value of exported. Export subsidies increase the amount of trade, and in a country with floating exchange rates, have effects similar to import subsidies.\nExchange rate control: A government may intervene in the foreign exchange market to lower the value of its currency by selling its currency in the foreign exchange market. Doing so will raise the cost of imports and lower the cost of exports, leading to an improvement in its trade balance. However, such a policy is only effective in the short run, as it will lead to higher inflation in the country in the long run, which will, in turn, raise the real cost of exports, and reduce the relative price of imports.\nInternational patent systems: There is an argument for viewing national patent systems as a cloak for protectionist trade policies at a national level. Two strands of this argument exist: one when patents held by one country form part of a system of exploitable relative advantage in trade negotiations against another, and a second where adhering to a worldwide system of patents confers \"good citizenship\" status despite 'de facto protectionism'. Peter Drahos explains that \"States realized that patent systems could be used to cloak protectionist strategies. There were also reputational advantages for states to be seen to be sticking to intellectual property systems. One could attend the various revisions of the Paris and Berne conventions, participate in the cosmopolitan moral dialogue about the need to protect the fruits of authorial labor and inventive genius...knowing all the while that one's domestic intellectual property system was a handy protectionist weapon.\"\nPolitical campaigns advocating domestic consumption (e.g. the \"Buy American\" campaign in the United States, which could be seen as an extra-legal promotion of protectionism.)\nPreferential governmental spending, such as the Buy American Act, federal legislation which called upon the United States government to prefer US-made products in its purchases.\nRegulations obstructing the importation or sale of articles not made to local standards or barring certain types of promotion.\nIn the modern trade arena, many other initiatives besides tariffs have been called protectionist. For example, some commentators, such as Jagdish Bhagwati, see developed countries' efforts in imposing their own labor or environmental standards as protectionism. Also, the imposition of restrictive certification procedures on imports is seen in this light.\nFurther, others point out that free trade agreements often have protectionist provisions such as intellectual property, copyright, and patent restrictions that benefit large corporations.",
+        "lang": "en",
+        "wiki_title": "Protectionism",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Press Conference for Countries Adopting an Anti-Protectionism Pledge at the WTO Ministerial Conference.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Press_Conference_for_Countries_Adopting_an_Anti-Protectionism_Pledge_at_the_WTO_Ministerial_Conference.jpg/1920px-Press_Conference_for_Countries_Adopting_an_Anti-Protectionism_Pledge_at_the_WTO_Ministerial_Conference.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Press_Conference_for_Countries_Adopting_an_Anti-Protectionism_Pledge_at_the_WTO_Ministerial_Conference.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Press_Conference_for_Countries_Adopting_an_Anti-Protectionism_Pledge_at_the_WTO_Ministerial_Conference.jpg",
+        "width": 5616,
+        "height": 3744,
+        "license": "CC BY 2.0",
+        "artist": "United States Mission Geneva",
+        "caption": "U.S. Trade Representative Ron Kirk and Trade Ministers from Australia, Canada, Chile, the European Union and Switzerland, among others, adopt an Anti-Protection",
+        "id": "P1"
+      },
+      {
+        "file": "File:Eh, maybe not so much \"world\" trade anymore. Protectionism is the word of the day. (30696609193).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Eh%2C_maybe_not_so_much_%22world%22_trade_anymore._Protectionism_is_the_word_of_the_day._%2830696609193%29.jpg/1920px-Eh%2C_maybe_not_so_much_%22world%22_trade_anymore._Protectionism_is_the_word_of_the_day._%2830696609193%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Eh%2C_maybe_not_so_much_%22world%22_trade_anymore._Protectionism_is_the_word_of_the_day._%2830696609193%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Eh,_maybe_not_so_much_%22world%22_trade_anymore._Protectionism_is_the_word_of_the_day._(30696609193).jpg",
+        "width": 4640,
+        "height": 3093,
+        "license": "CC BY 2.0",
+        "artist": "Billie Grace Ward from New York, USA",
+        "caption": "Eh, maybe not so much \"world\" trade anymore. Protectionism is the word of the day.",
+        "id": "P2"
+      },
+      {
+        "file": "File:Koopt Nederlands Fabrikaat.jpeg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Koopt_Nederlands_Fabrikaat.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Koopt_Nederlands_Fabrikaat.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Koopt_Nederlands_Fabrikaat.jpeg",
+        "width": 1584,
+        "height": 2291,
+        "license": "Public domain",
+        "artist": "Unknown authorUnknown author",
+        "caption": "Behoedt ons voor honger. Koopt Nederlands Fabrikaat",
+        "id": "P3"
+      },
+      {
+        "file": "File:New Protection cartoon.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/New_Protection_cartoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/New_Protection_cartoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:New_Protection_cartoon.jpg",
+        "width": 910,
+        "height": 1232,
+        "license": "Public domain",
+        "artist": "George Henry Dancey (1865-1922)",
+        "caption": "Cartoon depicting the Australian Government's New Protection policy. William \"Bill\" Lyne, the Minister for Trade and Customs, is shown offering a \"protection ca",
+        "id": "P4"
+      },
+      {
+        "file": "File:JudgeMagazine7Aug1886v2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/JudgeMagazine7Aug1886v2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/JudgeMagazine7Aug1886v2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:JudgeMagazine7Aug1886v2.jpg",
+        "width": 1219,
+        "height": 1749,
+        "license": "Public domain",
+        "artist": "Judge Magazine",
+        "caption": "Judge Magazine Cover (7 Aug 1886)",
+        "id": "P5"
+      },
+      {
+        "file": "File:JudgeMagazine17Nov1888.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/JudgeMagazine17Nov1888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/JudgeMagazine17Nov1888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:JudgeMagazine17Nov1888.jpg",
+        "width": 1304,
+        "height": 1787,
+        "license": "Public domain",
+        "artist": "Judge Magazine",
+        "caption": "Judge Magazine Cover (17 Nov 1888)",
+        "id": "P6"
+      },
+      {
+        "file": "File:JudgeMagazine1Sep1888.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/JudgeMagazine1Sep1888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/JudgeMagazine1Sep1888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:JudgeMagazine1Sep1888.jpg",
+        "width": 1211,
+        "height": 1788,
+        "license": "Public domain",
+        "artist": "Judge Magazine",
+        "caption": "Judge Magazine Cover (1 Sep 1888)",
+        "id": "P7"
+      },
+      {
+        "file": "File:JudgeMagazine25Aug1888.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/JudgeMagazine25Aug1888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/JudgeMagazine25Aug1888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:JudgeMagazine25Aug1888.jpg",
+        "width": 1223,
+        "height": 1763,
+        "license": "Public domain",
+        "artist": "Judge Magazine",
+        "caption": "Judge Magazine Cover (25 Aug 1888)",
+        "id": "P8"
+      },
+      {
+        "file": "File:JudgeMagazine27Oct1888.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/JudgeMagazine27Oct1888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/JudgeMagazine27Oct1888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:JudgeMagazine27Oct1888.jpg",
+        "width": 1305,
+        "height": 1791,
+        "license": "Public domain",
+        "artist": "Judge Magazine",
+        "caption": "Judge Magazine Cover (27 Oct 1888)",
+        "id": "P9"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-12T16:04:30Z"
+  }
+}

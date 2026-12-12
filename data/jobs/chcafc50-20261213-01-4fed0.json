@@ -1,0 +1,639 @@
+{
+  "id": "chcafc50-20261213-01-4fed0",
+  "channel": "도개",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-12T16:01:15Z",
+  "topic": {
+    "title": "서울 지하철",
+    "wiki_title": "서울 지하철",
+    "category": "생활편의",
+    "source": "seed",
+    "angle": "외국이 따라 하지 못하는 이유",
+    "score": 0.7583,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 1.464,
+      "stimulus": 0.35,
+      "explore": 0.265
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 1.46(n=3) · 탐색 0.26 · 자극 0.35",
+    "evidence": 0.637,
+    "rescored": {
+      "score": 0.7634,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.637,
+        "performance": 1.464,
+        "stimulus": 0.35,
+        "explore": 0.265
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.64 · 성과prior 1.46(n=3) · 탐색 0.26 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-12T16:01:15Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-12T16:01:15Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-12T16:01:39Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-12T16:01:58Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "result_first",
+      "first_line": "2000년까지 '국철'과 '지하철' 색이 달랐습니다",
+      "screen_text": "노선도 통합의 비밀",
+      "title": "헷갈리던 노선도, 한 번에 합친 이유",
+      "promise": "복잡했던 이원화 표기가 2000년에 통합된 배경과 승객 안내 효과를 알려드립니다",
+      "evidence_quote": "2000년에는 수도권 전철과 서울 지하철의 명칭과 색상을 통합하였고, 현재는 거의 구분하지 않는다.",
+      "eval": {
+        "score": 1.0292,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 0.3,
+          "no_greeting": 1.0,
+          "novel": 0.93,
+          "type_variety": 1.0
+        },
+        "experiment_bonus": 0.12
+      }
+    },
+    "candidates": [
+      {
+        "type": "result_first",
+        "first_line": "2000년까지 '국철'과 '지하철' 색이 달랐습니다",
+        "screen_text": "노선도 통합의 비밀",
+        "title": "헷갈리던 노선도, 한 번에 합친 이유",
+        "promise": "복잡했던 이원화 표기가 2000년에 통합된 배경과 승객 안내 효과를 알려드립니다",
+        "evidence_quote": "2000년에는 수도권 전철과 서울 지하철의 명칭과 색상을 통합하였고, 현재는 거의 구분하지 않는다.",
+        "eval": {
+          "score": 1.0292,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "김학렬 반대를 박정희가 뒤집은 이유",
+        "screen_text": "건설 반대→승인",
+        "title": "경제기획원장 반대를 넘은 한 마디",
+        "promise": "긴축재정 논리로 막혔던 지하철이 어떻게 최종 승인됐는지 과정을 보여드립니다",
+        "evidence_quote": "이 계획은 당시 김학렬 당시 경제기획원장의 극심한 반대에 부딪혔다. 그러나 이후락 당시 주일대사의 설득 등으로 인해 박정희 당시 대통령은 지하철 건설을 최종 결정한다.",
+        "eval": {
+          "score": 0.9972,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.97,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "IMF 때문에 3기 노선 3개가 사라졌습니다",
+        "screen_text": "10·11·12호선 폐기",
+        "title": "외환위기가 지운 3개 노선의 행방",
+        "promise": "계획됐던 10·11·12호선이 어떻게 광역철도·경전철로 살아남았는지 숫자로 보여드립니다",
+        "evidence_quote": "IMF 외환위기로 인해 9·10·11·12호선 중 10·11·12호선 계획이 폐기되고 3호선 오금 연장(수서~오금)과 9호선이 추진되었고, 3기 지하철의 일부 노선들은 광역철도와 서울 경전철의 노선으로 계승되어 사업이 진행되고 있다.",
+        "eval": {
+          "score": 0.9914,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "지금도 일본식 '지시 확인' 씁니다",
+        "screen_text": "운용 기준은 일본식",
+        "title": "1호선부터 남은 일본 기술의 흔적",
+        "promise": "차관·기술협력으로 지어진 1호선이 남긴 현장 운용 관행을 설명해 드립니다",
+        "evidence_quote": "그 때문에, 현시점에서도 지시 확인 등, 기본적인 운용은 일본식이다.",
+        "eval": {
+          "score": 0.9089,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "서울 343km, 런던·뉴욕·도쿄와 맞먹습니다",
+        "screen_text": "세계 8대 도시급",
+        "title": "세계 8대 메트로와 어깨 나란히",
+        "promise": "총연장 343.4km가 세계 주요 도시 지하철과 어떤 수준인지 비교해 드립니다",
+        "evidence_quote": "지하철 1 ~ 9호선의 총 거리를 합치면 343.4 km로, 이는 세계적으로도 지하철의 본고장인 런던 지하철과 뉴욕 지하철, 모스크바 지하철, 베이징 지하철, 상하이 지하철, 도쿄 지하철, 베를린 지하철, 파리 메트로 등과 맞먹는 수준이다.",
+        "eval": {
+          "score": 0.8546,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "서울 지하철, 평양 다음으로 생겼습니다",
+        "screen_text": "한반도 2호 개통",
+        "title": "평양 다음이 서울이었다니",
+        "promise": "한반도 지하철 역사에서 서울이 2번째였던 이유와 배경을 알려드립니다",
+        "evidence_quote": "평양의 지하철에 이어 한반도에서 두 번째로 개업했다.",
+        "eval": {
+          "score": 0.8503,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "서울 지하철 색깔 통합의 비밀",
+    "target_seconds": 40,
+    "category": "생활편의",
+    "bgm_mood": "bright",
+    "scenes": [
+      {
+        "narration": "2000년까지 국철과 지하철 노선도 색이 달랐습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P3"
+        },
+        "claims": [
+          {
+            "text": "2000년까지 국철과 도시철도 노선이 다른 색으로 표시됨",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "노선도에는 '국철' 노선과 '도시 철도' 노선이 다른 명칭과 다른 색으로 표시되어 왔다"
+          }
+        ]
+      },
+      {
+        "narration": "4호선은 파란색, 국철 과천선은 회색으로 따로 표기됐습니다.",
+        "visual": {
+          "type": "text",
+          "headline": "노선별 색상 이원화",
+          "sub": "4호선 파란색 / 과천선 회색"
+        },
+        "claims": [
+          {
+            "text": "4호선과 국철 과천선·안산선이 다른 색으로 분리 표기됨",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "4호선의 경우, 당시에는 4호선(파란색)·국철(혹은 과천선·안산선으로 회색 혹은 연파란색)으로 나누어 표시되어 왔다"
+          }
+        ]
+      },
+      {
+        "narration": "1호선도 서울구간 빨간색, 국철구간 남색으로 나뉘었습니다.",
+        "visual": {
+          "type": "compare",
+          "title": "1호선 색상 구분",
+          "a": {
+            "label": "도시철도 구간",
+            "value": 1
+          },
+          "b": {
+            "label": "국철 구간",
+            "value": 2
+          },
+          "unit": "색상 구분"
+        },
+        "claims": [
+          {
+            "text": "1호선 도시철도 구간은 빨간색, 국철 구간은 남색으로 표시됨",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "1호선은 도시 철도 구간(빨간색)을 제외한 모든 국철 구간이 남색(혹은 군청색)으로 표시되었다"
+          }
+        ]
+      },
+      {
+        "narration": "노선 늘어나자 직결 운행 노선은 같은 색으로 통합했습니다.",
+        "visual": {
+          "type": "steps",
+          "title": "통합 결정 과정",
+          "items": [
+            "노선 증가로 복잡",
+            "직결 운행 고려",
+            "여객 안내 편의"
+          ]
+        },
+        "claims": [
+          {
+            "text": "노선 구분이 많아지고 복잡해져 통합 결정",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "노선 구분이 많아지고 복잡해지면서 직결 운행하는 노선을 같은 명칭과 같은 색상으로 통합표기하는 것이 여객 안내 및 홍보에 편리하다고 판단하여"
+          }
+        ]
+      },
+      {
+        "narration": "2000년 8월 수도권 전철과 지하철 명칭·색상을 통일했습니다.",
+        "visual": {
+          "type": "stat",
+          "big": "2000년",
+          "small": "노선도 색상·명칭 통합"
+        },
+        "claims": [
+          {
+            "text": "2000년에 수도권 전철과 서울 지하철 명칭·색상 통합",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "2000년에는 수도권 전철과 서울 지하철의 명칭과 색상을 통합하였고, 현재는 거의 구분하지 않는다"
+          }
+        ]
+      },
+      {
+        "narration": "덕분에 환승역에서 노선 찾기가 훨씬 쉬워졌습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P1"
+        },
+        "claims": [
+          {
+            "text": "통합 표기로 승객 안내 효과 개선",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "직결 운행하는 노선을 같은 명칭과 같은 색상으로 통합표기하는 것이 여객 안내 및 홍보에 편리하다고 판단하여",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "2000년까지 국철과 도시철도 노선이 다른 색으로 표시됨",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 서울 지하철",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%EC%A7%80%ED%95%98%EC%B2%A0",
+        "published": "2026-11-21",
+        "checked_at": "2026-12-12",
+        "quote": "노선도에는 '국철' 노선과 '도시 철도' 노선이 다른 명칭과 다른 색으로 표시되어 왔다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "4호선과 국철 과천선·안산선이 다른 색으로 분리 표기됨",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 서울 지하철",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%EC%A7%80%ED%95%98%EC%B2%A0",
+        "published": "2026-11-21",
+        "checked_at": "2026-12-12",
+        "quote": "4호선의 경우, 당시에는 4호선(파란색)·국철(혹은 과천선·안산선으로 회색 혹은 연파란색)으로 나누어 표시되어 왔다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "1호선 도시철도 구간은 빨간색, 국철 구간은 남색으로 표시됨",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 서울 지하철",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%EC%A7%80%ED%95%98%EC%B2%A0",
+        "published": "2026-11-21",
+        "checked_at": "2026-12-12",
+        "quote": "1호선은 도시 철도 구간(빨간색)을 제외한 모든 국철 구간이 남색(혹은 군청색)으로 표시되었다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 3,
+        "text": "노선 구분이 많아지고 복잡해져 통합 결정",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 서울 지하철",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%EC%A7%80%ED%95%98%EC%B2%A0",
+        "published": "2026-11-21",
+        "checked_at": "2026-12-12",
+        "quote": "노선 구분이 많아지고 복잡해지면서 직결 운행하는 노선을 같은 명칭과 같은 색상으로 통합표기하는 것이 여객 안내 및 홍보에 편리하다고 판단하여",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 4,
+        "text": "2000년에 수도권 전철과 서울 지하철 명칭·색상 통합",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 서울 지하철",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%EC%A7%80%ED%95%98%EC%B2%A0",
+        "published": "2026-11-21",
+        "checked_at": "2026-12-12",
+        "quote": "2000년에는 수도권 전철과 서울 지하철의 명칭과 색상을 통합하였고, 현재는 거의 구분하지 않는다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 5,
+        "text": "통합 표기로 승객 안내 효과 개선",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 서울 지하철",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%EC%A7%80%ED%95%98%EC%B2%A0",
+        "published": "2026-11-21",
+        "checked_at": "2026-12-12",
+        "quote": "직결 운행하는 노선을 같은 명칭과 같은 색상으로 통합표기하는 것이 여객 안내 및 홍보에 편리하다고 판단하여",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 188,
+      "est_seconds": 34.8,
+      "scenes": 6,
+      "avg_new_tokens_per_scene": 7.3,
+      "max_scene_similarity": 0.26,
+      "visual_mix": {
+        "compare": 1,
+        "photo": 2,
+        "stat": 1,
+        "text": 1,
+        "steps": 1
+      },
+      "target_seconds_declared": 40
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "2000년까지 국철과 도시철도 노선이 다른 색으로 표시됨",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 서울 지하철",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%EC%A7%80%ED%95%98%EC%B2%A0",
+      "published": "2026-11-21",
+      "checked_at": "2026-12-12",
+      "quote": "노선도에는 '국철' 노선과 '도시 철도' 노선이 다른 명칭과 다른 색으로 표시되어 왔다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "4호선과 국철 과천선·안산선이 다른 색으로 분리 표기됨",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 서울 지하철",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%EC%A7%80%ED%95%98%EC%B2%A0",
+      "published": "2026-11-21",
+      "checked_at": "2026-12-12",
+      "quote": "4호선의 경우, 당시에는 4호선(파란색)·국철(혹은 과천선·안산선으로 회색 혹은 연파란색)으로 나누어 표시되어 왔다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "1호선 도시철도 구간은 빨간색, 국철 구간은 남색으로 표시됨",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 서울 지하철",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%EC%A7%80%ED%95%98%EC%B2%A0",
+      "published": "2026-11-21",
+      "checked_at": "2026-12-12",
+      "quote": "1호선은 도시 철도 구간(빨간색)을 제외한 모든 국철 구간이 남색(혹은 군청색)으로 표시되었다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 3,
+      "text": "노선 구분이 많아지고 복잡해져 통합 결정",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 서울 지하철",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%EC%A7%80%ED%95%98%EC%B2%A0",
+      "published": "2026-11-21",
+      "checked_at": "2026-12-12",
+      "quote": "노선 구분이 많아지고 복잡해지면서 직결 운행하는 노선을 같은 명칭과 같은 색상으로 통합표기하는 것이 여객 안내 및 홍보에 편리하다고 판단하여",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 4,
+      "text": "2000년에 수도권 전철과 서울 지하철 명칭·색상 통합",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 서울 지하철",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%EC%A7%80%ED%95%98%EC%B2%A0",
+      "published": "2026-11-21",
+      "checked_at": "2026-12-12",
+      "quote": "2000년에는 수도권 전철과 서울 지하철의 명칭과 색상을 통합하였고, 현재는 거의 구분하지 않는다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 5,
+      "text": "통합 표기로 승객 안내 효과 개선",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 서울 지하철",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%EC%A7%80%ED%95%98%EC%B2%A0",
+      "published": "2026-11-21",
+      "checked_at": "2026-12-12",
+      "quote": "직결 운행하는 노선을 같은 명칭과 같은 색상으로 통합표기하는 것이 여객 안내 및 홍보에 편리하다고 판단하여",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "result_first"
+  },
+  "updated_at": "2026-12-12T16:01:58Z",
+  "pack": {
+    "topic": {
+      "title": "서울 지하철",
+      "wiki_title": "서울 지하철",
+      "category": "생활편의",
+      "source": "seed",
+      "angle": "외국이 따라 하지 못하는 이유",
+      "score": 0.7583,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 1.464,
+        "stimulus": 0.35,
+        "explore": 0.265
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 1.46(n=3) · 탐색 0.26 · 자극 0.35",
+      "evidence": 0.637,
+      "rescored": {
+        "score": 0.7634,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 0.637,
+          "performance": 1.464,
+          "stimulus": 0.35,
+          "explore": 0.265
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.64 · 성과prior 1.46(n=3) · 탐색 0.26 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 서울 지하철",
+        "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%EC%A7%80%ED%95%98%EC%B2%A0",
+        "published": "2026-11-21",
+        "fetched_at": "2026-12-12",
+        "text": "서울 지하철은 대한민국 서울특별시와 일부 서울 근교 시외 지역을 운행하는 도시 철도 체계이다. 수도권 전철의 중심이 되는 중요한 체계이기도 하다.\n서울 지하철은 서울특별시 도시기반시설본부가 관리하는 중전철 노선 9개와 경전철 노선 2개로 이루어져 있다. 운영주체에 따라 총 세 부류로 나뉘는데, 1호선, 2호선, 3호선, 4호선, 5호선, 6호선, 7호선, 8호선, 9호선 2,3단계를 운영하는 서울교통공사와 9호선 1단계 구간을 관리/운영하는 서울시메트로9호선, 그리고 서울 경전철 노선들의 각 운영사들이 있다.\n서울 도시철도는 대한민국에서 제일 복잡한 도시 철도 체계이다. 지하철 1 ~ 9호선의 총 거리를 합치면 343.4 km로, 이는 세계적으로도 지하철의 본고장인 런던 지하철과 뉴욕 지하철, 모스크바 지하철, 베이징 지하철, 상하이 지하철, 도쿄 지하철, 베를린 지하철, 파리 메트로 등과 맞먹는 수준이다.\n서울 지하철 1호선, 건설과 경부·경인·경원선 각 선의 전철화 사업은 엔 차관에 의해 이루어졌으며, 서울 지하철 1호선은 차량·신호·통신 분야 등에서 일본의 기술 협력에 의해 건설되었으며 개업 당시의 전철은 모두 일제였다. 지하철 건설에 일본은 8,000만 달러의 차관을 공여하고, 장기간에 걸쳐 현지 지도 및 일본 국내 연수를 실시해 왔다. 그 때문에, 현시점에서도 지시 확인 등, 기본적인 운용은 일본식이다.\n평양의 지하철에 이어 한반도에서 두 번째로 개업했다.\n\n역사\n서울 도시철도는 건설 시기에 따라 1기 지하철(1·2·3·4), 2기 지하철(5·6·7·8), 3기 지하철(9·10·11·12), 그리고 서울 경전철로 구분된다. 1990년대 초 3기 지하철을 계획하였으나, IMF 외환위기로 인해 9·10·11·12호선 중 10·11·12호선 계획이 폐기되고 3호선 오금 연장(수서~오금)과 9호선이 추진되었고, 3기 지하철의 일부 노선들은 광역철도와 서울 경전철의 노선으로 계승되어 사업이 진행되고 있다.\n서울 도시철도는 개통 이래 수도권 전철과 별개의 개념으로서 운영되어 왔다(단, 요금체계는 모두 같았다). 노선도에는 '국철' 노선과 '도시 철도' 노선이 다른 명칭과 다른 색으로 표시되어 왔다. 예를 들어 4호선의 경우, 당시에는 4호선(파란색)·국철(혹은 과천선·안산선으로 회색 혹은 연파란색)으로 나누어 표시되어 왔다. 또한 1호선은 도시 철도 구간(빨간색)을 제외한 모든 국철 구간이 남색(혹은 군청색)으로 표시되었다. 그러나 이러한 표기는 노선 구분이 많아지고 복잡해지면서 직결 운행하는 노선을 같은 명칭과 같은 색상으로 통합표기하는 것이 여객 안내 및 홍보에 편리하다고 판단하여, 2000년에는 수도권 전철과 서울 지하철의 명칭과 색상을 통합하였고, 현재는 거의 구분하지 않는다.\n\n시초\n서울 시내에는 1968년까지 노면전차가 운영되었으나, 1968년 11월 30일에 운행이 중단되어 전격적으로 철거되었다. 도로 교통의 발달로 노면전차가 완전히 폐지되기는 하였으나 많은 수용량을 가진 대중교통이 폐지된 것은 이미 1950년대 말부터 급증하던 도시 노동자들이 이동하기 힘들게 만든 것이나 다름없는 것이었다. 1970년 4월 서울시장으로 부임한 양택식에 의해 지하철 건설이 계획되었다. 양택식은 1966년에서 다음해까지 철도청장을 역임한 인물로서, 1960년대~1970년대 도시화 과정을 주도한 네 명의 시장 가운데 철도에 대하여 가장 긍정적 인식을 가지고 있던 인물이었다. 이 계획은 당시 김학렬 당시 경제기획원장의 극심한 반대에 부딪혔다. 지하철 건설에 들어가는 막대한 비용은 외국 차관 없이는 조달할 수 없었고, 또한 긴축경제와 인구집중 심화 방지라는 논리로 경제관료들은 지하철 건설에 반대했다. 그러나 이후락 당시 주일대사의 설득 등으로 인해 박정희 당시 대통령은 지하철 건설을 최종 결정한다. 물론 실제 사업 진행은 경제기획원의 개입을 통해 진행되었다. 서울시 육백년사에 따르면 서울 교통난의 해결을 위하여 지하철이 구상되기 시작한 것은 1960년대 초반으로 추정된다. 그러나 본격적인 보고서가 나오기 시작한 것은 1963년이었다.\n\n1기와 2기 지하철\n\n서울 지하철의 초창기에 해당하는 부분이다. 1기는 1호선, 2호선, 3호선, 4호선을 일컬으며 1970년부터 1985년 사이에 이들 노선의 사업이 진행되었다. 구간은 1호선(서울역 - 종로 - 동대문 - 신설동 - 청량리), 2호선(시청 ↔ 을지로 ↔ 왕십리 ↔ 성수(성수 - 신설동) ↔ 잠실 ↔ 종합운동장 ↔ 강남 ↔ 교대 ↔ 사당 ↔ 서울대입구 ↔ 구로공단 ↔ 신도림 ↔ 영등포구청 ↔ 합정 ↔ 신촌 ↔ 시청), 3호선(구파발 - 불광동 - 독립문 - 충무로 - 옥수 - 압구정 - 고속터미널 - 양재), 4호선(상계 - 미아동 - 한성대입구 - 충무로 - 서울역 - 이촌 - 동작 - 사당)이다. 서울교통공사에서 운영하고 있다.\n2기 지하철 시기는 서울 지하철의 중반기에 해당되는 때이다. 5호선, 6호선, 7호선, 8호선 및 1기 지하철의 연장구간인 2호선 신도림 - 양천구청 - 까치산 구간과 3호선 지축 - 구파발, 양재 - 도곡 - 수서 구간과 4호선 상계 - 당고개를 일컬으며 1990년부터 2001년까지 공사가 진행되었다. 구간은 5호선(방화 - 김포공항 - 까치산 - 영등포구청 - 여의도 - 공덕 - 광화문 - 왕십리 - 군자 - 천호 - 강동(강동 - 오금 - 마천) - 길동 - 상일동), 6호선(응암 → 독바위 → 응암 - 월드컵경기장 - 공덕 - 이태원 - 약수 - 동묘앞 - 상월곡 - 태릉입구 - 봉화산), 7호선(장암 - 도봉산 - 노원 - 태릉입구 - 상봉 - 군자 - 건대입구 - 청담 - 고속터미널 - 이수 - 신풍 - 철산 - 온수), 8호선(암사 - 천호 - 잠실 - 가락시장 - 복정 - 모란)이다. 기존 노선의 연장 구간을 제외한 신규 2기 지하철 노선은 서울교통공사에서 운영하고 있다.\n\n3기 지하철과 경전철\n\n3기 지하철은 2기 지하철 건설에도 여전히 남아 있던 도시철도 음영지역과 여전히 부족했던 네트워크 확충을 위한 서울시의 지하철 노선 확충 계획이었다. 9호선, 10호선, 11호선, 12호선 및 3호선 연장선(수서 - 오금)이 계획되었으나 IMF의 권고에 의해 파기되었다. 이 가운데 9호선과 3호선 오금 연장 노선은 서울특별시에 의해 다시 추진되었고, 10·11·12호선은 광역철도 노선과 서울 시내 경전철 노선 등으로 전환되었다. 구간은 3호선 수서 ~ 오금, 9호선(개화 - 김포공항 - 가양동 - 염창동 - 여의도 - 노량진 - 동작 - 고속터미널 - 신논현 - 종합운동장 - 둔촌동 - 중앙보훈병원)이다. 서울시메트로9호선 구간을 제외한 신규 3기 지하철 노선은 서울교통공사에서 운영하고 있다.\n2013년 7월 24일, 서울시는 총 연장 85.41km, 사업비 8조 규모의 경전철 계획안(서울시 도시철도 종합발전방안)을 발표하였다. 2007년 발표되었던 \"10개년 도시철도 기본계획\"을 일부 수정하여 9개 노선을 확정지었으며, 신교통 수단인 트램(노면전차)도 계획안에 포함되었다.\n서울특별시는 서울시에서 운영한 노선은 앞으로 기존 노선의 연장을 제외하고 경전철로 지을 계획이다. 노선색은 진한 회색이다. 서울시는 경전철을 민간자본으로 건설할 예정이지만 수요가 낮은 지역은 사업자를 유치하지 못하여 논란이 있다.\n\n연혁\n1971년 4월 12일: 1호선 기공.\n1974년 8월 15일: 1호선 개통.\n1980년 10월 31일: 2호선 개통.\n1985년 4월 20일: 4호선 개통.\n1985년 7월 12일: 3호선 개통.\n1995년 11월 15일: 5호선 개통.\n1996년 10월 11일: 7호선 개통.\n1996년 11월 23일: 8호선 개통.\n2000년 8월 7일: 6호선 개통.\n2009년 7월 24일: 9호선 개통.\n2017년 9월 2일: 우이신설선 개통.\n2022년 5월 28일: 신림선 개통.\n\n노선\n서울 지하철은 서울특별시 도시기반시설본부가 관리하는 도시 철도 노선, 즉 서울교통공사, 서울시메트로9호선이 운영하는 구간만을 일컫는 것으로, 일부에서는 한국철도공사가 운영하는 과천선 · 분당선 · 일산선 등도 포함시키기도 하지만 각종 통계에서는 한국철도공사 구간은 국가철도공단이 소유하고 있기 때문에 포함하지 않는다. 참고로 서울 지하철 총 길이를 말할 때 흔히 사용되는 343.4km는 서울특별시 도시기반시설본부가 관리하는 노선만의 길이이다.\n서울 지하철에서 가장 긴 노선은 서울 지하철 7호선이고, 가장 짧은 노선은 서울 지하철 1호선(종로선)이다.\n\n사진\n\n같이 보기\n대한민국의 도시철도\n부산 도시철도\n인천 도시철도\n대전 도시철도\n광주 도시철도\n대구 도시철도\n수도권 전철\n지하철 목록\n지옥철\n\n사건사고\n서울지하철 7호선 방화 사건\n서울지하철 3호선 방화 사건\n\n주해\n\n각주\n\n외부 링크\n\n서울교통공사\n서울시메트로9호선\n서울특별시 도시기반시설본부",
+        "lang": "ko",
+        "wiki_title": "서울 지하철",
+        "id": "S1"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Seoul-Subway-01.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Seoul-Subway-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Seoul-Subway-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Seoul-Subway-01.jpg",
+        "width": 1024,
+        "height": 768,
+        "license": "CC BY 2.0",
+        "artist": "frakorea",
+        "caption": "Inside the subway of Seoul",
+        "id": "P1"
+      },
+      {
+        "file": "File:Seoul Metro 7000-Series.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Seoul_Metro_7000-Series.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Seoul_Metro_7000-Series.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Seoul_Metro_7000-Series.jpg",
+        "width": 1920,
+        "height": 1280,
+        "license": "CC0",
+        "artist": "zheng2088 (Pixabay User)",
+        "caption": "Seoul Metro 7000-Series",
+        "id": "P2"
+      },
+      {
+        "file": "File:Turnstiles of the Seoul Subway 2001.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Turnstiles_of_the_Seoul_Subway_2001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Turnstiles_of_the_Seoul_Subway_2001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Turnstiles_of_the_Seoul_Subway_2001.jpg",
+        "width": 1024,
+        "height": 768,
+        "license": "CC BY 2.0",
+        "artist": "Alex C",
+        "caption": "turnstiles of the Seoul Subway in 2001",
+        "id": "P3"
+      },
+      {
+        "file": "File:지하철 수준점 설정 (1970. 10. 30).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/%EC%A7%80%ED%95%98%EC%B2%A0_%EC%88%98%EC%A4%80%EC%A0%90_%EC%84%A4%EC%A0%95_%281970._10._30%29.jpg/1920px-%EC%A7%80%ED%95%98%EC%B2%A0_%EC%88%98%EC%A4%80%EC%A0%90_%EC%84%A4%EC%A0%95_%281970._10._30%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/%EC%A7%80%ED%95%98%EC%B2%A0_%EC%88%98%EC%A4%80%EC%A0%90_%EC%84%A4%EC%A0%95_%281970._10._30%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:%EC%A7%80%ED%95%98%EC%B2%A0_%EC%88%98%EC%A4%80%EC%A0%90_%EC%84%A4%EC%A0%95_(1970._10._30).jpg",
+        "width": 4248,
+        "height": 4248,
+        "license": "KOGL Type 1",
+        "artist": "서울역사박물관",
+        "caption": "자료출처: 『두더지 시장 양택식Ⅰ: 1970-1972』(2015), 74쪽 서울에 건설된 모든 지하철 노선의 높이를 정하는 기준이 되는 수준점이 서울 종로 네거리의 보신각 앞에 설정되었다. 양택식 시장은 보신각 울타리 안에 지상 20cm 높이로 묻힌 사방 25cm의 표지 한가운데에 직경",
+        "id": "P4"
+      }
+    ],
+    "evidence": 0.637,
+    "ok": true,
+    "built_at": "2026-12-12T16:01:15Z"
+  }
+}

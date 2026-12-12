@@ -1,0 +1,354 @@
+{
+  "id": "ch9ede5c-20261213-01-e0712",
+  "channel": "웃짬",
+  "status": "NEEDS_REVIEW",
+  "created_at": "2026-12-12T16:02:23Z",
+  "topic": {
+    "title": "조세 피난처",
+    "wiki_title": "조세 피난처",
+    "category": "빈부격차",
+    "source": "seed",
+    "angle": "어떤 조건이면 다시 벌어질 수 있나(조건부로)",
+    "score": 0.6732,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.5,
+      "stimulus": 0.35,
+      "explore": 0.454
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.50(n=0) · 탐색 0.45 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.7292,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 0.5,
+        "stimulus": 0.35,
+        "explore": 0.454
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.50(n=0) · 탐색 0.45 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-12T16:02:23Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-12T16:02:23Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-12T16:03:02Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "NEEDS_REVIEW",
+      "at": "2026-12-12T16:04:27Z",
+      "note": "script: LLMValidationError: JSON 응답을 얻지 못했습니다: 장면 5 나레이션 길이 0자 — 8~120자여야 함"
+    }
+  ],
+  "attempts": {
+    "script": 1
+  },
+  "error": {
+    "stage": "script",
+    "class": "content_quality",
+    "message": "LLMValidationError: JSON 응답을 얻지 못했습니다: 장면 5 나레이션 길이 0자 — 8~120자여야 함",
+    "at": "2026-12-12T16:04:27Z"
+  },
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "contrary_result",
+      "first_line": "규제를 강화했더니 '불법'이 아니라 '합법' 구멍만 커졌습니다",
+      "screen_text": "규제 후 더 교묘해짐",
+      "title": "투명성 높였는데 세수 구멍은 왜 안 막힐까",
+      "promise": "CRS 도입 후에도 다국적 기업이 이익 이전하는 구조적 이유를 아세요",
+      "evidence_quote": "huge and complex corporations... can still shift profits to corporate tax havens using intricate schemes",
+      "eval": {
+        "score": 0.9529,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 0.5,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.83,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "contrary_result",
+        "first_line": "규제를 강화했더니 '불법'이 아니라 '합법' 구멍만 커졌습니다",
+        "screen_text": "규제 후 더 교묘해짐",
+        "title": "투명성 높였는데 세수 구멍은 왜 안 막힐까",
+        "promise": "CRS 도입 후에도 다국적 기업이 이익 이전하는 구조적 이유를 아세요",
+        "evidence_quote": "huge and complex corporations... can still shift profits to corporate tax havens using intricate schemes",
+        "eval": {
+          "score": 0.9529,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.83,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "전 세계 자산 10%인 최대 1경 원이 세금 없는 곳에 잠겨 있습니다",
+        "screen_text": "전 세계 자산 10% 은닉",
+        "title": "7조~10조 달러, 사라진 자본의 행방과 경제 리스크",
+        "promise": "은닉 자본 규모가 국가 부도 위기와 금융 위기를 부르는 통계적 근거",
+        "evidence_quote": "Estimates of capital held in tax havens also vary: the most credible estimates are between US$7–10 trillion (up to 10% of global assets)",
+        "eval": {
+          "score": 0.9327,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "케이맨 제도는 세금 0%, 네덜란드는 OECD 모범생인데 둘 다 피난처입니다",
+        "screen_text": "전통 vs 현대 피난처",
+        "title": "세금 0% 국가와 선진국이 같은 목록에 오르는 이유",
+        "promise": "'전통적 피난처'와 '기업형 피난처'의 결정적 차이와 작동 원리",
+        "evidence_quote": "Traditional tax havens, like Jersey, are open to zero rates of taxation... Modern corporate tax havens have non-zero official rates... enable corporations... to achieve de facto tax rates closer to zero",
+        "eval": {
+          "score": 0.848,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "매년 1000억~2500억 달러, 개발도상국 세수가 사라집니다",
+        "screen_text": "연 1000억 달러 손실",
+        "title": "가난한 나라가 더 크게 잃는 조세피난처의 역설",
+        "promise": "세수 손실 추정치와 인프라 투자 재원이 증발하는 메커니즘을 확인하세요",
+        "evidence_quote": "Estimates of the financial scale of taxes avoided vary... most credible have a range of US$100–250 billion per annum. The harm... particularly noted in developing nations",
+        "eval": {
+          "score": 0.3502,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "19세기 미국 뉴저지주의 '기업 설립 자유화'가 시초였습니다",
+        "screen_text": "시초는 미국 뉴저지",
+        "title": "조세피난처의 기원, 1880년대 미국 회사법에서 시작됐다",
+        "promise": "현대적 페이퍼컴퍼니 제도를 만든 '자유로운 기업 설립' 경쟁의 역사",
+        "evidence_quote": "In the 1880s, New Jersey... backed a plan... to create a more liberal regime for establishing corporate structures... many future tax havens would copy their 'liberal' incorporation regimes",
+        "eval": {
+          "score": 0.2938,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 0.5,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "전 세계 1% 부자도 아닌, 미국 기업이 가장 큰 수혜자입니다",
+        "screen_text": "최대 수혜국 미국",
+        "title": "조세피난처, 진짜 돈 버는 나라는 따로 있다",
+        "promise": "조세피난처 구조에서 누가 최종 승자인지, OECD 자료로 확인하세요",
+        "evidence_quote": "Research shows U.S. as the largest beneficiary",
+        "eval": {
+          "score": 0.2813,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": null,
+  "claims": [],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "result_first"
+  },
+  "updated_at": "2026-12-12T16:04:27Z",
+  "pack": {
+    "topic": {
+      "title": "조세 피난처",
+      "wiki_title": "조세 피난처",
+      "category": "빈부격차",
+      "source": "seed",
+      "angle": "어떤 조건이면 다시 벌어질 수 있나(조건부로)",
+      "score": 0.6732,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.5,
+        "stimulus": 0.35,
+        "explore": 0.454
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.50(n=0) · 탐색 0.45 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.7292,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 0.5,
+          "stimulus": 0.35,
+          "explore": 0.454
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.50(n=0) · 탐색 0.45 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 조세 피난처",
+        "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%84%B8_%ED%94%BC%EB%82%9C%EC%B2%98",
+        "published": "2026-12-04",
+        "fetched_at": "2026-12-12",
+        "text": "조세 피난처(租稅避難處, 영어: tax haven 택스 헤이븐[*]) 또는 조세 회피지(租稅回避地)는 세금이 면제되거나 현저히 경감되는 국가나 지역을 의미한다. 조세 피난처는 tax haven을 번역한 용어로 국세청에서도 사용한다. 보통 해당 국가 등이 기업의 유치 등을 목적으로 세금을 낮추거나 면제하지만, 조세회피지역은 단속이 어려운 점을 이용하여 특정기업 등이 해당 국가에 페이퍼컴퍼니 등을 설립하고 자금의 돈세탁을 위하여 이용하거나, 본국의 세금 징수에 대해 합법적 조세 회피(tax avoidance) 또는 불법적 탈세를 하기 위하여 이용된다.\n\n용어\n경제협력개발기구(OECD)는 다음의 핵심 요인을 \"조세 회피지\"로 인정하여 유해한 세제 목록에 싣고 있다.\n\n금융서비스 등의 활동에서 발생하는 소득에 대하여 면세하고 있거나 또는 명목적으로만 면세를 하는 경우\n세금 및 세금 집행에 대해 투명성이 결여되어 있는 곳\n다른 나라와 실효적인 정보 교환을 방해하는 법적인 또는 행정적인 활동이 있는 곳\n유치하는 금융 서비스 등의 활동에 대해 자국 지역에서 실질적인 활동이 이루어질 것을 요구하고 있지 않은 곳\n\nG20 조세 피난처 블랙리스트\n2009년 4월 2일에 열린 런던 G20 정상회의에서 G20 국가들은 \"국제적으로 합의된 세금 기준\"에 따라 조세 회피지에 대한 블랙리스트를 정의하기로 합의를 하고, 4단계 체계에 의해 단편화시켰다. 그 자료는 2009년 4월에 OECD 자료에서 볼 수 있다. 현재 4단계 기준은 다음과 같다.\n\n잠재적으로 기준을 충족시킬 수 있는 나라 (대부분의 국가, 중화인민공화국은 여전히 홍콩과 마카오를 배제)\n기준을 충족한 (그러나 완전히 충족하지 않은) 조세 회피지 (몬트세랫, 나우루, 니우에, 파나마 그리고 바누아투)\n기준을 충족하는 (그러나 완전히 충족하지 않은) 금융중심지 (과테말라, 코스타리카, 우루과이)\n기준을 충족하지 않은 나라 (비어있는 분류)\n맨 마지막 항목은 원래 조세 회피지에 협조를 하지 않는 나라로 분류된 국가였다. 우르과이는 처음에는 비협조국으로 분류되었다. 그러나 OECD가 조세투명성의 규칙을 충족시킨다고 말함으로써 옮겨지게 되었다. 필리핀은 블랙리스트에서 제외되었고, 말리이지아 총리는 초기에 아래 계층에 있어서는 안된다고 주장을 하였다.\n\nOECD 조세 피난처 블랙리스트\n2009년 5월 19일자를 기준으로 OECD 국제 포럼 조사에 의한 국제적으로 인정받고있는 세금 기준의 실시 상황에 관한 상황 보고서는 다음과 같다.\n\n국제적으로 인정받고있는 세금 기준을 약속했지만 이행이 충분하지 않은 국가\n\n조세 피난처\n안도라 Andorra\n앵귈라 Anguilla\n앤티가 바부다 Antigua and Barbuda\n아루바 Aruba\n바하마 Bahamas\n바레인 Bahrain\n벨리즈 Belize\n버뮤다 Bermuda\n영국령 버진아일랜드 British Virgin Islands\n케이맨 제도 Cayman Islands - 자본이득에 대한 세금 없음\n쿡 제도 Cook Islands\n도미니카 연방 Dominica\n지브롤터 Gibraltar\n그레나다 Grenada\n라이베리아 Liberia\n리히텐슈타인 Liechtenstein\n마셜 제도 Marshall Islands\n모나코 Monaco\n몬트세랫 Montserrat\n나우루 Nauru\n네덜란드령 안틸레스 Netherlands 'Antilles\n니우에 Niue\n파나마 Panama\n세인트 키츠 네비스 St. Kitts and Nevis\n세인트 루시아 St. Lucia\n세인트 빈센트 그레나딘 St. Vincent & Grenadines\n사모아 Samoa\n산마리노 San Marino\n터크스 케이커스 제도 Turks and Caicos Islands\n바누아투 Vanuatu\n\n기타 금융 센터\n오스트리아 / Austria\n벨기에 / Belgium\n브루나이 / Brunei\n칠레 / Chile\n코스타리카 / Costa Rica\n과테말라 / Guatemala\n룩셈부르크 / Luxembourg\n말레이시아 / Malaysia\n필리핀 / Philippines\n싱가포르 / Singapore\n스위스 / Switzerland\n우루과이 / Uruguay\n\n처음에는 국제적인 세금 기준을 약속하지 않은 나라\n현재는 국제적인 기준을 준수하겠다고 약속하여 제외가 된 국가들이다.\n\n코스타리카 / Costa Rica\n말레이시아 (라부안) / Malaysia (Labuan)\n필리핀 / Philippines\n우루과이 / Uruguay\n\n같이 보기\n자본이동에 대한 조세부과를 위한 시민운동협회\n경제적 불평등\n세율에 따른 나라 목록\n조세 불응\n\n각주\n\n외부 링크\nOECD 조세 회피지 정의",
+        "lang": "ko",
+        "wiki_title": "조세 피난처",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Tax haven",
+        "url": "https://en.wikipedia.org/wiki/Tax_haven",
+        "published": "2026-12-10",
+        "fetched_at": "2026-12-12",
+        "text": "A tax haven is a term, often used pejoratively, to describe a place with very low tax rates for non-domiciled investors, even if the official rates may be higher.\nIn some older definitions, a tax haven also offers financial secrecy. However, while countries with high levels of secrecy but also high rates of taxation, most notably the United States and Germany in the Financial Secrecy Index (FSI) rankings, can be featured in some tax haven lists, they are often omitted from lists for political reasons or through lack of subject matter knowledge. In contrast, countries with lower levels of secrecy but also low \"effective\" rates of taxation, most notably Ireland in the FSI rankings, appear in most § Tax haven lists. The consensus on effective tax rates has led academics to note that the term \"tax haven\" and \"offshore financial centre\" are almost synonymous. In reality, many offshore financial centers do not have harmful tax practices and are at the forefront among financial centers regarding AML practices and international tax reporting.\nDevelopments since the early 21st century have substantially reduced the ability of individuals or corporations to use tax havens for tax evasion (illegal non-payment of taxes owed). These include the end of banking secrecy in many jurisdictions including Switzerland following the passing of the US Foreign Account Tax Compliance Act and the adoption by most countries, including typical tax havens, of the Common Reporting Standard (CRS) – a multilateral automatic taxpayer data exchange agreement initiated by the Organisation for Economic Co-operation and Development (OECD). CRS countries require banks and other entities to identify the residence of account holders, beneficial owners of corporate entities and record yearly account balances and communicate such information to local tax agencies, which will report back to tax agencies where account holders or beneficial owners of corporations reside. CRS was intended to end offshore financial secrecy and tax evasion giving tax agencies knowledge to tax offshore income and assets. However, huge and complex corporations, like multinationals, can still shift profits to corporate tax havens using intricate schemes.\nTraditional tax havens, like Jersey, are open to zero rates of taxation, and as a consequence, they have few bilateral tax treaties. Modern corporate tax havens have non-zero official (or \"headline\") rates of taxation and high levels of OECD compliance, and thus have large networks of bilateral tax treaties. However, their base erosion and profit shifting (BEPS) tools—such as ample opportunities to render income exempt from tax, for instance—enable corporations and non-domiciled investors to achieve de facto tax rates closer to zero, not just in the haven but in all countries with which the haven has tax treaties; thereby putting them on tax haven lists. According to modern studies, the § Top 10 tax havens include corporate-focused havens like the Netherlands, Singapore, the Republic of Ireland, and the United Kingdom; while Luxembourg, Hong Kong, the Cayman Islands, Bermuda, the British Virgin Islands, and Switzerland feature as both major traditional tax havens and major corporate tax havens. Corporate tax havens often serve as \"conduits\" to traditional tax havens.\nThe use of tax havens results in a loss of tax revenues to countries that are not tax havens. Estimates of the § financial scale of taxes avoided vary, but the most credible have a range of US$100–250 billion per annum. In addition, capital held in tax havens can permanently leave the tax base (base erosion). Estimates of capital held in tax havens also vary: the most credible estimates are between US$7–10 trillion (up to 10% of global assets). The harm of traditional and corporate tax havens has been particularly noted in developing nations, where tax revenues are needed to build infrastructure.\nOver 15% of countries are sometimes labelled tax havens. Tax havens are mostly successful and well-governed economies, and being a haven has brought prosperity. The top 10–15 GDP-per-capita countries, excluding oil and gas exporters, are tax havens. Because of § Inflated GDP-per-capita (due to accounting BEPS flows), havens are prone to over-leverage (international capital misprice the artificial debt-to-GDP). This can lead to severe credit cycles and/or property/banking crises when international capital flows are repriced. Ireland's Celtic Tiger, and the subsequent financial crisis in 2009–13, is an example. Jersey is another. Research shows § U.S. as the largest beneficiary, and the use of tax havens by U.S. corporates maximised U.S. exchequer receipts.\nThe historical focus on combating tax havens (e.g. OECD-IMF projects) had been on common standards, transparency and data sharing. The rise of OECD-compliant corporate tax havens, whose BEPS tools were responsible for most of the lost taxes, led to criticism of this approach, versus actual taxes paid. Higher-tax jurisdictions, such as the United States and many member states of the European Union, departed from the OECD BEPS Project in 2017–18 to introduce anti-BEPS tax regimes, targeted raising net taxes paid by corporations in corporate tax havens (e.g. the U.S. Tax Cuts and Jobs Act of 2017 (\"TCJA\") GILTI-BEAT-FDII tax regimes and move to a hybrid \"territorial\" tax system, and proposed EU Digital Services Tax regime, and EU Common Consolidated Corporate Tax Base).\n\nHistory\n\nOverview\nWhile areas of low taxation are recorded in Ancient Greece, tax academics identify what we know as tax havens as being a modern phenomenon, and note the following phases in their development:\n\n19th century New Jersey and Delaware Corporations. In the 1880s, New Jersey was in financial difficulty and the governor, Leon Abbett, backed a plan by a New York lawyer, Mr. Dill, to create a more liberal regime for establishing corporate structures, including the availability of \"off-the-shelf companies\" (but not non-resident companies). Delaware followed with the General Incorporation Act in 1898, on the basis of lobbying from other New York lawyers. Because of the restrictive incorporation regime in the Anglo-Saxon world as a result of the South Sea Bubble, New Jersey and Delaware were successful, and though not explicitly tax havens (e.g. US federal and state taxes applied), many future tax havens would copy their \"liberal\" incorporation regimes.\nPost World War I.",
+        "lang": "en",
+        "wiki_title": "Tax haven",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:HMRC offshore evasion poster February 2014.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/HMRC_offshore_evasion_poster_February_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/HMRC_offshore_evasion_poster_February_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:HMRC_offshore_evasion_poster_February_2014.jpg",
+        "width": 1665,
+        "height": 2598,
+        "license": "CC BY 2.0",
+        "artist": "H.M. Revenue & Customs",
+        "caption": "HMRC offshore evasion poster February 2014. https://www.gov.uk/government/news/hmrc-campaign-targets-offshore-account-holders-in-fresh-clamp-down-on-tax-evasion",
+        "id": "P1"
+      },
+      {
+        "file": "File:Tax paradise Eden island Mahe, Seychellen (39589958962).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Tax_paradise_Eden_island_Mahe%2C_Seychellen_%2839589958962%29.jpg/1920px-Tax_paradise_Eden_island_Mahe%2C_Seychellen_%2839589958962%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Tax_paradise_Eden_island_Mahe%2C_Seychellen_%2839589958962%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Tax_paradise_Eden_island_Mahe,_Seychellen_(39589958962).jpg",
+        "width": 6000,
+        "height": 4000,
+        "license": "CC BY 2.0",
+        "artist": "dronepicr",
+        "caption": "Tax paradise Eden island Mahe, Seychellen",
+        "id": "P2"
+      },
+      {
+        "file": "File:Offshore Financial Centre Chains.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Offshore_Financial_Centre_Chains.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Offshore_Financial_Centre_Chains.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Offshore_Financial_Centre_Chains.png",
+        "width": 933,
+        "height": 877,
+        "license": "CC BY 4.0",
+        "artist": "Javier Garcia-Bernardo, Jan Fichtner, Frank W. Takes & Eelke M. Heemskerk",
+        "caption": "Uncovering Offshore Financial Centers: Conduits and Sinks in the Global Corporate Ownership Network",
+        "id": "P3"
+      },
+      {
+        "file": "File:Stéphanie Gibaud speaks at \"Dark Havens\" from Disruption Network Lab.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/St%C3%A9phanie_Gibaud_speaks_at_%22Dark_Havens%22_from_Disruption_Network_Lab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/St%C3%A9phanie_Gibaud_speaks_at_%22Dark_Havens%22_from_Disruption_Network_Lab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:St%C3%A9phanie_Gibaud_speaks_at_%22Dark_Havens%22_from_Disruption_Network_Lab.jpg",
+        "width": 1173,
+        "height": 1473,
+        "license": "CC BY 3.0",
+        "artist": "Disruption Network Lab",
+        "caption": "Disruption Network Lab An ongoing platform of events and research on art, hacktivism and disruption in Berlin. Berlin, April 5-6, 2019 DARK HAVENS: Confronting ",
+        "id": "P4"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-12T16:02:23Z"
+  }
+}
