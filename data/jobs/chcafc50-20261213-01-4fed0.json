@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20261213-01-4fed0",
   "channel": "도개",
-  "status": "SCRIPT_READY",
+  "status": "SCHEDULED",
   "created_at": "2026-12-12T16:01:15Z",
   "topic": {
     "title": "서울 지하철",
@@ -55,6 +55,36 @@
       "status": "SCRIPT_READY",
       "at": "2026-12-12T16:01:58Z",
       "note": "대본·주장 검증 완료"
+    },
+    {
+      "status": "ASSETS_READY",
+      "at": "2026-12-12T16:09:50Z",
+      "note": "장면 자료 6개 확보"
+    },
+    {
+      "status": "RENDERING",
+      "at": "2026-12-12T16:09:50Z",
+      "note": "합성 시작"
+    },
+    {
+      "status": "QUALITY_CHECK",
+      "at": "2026-12-12T16:10:37Z",
+      "note": "합성 완료"
+    },
+    {
+      "status": "READY_TO_UPLOAD",
+      "at": "2026-12-12T16:10:42Z",
+      "note": "품질 검사 통과"
+    },
+    {
+      "status": "UPLOADING",
+      "at": "2026-12-12T16:11:18Z",
+      "note": "업로드 시작"
+    },
+    {
+      "status": "SCHEDULED",
+      "at": "2026-12-12T16:11:53Z",
+      "note": "예약공개 12-13 20:00"
     }
   ],
   "attempts": {},
@@ -523,20 +553,147 @@
       "note": "출처 본문에서 인용 확인"
     }
   ],
-  "assets": null,
-  "files": {},
-  "qc": null,
+  "assets": [
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Turnstiles of the Seoul Subway 2001.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Turnstiles_of_the_Seoul_Subway_2001.jpg",
+          "license": "CC BY 2.0",
+          "artist": "Alex C",
+          "caption": "turnstiles of the Seoul Subway in 2001"
+        }
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "compare"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Seoul-Subway-01.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Seoul-Subway-01.jpg",
+          "license": "CC BY 2.0",
+          "artist": "frakorea",
+          "caption": "Inside the subway of Seoul"
+        }
+      }
+    }
+  ],
+  "files": {
+    "video": "/tmp/v2_work/chcafc50-20261213-01-4fed0/out/video.mp4",
+    "thumbnail": "/tmp/v2_work/chcafc50-20261213-01-4fed0/out/thumbnail_shorts.jpg",
+    "ass": "/tmp/v2_work/chcafc50-20261213-01-4fed0/out/subtitles.ass",
+    "bgm": "simple.mp3",
+    "voice": "ko-KR-HyunsuMultilingualNeural"
+  },
+  "qc": {
+    "passed": true,
+    "failed": [],
+    "checks": [
+      {
+        "name": "claims_verified",
+        "ok": true,
+        "detail": "6개 중 미검증 0개"
+      },
+      {
+        "name": "photo_licenses",
+        "ok": true,
+        "detail": "사진 2장, 라이선스 기록 누락 0장"
+      },
+      {
+        "name": "not_duplicate",
+        "ok": true,
+        "detail": "최근 제목과 최대 유사도 0.36"
+      },
+      {
+        "name": "visual_fallbacks",
+        "ok": true,
+        "detail": "대체된 장면 0개"
+      },
+      {
+        "name": "playable",
+        "ok": true,
+        "detail": "33.5s"
+      },
+      {
+        "name": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "name": "duration",
+        "ok": true,
+        "detail": "33.5s (허용 8~75초)"
+      },
+      {
+        "name": "audio_stream",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "first_frame",
+        "ok": true,
+        "detail": "밝기 67/편차 46; 밝기 68/편차 47"
+      },
+      {
+        "name": "last_frame",
+        "ok": true,
+        "detail": "밝기 73/편차 41"
+      },
+      {
+        "name": "no_long_silence",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "audible",
+        "ok": true,
+        "detail": "평균 -18.0dB"
+      },
+      {
+        "name": "subtitle_sync",
+        "ok": true,
+        "detail": "자막 13개, 마지막 33.0s / 영상 33.5s"
+      }
+    ]
+  },
   "youtube": {
-    "video_id": null,
-    "scheduled_at": null,
-    "privacy": null
+    "video_id": "giwHRFztxZg",
+    "scheduled_at": "2026-12-13T20:00:00+09:00",
+    "privacy": "private"
   },
   "experiment": {
     "id": "도개-hook_pref-20261206",
     "variable": "hook_pref",
     "arm": "result_first"
   },
-  "updated_at": "2026-12-12T16:01:58Z",
+  "updated_at": "2026-12-12T16:11:53Z",
   "pack": {
     "topic": {
       "title": "서울 지하철",
