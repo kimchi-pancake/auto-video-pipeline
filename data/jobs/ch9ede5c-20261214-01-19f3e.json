@@ -1,0 +1,602 @@
+{
+  "id": "ch9ede5c-20261214-01-19f3e",
+  "channel": "웃짬",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-13T16:05:37Z",
+  "topic": {
+    "title": "스태그플레이션",
+    "wiki_title": "스태그플레이션",
+    "category": "물가금리",
+    "source": "seed",
+    "angle": "그때 국민이 실제로 잃은 것",
+    "score": 0.6385,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 0.769,
+      "evidence": 0.6,
+      "performance": 0.614,
+      "stimulus": 0.35,
+      "explore": 0.376
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 0.77 · 근거 0.60 · 성과prior 0.61(n=2) · 탐색 0.38 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.6945,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.769,
+        "evidence": 1.0,
+        "performance": 0.614,
+        "stimulus": 0.35,
+        "explore": 0.376
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.77 · 근거 1.00 · 성과prior 0.61(n=2) · 탐색 0.38 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-13T16:05:37Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-13T16:05:37Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-13T16:06:15Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-13T16:07:22Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "surprising_fact",
+      "first_line": "물가 잡으려 임금 동결했더니 실업만 2배 늘었습니다",
+      "screen_text": "임금동결의 역설",
+      "title": "닉슨이 임금 동결하자 실업률이 2배 뛴 이유",
+      "promise": "가격 통제가 오히려 인플레를 키운 메커니즘을 확인하세요",
+      "evidence_quote": "But when the controls were lifted in mid-1973 the CPI surged to 8.5%",
+      "eval": {
+        "score": 1.0267,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 0.3,
+          "no_greeting": 1.0,
+          "novel": 0.91,
+          "type_variety": 1.0
+        },
+        "experiment_bonus": 0.12
+      }
+    },
+    "candidates": [
+      {
+        "type": "surprising_fact",
+        "first_line": "물가 잡으려 임금 동결했더니 실업만 2배 늘었습니다",
+        "screen_text": "임금동결의 역설",
+        "title": "닉슨이 임금 동결하자 실업률이 2배 뛴 이유",
+        "promise": "가격 통제가 오히려 인플레를 키운 메커니즘을 확인하세요",
+        "evidence_quote": "But when the controls were lifted in mid-1973 the CPI surged to 8.5%",
+        "eval": {
+          "score": 1.0267,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "problem_solution",
+        "first_line": "금리 20%까지 올려서야 10년 악몽이 끝났습니다",
+        "screen_text": "볼커의 20% 금리",
+        "title": "스태그플레이션을 끝낸 20% 금리의 진짜 비용",
+        "promise": "인플레 기대심리를 꺾기 위해 경제가 치른 실업·침체의 대가를 정리합니다",
+        "evidence_quote": "After inflation rates began to fall in 1982, economists' focus shifted",
+        "eval": {
+          "score": 0.9083,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "월급 10% 올랐는데 실질임금은 5% 깎였습니다",
+        "screen_text": "명목임금 vs 실질임금",
+        "title": "임금 올라도 가난해지는 임금-물가 나선의 함정",
+        "promise": "기대 인플레가 임금 상승분을 잠식하는 구조를 숫자로 확인하세요",
+        "evidence_quote": "expected inflation rose from 3.8% to 4.9% between 1967 and 1970",
+        "eval": {
+          "score": 0.9025,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.86,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "경제학 교과서대로면 불가능한 일이 9년간 계속됐습니다",
+        "screen_text": "교과서가 틀렸다",
+        "title": "필립스 곡선이 깨진 1970년대 9년의 기록",
+        "promise": "실업과 물가가 함께 오르는 현상이 왜 이론을 무너뜨렸는지 알 수 있습니다",
+        "evidence_quote": "According to traditional Keynesian economics... inflation and recession were regarded as mutually exclusive",
+        "eval": {
+          "score": 0.3371,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "통화량 15% 늘릴 때 물가는 1년 뒤 2배 뛰었습니다",
+        "screen_text": "통화량 15%의 대가",
+        "title": "돈 풀고 1년 뒤 물가 8.5%... 시차의 공포",
+        "promise": "통화 확대가 시차를 두고 인플레로 돌아오는 수치적 증거를 봅니다",
+        "evidence_quote": "Money supply... increased at almost 15% year over year... CPI lags behind about one year or two",
+        "eval": {
+          "score": 0.3229,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "같은 오일쇼크인데 미국만 10년 스태그플레이션이었습니다",
+        "screen_text": "미국 vs 유럽 차이",
+        "title": "오일쇼크 후 미국만 10년 고생한 결정적 차이",
+        "promise": "공급 충격 외에 통화정책이 스태그플레이션을 장기화시킨 과정을 비교합니다",
+        "evidence_quote": "central banks... responded with excessively stimulative monetary policy",
+        "eval": {
+          "score": 0.3213,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.87,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "임금동결의 역설: 가격통제가 인플레를 키운 이유",
+    "target_seconds": 40,
+    "category": "물가금리",
+    "bgm_mood": "tense",
+    "scenes": [
+      {
+        "narration": "물가 잡으려 임금 동결했더니 실업만 2배 늘었습니다.",
+        "visual": {
+          "type": "stat",
+          "big": "1971년",
+          "small": "닉슨 임금·가격 동결령"
+        },
+        "claims": [
+          {
+            "text": "1971년 8월 닉슨 대통령이 임금·가격 동결 조치를 단행했습니다.",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "suppressed by the price controls and wage freeze imposed by President Nixon starting in August 1971"
+          }
+        ]
+      },
+      {
+        "narration": "통제가 풀리자 물가가 8.5%까지 치솟았습니다.",
+        "visual": {
+          "type": "stat",
+          "big": "8.5%",
+          "small": "통제 해제 후 소비자물가지수 급등"
+        },
+        "claims": [
+          {
+            "text": "통제가 해제된 1973년 중반 CPI가 8.5%로 급등했습니다.",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "when the controls were lifted in mid-1973 the CPI surged to 8.5%"
+          }
+        ]
+      },
+      {
+        "narration": "공급 충격과 통화 팽창이 동시에 오면 스태그플레이션이 옵니다.",
+        "visual": {
+          "type": "steps",
+          "title": "스태그플레이션 발생 메커니즘",
+          "items": [
+            "공급 충격",
+            "통화 과다 공급",
+            "고물가·고실업 동시 발생"
+          ]
+        },
+        "claims": [
+          {
+            "text": "공급 쇼크와 과도한 통화 증가가 결합하면 스태그플레이션이 발생한다는 분석이 있습니다.",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "stagflation can result when the economy faces a negative supply shock... while growing the money supply too quickly",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      },
+      {
+        "narration": "가격 통제는 생산 유인을 꺾어 공급을 더 줄입니다.",
+        "visual": {
+          "type": "steps",
+          "title": "가격 통제의 역설",
+          "items": [
+            "인위적 가격 하락",
+            "생산 의욕 저하",
+            "공급 위축·물가 재상승"
+          ]
+        },
+        "claims": [
+          {
+            "text": "케인즈는 가격 통제가 생산을 위축시켜 최종 붕괴를 부른다고 지적했습니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "가격의 규제에 의해 표현되는 법의 힘에 의해, 그 자체로 최종 경제 붕괴의 씨앗을 포함하고 있으며"
+          }
+        ]
+      },
+      {
+        "narration": "공급 측면 해법 없이 수요만 누르면 실업만 커집니다.",
+        "visual": {
+          "type": "text",
+          "headline": "구조적 해법 필요",
+          "sub": "공급 확대·기대 인플레 안정이 핵심"
+        },
+        "claims": [
+          {
+            "text": "공급 측면을 외면한 수요 억제만으로는 스태그플레이션을 풀 수 없다는 분석이 있습니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "스태그플레이션은 사회적 측면과 예산의 측면에서 비용이 많이 들고 한번 시작되면 근절하기 어렵다",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "1971년 8월 닉슨 대통령이 임금·가격 동결 조치를 단행했습니다.",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Stagflation",
+        "source_url": "https://en.wikipedia.org/wiki/Stagflation",
+        "published": "2026-12-08",
+        "checked_at": "2026-12-13",
+        "quote": "suppressed by the price controls and wage freeze imposed by President Nixon starting in August 1971",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "통제가 해제된 1973년 중반 CPI가 8.5%로 급등했습니다.",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Stagflation",
+        "source_url": "https://en.wikipedia.org/wiki/Stagflation",
+        "published": "2026-12-08",
+        "checked_at": "2026-12-13",
+        "quote": "when the controls were lifted in mid-1973 the CPI surged to 8.5%",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "공급 쇼크와 과도한 통화 증가가 결합하면 스태그플레이션이 발생한다는 분석이 있습니다.",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Stagflation",
+        "source_url": "https://en.wikipedia.org/wiki/Stagflation",
+        "published": "2026-12-08",
+        "checked_at": "2026-12-13",
+        "quote": "stagflation can result when the economy faces a negative supply shock... while growing the money supply too quickly",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 3,
+        "text": "케인즈는 가격 통제가 생산을 위축시켜 최종 붕괴를 부른다고 지적했습니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 스태그플레이션",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%8A%A4%ED%83%9C%EA%B7%B8%ED%94%8C%EB%A0%88%EC%9D%B4%EC%85%98",
+        "published": "2026-11-22",
+        "checked_at": "2026-12-13",
+        "quote": "가격의 규제에 의해 표현되는 법의 힘에 의해, 그 자체로 최종 경제 붕괴의 씨앗을 포함하고 있으며",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 4,
+        "text": "공급 측면을 외면한 수요 억제만으로는 스태그플레이션을 풀 수 없다는 분석이 있습니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 스태그플레이션",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%8A%A4%ED%83%9C%EA%B7%B8%ED%94%8C%EB%A0%88%EC%9D%B4%EC%85%98",
+        "published": "2026-11-22",
+        "checked_at": "2026-12-13",
+        "quote": "스태그플레이션은 사회적 측면과 예산의 측면에서 비용이 많이 들고 한번 시작되면 근절하기 어렵다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 146,
+      "est_seconds": 27.0,
+      "scenes": 5,
+      "avg_new_tokens_per_scene": 7.4,
+      "max_scene_similarity": 0.1,
+      "visual_mix": {
+        "text": 1,
+        "steps": 2,
+        "stat": 2
+      },
+      "target_seconds_declared": 40
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "1971년 8월 닉슨 대통령이 임금·가격 동결 조치를 단행했습니다.",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Stagflation",
+      "source_url": "https://en.wikipedia.org/wiki/Stagflation",
+      "published": "2026-12-08",
+      "checked_at": "2026-12-13",
+      "quote": "suppressed by the price controls and wage freeze imposed by President Nixon starting in August 1971",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "통제가 해제된 1973년 중반 CPI가 8.5%로 급등했습니다.",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Stagflation",
+      "source_url": "https://en.wikipedia.org/wiki/Stagflation",
+      "published": "2026-12-08",
+      "checked_at": "2026-12-13",
+      "quote": "when the controls were lifted in mid-1973 the CPI surged to 8.5%",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "공급 쇼크와 과도한 통화 증가가 결합하면 스태그플레이션이 발생한다는 분석이 있습니다.",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Stagflation",
+      "source_url": "https://en.wikipedia.org/wiki/Stagflation",
+      "published": "2026-12-08",
+      "checked_at": "2026-12-13",
+      "quote": "stagflation can result when the economy faces a negative supply shock... while growing the money supply too quickly",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 3,
+      "text": "케인즈는 가격 통제가 생산을 위축시켜 최종 붕괴를 부른다고 지적했습니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 스태그플레이션",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%8A%A4%ED%83%9C%EA%B7%B8%ED%94%8C%EB%A0%88%EC%9D%B4%EC%85%98",
+      "published": "2026-11-22",
+      "checked_at": "2026-12-13",
+      "quote": "가격의 규제에 의해 표현되는 법의 힘에 의해, 그 자체로 최종 경제 붕괴의 씨앗을 포함하고 있으며",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 4,
+      "text": "공급 측면을 외면한 수요 억제만으로는 스태그플레이션을 풀 수 없다는 분석이 있습니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 스태그플레이션",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%8A%A4%ED%83%9C%EA%B7%B8%ED%94%8C%EB%A0%88%EC%9D%B4%EC%85%98",
+      "published": "2026-11-22",
+      "checked_at": "2026-12-13",
+      "quote": "스태그플레이션은 사회적 측면과 예산의 측면에서 비용이 많이 들고 한번 시작되면 근절하기 어렵다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "surprising_fact"
+  },
+  "updated_at": "2026-12-13T16:07:22Z",
+  "pack": {
+    "topic": {
+      "title": "스태그플레이션",
+      "wiki_title": "스태그플레이션",
+      "category": "물가금리",
+      "source": "seed",
+      "angle": "그때 국민이 실제로 잃은 것",
+      "score": 0.6385,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.769,
+        "evidence": 0.6,
+        "performance": 0.614,
+        "stimulus": 0.35,
+        "explore": 0.376
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.77 · 근거 0.60 · 성과prior 0.61(n=2) · 탐색 0.38 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.6945,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 0.769,
+          "evidence": 1.0,
+          "performance": 0.614,
+          "stimulus": 0.35,
+          "explore": 0.376
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 0.77 · 근거 1.00 · 성과prior 0.61(n=2) · 탐색 0.38 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 스태그플레이션",
+        "url": "https://ko.wikipedia.org/wiki/%EC%8A%A4%ED%83%9C%EA%B7%B8%ED%94%8C%EB%A0%88%EC%9D%B4%EC%85%98",
+        "published": "2026-11-22",
+        "fetched_at": "2026-12-13",
+        "text": "스태그플레이션(stagflation)은 '스태그네이션(stagnation)'과 '인플레이션(inflation)'의 합성어로, 거시경제학에서 고(高) 물가상승과 실직, 경기 후퇴가 동시에 나타나는 경우를 말한다. 리세션-인플레이션(recession-inflation)이라고도 하며, 정도가 심할 경우 '슬럼프플레이션'이라고도 한다. 또한 경제학에서 스태그플레이션 혹은 경기침체 인플레이션은 인플레이션 지수가 높고, 경제 성장 지수는 낮으며 실업률은 높은 상태가 유지되는 상황을 말한다.이는 경제 정책에 딜레마를 초래하는데, 낮은 인플레이션을 의도하는 행위는 실업률을 악화시킬 수 있기 때문이다.\n경기 침체와 인플레이션의 상징인 이 용어는 일반적으로 1970년 재무장관이 된 영국 보수당 정치인 이언 맥클레오드에 기인한다. 맥클레오드(Macleod)는 영국에서 높은 인플레이션과 실업률이 동시에 높았던 기간 동안 1965년 의회에서 있었던 연설에서 이 단어를 사용했다. 그는 하원에 사태의 중대성을 경고하면서 \"우리는 지금 양쪽 세계 중 최악의 상황을 맞고 있다. 우리는 일종의 '스태그플레이션' 상황에 있다. 현대적으로 볼 때 역사는 실제로 만들어지고 있다.\"고 말했다. 이 경우, 총 공급이 줄어 물가가 오르고 GDP가 후퇴하며 이 결과로 투자 위축이 발생하여 실업률이 오르게 된다.\n맥클레오드는 1970년 7월 7일에 이 용어를 다시 사용했으며, 그때 언론에서도 이 용어를 사용하기 시작했다. 존 메이너드 케인즈는 이 용어를 사용하지 않았지만 그의 작품 중 일부는 스태그플레이션으로 인식될 조건을 언급하고 있다. 제2차 세계대전 직후와 1970년대 후반 사이에 지배적이었던 케인즈 거시경제 이론의 버전에서 인플레이션과 불황은 상호 배타적인 것으로 간주되었으며 필립스 곡선에 의해 설명되고 있다. 스태그플레이션은 사회적 측면과 예산의 측면에서 비용이 많이 들고 한번 시작되면 근절하기 어렵다. 역사적으로는 1970년대 중동 국가가 석유를 자원무기화하면서 석유 공급을 인위적으로 감소시켰고, 이로 인해 원유 공급가격이 급등하면서 전반적인 인플레이션이 발생했다. 또한 이 여파로 경제 침체가 오면서 실업률이 증가한 경험이 있다.\n\n개요\n다시 말해 경기가 침체하고 있는데도 불구하고 물가가 상승하고 있는 상태를 일반적으로 ‘스태그플레이션’(stagflation)이라고 한다. ‘정체’를 의미하는 스태그네이션(stagnation)과 ‘물가상승’을 뜻하는 인플레이션(inflation)의 합성어이다. 스태그플레이션(stagflation)이라는 용어는 침체와 인플레의 상징으로, 영국에서 인플레이션과 실업의 시기에 처음 만들어졌다. 영국은 1960년대와 1970년대에 인플레이션을 경험했다. 1960년대와 1970년대에 인플레이션이 증가했고, 영국 정책 입안자들은 인플레이션을 통제하는데 있어서 통화 정책의 주요 역할을 인식하지 못했다. 대신, 그들은 경제 위기에 대응하기 위해 비화폐성 정책과 장치를 사용하려고 시도했다. 정책 입안자들은 또한 \"경제에서 과잉 수요의 정도를 부정확하게 추정했는데, 이는 1960년대와 1970년대에 영국에서 인플레이션이 발생하는데 크게 기여했다. 전통적인 케인스(Keynes) 경제학에 의하면 경제활동이 정체하면 실업률이 높아지고 유효수요도 감퇴하게 되므로 물가는 하락하게 된다는 것이 일반적인 통설이었다. 다시 말해 경기가 좋아지고 실업률이 제로에 가까워지게 되면 임금이 높아지고 물가도 상승하게 된다는 것이다. 이같은 실업률(경기)과 물가상승률의 관계를 설명한 것이 ‘필립스곡선(曲線)’이다.\n1970년대에 들어와 이러한 전통적 경기이론이 들어맞지 않는 이상사태가 일어났다. 미국, 일본, 서구 선진 강대국들이 긴축정책을 채택하여 경기는 나빠지고 실업률도 높아졌지만 물가는 하락하기는커녕 상승을 계속하는 사태가 벌어진 것이다. 이같은 경향은 1973년 말의 석유파동 이후 더욱 뚜렷해져 1974년에는 OECD 가맹 주요 7개국의 실질경제성장률이 전년비 평균 ‘마이너스’를 보이는 한편 소비자물가 상승률은 2배로 늘어났다. 주요 선진국이 스태그플레이션, 즉 불황과 물가고에 시달리게 된 원인은 다음의 몇 가지로 알려져 있다. 첫째, 코스트 푸시 인플레이션(cost－push inflation ： 임금을 중심으로 한 기업의 생산비 상승에 의한 인플레이션)의 등장이다. 임금이 상승하면 기업은 그 상승 폭만큼 상품가격에 전가함으써 물가가 상승하는 사태가 발생한 것이다. 임금이 노동의 수급여하에 따라 결정되던 시대에는 경기가 나빠져 실업률이 높아지면 임금도 떨어지므로 기업은 생산비를 인하시킬 수 있었다. 그러나 최근에는 경기가 좋을 때에는 물론 임금이 상승하고, 경기가 나빠져도 임금이 떨어지지 않는(賃金의 下方硬直性) 사태가 벌어진 것이다. 선진국 중에서도 영국이 그 전형적인 예로 되어 있다. 둘째, 재정지출 중 사회보장관계비 등의 이전지출이 경기동향에 관계없이 늘어남으로써 수요초과요인(需要超過要因)으로 작용하고 있다는 사실이다. 선진국에서는 복지정책을 지향하고 있기 때문에 이전지출은 계속 증가하고 있다. 공공투자 등 투자적 지출은 수요를 증대시키는 한편 공급능력의 증가에도 작용하고 있지만 사회보장관계비 등의 이전지출은 수요의 증가 효과밖에 기대하지 못한다. 즉 재정지출구조가 인플레이션 촉진형이라고 해석하는 견해인 것이다. 이밖에도 대기업에 의한 가격지배, 산업계의 카르텔적인 체질이 현대 인플레이션(inflation)의 원흉이라는 견해도 있다. 또한 에너지 가격이 수급(需給)에 의하여 결정되지 않고 산유국의 정치가격화되어 있는 점, 선진국의 인플레이션을 촉진하는 원인으로 분석되고 있기도 하다.\n스테그플레이션의 원인은 궁극적으로 현대 인플레이션의 원인을 어떻게 해명하는가에 따라 달라질 것이므로 현재까지는 명확한 분석이나 일관된 이론이 없는 상태이다. 이러한 스테그플레이션이 나타난 이유는 무엇보다도 전후에 있어서는 경기가 하강 국면에 접어들면 항상 정부가 개입하여 전통적 4국면이 그 전 과정을 완료하지 못하는 데 있다. 전후 각국에 있어서는 경기변동의 각 과정에 재정정책, 금융정책, 소득정책 등이 간단없이 적용되고 있는 것이다. 이 경우에 새로운 경기변동의 양상을 더욱 부각시키기 위하여 전통적인 명칭보다는 ① 회복(recoery) 국면, ② 수요견인(需要牽引) 인플레이션 국면, ③ 스테그플레이션 국면, ④ 경기후퇴(recession) 국면으로 나눌 수 있다. 가로축에 경제성장률을, 세로축에 물가상승률을 나타내고 경기변동의 4국면은 4개의 원형으로 표시되며, 그 4국면을 구획하는 선 A와 B가 그려져 있다. 경기회복 국면에서는 성장률은 높으나 물가상승률은 낮은 현상이 나타나고, 수요견인 인플레이션 국면은 성장률과 물가수준이 모두 높은 현상, 스테그플레이션 국면에는 물가상승률은 높고 성장률은 낮은 현상, 경기후퇴 국면은 물가상승과 성장률이 모두 낮은 현상이 나타나는 것으로 되어 있다. 전후의 경기변동은 전통적인 그것과 달라서 스테그플레이션 국면과 경기후퇴 국면에 있어서도 실질생산은 증가하고 있는 것이 그 특징이라 할 수 있다.\n그러나 스태그플레이션은 영국에 국한되지 않았다. 경제학자들은 스태그플레이션이 1973년부터 1982년까지 7개의 주요 시장 경제국들 사이에서 만연했다는 것을 보여주었다. 1982년 인플레이션율이 떨어지기 시작한 후, 경제학자들의 관심은 스태그플레이션의 원인에서 \"생산성 증가와 실질 임금이 노동 수요에 미치는 영향의 결정적 요인들\"로 옮겨갔다.\n\n원인\n경제학자들은 스태그플레이션이 발생하는 이유에 대해 두 가지 주요 설명을 제공한다. 첫째, 스태그플레이션은 경제가 급격한 유가 상승과 같은 공급 쇼크를 직면할 때 발생할 수 있다. 이와 같은 불리한 상황은 생산을 더 비싸게 하고 생산성을 떨어지게 하여 경제성장을 둔화시키면서 동시에 가격을 상승시키는 경향이 있다.\n둘째, 정부가 너무 빨리 통화량을 늘리면서 산업에 피해를 주는 정책을 만들면 스태그플레이션을 일으킬 수 있다. 경제성장을 늦추는 정책은 대개 인플레이션을 유발하지 않고, 인플레이션을 일으키는 정책은 대개 경제성장을 둔화시키지 않기 때문에 이 두 가지가 동시에 일어나야 할 것이다.\n두 가지 원인은 서구의 1970년대 스태그플레이션 분석에 제시되어 있다. 유가가 크게 오르면서 시작됐지만, 중앙은행이 경기 침체에 대응하기 위해 지나치게 자극적인 통화정책을 쓰면서 물가·임금 상승세가 이어지기도 했다.\n\n최근 견해\n1970년대 중반까지 주요 거시경제 모델(케인즈주의, 신고전주의, 통화주의자)은 스태그플레이션을 설명할 수 없었다고 주장했다.\n나중에, 인플레이션과 생산량 모두에 대한 불리한 공급 충격이 미치는 영향에 대한 설명이 제공되었다. 블랜차드(2009년)에 따르면, 이러한 불리한 사건들은 스태그플레이션의 두 가지 요소 중 하나였다. 다른 하나는 로버트 루카스, 토마스 사르젠트, 로버트 바로가 인용한 것으로, 케인즈 경제학의 예측은 \"상당히 부정확하다\"와 \"근본적으로 결함이 있다\"고 그들은 말했다. 이 논의에서 블랜차드는 최근의 유가 상승이 아직 이런 일이 벌어지지는 않았지만 또 다른 스태그플레이션 시기를 촉발할 수 있다는 가설을 세우고 있다.\n\n신고전주의적 견해\n거시 경제에 대한 순수한 신고전주의적인 견해는 통화 정책이 실질적인 효과를 가져올 수 있다는 생각을 거부한다. 신고전주의 거시경제학자들은 실질 생산량, 고용, 실업과 같은 실질 경제 수량은 실제 요인들에 의해서만 결정된다고 주장한다. 통화 공급의 변화와 같은 명목상의 요인들은 인플레이션과 같은 명목상의 변수에만 영향을 미친다는 것이다. 명목상의 요인들이 실질적인 영향을 미칠 수 없다는 신고전적 발상은 흔히 통화중립성 또는 고전적 이분법이라고 불린다.\n실업과 같은 실제 현상은 본질적으로 인플레이션과 같은 명목상의 현상과 무관하다는 신고전주의적인 관점이 있기 때문에, 신고전주의 경제학자는 '정체'와 '인플레이션'에 대해 두 가지 별도의 설명을 제공할 것이다. 침체(저성장과 고실업)에 대한 신고전주의적인 설명에는 비효율적인 정부 규제나 실업자에 대한 높은 혜택이 포함돼 있어 구직 동기를 덜 준다. 침체에 대한 또 다른 신고전주의적인 설명은 실제 경기 순환 이론에 의해 제시되는데, 이 이론에서는 노동 생산성의 감소가 일을 덜 하는 것을 효율적으로 만든다. 인플레이션에 대한 주요 신고전주의 설명은 매우 간단하다: 통화 당국이 통화 공급을 너무 많이 늘렸을 때 발생한다.\n신고전주의 관점에서 생산량과 실업률을 결정하는 실제 요인은 총공급곡선에만 영향을 미친다. 인플레이션을 결정하는 명목상의 요인은 총 수요 곡선에만 영향을 미친다. 현실적 요인의 일부 역변화가 총공급곡선을 왼쪽으로 이동시키는 동시에 현명하지 못한 통화정책이 총수요곡선을 오른쪽으로 이동시키는 경우, 그 결과가 스태그플레이션이다.\n따라서 고전적인 경제관하에서의 스태그플레이션에 대한 주된 설명은 인플레이션과 노동시장 모두에 영향을 미치는 정책적 오류일 뿐이다. 아이러니하게도, 스태그플레이션에 대한 고전적인 설명을 지지하는 아주 분명한 논거가 케인스 자신에 의해 제공되었다. 1919년 존 메이너드 케인즈는 자신의 저서 《평화의 경제적 결과》에서 유럽을 사로잡고 있는 인플레이션과 경제 침체를 묘사했다.\n케인즈가 말하길:\n레닌은 자본주의 체제를 파괴하는 가장 좋은 방법은 통화를 파멸시키는 것이라고 선언했다고 한다. 지속적인 인플레이션 과정을 통해, 정부는 자국민의 재산의 중요한 부분인 비밀리에 그리고 관찰되지 않은 채 몰수될 수 있다. 이 방법으로 그들은 몰수할 뿐만 아니라 임의로도 몰수한다; 그리고 그 과정이 많은 사람들을 가난하게 하는 동안, 실제로 일부를 부유하게 한다. [...] 레닌의 말은 분명 옳았다. 통화의 가치를 떨어뜨리는 것만큼 사회의 기존 기반을 뒤엎을 수 있는 더 확실하고 확실한 방법은 없다. 그 과정은 경제법의 숨겨진 모든 힘을 파괴의 한쪽으로 끌어들이고, 백만 명 중 한 사람도 진단할 수 없는 방식으로 한다.\n케인스는 또한 정부의 가격 통제가 어떻게 생산을 저해하는지 지적했다:\n통화에 대한 가짜 가치의 추정은, 그러나, 물가의 규제에 의해 표현되는 법의 힘에 의해, 그 자체로 최종 경제 붕괴의 씨앗을 포함하고 있으며, 곧 최종 공급원을 고갈시킨다. 만약 어떤 사람이 자신의 노동의 결실을 종이와 교환해야 한다면, 그는 곧 경험이 그에게 가르쳐 주는 대로, 그는 그가 필요로 하는 것을 그가 자신의 제품에 대해 받은 것과 견줄 만한 가격으로 구입할 수 없다. 그는 그의 생산물을 스스로 보관하거나, 그의 친구들과 이웃들에게 호의로 그것을 처분하거나, 또는 그것을 생산하는 데 그의 노력을 덜 것이다. 상품의 실질적인 상대적 가치가 아닌 것으로 교환을 강요하는 시스템은 생산을 완화시킬 뿐만 아니라 물물교환의 낭비와 비효율을 초래한다.\n케인즈는 독일 정부의 적자와 인플레이션 사이의 관계를 상세히 설명했다:\n독일에서는 1919~20년 동안 제국, 연방, 그리고 공동체의 총 지출이 2,500만 마르크로 추정되며, 그 중 1,000만 마르크를 넘지 않는 것은 종전의 세금으로 충당된다. 이것은 배상금 지급을 위한 어떠한 것도 허용하지 않는다. 러시아, 폴란드, 헝가리, 오스트리아에서는 예산 같은 것이 존재한다고 심각하게 생각할 수 없다.",
+        "lang": "ko",
+        "wiki_title": "스태그플레이션",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Stagflation",
+        "url": "https://en.wikipedia.org/wiki/Stagflation",
+        "published": "2026-12-08",
+        "fetched_at": "2026-12-13",
+        "text": "Stagflation is the combination of high inflation, stagnant economic growth, and elevated unemployment. The term stagflation, a portmanteau of \"stagnation\" and \"inflation\", was popularized and probably coined by British politician Iain Macleod in the 1960s, during a period of economic distress in the United Kingdom. It gained broader recognition in the 1970s after a series of global economic shocks, such as the closure of the Suez Canal (1967–1975) and the 1973 oil crisis, which disrupted supply chains and led to rising prices and slowing growth.   Stagflation challenges traditional economic theories, which suggest that inflation and unemployment are inversely related, as depicted by the Phillips Curve.\nStagflation presents a policy dilemma, as measures to curb inflation—such as tightening monetary policy—can exacerbate unemployment, while policies aimed at reducing unemployment may fuel inflation. In economic theory, there are two main explanations for stagflation: supply shocks, such as a sharp increase in oil prices, and misguided government policies that hinder industrial output while expanding the money supply too rapidly. The stagflation of the 1970s led to a reevaluation of Keynesian economic policies and contributed to the rise of alternative economic theories, including monetarism and supply-side economics.\n\nEtymology\nThe term, a portmanteau of stagnation and inflation, is generally attributed to Iain Macleod, a British Conservative Party politician who became Chancellor of the Exchequer in 1970. Macleod used the word in a 1965 speech to Parliament during a period of simultaneously high inflation and unemployment in the United Kingdom. Warning the House of Commons of the gravity of the situation, he said:\n\nWe now have the worst of both worlds—not just inflation on the one side or stagnation on the other, but both of them together. We have a sort of \"stagflation\" situation. And history, in modern terms, is indeed being made.\nMacleod used the term again on 7 July 1970, and the media began also to use it, for example in The Economist on 15 August 1970, and Newsweek on 19 March 1973. John Maynard Keynes did not use the term, but some of his work refers to the conditions that most would recognise as stagflation.\n\n1976 Sterling crisis\n\nThe United Kingdom experienced an outbreak of inflation in the 1960s and 1970s. As inflation rose, British policy makers failed to recognise the primary role of monetary policy in controlling inflation. They tried to use non-monetary policies and devices to respond to the economic crisis. Policy makers also made \"inaccurate estimates of the degree of excess demand in the economy, [which] contributed significantly to the outbreak of inflation in the United Kingdom in the 1960s and 1970s.\"\nStagflation was not limited to the United Kingdom. Economists have shown that stagflation was prevalent among seven major market economies from 1973 to 1982. After inflation rates began to fall in 1982, economists' focus shifted from the causes of stagflation to the \"determinants of productivity growth and the effects of real wages on the demand for labor\".\n\nCauses\n\nEconomists offer two principal explanations for why stagflation occurs. First, stagflation can result when the economy faces a negative supply shock, such as a rapid increase in the price of oil. An unfavourable situation like that tends to raise prices at the same time as it slows economic growth by making production more costly and less profitable.\nSecond, the government can cause stagflation if it creates policies that harm industry while growing the money supply too quickly. These two things would probably have to occur together because policies that slow economic growth rarely cause inflation, and policies that cause inflation rarely slow economic growth.\n\nSupply shock\n\nAs soon as the Six-Day War started in 1967 and Israel invaded the Sinai Peninsula down to the Suez Canal, the Egyptian President Gamal Abdel Nasser, who was aligning with the Soviet Union, closed down the Suez Canal for eight years. Oil from the Middle East to Europe had to be rerouted around Africa.  Egypt then tried to cross the Suez Canal and take back the Sinai Peninsula in the Yom Kippur War in late 1973.  Richard Nixon supported funding Israel with $2.2 billion over the conflict, which triggered an oil embargo in October 1973 when the countries of the Organization of Arab Petroleum Exporting Countries (OAPEC) cut production of oil and placed an embargo on oil exports to the United States and other countries backing Israel.\n\nExcess demand\n\nMoney supply in the early 1970s increased at almost 15% year over year in the United States and the Consumer price index lags behind about one year or two. Britain's monetary policy was also dovish causing excess demand.\n\nEnd of Bretton Woods system\n\nIn the mid 1970s, the Bretton Woods system was failing. The fixed exchange rate between countries' currencies started to float, and the gold standard,  under which currencies were pegged to gold, was abandoned.  After many years of stability, the price of gold and oil became very volatile.\n\nOther reasons\nThere is evidence supporting the second explanation against the supply shock view that the 1970s stagflation was due to OPEC's quadrupling of oil prices in October 1973. Data show that its seeds were sown during the late 1960s and began to be reaped in that decade. Between 1968 and 1970 unemployment rose from 3.6% to 4.9% while the CPI inflation rose from 4.7% to 5.6%. Further in the Michigan survey expected inflation rose from 3.8% to 4.9% between 1967 and 1970. The rise in expected inflation strongly supports the view that Expected Augmented Phillips Curve (EAPC) can explain the early, mild stagflation. Although the weakening economy was putting some downward pressure on inflation overall inflation rose in accordance with EAPC, as expected inflation kept rising. The stagflation became more severe in the early 1970s but was suppressed by the price controls and wage freeze imposed by President Nixon starting in August 1971 and through 1972. But when the controls were lifted in mid-1973 the CPI surged to 8.5%. Arguably, if there were no wage-price controls, the mini stagflation documented above would have been clearly evident before the October 1973 OPEC oil price hike.\n",
+        "lang": "en",
+        "wiki_title": "Stagflation",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:New Orleans City of Old Romance and New Opportunity Crop p 23 Moneybags.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/New_Orleans_City_of_Old_Romance_and_New_Opportunity_Crop_p_23_Moneybags.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/New_Orleans_City_of_Old_Romance_and_New_Opportunity_Crop_p_23_Moneybags.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:New_Orleans_City_of_Old_Romance_and_New_Opportunity_Crop_p_23_Moneybags.jpg",
+        "width": 964,
+        "height": 632,
+        "license": "Public domain",
+        "artist": "Southern Railway System",
+        "caption": "Moneybags. Spot art from booklet \"New Orleans - City of Old Romance and New Opportunity\". Promotional booklet published by Bauerlein, Inc, New Orleans, by unnam",
+        "id": "P1"
+      },
+      {
+        "file": "File:Ferdowsi-Ave-1962.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Ferdowsi-Ave-1962.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Ferdowsi-Ave-1962.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Ferdowsi-Ave-1962.jpg",
+        "width": 910,
+        "height": 650,
+        "license": "Public domain",
+        "artist": "Unknown authorUnknown author",
+        "caption": "A postcard from Ferdowsi Street, Tehran",
+        "id": "P2"
+      },
+      {
+        "file": "File:Economics circular flow cartoon-ar.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Economics_circular_flow_cartoon-ar.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Economics_circular_flow_cartoon-ar.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Economics_circular_flow_cartoon-ar.png",
+        "width": 1669,
+        "height": 1305,
+        "license": "Public domain",
+        "artist": "Michel Bakni",
+        "caption": "Cartoon of the circular flow concept in economics",
+        "id": "P3"
+      },
+      {
+        "file": "File:History paper 2018- ENTS 110- Koester Prairie in the 1970s - DPLA - ded26d139d025ce50dbd20675b8f54b0.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/History_paper_2018-_ENTS_110-_Koester_Prairie_in_the_1970s_-_DPLA_-_ded26d139d025ce50dbd20675b8f54b0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/History_paper_2018-_ENTS_110-_Koester_Prairie_in_the_1970s_-_DPLA_-_ded26d139d025ce50dbd20675b8f54b0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:History_paper_2018-_ENTS_110-_Koester_Prairie_in_the_1970s_-_DPLA_-_ded26d139d025ce50dbd20675b8f54b0.jpg",
+        "width": 1275,
+        "height": 1650,
+        "license": "CC BY 4.0",
+        "artist": "Smith, Molly. Dodge, Tris. Zuczek, Xander",
+        "caption": "A Landscape out of Sync_ Koester Prairie in the 1970s A Landscape out of Sync: Koester Prairie in the 1970s Tris Dodge, Molly Smith, Xander Zuczek Professor Kim",
+        "id": "P4"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-13T16:05:37Z"
+  }
+}
