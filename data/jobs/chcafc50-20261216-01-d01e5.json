@@ -1,0 +1,392 @@
+{
+  "id": "chcafc50-20261216-01-d01e5",
+  "channel": "도개",
+  "status": "NEEDS_REVIEW",
+  "created_at": "2026-12-15T16:02:01Z",
+  "topic": {
+    "title": "KF-21",
+    "wiki_title": "KF-21",
+    "category": "첨단기술",
+    "source": "seed",
+    "angle": "불가능하다던 일을 어떻게 해냈나",
+    "score": 0.6887,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.766,
+      "stimulus": 0.35,
+      "explore": 0.268
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.77(n=3) · 탐색 0.27 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.7447,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 0.766,
+        "stimulus": 0.35,
+        "explore": 0.268
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.77(n=3) · 탐색 0.27 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-15T16:02:01Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-15T16:02:01Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-15T16:02:10Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "NEEDS_REVIEW",
+      "at": "2026-12-15T16:02:51Z",
+      "note": "script: LLMValidationError: JSON 응답을 얻지 못했습니다: 근거 자료에 없는 숫자 ['3000'] (나레이션: 42개월간 1,600여 회 시험비행, 사고 없이 1만 3,000개 조건을) — 자료에 있는 사"
+    }
+  ],
+  "attempts": {
+    "script": 1
+  },
+  "error": {
+    "stage": "script",
+    "class": "content_quality",
+    "message": "LLMValidationError: JSON 응답을 얻지 못했습니다: 근거 자료에 없는 숫자 ['3000'] (나레이션: 42개월간 1,600여 회 시험비행, 사고 없이 1만 3,000개 조건을) — 자료에 있는 사실로 바꿔라",
+    "at": "2026-12-15T16:02:51Z"
+  },
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "surprising_fact",
+      "first_line": "이 전투기, 엔진은 미국산입니다",
+      "screen_text": "엔진은 미국산",
+      "title": "KF-21, 엔진만 미국산인 이유",
+      "promise": "핵심 부품은 사오고 나머지는 직접 만든 전략적 선택의 이유를 알 수 있습니다.",
+      "evidence_quote": "GE Aviation delivers first F414 engine to South Korea for KF-X program",
+      "eval": {
+        "score": 0.9685,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 0.3,
+          "no_greeting": 1.0,
+          "novel": 0.88,
+          "type_variety": 0.3
+        },
+        "experiment_bonus": 0.12
+      }
+    },
+    "candidates": [
+      {
+        "type": "surprising_fact",
+        "first_line": "이 전투기, 엔진은 미국산입니다",
+        "screen_text": "엔진은 미국산",
+        "title": "KF-21, 엔진만 미국산인 이유",
+        "promise": "핵심 부품은 사오고 나머지는 직접 만든 전략적 선택의 이유를 알 수 있습니다.",
+        "evidence_quote": "GE Aviation delivers first F414 engine to South Korea for KF-X program",
+        "eval": {
+          "score": 0.9685,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.88,
+            "type_variety": 0.3
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "F-35보다 스텔스 성능이 낮습니다",
+        "screen_text": "F-35보다 낮은 스텔스",
+        "title": "일부러 스텔스를 낮춘 4.5세대의 전략",
+        "promise": "5세대 전투기보다 스텔스 성능을 낮게 설정한 대신 얻은 비용·성능·확장성의 이득을 비교 분석합니다.",
+        "evidence_quote": "초기 목표는 다소 라팔과 유로파이터 타이푼을 능가하는 스텔스 성능을 갖춘... 전투기를 개발하는 것이었으나, 록히드 마틴의 F-35 라이트닝 II보다는 낮은 스텔스 성능을 목표로 했다.",
+        "eval": {
+          "score": 0.9093,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "미국이 핵심 기술 4가지를 안 줬습니다",
+        "screen_text": "기술 이전 거부",
+        "title": "미국이 막은 4가지 기술, 직접 만들다",
+        "promise": "기술 이전을 거부당하자 한국이 AESA 레이더 등 핵심 장비를 자체 개발한 과정을 확인합니다.",
+        "evidence_quote": "그러나 이후 미국 정부는 4가지 핵심 기술(AESA 레이더, 적외선 탐색 및 추적(IRST), 전자광학 표적 포드(EO TGP), 전파 주파수 재머(RF 재머) 기술)의 이전을 차단했다. 이로 인해 한국은 이러한 기술을 국내에서 자체 개발해야 했다.",
+        "eval": {
+          "score": 0.9091,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "시제기 1대 값이 6천억 원입니다",
+        "screen_text": "시제기 1대 6천억",
+        "title": "인도네시아 분담금, 시제기 1대로 갚았다",
+        "promise": "체납된 분담금 6천억 원을 시제기 1대 양도로 정리한 구체적인 손익 계산을 보여드립니다.",
+        "evidence_quote": "이번 합의에 따른 가치이전 총 규모는 인도네시아의 최종 분담금 수준인 6000억 원으로 책정되었다. 양도 대상은 조종사 1명이 탑승하는 단좌기인 시제 5호기로 결정되었다.",
+        "eval": {
+          "score": 0.9086,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "사고 0건, 시험비행 2개월 단축했습니다",
+        "screen_text": "사고 0건·2개월 단축",
+        "title": "1600회 비행시험, 단 한 건의 사고도 없었다",
+        "promise": "공중급유 도입과 시험장 확대 등 개발 리스크를 관리해 42개월 1600여 회 비행을 무사고로 마친 비결을 공개합니다.",
+        "evidence_quote": "42개월간 총 1,600여 회 비행시험을 단 한 건의 사고 없이 성공적으로 완료하며... 그 결과 개발 비행시험 기간을 당초 계획보다 2개월 앞당겨 달성했다.",
+        "eval": {
+          "score": 0.8506,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "problem_solution",
+        "first_line": "단발 엔진 설계는 인도네시아 때문에 탈락했습니다",
+        "screen_text": "단발 엔진 탈락 이유",
+        "title": "인도네시아 넓은 영공이 바꾼 엔진 개수",
+        "promise": "비용 절감을 위한 단발 엔진안이 파트너 국가의 작전 요구 때문에 쌍발로 바뀐 결정적 순간을 설명합니다.",
+        "evidence_quote": "C501은 더 작은 단발 엔진 전투기로 비용을 절감하려 했으나... 인도네시아의 넓은 공역에는 적합하지 않았다. 대한민국 공군은 전투 성능과 안전성이 뛰어나고... 쌍발 엔진 설계를 선호했다.",
+        "eval": {
+          "score": 0.3236,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": null,
+  "claims": [],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "surprising_fact"
+  },
+  "updated_at": "2026-12-15T16:02:51Z",
+  "pack": {
+    "topic": {
+      "title": "KF-21",
+      "wiki_title": "KF-21",
+      "category": "첨단기술",
+      "source": "seed",
+      "angle": "불가능하다던 일을 어떻게 해냈나",
+      "score": 0.6887,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.766,
+        "stimulus": 0.35,
+        "explore": 0.268
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.77(n=3) · 탐색 0.27 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.7447,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 0.766,
+          "stimulus": 0.35,
+          "explore": 0.268
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.77(n=3) · 탐색 0.27 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — KF-21 보라매",
+        "url": "https://ko.wikipedia.org/wiki/KF-21_%EB%B3%B4%EB%9D%BC%EB%A7%A4",
+        "published": "2026-12-15",
+        "fetched_at": "2026-12-15",
+        "text": "KF-21 보라매(영어: KF-21 Boramae)는 최고 속도 마하 1.8, 최대 항속거리 2,900km의 한국형 4.5세대 전투기이다. 체계개발에는 총 7조 4,800억원이 투입되었으며, 오는 2032년까지 총 120대가 실전 배치될 계획이다. KF-21 체계개발사업은 공군의 퇴역·노후 전투기인 F-4와 F-5를 대체하고 미래 전장 운용 개념에 적합한 4.5세대 전투기를 국내 독자 기술로 개발하는 국가 핵심 방위사업이다. KF-21 실전 배치는 영공 방위 능력 강화, 미래 공중전 대비 역량 향상에 기여할 것으로 기대된다.\n2015년부터 2028년까지 초기 책정 사업비 8조 1,000억 원 규모(체계개발비 7조 4,800억 원 및 추가 무장시험 포함)로 연구·개발이 추진되었다.\n기체는 다른 4세대 전투기에 비해 더 우수한 스텔스 기능을 탑재할 예정이며 동급의 5세대 전투기와 달리 기체 내에 무기를 수납하지는 않지만 무기 수납을 위한 장비도 이후 개발할 예정이다.\n시제기는 2021년 4월 사천공항에서 출고식을 가지며 첫 선을 보였다. 전투기 명칭은 보라매로 지정되었다. 첫 시험비행은 2022년 7월 19일 이루어졌고, 양산은 2026년부터 본격화되어, 2028년 첫 40대가 대한민국 공군에 인도되고 총 120대가 2032년까지 대한민국 공군에 도입될 예정이다.\n\n개발 배경\n\nKF-X 첨단 다목적 전투기 프로젝트는 한국의 노후화된 F-4D/E 팬텀 II와 F-5E/F 타이거 II 항공기를 대체하기 위해 현대 전투기를 제작하는 것을 목표로 하며, 2001년 3월 김대중 대통령이 공군사관학교 졸업식에서 처음 발표했다. 김 대통령은 \"순수 우리 기술로 생산한 기본훈련기를 수출까지 하고 있고, 내년에는 우리 손으로 만든 고등훈련기가 첫 비행을 시작하게 된다\"면서 \"늦어도 2015년까지는 최신예 국산전투기를 개발할 것\"이라고 밝혔다. 2002년에는 합동참모본부가 연구개발(R&D) 요구사항을 결정했다.  이 프로젝트는 매우 야심찬 것으로 여겨졌으며, 국방부 산하 연구소인 한국국방연구원은 이 복잡한 프로젝트를 완료할 수 있을지에 대해 회의적이었다.\n개발 단계에서는 여러 차례의 지연과 연기가 있었으며 경제적 비용에 대한 논쟁도 있었다. 그러나 2008년 타당성 조사와 2010년 북한의 공격 이후 프로젝트에 대한 관심이 다시 고조되었다. 프로젝트는 위험을 동반하며, 예상 단가는 외국 제조업체에서 구매하는 것보다 상당히 높을 것으로 예상되었지만, 국내 방위 산업의 발전이 국가적 중요성을 지니고 있으며 첨단 산업 전반에 걸쳐 파급 효과를 미칠 것으로 예상되었다.\n인도네시아에서는 KF-X 개발 프로그램을 IF-X 프로그램이라고 부른다. 자카르타 글로브는 완성된 항공기가 F-33이라는 명칭을 부여받을 것이라고 보도했다. 2010년 7월 15일, 인도네시아와의 파트너십이 체결되었고, 인도네시아는 KF-X 프로젝트 자금의 20%를 제공하며, 인도네시아 항공을 통해 기술 개발에 협력하고, 계획된 150대에서 200대의 항공기 중 50대를 구매하기로 했다.\n\n명칭\n전투기 등 무기체계 명칭은 작전운영, 지원 및 문서기록을 목적으로 문자와 숫자 조합으로 구성된 고유명칭과 별칭에 해당하는 통상명칭으로 구분된다. 고유명칭 KF-21은 '21세기 첨단 항공 우주군으로의 도약을 위한 중추 전력', '21세기 한반도를 수호할 국산 전투기'라는 의미를 담아 정해졌다. 알파벳 K는 한국, F는 전투기를, 숫자 21은 21세기를 의미한다. 군 관계자는 \"21세기 전장을 선도하는 최초의 국산 전투기라는 의미\"라고 부연했다. 통상명칭인 보라매는 '미래 자주국방을 위해 힘차게 비상하는 한국형 전투기'라는 의미가 담겼다.\n\n역사\n\n2024년 7월, 최종조립 착수회의를 갖고 최초양산사업에 착수하였다. 작은 부품 가공부터 중요 구성품 제작, 전·중·후방 동체조립 단계를 거쳐 2025년 5월, 사천시 KAI에서 최초양산 1호기의 최종조립 착수행사가 진행되었다.\n2026년 1월 7일, 김민석 국무총리는 한국항공우주산업을 찾아 항공기 생산 현장을 점검하고 방산 업계 관계자들과 방산 4대 강국 도약을 위한 협력 방안을 논의했다. 생산이 완료된 KF-21 보라매의 내부 장비 등을 직접 둘러보며 성능과 운용 현황에 대한 설명을 들었다.\n2026년 1월 13일, 방위사업청은 경남 사천 남해 상공에서 KF-21 최종 개발 비행시험을 성공적으로 완료했다고 밝혔다. 42개월간 총 1,600여 회 비행시험을 단 한 건의 사고 없이 성공적으로 완료하며 13,000여 개에 달하는 시험 조건을 통해 비행 안정성과 성능을 종합 검증했다.\n이 기간, 해양수산부, 해군, 해양경찰청 협조로 해상 안전을 확보한 가운데 공대공 무장 발사 시험을 성공적으로 수행했다. 또한 극한 자세 비행에서의 제어 능력 회복 등 고난도 시험도 실시, 4.5세대급 전투기로서의 실전 임무 수행능력을 입증했다. 또한 시험 비행장을 사천에서 서산으로까지 확대하고, 국내 최초로 공중급유를 시험비행에 도입함으로써 시험의 효율성과 범위를 크게 향상시켰고, 그 결과 개발 비행시험 기간을 당초 계획보다 2개월 앞당겨 달성했다.\n2026년 3월 25일, 한국항공우주산업에서 KF-21 1호기 출고식이 열렸다. 이재명 대통령은 축사를 통해 \"마침내 대한민국은 땅과 바다에 이어 하늘에서까지 우리 기술과 의지로 평화를 지키는 무기를 보유하게 됨으로써 자주 국방의 위용을 떨치게 됐다\"고 말했다. 또 출고식에 등장한 KF-21을 가리키며 \"여러분 앞에 당당히 서 있는 이 전투기는 반세기 넘게 꿈꿔온 자주 국방의 뜨거운 염원을 담고 있다”며 “대통령으로서 무한한 자부심을 안고 이 역사적인 순간을 5200만 국민과 함께 진심으로 축하한다\"고 했다. 다음달인 4월 15일, 양산 1호기가 경상남도 사천시의 공군 제3훈련비행단에서 첫 생산 시험 비행을 성공적으로 마쳤다. 시험 비행에는 실제 인도를 받을 공군 부대원들이 탑승했다.\n\n개발\n\n설계\n\n개발 사업 초기 목표는 다소 라팔과 유로파이터 타이푼을 능가하는 스텔스 성능을 갖춘 단좌 쌍발 다목적 전투기를 개발하는 것이었으나, 록히드 마틴의 F-35 라이트닝 II보다는 낮은 스텔스 성능을 목표로 했다. 건국대학교의 무기 시스템 개념 개발 응용 연구 센터는 KF-X가 F-16 파이팅 팰컨보다 우수해야 하며, 전투 범위는 50% 더 길고, 기체 수명은 34% 더 길며, 더 나은 항공전자장비, 능동 전자주사식 배열(AESA) 레이더, 더 효율적인 전자전 장비 및 데이터 링크 기능을 갖춰야 한다고 조언했다. 권장 사항은 약 50,000 파운드포스(220,000 뉴턴)의 추력을 두 엔진에서 제공하며, 초음속 요격 및 순항 능력과 다목적 능력을 갖추는 것이라고 명시했다. 그러나 대한민국 공군은 이후 프로젝트 요구 사항을 제한적인 스텔스 기능을 가진 4.5세대 전투기로 하향 조정했다.\n대한민국은 KF-X를 생산하는 데 필요한 기술의 65%를 보유하고 있었으며, 다른 국가들과의 협력을 모색했다. 기술 이전을 촉진하기 위해 국방과학연구소(ADD)는 KF-X에 대한 두 가지 주요 개념을 제안했다. 첫 번째는 F-35와 유사한 C103, 두 번째는 전방 카나드를 장착한 유럽 전투기와 유사한 C203이었다. 최종 디자인은 미국 또는 유럽 파트너와의 개발 계약 여부에 따라 결정될 예정이었다.\nC501(일명 KFX-E)은 KAI가 제안한 세 번째 디자인으로, 방위사업청의 지원을 받았다. C501은 더 작은 단발 엔진 전투기로 비용을 절감하려 했으나, 성능이 F-16보다 떨어졌고 인도네시아의 넓은 공역에는 적합하지 않았다. 대한민국 공군은 전투 성능과 안전성이 뛰어나고, 더 큰 기체를 통해 업그레이드의 가능성을 남긴다는 점에서 쌍발 엔진 설계를 선호했다. 이러한 업그레이드는 향후 5세대 전투기로의 재분류로 이어질 수 있었지만, C501은 4세대에 더 가까운 전투기였다.\n개발팀이 2015년 12월 KF-X 설계를 시작할 때, 연구와 설계는 C103 구성에 기반하여 진행되었다. 국방과학연구소(ADD)로부터 C103, C104, C105의 기본 도면을 받은 후, 개발팀은 C105의 실험 모델을 제작하고 새로 설계된 C107에 대한 풍동 실험을 시작했다. C107은 항공기 크기를 키우고 최대 이륙 중량을 늘렸다. 약 2년간의 다양한 풍동 실험 후, 2018년 ADD와 KAI가 제안한 C109가 KF-X의 시제기 설계로 결정되었다.\n2016년 5월, 미국 정부와 록히드 마틴은 대한민국이 F-35A를 도입하는 계약의 상쇄 무역 조건에 따라 21개의 기술을 한국항공우주산업에 이전하는 데 잠정적으로 합의했다. 그러나 이후 미국 정부는 4가지 핵심 기술(AESA 레이더, 적외선 탐색 및 추적(IRST), 전자광학 표적 포드(EO TGP), 전파 주파수 재머(RF 재머) 기술)의 이전을 차단했다. 이로 인해 한국은 이러한 기술을 국내에서 자체 개발해야 했다. 2015년 대한민국 정부의 감사에서는 프로젝트에 필요한 기술의 87%가 확보되었다고 추정했다. 예비 설계는 2018년 6월에 완료되었다. 2019년 9월에는 390개의 기술 데이터 세트를 검토한 중요 설계 검토가 진행되었고, KF-X가 대한민국 공군(ROKAF)의 요구 사항에 부합함이 확인되었다.\n핵심 철학은 항공기가 점점 더 성능이 향상된 버전 또는 블록으로 도입되는 나선형 개발 모델에 중점을 두었는데, 이를 통하여 각 블록에 새로운 기능과 기술이 도입되어 점진적인 개선이 가능하다. 초기 초점은 이후 반복 작업을 통해 진정한 5세대 항공기로 업그레이드될 수 있는 확장성을 갖춘 고성능 4.5세대 전투기 개발에 맞춰졌다.\n초도 생산 버전인 KF-21 블록 I은 반스텔스 기능을 갖춘 4.5세대 전투기로, 기체 동체에 위치한 반매립형 무장창에 주 공대공 무장을 장착했다. 계획된 블록 II 모델은 더욱 광범위한 공대지 및 대함 무기를 통합한 다목적 항공기이다. 궁극적인 목표는 내부 무장창과 향상된 센서를 갖춘 진정한 5세대 스텔스 전투기, 블록 III이다.\n한국항공우주산업과 국방과학연구소가 주도하는 KF-21 사업은 가능한 경우 핵심 기술의 국산화를 우선시한다. KF-21 보라매 개발의 전략적 근거는 국내 기술 발전과 검증된 국제적 전문성을 결합하여 고성능의 비용 효율적인 4.5세대 전투기를 개발하는 것인데, 이러한 이중 경로 접근 방식을 통해 한국은 모든 구성품을 처음부터 개발하는 데 드는 막대한 시간과 비용을 절감하는 동시에 자체 방위 산업 기반을 구축할 수 있다.\n\n공동개발\n당초 KF-21 개발 사업은 인도네시아와의 공동개발로 진행했다. 인도네시아는 전체 개발비의 20%인 약 1조 6,000억 원을 분담하는 조건으로 사업에 참여했지만 자국 경제 사정 등을 이유로 대금 지급을 연체해 왔다. 이에 따라 정부는 2025년 6월 합의를 통해 인도네시아 측 분담금을 6000억원으로 하향 조정했다. 이외에도 인도네시아측 소속 연구원의 기술 자료 유출 시도가 적발되며 갈등이 돌출했다.\n2026년 4월, 정부는 인도네시아 측에 시제기 6대 중 1대를 양도하기로 2월 사실상 합의했다고 밝혔다. 이번 합의에 따른 가치이전 총 규모는 인도네시아의 최종 분담금 수준인 6000억 원으로 책정되었다. 양도 대상은 조종사 1명이 탑승하는 단좌기인 시제 5호기로 결정되었다. 2023년 5월 최초 비행에 성공한 이후 능동전자주사식 위상배열(AESA) 레이더 등 핵심 항공전자 성능 검증과 공중급유 시험 등에 투입되었다.\n\n같이 보기\n한국항공우주산업\n한화에어로스페이스\n\n외부 링크\nKAI 홈페이지 - 공식 웹사이트\n(영어) GE Aviation delivers first F414 engine to South Korea for KF-X programby GE Aviation Press Release on June 4, 2020.\n(영어)GE’s First F414 Engine for the KF-X – Official video material from GE Aviation - 유튜브\n(영어) Elbit Systems Awarded $43 Million Contract to Equip Next-Gen Korean Fighter Jets in Development with TF/TA Systems 보관됨 2023-11-05 - 웨이백 머신by Elbit Systems Press Release on February 6, 2020.\n(영어)S. Korea's unveils locally developed radar for jet fighters – Official video material from ARIRANG NEWS - 유튜브\n\n각주",
+        "lang": "ko",
+        "wiki_title": "KF-21 보라매",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — KAI KF-21 Boramae",
+        "url": "https://en.wikipedia.org/wiki/KAI_KF-21_Boramae",
+        "published": "2026-12-15",
+        "fetched_at": "2026-12-15",
+        "text": "The KAI KF-21 Boramae (Korean: KF-21 보라매; lit. 'KF-21 Fighting Hawk'; formerly KF-X; commonly KF-21) is a South Korean twin-engine fighter aircraft. The initial goal of the program was to develop an indigenous multirole fighter for the Republic of Korea Air Force (ROKAF). The airframe of Blocks I and II adopts semi-stealth technology with partially embedded external weapons and MUM-T (Manned-Unmanned Teaming) capabilities, while full stealth, including internal weapons bays is planned for the Block III or KF-21EX variant. As South Korea's second domestic fighter jet development program following the FA-50 series, the KF-21 makes the nation the fourth in the world—joining the United States, China, and Russia—to produce an aircraft featuring stealth avionic architecture.\nThe Block I program is led by the South Korean government, which holds 60% of the shares. An additional 20% is held by the manufacturer Korea Aerospace Industries (KAI), with Indonesia holding the final 20% stake. Later, in August 2024, Indonesia's stake was reduced to 7.5% due to a request from the Indonesian government. The Block II program, which focuses primarily on the serial integration of air-to-ground and air-to-ship armaments, is already underway. Block III (KF-21EX) program is set to be carried out with newly formed global partnerships.\nIn April 2021, the first prototype was completed and unveiled during a rollout ceremony at the headquarters of KAI at Sacheon Airport. It was named the Boramae after a juvenile Eurasian goshawk. The maiden flight was on 19 July 2022. Serial production started in July 2024, with the initial rollout taking place in March 2026. 40 Block I units are scheduled for deployment beginning in September 2026; the ROKAF expects to complete additional 80 Block II units' deployment by 2032. It is available for export. The ROKAF will initially begin replacing its aging F-4D/E Phantom II and F-5E/F Tiger II jets with the KF-21. Over time, the KF-21 will also replace its fleet of KF-16s and F-15Ks in service.\nThe first mass-produced KF-21 entered service with the Republic of Korea Air Force's 156th Fighter Squadron on 22 September 2026.\n\nBackground\nAnnounced in March 2001 by South Korean President Kim Dae-jung at a graduation ceremony of the Korea Air Force Academy, the KF-X project aimed to produce an advanced multirole jet fighter to replace South Korea's aging F-4D/E Phantom II and F-5E/F Tiger II aircraft. In 2002, research and development (R&D) requirements were determined by the Joint Chiefs of Staff. The project was considered extremely ambitious; the Korea Institute for Defense Analyses (KIDA), a state-owned defense ministry think tank, expressed serious doubt about the country's ability to complete such a complex undertaking. The ROK Air Force expressed concerns that a delay or failure of the KF-X program could significantly compromise its future security readiness. During this period, the project faced heavy scrutiny from local media, which maintained a predominantly pessimistic tone regarding its massive budget and technical viability.\nConsequently, the program was subjected to a grueling cycle of ten separate feasibility studies, leaving the evaluation phase fraught with delays while its economic cost and potential risks were debated. However, the project received renewed interest after a feasibility study in 2008 and attacks by North Korea in 2010. The last feasibility study concluded that developing the domestic defense industry was considered a matter of national importance and expected to generate positive ripple effects across high-tech sectors despite the project's risks and the significantly higher per-unit cost compared to foreign alternatives. The study still required a foreign partner to mitigate financial risks.\nTo fulfil the foreign partnership requirement, South Korea first offered Turkey a 20% stake in the KF-X project; however, Turkey declined, seeking greater control over the initiative. The South Korean government expected to commit 60% of the development cost, with the remaining 40% to be covered by domestic and foreign partners. As an alternative, Indonesia agreed to fund the 20% share through Indonesian Aerospace and purchase 50 of the approximately 150–200 planned aircraft. On 15 July 2010, South Korea and Indonesia formalised a partnership, launching the KF-X development program with a target to begin aircraft deliveries in 2026.\n\nDesign and development\nThe initial goal for the program was to develop a single-seat twin-engine \nmultirole fighter with stealth capabilities exceeding the Dassault Rafale, Eurofighter Typhoon, F-16 Fighting Falcon, but less than those of the Lockheed Martin F-35 Lightning II. The Weapon Systems Concept Development and Application Research Center of Konkuk University advised that the KF-X should be superior to the F-16 Fighting Falcon, with 50% greater combat range, 34% longer airframe lifespan, better avionics, active electronically scanned array (AESA) radar, more-effective electronic warfare, and data link capabilities. Their recommendations specified approximately 50,000 pounds-force (220,000 N) of thrust from two engines, supersonic interception and cruising capabilities, and multi-role capabilities. The Block I configuration requirements were later finalised by the ROKAF and DAPA to a 4.5 generation fighter with semi-stealth capabilities.\n\nConfiguration development and selection\n\nAt the onset of configuration development, South Korea had achieved a 65% indigenous technology localization rate for the KF-X program, prompting efforts to both develop the remaining capabilities domestically and seek international partnerships to fill the gaps. The Agency for Defense Development (ADD) proposed two primary KF-X concepts: C103, resembling the F-35, and C203, modelled after European fighters with forward canards. These configurations were outlined for potential partnership with the United States or European partners.\nOn the other hand, Korea Aerospace Industries (KAI) and the Defense Acquisition Program Administration (DAPA) proposed the C501 (a.k.a. KFX-E), a third design that prioritised cost reduction through a smaller, single-engine configuration. While more affordable, the C501 offered lower performance compared to the F-16 and was considered unsuitable for operations over Indonesia's large airspace.\n",
+        "lang": "en",
+        "wiki_title": "KAI KF-21 Boramae",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Aviacionavion.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Aviacionavion.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Aviacionavion.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Aviacionavion.png",
+        "width": 1600,
+        "height": 1600,
+        "license": "Public domain",
+        "artist": "Turkmenistan.airlines.frontview.arp.jpg: elfuser derivative work: Elfuser (talk)",
+        "caption": "Sign based on photograph with front view of a Turkmenistan Airlines Boeing 757 landing at London Heathrow Airport, England. The registration is not known. Photo",
+        "id": "P1"
+      },
+      {
+        "file": "File:KF21ADEX-20.10.2023 1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/KF21ADEX-20.10.2023_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/KF21ADEX-20.10.2023_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:KF21ADEX-20.10.2023_1.jpg",
+        "width": 1200,
+        "height": 800,
+        "license": "CC BY 4.0",
+        "artist": "AnShmat",
+        "caption": "KF-21 Boramae displayed at Seoul ADEX 2023",
+        "id": "P2"
+      },
+      {
+        "file": "File:Seoul ADEX 23 concludes, partnerships thrive - 1 of 20.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Seoul_ADEX_23_concludes%2C_partnerships_thrive_-_1_of_20.jpg/1920px-Seoul_ADEX_23_concludes%2C_partnerships_thrive_-_1_of_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Seoul_ADEX_23_concludes%2C_partnerships_thrive_-_1_of_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Seoul_ADEX_23_concludes,_partnerships_thrive_-_1_of_20.jpg",
+        "width": 2601,
+        "height": 1734,
+        "license": "Public domain",
+        "artist": "Master Sgt. Eric Burks",
+        "caption": "A KAI KF-21 Boramae conducts an aerial demonstration during the 2023 Seoul International Aerospace and Defense Exhibition at Seoul Air Base, Republic of Korea, ",
+        "id": "P3"
+      },
+      {
+        "file": "File:KAI headquarters.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/KAI_headquarters.jpg/1920px-KAI_headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/KAI_headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:KAI_headquarters.jpg",
+        "width": 3000,
+        "height": 1525,
+        "license": "CC BY 2.0",
+        "artist": "Maryland GovPics",
+        "caption": "Korea Aerospace Industries headquarters located in Sacheon, South Gyeongsang Province",
+        "id": "P4"
+      },
+      {
+        "file": "File:KF-21 prototype 003 and 004 during flight testing.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/KF-21_prototype_003_and_004_during_flight_testing.jpg/1920px-KF-21_prototype_003_and_004_during_flight_testing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/KF-21_prototype_003_and_004_during_flight_testing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:KF-21_prototype_003_and_004_during_flight_testing.jpg",
+        "width": 8256,
+        "height": 5504,
+        "license": "KOGL Type 1",
+        "artist": "Defense Acquisition Program Administration (DAPA)",
+        "caption": "Two KF-21 prototypes during flight testing",
+        "id": "P5"
+      },
+      {
+        "file": "File:KF-21 Boramae First Production.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/KF-21_Boramae_First_Production.jpg/1920px-KF-21_Boramae_First_Production.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/KF-21_Boramae_First_Production.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:KF-21_Boramae_First_Production.jpg",
+        "width": 6566,
+        "height": 4377,
+        "license": "KOGL Type 1",
+        "artist": "대한민국 국방부 - Ministry of National Defense of the Republic of Korea",
+        "caption": "KF-21 Boramae Prototype 006",
+        "id": "P6"
+      },
+      {
+        "file": "File:U.S. Air Force F-16 and U-2 and ROK Air Force KF-21, F-35A, and F-15K in formation during an exercise Freedom Flag 26.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/U.S._Air_Force_F-16_and_U-2_and_ROK_Air_Force_KF-21%2C_F-35A%2C_and_F-15K_in_formation_during_an_exercise_Freedom_Flag_26.jpg/1920px-U.S._Air_Force_F-16_and_U-2_and_ROK_Air_Force_KF-21%2C_F-35A%2C_and_F-15K_in_formation_during_an_exercise_Freedom_Flag_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/U.S._Air_Force_F-16_and_U-2_and_ROK_Air_Force_KF-21%2C_F-35A%2C_and_F-15K_in_formation_during_an_exercise_Freedom_Flag_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:U.S._Air_Force_F-16_and_U-2_and_ROK_Air_Force_KF-21,_F-35A,_and_F-15K_in_formation_during_an_exercise_Freedom_Flag_26.jpg",
+        "width": 6000,
+        "height": 3375,
+        "license": "Public domain",
+        "artist": "Seventh Air Force",
+        "caption": "U.S. Air Force F-16 and U-2 and ROK Air Force KF-21, F-35A, and F-15K in formation during an exercise Freedom Flag 2026",
+        "id": "P7"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-15T16:02:01Z"
+  }
+}

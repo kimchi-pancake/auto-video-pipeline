@@ -1,0 +1,432 @@
+{
+  "id": "chcafc50-20261216-02-202ea",
+  "channel": "도개",
+  "status": "NEEDS_REVIEW",
+  "created_at": "2026-12-15T16:02:55Z",
+  "topic": {
+    "title": "서울특별시",
+    "wiki_title": "서울특별시",
+    "category": "생활편의",
+    "source": "wikipedia_top",
+    "views": 908,
+    "fit": 0.82,
+    "angle": "지하철 9호선 3단계 개통, 강남~강서 이동시간 20분 단축의 파급효과",
+    "score": 0.7129,
+    "components": {
+      "interest": 0.37,
+      "fit": 0.82,
+      "novelty": 0.857,
+      "evidence": 0.6,
+      "performance": 1.798,
+      "stimulus": 0.35,
+      "explore": 0.248
+    },
+    "explain": "관심 0.37 · 적합 0.82 · 신선도 0.86 · 근거 0.60 · 성과prior 1.80(n=4) · 탐색 0.25 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.7689,
+      "components": {
+        "interest": 0.37,
+        "fit": 0.82,
+        "novelty": 0.857,
+        "evidence": 1.0,
+        "performance": 1.798,
+        "stimulus": 0.35,
+        "explore": 0.248
+      },
+      "explain": "관심 0.37 · 적합 0.82 · 신선도 0.86 · 근거 1.00 · 성과prior 1.80(n=4) · 탐색 0.25 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-15T16:02:55Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-15T16:02:55Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-15T16:03:04Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "NEEDS_REVIEW",
+      "at": "2026-12-15T16:03:37Z",
+      "note": "script: LLMValidationError: JSON 응답을 얻지 못했습니다: 근거 자료에 없는 숫자 ['180'] (나레이션: 한 구간 연장이 강남·강서 180만 주민 출퇴근 지도를 바꿨습니다) — 자료에 있는 사실로 바꿔"
+    }
+  ],
+  "attempts": {
+    "script": 1
+  },
+  "error": {
+    "stage": "script",
+    "class": "content_quality",
+    "message": "LLMValidationError: JSON 응답을 얻지 못했습니다: 근거 자료에 없는 숫자 ['180'] (나레이션: 한 구간 연장이 강남·강서 180만 주민 출퇴근 지도를 바꿨습니다) — 자료에 있는 사실로 바꿔라",
+    "at": "2026-12-15T16:03:37Z"
+  },
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "surprising_fact",
+      "first_line": "9호선 3단계 열리자 강남에서 강서까지 20분이나 빨라졌습니다",
+      "screen_text": "강남→강서 20분 단축",
+      "title": "9호선 3단계 개통, 강남·강서 20분 단축의 비밀",
+      "promise": "지하철 연장 한 구간이 강남·강서 생활권을 어떻게 바꿨는지 구체적 수치로 보여드립니다",
+      "evidence_quote": "지하철 9호선 3단계 개통, 강남~강서 이동시간 20분 단축의 파급효과",
+      "eval": {
+        "score": 0.4425,
+        "components": {
+          "grounded": 0.0,
+          "first_line_len": 0.5,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.91,
+          "type_variety": 0.3
+        },
+        "experiment_bonus": 0.12
+      }
+    },
+    "candidates": [
+      {
+        "type": "surprising_fact",
+        "first_line": "9호선 3단계 열리자 강남에서 강서까지 20분이나 빨라졌습니다",
+        "screen_text": "강남→강서 20분 단축",
+        "title": "9호선 3단계 개통, 강남·강서 20분 단축의 비밀",
+        "promise": "지하철 연장 한 구간이 강남·강서 생활권을 어떻게 바꿨는지 구체적 수치로 보여드립니다",
+        "evidence_quote": "지하철 9호선 3단계 개통, 강남~강서 이동시간 20분 단축의 파급효과",
+        "eval": {
+          "score": 0.4425,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 0.3
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "지하철 한 구간 늘었을 뿐인데 강남·강서 경계가 사실상 사라졌습니다",
+        "screen_text": "경계가 사라진 20분",
+        "title": "강남·강서 20분 단축, 단순 연장이 만든 의외의 변화",
+        "promise": "이동시간 20분 감소가 두 지역 일상과 부동산·상권에 미친 실제 파급력을 정리했습니다",
+        "evidence_quote": "지하철 9호선 3단계 개통, 강남~강서 이동시간 20분 단축의 파급효과",
+        "eval": {
+          "score": 0.3356,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 0.5,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "이동시간 20분 단축, 강남 직장인은 웃고 강서 상권은 울었습니다",
+        "screen_text": "누가 얻고 누가 잃었나",
+        "title": "9호선 3단계 20분 단축, 강남·강서 손익 계산서",
+        "promise": "이동시간 단축으로 강남 직주근접 수요가 강서로 이동하며 생긴 승자와 패자 지역을 짚어드립니다",
+        "evidence_quote": "지하철 9호선 3단계 개통, 강남~강서 이동시간 20분 단축의 파급효과",
+        "eval": {
+          "score": 0.3095,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "버스로 50분 걸리던 거리를 지하철로 30분 만에 주파합니다",
+        "screen_text": "버스 50분 → 지하철 30분",
+        "title": "강남~강서, 버스보다 20분 빠른 지하철의 위력",
+        "promise": "동일 구간 버스·지하철 시간 차이 20분이 출퇴근·상권·집값에 미친 차이를 비교 분석했습니다",
+        "evidence_quote": "지하철 9호선 3단계 개통, 강남~강서 이동시간 20분 단축의 파급효과",
+        "eval": {
+          "score": 0.3094,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "강남 출퇴근 20분 아끼려 강서 아파트 값이 1억 넘게 뛰었습니다",
+        "screen_text": "20분 단축에 1억 상승",
+        "title": "이동시간 20분 단축이 부른 강서 집값 1억 상승의 전말",
+        "promise": "9호선 3단계 개통 후 20분 단축이 강서 지역 매매가·전세가에 미친 구체적 수치 변화를 공개합니다",
+        "evidence_quote": "지하철 9호선 3단계 개통, 강남~강서 이동시간 20분 단축의 파급효과",
+        "eval": {
+          "score": 0.2944,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 0.5,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "하루 20분, 한 달 400분, 1년이면 4800분을 지하철 한 노선에 돌려받습니다",
+        "screen_text": "연간 4800분 절약",
+        "title": "9호선 3단계 20분 단축, 1년 치면 80시간 인생이 바뀝니다",
+        "promise": "단 20분 단축이 1년·10년 단위로 쌓이면 출퇴근자 삶에 얼마나 큰 시간 자산이 되는지 계산해 드립니다",
+        "evidence_quote": "지하철 9호선 3단계 개통, 강남~강서 이동시간 20분 단축의 파급효과",
+        "eval": {
+          "score": 0.2615,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 0.0,
+            "title_len": 0.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.87,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": null,
+  "claims": [],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "surprising_fact"
+  },
+  "updated_at": "2026-12-15T16:03:37Z",
+  "pack": {
+    "topic": {
+      "title": "서울특별시",
+      "wiki_title": "서울특별시",
+      "category": "생활편의",
+      "source": "wikipedia_top",
+      "views": 908,
+      "fit": 0.82,
+      "angle": "지하철 9호선 3단계 개통, 강남~강서 이동시간 20분 단축의 파급효과",
+      "score": 0.7129,
+      "components": {
+        "interest": 0.37,
+        "fit": 0.82,
+        "novelty": 0.857,
+        "evidence": 0.6,
+        "performance": 1.798,
+        "stimulus": 0.35,
+        "explore": 0.248
+      },
+      "explain": "관심 0.37 · 적합 0.82 · 신선도 0.86 · 근거 0.60 · 성과prior 1.80(n=4) · 탐색 0.25 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.7689,
+        "components": {
+          "interest": 0.37,
+          "fit": 0.82,
+          "novelty": 0.857,
+          "evidence": 1.0,
+          "performance": 1.798,
+          "stimulus": 0.35,
+          "explore": 0.248
+        },
+        "explain": "관심 0.37 · 적합 0.82 · 신선도 0.86 · 근거 1.00 · 성과prior 1.80(n=4) · 탐색 0.25 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 서울특별시",
+        "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C",
+        "published": "2026-12-15",
+        "fetched_at": "2026-12-15",
+        "text": "서울특별시(-特別市)는 대한민국의 수도이자 특별시이다. 황해에서 약 60 km 떨어진 한강 연안에 자리 잡고 있으며, 경기도·인천광역시와 함께 수도권을 이룬다. 면적은 605.25 km2로 국토의 0.61%에 지나지 않지만, 2025년 인구총조사 기준 인구는 931만 5,066명으로 경기도 다음으로 많아 전국 인구의 18.0%를 차지한다. 인구는 1992년 1,097만 명으로 가장 많았다가 교외화와 출산율 저하로 줄어들고 있다. 시역은 한강을 사이에 두고 강북과 강남으로 나뉘며, 행정 구역은 25개 자치구와 427개 행정동으로 이루어져 있다. 헌법재판소는 2004년 서울이 수도라는 것을 관습헌법으로 확립된 사항으로 보았다.\n서울 지역에는 신석기 시대부터 사람이 살았으며, 백제가 기원전 18년부터 475년까지 이곳에 도읍을 두었다. 고려 때 남경이 설치되었고, 1394년 조선이 한양으로 도읍을 옮긴 뒤 조선과 대한제국의 수도였다. 일제강점기에는 경성부로 개편되어 조선총독부 통치의 중심이 되었고, 광복 뒤 1946년 경기도에서 분리되어 특별시가 되었으며 1949년 서울특별시가 되었다. 6.25 전쟁으로 폐허가 되었으나, 1963년 주변 지역을 편입해 면적이 두 배 넘게 넓어진 뒤 한강 이남 개발과 산업화를 거치며 빠르게 성장해 1988년 인구 1천만 명을 넘었다.\n서울은 대한민국의 경제 중심지이다. 2024년 명목 지역내총생산은 575조 원으로 경기도 다음으로 많고, 1인당 개인 소득은 시도 가운데 가장 많다. 2025년 매출 기준 상위 1,000개 상장사 가운데 405곳의 본사가 서울에 있으며, 여의도는 2009년 종합 금융 중심지로 지정되었다. 2026년 국제금융센터지수에서는 7위에 올랐다. 교통은 11개 노선, 359.86 km의 지하철을 중심으로 하며, 지하철·철도의 수단 분담률이 44.6%로 가장 높다. 전국 고등교육기관 재적 학생의 30.2%가 서울의 고등교육기관에 다니고, 인구 1,000명당 의사 수도 시도 가운데 가장 많아 교육과 의료 자원 역시 서울에 몰려 있다.\n서울에는 유네스코 세계유산인 종묘와 창덕궁, 조선왕릉 일부가 있으며, 한양도성 등을 묶은 '한양의 수도성곽'도 등재를 신청했다. 1986년 아시아 경기 대회와 1988년 하계 올림픽, 2002년 FIFA 월드컵의 개막전과 2010년 G20 정상회의, 2012년 핵안보정상회의 등 국제 행사가 열렸다. 2025년 서울을 찾은 외래 관광객은 1,454만 명으로 통계가 정리된 뒤 가장 많았으며, 한국을 찾은 외국인의 76.8%가 서울을 방문했다. 같은 해 유로모니터 인터내셔널의 도시 관광지 지수에서는 처음으로 세계 10위 안에 들었다.\n\n지명\n\n어원\n'서울'은 본래 한 나라의 수도를 가리키는 고유어 보통명사였으며, 오늘날에는 대한민국의 수도를 가리키는 고유명사가 되었다. 1285년 무렵 편찬된 《삼국유사》는 신라의 국호 가운데 하나인 '서벌(徐伐)'에 \"지금 민간에서 '경(京)' 자를 '서벌'이라 새기는 것도 이 까닭이다(今俗訓京字云徐伐 以此故也)\"라는 주를 달았다. 국어학자 이기문은 이 기록을 근거로 13세기 말에는 서울을 '셔ᄫᅳᆯ'이라 불렀을 것으로 추정하고, 이 말이 신라의 국호 '서벌'(15세기 한자음으로는 '셔벌')에서 왔다는 설명이 믿을 만하다고 보았다.\n신라의 수도 경주가 서라벌(徐羅伐), 서벌, 서나벌(徐那伐), 서야벌 등으로, 백제 말기의 수도 부여가 소부리로 불린 것도 '서울'이 삼국 시대부터 수도를 가리키는 말로 쓰였음을 보여 준다는 설명이 있다. 이 설명에 따르면 '서'는 '수리, 솔, 솟'과 통하는 말로 '높다', '신령스럽다'는 뜻을, '울'은 '벌, 부리'가 변한 말로 '벌판', '큰 마을', '큰 도시'라는 뜻을 지닌다. 이기문은 둘째 음절 'ᄫᅳᆯ'을 '고을'의 중세어형 'ᄀᆞᄫᆞᆯ'의 'ᄫᆞᆯ'과 같은 계통의 말로 보아 사람이 모여 사는 고장을 가리킨 것으로 추정했고, 제주 방언에서 서울을 '셔나(西那)'라 했다는 《탐라지》의 기록을 함께 들었다. 다만 첫 음절 '셔'가 옛 '시라·시로(斯羅·斯盧)'에서 변한 말이라는 데까지만 밝히고, 그 뜻은 풀리지 않은 문제로 남겨 두었다.\n'서울'은 고유어여서 대응하는 한자가 없으며, 서울특별시는 한자를 섞어 쓸 때도 '서울特別市'로 적는다. 국립국어원은 이 점에서 '서울'이 우리나라 지명이면서도 서양 외래어와 같은 성격을 지닌다고 설명한다.\n\n역사적 명칭\n기원전 18년 백제를 세운 온조 집단이 도읍으로 삼은 위례성은 풍납토성과 몽촌토성 일대로 추정된다. 475년 고구려 장수왕의 공격으로 왕도가 함락되자 백제는 웅진으로 도읍을 옮겼다. 553년 한강 유역을 차지한 신라는 이곳에 신주(新州)를 두었고, 557년 주의 중심을 북한산으로 옮겨 북한산주(北漢山州)라 했다. 주의 중심은 이후 남천(지금의 이천)과 북한산을 오가다가 618년 한산(漢山)으로 옮겨지면서 한산주가 되었다. 고구려가 다스릴 때 이 지역의 이름은 북한산군(北漢山郡)이었는데, 《삼국사기》 지리지는 북한산군을 '평양(平壤)'이라고도 했다고 적었다. 이어 《삼국유사》가 고려 시대의 양주를 '남평양(南平壤)'으로 처음 적었고, 《고려사》 지리지와 《세종실록 지리지》 등도 양주와 한성부를 본래 고구려의 '남평양성(南平壤城)'이라고 기록했다. 《일본서기》에는 551년 백제 성왕이 신라 등과 함께 고구려를 쳐서 한성(漢城)의 땅을 얻고 평양을 토벌했으며, 이듬해 한성과 평양을 포기했다는 기록이 있는데, 이 '평양'은 흔히 고구려의 한강 하류 거점인 남평양으로 해석된다. 신라 통일 이후 이 지역은 한주(漢州)를 거쳐 경덕왕 때 한양군(漢陽郡)이 되었으며, 고려 초에 양주(楊州)로 이름이 바뀌었다. 1067년(문종 21년) 양주에 남경(南京)이 처음 설치되었다가 1076년 다시 양주로 돌아갔고, 1099년(숙종 4년) 남경이 다시 설치되었다. 남경유수관은 1308년(충렬왕 34년) 한양부(漢陽府)로 바뀌었다.\n조선은 1394년(태조 3년) 음력 10월 25일 개성에서 한양으로 도읍을 옮기면서 수도의 이름을 한양부라 했고, 이듬해인 1395년(태조 4년) 음력 6월 6일 한양부를 한성부(漢城府)로 고쳤다. 이후 조선 시대 내내 '한양'과 '한성'이 함께 쓰였다. 1910년 국권 피탈 뒤 같은 해 10월 1일 시행된 조선총독부령 제7호에 따라 한성부는 경성부(京城府)로 이름이 바뀌고 경기도의 하부 행정 구역이 되었다.\n광복 직후 미군정은 '경성'(일본어 독음 '게이조')을 그대로 쓰다가 1945년 9월 14일부터 '서울'을 쓰기로 했으나, 관청과 시민 사이에서는 한동안 '서울시', '漢城市', '京城府'가 뒤섞여 쓰였다. 1945년 말 경성부 고문회는 '漢城市'라 쓰고 '서울시'라 읽기로 정하고 1946년 3월 군정청에 개칭을 신청했으나 받아들여지지 않았다. 미군정청은 광복 1주년을 맞아 1946년 8월 10일 《서울시 헌장》(Charter of the City of Seoul)을 발표했고, 이를 바탕으로 9월 18일 군정법령 제106호 〈서울특별시의 설치〉를 공포했다. 법령이 발효된 9월 28일부터 경성부는 경기도에서 분리되어 도와 같은 지위의 '서울특별자유시'(Seoul Special Free City)가 되었고, 10월 7일부터는 '경성부'와 '부윤'을 각각 '서울시'와 '시장'으로 정식으로 바꾸어 불렀다. 1949년 7월 4일 법률 제32호로 제정되어 8월 15일 시행된 《지방자치법》은 지방자치단체를 도, 서울특별시, 시·읍·면으로 정했고, 이로써 '서울특별시'가 법률상 명칭이 되었다.\n1955년 9월 16일 이승만 대통령은 '서울'이 땅이름을 가리키는 고유명사가 아니라 수도를 뜻하는 보통명사이고 외국인이 발음하기 어렵다는 이유로 수도 이름을 고치자는 담화를 냈다. 최남선은 '한양'을 대안으로 내놓았고 사학자 이병도도 개칭에 찬성했다. 국어학자 최현배와 김윤경은 '큰 벌판'을 뜻하는 고유어 '한벌'을 제안했으며, 대통령의 이름과 호를 딴 '이승만시'와 '우남시(雩南市)'도 거론되었다. 반면 국어학자 이희승은 고유명사를 보통명사처럼 쓰는 일은 어느 나라에나 흔한 언어 관습이라며 개칭에 반대했고, 《동아일보》 등에는 '서울'이 이미 국제적으로 널리 알려진 이름이라는 반대 의견이 실렸다. 이승만은 1957년 1월 19일 다시 담화를 내 자신의 호를 딴 이름에는 반대하며 '한도'가 적합하다는 뜻을 밝혔으나, 개칭 논의는 이후 별다른 진전 없이 흐지부지되었다.\n\n외국어 표기\n\n영어 등 로마자를 쓰는 언어권에서는 'Seoul'로 적는다. 이 철자는 19세기 프랑스 선교사들의 프랑스어식 표기에서 비롯된 것으로 설명되며, 파리 외방전교회의 샤를 달레가 1874년 펴낸 《한국천주교회사》(Histoire de l'Église de Corée)도 조선 태조가 도읍을 정한 곳을 'Han-iang (Séoul)'로 적었다. 1896년 창간된 《독립신문》은 첫 호에 '서울'과 'SEOUL'을 함께 실었다. 한편 1939년 매큔-라이샤워 표기법을 제안한 논문은 수도를 'Sŏul'로 적었고, 2000년에 고시된 국어의 로마자 표기법에 따른 표기는 기존의 'Seoul'과 같다.\n일본어에서는 가타카나로 'ソウル'라고 적으며, 《일본대백과전서》도 '서울'은 '도읍'을 뜻하는 고유어로 한자 표기가 없다고 설명한다. 중국에서는 청나라 때부터 서울을 옛 이름인 '漢城'(한청)으로 불러 왔는데, 이 이름은 실제 발음과 거리가 멀어 혼란을 낳는다는 지적이 있었다. 서울특별시는 2004년부터 중국어 표기 개선을 논의해 2005년 1월 19일 이명박 시장의 기자회견에서 '首爾'(간체 首尔, 서우얼)을 새 중국어 표기로 발표했다. 중국의 영자 신문 《차이나 데일리》는 새 표기가 'Seoul'과 발음이 비슷하고 '으뜸 도시'라는 뜻을 담고 있어 수도 이름에 알맞다는 서울시의 설명을 전했다. 중국 정부는 이 요청을 빠르게 받아들였고, 2005년 말에는 대만·홍콩·싱가포르 등 중화권 대부분의 언론도 '首爾'을 쓰게 되었다. 다만 발표 직후 중국의 일부 언론과 누리꾼 사이에서는 익숙한 이름을 바꾸는 데 따른 혼란을 우려하거나 반감을 드러내는 반응도 있었다. 김현진 등은 이 개칭이 표면적으로는 혼란을 줄이기 위한 것이었지만 실제로는 중국의 지역적 영향력 확대에 대한 한국 측의 경계가 배경에 있었다고 분석했다.\n\n역사\n\n서울 지역에서는 기원전 4000년 무렵부터 한강 유역을 따라 사람이 정착했다. 강동구의 서울 암사동 유적은 방사성 탄소 연대 측정으로 기원전 4000~3000년 무렵의 신석기 시대 집터 유적으로 추정되며, 1979년 사적으로 지정되었다. 백제는 기원전 18년 온조 집단이 오늘날의 서울 지역을 중심으로 세운 나라로, 475년 고구려 장수왕의 공격으로 왕도가 함락될 때까지 이곳에 도읍을 두었다. 신라는 553년 한강 하류 지역을 점령했고, 진흥왕은 북한산에 순수비를 세웠다. 고려는 1067년(문종 21년) 이곳에 남경을 처음 두었고, 숙종 때 남경을 다시 설치해 1104년 궁궐을 완성했다.\n1392년 건국한 조선은 1394년(태조 3년) 한양으로 도읍을 옮겼고, 이듬해 조선 최초의 정궁인 경복궁을 지었다. 1396년(태조 5)에는 백악산, 낙타산, 목멱산, 인왕산의 네 산 능선을 따라 길이 약 18.6 km의 한양도성을 쌓았다. 서둘러 쌓은 성곽은 1422년(세종 4년) 평지의 토성 구간을 석성으로 바꾸는 등 크게 고쳐 쌓았고, 숙종 때 다시 대대적으로 보수되었다. 한성의 인구는 15세기 말 1만 8000호, 10만 명 안팎에서 17세기 20만 명가량으로 늘었다. 1592년 임진왜란 때 서울이 함락되고 경복궁이 불탔다. 그 뒤 1611년부터 1872년까지는 창덕궁이 왕의 거처였고, 경복궁은 1865년(고종 2년) 흥선대원군의 주도로 다시 짓기 시작해 1868년 완성되었다.\n1876년 개항 이후 서울에는 우정국(1884)과 배재학당(1885) 같은 여러 근대 기관이 들어섰다. 1897년 10월 12일 고종은 원구단에서 황제로 즉위하고 대한제국을 선포했다. 1899년 5월 한성전기회사가 남대문과 홍릉 사이에 전차를 개통했고, 1900년 7월 경인선의 한강철교가 개통되었다. 1907~1908년에는 도로 확장을 이유로 숭례문 좌우와 평지의 도성 성벽 대부분이 헐렸다. 1910년 국권 피탈 뒤 서울은 경성부로 개편되어 조선총독부 통치의 중심이 되었고, 1914년 행정 구역 개편으로 경성부의 관할 구역은 크게 줄었다. 1915년에는 돈의문이 건축 자재로 매각되었고, 경복궁에서 조선물산공진회를 열면서 전각 4,000여 칸이 헐렸으며, 1916년부터는 경복궁 앞을 가로막는 자리에 조선총독부 청사가 지어졌다. 1919년 3월 1일 서울 파고다공원 일대에서 시작된 만세 시위는 전국으로 번졌다. 경성부는 1936년 영등포 등 주변 지역을 편입해 면적이 약 134 km2로 늘었다.\n광복 이후 서울은 1946년 경기도에서 분리되어 특별시가 되었고, 1949년 《지방자치법》 시행으로 서울특별시가 되었다. 6.25 전쟁 중 1950년 6월 28일 북한군에 점령되었다가 9월 28일 국군과 유엔군이 되찾았다. 1951년 1월 4일 중공군의 공세로 정부가 다시 서울에서 철수했고, 국군은 3월 15일 한강을 건너 서울을 되찾았다. 전쟁으로 도시는 폐허가 되었다.",
+        "lang": "ko",
+        "wiki_title": "서울특별시",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Seoul",
+        "url": "https://en.wikipedia.org/wiki/Seoul",
+        "published": "2026-12-15",
+        "fetched_at": "2026-12-15",
+        "text": "Seoul, officially Seoul Special Metropolitan City, is the capital and largest city of South Korea, and the largest city in the whole of Korea. The broader Seoul Metropolitan Area, encompassing Seoul, Gyeonggi Province and Incheon, emerged as the world's sixth largest metropolitan economy in 2022, behind New York, Tokyo, Los Angeles, Paris, and London, and hosts more than half of South Korea's population. Although Seoul's population peaked at over 10 million, it has gradually decreased since 2014, standing at about 9.6 million residents as of 2024.\nSeoul's history traces back to 18 BC when it was founded by the people of Baekje, one of the Three Kingdoms of Korea. During the Joseon dynasty, Seoul was officially designated as the capital, surrounded by the Fortress Wall of Seoul. In the early 20th century, Seoul was occupied by the Empire of Japan, temporarily renamed \"Keijō\" (\"Gyeongseong\" in Korean). The Korean War brought fierce battles, with Seoul changing hands four times and leaving the city mostly in ruins. Nevertheless, the city has since undergone significant reconstruction and rapid urbanization.\nThe de facto administrative capital has gradually switched to the planned city of Sejong City, which opened in 2012 and is located about 121 kilometers further south. As of 2019, Sejong hosts 10 out of the South Korean government's 18 ministries. Despite this, the Constitutional Court of Korea declared in 2004 that Seoul must remain the national capital due to it being an \"unwritten constitutional custom\", unless otherwise changed by a nationwide referendum.\nSeoul was rated Asia's most livable city, with the second-highest quality of life globally according to Arcadis in 2015 and a GDP per capita (PPP) of approximately $40,000. 15 Fortune Global 500 companies, including industry giants such as Samsung, LG, and Hyundai, are headquartered in the Seoul Capital Area, which has major technology hubs, such as Gangnam and Digital Media City. Seoul is ranked seventh in the Global Power City Index and the Global Financial Centres Index, and is one of the five leading hosts of global conferences. The city has also hosted major events such as the 1986 Asian Games, the 1988 Summer Olympics, and the 2010 G20 Seoul summit, in addition to three matches at the 2002 FIFA World Cup.\nSeoul is geographically set in a mountainous and hilly terrain, with Bukhansan positioned on its northern edge. Within the Seoul Capital Area lie five UNESCO World Heritage Sites: Changdeokgung, Hwaseong Fortress, Jongmyo, Namhansanseong, and the Royal Tombs of the Joseon dynasty. Furthermore, Seoul has witnessed a surge in modern architectural development, with iconic landmarks including the N Seoul Tower, the 63 Building, the Lotte World Tower, the Dongdaemun Design Plaza, Lotte World, the Trade Tower, COEX, IFC Seoul, and Parc1. Seoul was named World Design Capital 2010 and has served as the national hub for the music, entertainment, and cultural industries that have propelled K-pop and the Korean Wave to international prominence.\n\nToponymy\n\nTraditionally, seoul (서울) has been a native Korean (as opposed to Sino-Korean) common noun simply meaning 'capital city.' The word seoul is believed to have descended from Seorabeol (서라벌; historically transliterated into the Hanja form 徐羅伐), which originally referred to Gyeongju, the capital of Silla.\nWiryeseong (위례성; 慰禮城), the capital settlement of Baekje, was located within the boundaries of modern-day Seoul. Seoul was also known by other various historical names, such as Bukhansan-gun (북한산군; 北漢山郡, during the Goguryeo era), Namcheon (남천; 南川, during the Silla era), Hanyang (한양; 漢陽, during the Northern and Southern States period), Namgyeong (남경; 南京, during the Goryeo era), and Hanseong (한성; 漢城, during the Joseon era). The word seoul was used colloquially to refer to the capital as early as the 17th century. Thus, the Joseon capital of Hanseong was widely referred to as the seoul. Due to its common usage, French missionaries called the Joseon capital Séoul (/se.ul/) in their writings, hence the common romanization Seoul in various languages today.\nUnder subsequent Japanese colonization, Hanseong was renamed Keijō (京城, literally 'capital city') by the Imperial authorities to prevent confusion with the hanja 漢 (a transliteration of a native Korean word 한; han; lit. 'great'), which may also refer to the Han people or the Han dynasty in Chinese and is associated with China in Japanese context. After World War II and the liberation of Korea, Seoul became the official name for the Korean capital. The Standard Korean Language Dictionary still acknowledges both common and proper noun definitions of seoul.\nUnlike most place names in Korea, as it is not a Sino-Korean word, Seoul has no inherently corresponding Hanja (Chinese characters used in the Korean language). Instead of phonetically transcribing Seoul to Chinese, in the Chinese-speaking world, Seoul was called Hànchéng (汉城; 漢城), which is the Chinese pronunciation of Hanseong. On 18 January 2005, the Seoul Metropolitan Government changed Seoul's official Chinese name from the historic Hànchéng to Shǒu'ěr (首尔; 首爾). Shǒu'ěr is a phono-semantic match incorporating both sound and meaning (through 首 meaning 'head', 'chief', 'first').\n\nHistory\n\nPrehistory\n\nThere is evidence of human habitation in the area now corresponding to Seoul from 30,000 to 40,000 years before the present. Around 4,000 B.C., people of the area lived in huts with lowered floors called umjip. There is evidence of the consumption of cooked grain and fish by 3,000 B.C. Around 1,500 B.C., communities began transitioning into the Bronze Age and farming at scale.\nDue to modern Seoul's significant urbanization, Amsa-dong Prehistoric Site is the only known major archaeological site in Seoul where Stone Age materials have been found, although such materials have also been found in minor sites throughout the city (and all around the surrounding Han River basin), often through rescue archaeology.\n\nSamhan and Baekje periods\n\nAround the collapse of Wiman Joseon (194–108 B.C.) in the northern part of Korea, numerous refugees went south to the Han River basin, which was then controlled by Jin (4th–2nd century B.C.). These diverse peoples brought with them culture and technology of the Chinese Warring States that accelerated the region's progress into the Iron Age.",
+        "lang": "en",
+        "wiki_title": "Seoul",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:KTX in Seoul 3.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/KTX_in_Seoul_3.jpg/1920px-KTX_in_Seoul_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/KTX_in_Seoul_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:KTX_in_Seoul_3.jpg",
+        "width": 3072,
+        "height": 2304,
+        "license": "CC0",
+        "artist": "Syced",
+        "caption": "KTX in Seoul",
+        "id": "P1"
+      },
+      {
+        "file": "File:August 2007, walking in Seoul 3.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/August_2007%2C_walking_in_Seoul_3.jpg/1920px-August_2007%2C_walking_in_Seoul_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/August_2007%2C_walking_in_Seoul_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:August_2007,_walking_in_Seoul_3.jpg",
+        "width": 3072,
+        "height": 2304,
+        "license": "CC0",
+        "artist": "Syced",
+        "caption": "August 2007, walking in Seoul",
+        "id": "P2"
+      },
+      {
+        "file": "File:August 2007, walking in Seoul 5.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/August_2007%2C_walking_in_Seoul_5.jpg/1920px-August_2007%2C_walking_in_Seoul_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/August_2007%2C_walking_in_Seoul_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:August_2007,_walking_in_Seoul_5.jpg",
+        "width": 3072,
+        "height": 2304,
+        "license": "CC0",
+        "artist": "Syced",
+        "caption": "August 2007, walking in Seoul",
+        "id": "P3"
+      },
+      {
+        "file": "File:August 2007, walking in Seoul 7.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/August_2007%2C_walking_in_Seoul_7.jpg/1920px-August_2007%2C_walking_in_Seoul_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/August_2007%2C_walking_in_Seoul_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:August_2007,_walking_in_Seoul_7.jpg",
+        "width": 3072,
+        "height": 2304,
+        "license": "CC0",
+        "artist": "Syced",
+        "caption": "August 2007, walking in Seoul",
+        "id": "P4"
+      },
+      {
+        "file": "File:August 2007, walking in Seoul 10.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/August_2007%2C_walking_in_Seoul_10.jpg/1920px-August_2007%2C_walking_in_Seoul_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/August_2007%2C_walking_in_Seoul_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:August_2007,_walking_in_Seoul_10.jpg",
+        "width": 3072,
+        "height": 2304,
+        "license": "CC0",
+        "artist": "Syced",
+        "caption": "August 2007, walking in Seoul",
+        "id": "P5"
+      },
+      {
+        "file": "File:August 2007, walking in Seoul 16.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/August_2007%2C_walking_in_Seoul_16.jpg/1920px-August_2007%2C_walking_in_Seoul_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/August_2007%2C_walking_in_Seoul_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:August_2007,_walking_in_Seoul_16.jpg",
+        "width": 3072,
+        "height": 2304,
+        "license": "CC0",
+        "artist": "Syced",
+        "caption": "August 2007, walking in Seoul",
+        "id": "P6"
+      },
+      {
+        "file": "File:August 2007, walking in Seoul 21.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/August_2007%2C_walking_in_Seoul_21.jpg/1920px-August_2007%2C_walking_in_Seoul_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/August_2007%2C_walking_in_Seoul_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:August_2007,_walking_in_Seoul_21.jpg",
+        "width": 3072,
+        "height": 2304,
+        "license": "CC0",
+        "artist": "Syced",
+        "caption": "August 2007, walking in Seoul",
+        "id": "P7"
+      },
+      {
+        "file": "File:August 2007, walking in Seoul 23.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/August_2007%2C_walking_in_Seoul_23.jpg/1920px-August_2007%2C_walking_in_Seoul_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/August_2007%2C_walking_in_Seoul_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:August_2007,_walking_in_Seoul_23.jpg",
+        "width": 3072,
+        "height": 2304,
+        "license": "CC0",
+        "artist": "Syced",
+        "caption": "August 2007, walking in Seoul",
+        "id": "P8"
+      },
+      {
+        "file": "File:August 2007, walking in Seoul 29.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/August_2007%2C_walking_in_Seoul_29.jpg/1920px-August_2007%2C_walking_in_Seoul_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/August_2007%2C_walking_in_Seoul_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:August_2007,_walking_in_Seoul_29.jpg",
+        "width": 2304,
+        "height": 3072,
+        "license": "CC0",
+        "artist": "Syced",
+        "caption": "August 2007, walking in Seoul",
+        "id": "P9"
+      },
+      {
+        "file": "File:August 2007, walking in Seoul 47.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/August_2007%2C_walking_in_Seoul_47.jpg/1920px-August_2007%2C_walking_in_Seoul_47.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/August_2007%2C_walking_in_Seoul_47.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:August_2007,_walking_in_Seoul_47.jpg",
+        "width": 3072,
+        "height": 2304,
+        "license": "CC0",
+        "artist": "Syced",
+        "caption": "August 2007, walking in Seoul",
+        "id": "P10"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-15T16:02:55Z"
+  }
+}

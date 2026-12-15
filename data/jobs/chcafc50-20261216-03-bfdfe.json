@@ -1,0 +1,380 @@
+{
+  "id": "chcafc50-20261216-03-bfdfe",
+  "channel": "도개",
+  "status": "NEEDS_REVIEW",
+  "created_at": "2026-12-15T16:03:43Z",
+  "topic": {
+    "title": "KTX",
+    "wiki_title": "KTX",
+    "category": "제조산업",
+    "source": "seed",
+    "angle": "숫자로 보면 얼마나 압도적인가",
+    "score": 0.6741,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.583,
+      "stimulus": 0.35,
+      "explore": 0.329
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.58(n=1) · 탐색 0.33 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.7301,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 0.583,
+        "stimulus": 0.35,
+        "explore": 0.329
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.58(n=1) · 탐색 0.33 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-15T16:03:43Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-15T16:03:43Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-15T16:03:54Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "NEEDS_REVIEW",
+      "at": "2026-12-15T16:04:43Z",
+      "note": "script: LLMValidationError: JSON 응답을 얻지 못했습니다: 시각 자료의 숫자 ['250']가 근거 자료에 없음"
+    }
+  ],
+  "attempts": {
+    "script": 1
+  },
+  "error": {
+    "stage": "script",
+    "class": "content_quality",
+    "message": "LLMValidationError: JSON 응답을 얻지 못했습니다: 시각 자료의 숫자 ['250']가 근거 자료에 없음",
+    "at": "2026-12-15T16:04:43Z"
+  },
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "surprising_fact",
+      "first_line": "KTX가 세계 5번째 고속철도라는 사실, 아셨나요?",
+      "screen_text": "세계 5번째 고속철도",
+      "title": "KTX, 세계 5번째 고속철도였던 이유",
+      "promise": "한국이 일본·프랑스 다음으로 고속철도를 가진 비결을 숫자로 보여드립니다.",
+      "evidence_quote": "세계 5번째, 아시아에서는 2번째로 개통된 고속철도 체계이다.",
+      "eval": {
+        "score": 1.0451,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.81,
+          "type_variety": 0.3
+        },
+        "experiment_bonus": 0.12
+      }
+    },
+    "candidates": [
+      {
+        "type": "surprising_fact",
+        "first_line": "KTX가 세계 5번째 고속철도라는 사실, 아셨나요?",
+        "screen_text": "세계 5번째 고속철도",
+        "title": "KTX, 세계 5번째 고속철도였던 이유",
+        "promise": "한국이 일본·프랑스 다음으로 고속철도를 가진 비결을 숫자로 보여드립니다.",
+        "evidence_quote": "세계 5번째, 아시아에서는 2번째로 개통된 고속철도 체계이다.",
+        "eval": {
+          "score": 1.0451,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.81,
+            "type_variety": 0.3
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "건설비 5.8조 원이 18.4조 원으로, 3배 넘게 늘었습니다",
+        "screen_text": "건설비 3.1배 증가",
+        "title": "KTX 건설비 5.8조→18.4조, 3배 폭증의 숨은 내역",
+        "promise": "단위비용 90% 폭등·노선변경·금융구조 변화가 어떻게 최종 청구서를 3배로 불렸는지 원단위까지 뜯어봅니다.",
+        "evidence_quote": "costs were estimated at 5.85 trillion South Korean won (₩) in 1988 prices... the budget for the entire project at ₩18,435.8 billion in 1998 prices.",
+        "eval": {
+          "score": 0.9325,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "서울-부산 4시간 10분이 2시간 16분으로 줄었습니다",
+        "screen_text": "1시간 54분 단축",
+        "title": "KTX가 줄인 시간, 숫자로 보면 이만큼",
+        "promise": "단순 이동시간 단축을 넘어 국가 물류·경제에 미친 압도적 차이를 계산해 드립니다.",
+        "evidence_quote": "기존 경부선으로 서울에서 부산까지 4시간 10분이 걸렸던 것에 비하여 2시간 15분에서 2시간 53분이면 부산에 도착할 수 있다.",
+        "eval": {
+          "score": 0.9071,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "problem_solution",
+        "first_line": "외환위기·설계변경·부실공사… 6년 공사가 12년 걸렸습니다",
+        "screen_text": "공기 2배 지연 원인",
+        "title": "KTX 개통 12년, 예정이던 6년에서 두 배 걸린 진짜 이유",
+        "promise": "단순 지연이 아닌, IMF·노선변경·기술선정 분쟁이 어떻게 공기와 예산을 바꿨는지 구조적으로 설명합니다.",
+        "evidence_quote": "결국 6년으로 예정되었던 공사 기간을 훨씬 넘겨, 한일 월드컵 이전에 완공하지 못하였고, 월드컵 이후 2년 정도 늦어져 12년의 공사 끝에 일부 구간이 2004년 4월 1일 개통되었다.",
+        "eval": {
+          "score": 0.9025,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 0.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "프랑스 TGV 기술로 시작해 독자 430km/h 열차까지 만들었습니다",
+        "screen_text": "기술이전→독자개발",
+        "title": "KTX, 남의 기술에서 세계 4번째 420km/h 국가로",
+        "promise": "도입 20년 만에 프랑스·일본·중국 다음으로 초고속 독자 모델을 낸 기술 축적 과정을 정리했습니다.",
+        "evidence_quote": "HEMU-430X, achieved 421.4 km/h (261.8 mph) in 2013, making South Korea the world's fourth country after Japan, France and China to develop a high-speed train running on conventional rail above 420 km/h (260 mph).",
+        "eval": {
+          "score": 0.8495,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "KTX 선로의 70%가 다리와 터널이라는 사실",
+        "screen_text": "다리·터널 70% 비중",
+        "title": "평지 없는 한국, KTX 선로 70%가 다리·터널인 이유",
+        "promise": "국토 지형이 강제한 설계 제약과 그로 인한 건설비·공기 증가의 실체를 숫자로 확인하세요.",
+        "evidence_quote": "Of the planned 411 km (255 mi) line, 152.73 km (94.90 mi) would be laid on bridges, and another 138.68 km (86.17 mi) in tunnels.",
+        "eval": {
+          "score": 0.8244,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": null,
+  "claims": [],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "surprising_fact"
+  },
+  "updated_at": "2026-12-15T16:04:43Z",
+  "pack": {
+    "topic": {
+      "title": "KTX",
+      "wiki_title": "KTX",
+      "category": "제조산업",
+      "source": "seed",
+      "angle": "숫자로 보면 얼마나 압도적인가",
+      "score": 0.6741,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.583,
+        "stimulus": 0.35,
+        "explore": 0.329
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.58(n=1) · 탐색 0.33 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.7301,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 0.583,
+          "stimulus": 0.35,
+          "explore": 0.329
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.58(n=1) · 탐색 0.33 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 한국고속철도",
+        "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B3%A0%EC%86%8D%EC%B2%A0%EB%8F%84",
+        "published": "2026-12-05",
+        "fetched_at": "2026-12-15",
+        "text": "KTX(Korea Train eXpress, 한국어: 한국고속철도)는 한국철도공사가 운영하는 고속철도 체계이자 최고 등급 열차로, 2004년 4월 1일에 개통되었다. 세계 5번째, 아시아에서는 2번째로 개통된 고속철도 체계이다.\n\n개요\n한국고속철도(KTX)는 대한민국의 고속철도 브랜드 중 하나이자 최고 등급 열차로, 2004년부터 운행하고 있다. 세계에서는 5번째로, 아시아에서는 2번째로 개통한 고속철도 체계이기도 하다.\n1세대 KTX 46편성, KTX-산천 37편성, KTX-이음 33편성, KTX-청룡 2편성이 운행되어 총 118편성이 운행되고 있다. 이 중 현재 생산되어 추가로 도입될 예정인 차량은 이음과 청룡이다.\n\n역사\n1989년 5월, 정부는 경부고속철도 건설 방침을 수립 결정하였고, 1990년 6월에는 전 노선이 결정되어 1992년 6월 30일 천안아산역 예정지에서 기공식이 거행되었다. 당초에는 유치 계획이 확정된 2002 한일 월드컵을 대비하는 목적도 있었다. 그러나 공사는 열차의 방식 결정, 열차 도입 국가 선정, 문화재 훼손 논란, 잦은 설계 변경, 부실 공사 의혹, 외환 위기 등 여러 가지 많은 위기에 봉착하였으며, 결국 6년으로 예정되었던 공사 기간을 훨씬 넘겨, 한일 월드컵 이전에 완공하지 못하였고, 월드컵 이후 2년 정도 늦어져 12년의 공사 끝에 일부 구간이 2004년 4월 1일 개통되었다.\n\n계획\n경부선은 대한민국 전체 철도 여객의 60% 이상을 수송하는 노선으로, 경제가 빠른 속도로 발전하기 시작한 1970년대부터 철도 용량 포화가 예측되어 왔다. 그리하여 이를 해결하기 위해 고속도로 확장 및 신설, 철도 노선 확충 등 몇 가지 제안이 나왔으며, 이 중 고속철도 건설이 가장 효율적이라는 결론을 내려 1980년대부터 정부 차원에서 경부고속철도가 추진되었다.\n\n차량 선정\n1991년 8월 26일, 정부는 프랑스와 독일, 일본에 고속철도 차량형식 선정을 위한 입찰제의요청서를 보냈다.\n1993년 8월, 이계익 교통부 장관은 공식발표를 통해 7월 접수된 제6차 수정입찰제의서에 대한 평가 결과 알스톰사가 우선협상대상국으로 선정되었다고 밝혔다. 평가 결과 알스톰사가 경제성·금융조건·계약조건·운영경험·사업일정 등에서 획기적으로 제의 내용을 개선해 지멘스사보다 우위를 차지하였다. 평가 분야 302개 세부항목 중 알스톰사는 143개 항목에서, 지멘스사는 기술과 기술이전 조건 등 105개 항목에서 우세를 보였으며 54개 항목에서는 양사가 동점이었다. 그리고 한 달 후인 9월, 프랑수아 미테랑 프랑스 대통령이 방한하고 이를 계기로 한불 간 산업기술협력협정이 체결되었다.\n이듬해 6월 14일, 박유광 한국고속철도건설공단 이사장과 피에르 빌저 영국·프랑스 합작 기업 GEC-알스톰그룹 회장은 대한상공회의소 12층 대회의실에서 약 21억 160만 달러 규모의 차량 도입 계약을 체결하였다. 이로써 프·독·일 3국에 입찰제의요청서를 보낸 지 3년 10개월만에 차량형식이 프랑스의 테제베로 최종 결정되었다. 고속철도공단은 연말부터 프랑스와 국내 업체들이 차량 제작을 위한 공동설계에 들어가, 이듬해 6월부터 국내업체들이 참여하는 가운데 차량 제작에 돌입, 2001년 9월까지 차량제작과 운행시스템 구축을 마친 후 2002년에 운행을 시작할 계획이라고 밝혔다.\n1998년 4월 19일 오전, 시제 차량 2호 20량이 마산항 4부두를 통해 국내에 들어왔다. 현대상선 소속 5만 5천톤급 아세안 코러스호가 프랑스 라팔리스항에서 싣고 왔으며, 이날 입항한 물량은 동력차 2량, 보조동력차 2량, 객차 16량, 부품 7백톤이었다. 이후 현대정공 창원공장으로 옮겨졌다.\n\n개통\n1992년 착공 이후 12년 만인 2004년 3월 30일, 개통식을 가졌다. 개통식은 상업운행 개시 하루 전에 이루어졌다. 서울역 광장에서 열린 이날 개통식에는 고건 대통령 권한대행 국무총리와 강동석 건교부 장관 및 각계 인사 1800여명이 참석한 가운데 거행되었다. 고건 대행은 치사에서 \"국민소득 2만달러 시대, 다 함께 잘사는 새로운 대한민국을 향해 나아가는 계기가 되기를 바란다\"며 \"생활과 산업 모두에서 고속철도가 주는 속도혁명의 다양한 혜택을 경험하게 될 것\"이라고 말했다.\n호남선은 2004년 4월 1일 경부고속철도와 함께 개통하였으나, 따로 고속선 건설을 하지 않았기 때문에 용산역에서 대전조차장역까지는 경부고속철도의 고속 신선을 공동으로 이용하고, 이후 기존의 호남선을 따라 광주역 또는 목포역까지 운행하였었다. 하지만 2015년 4월 2일 오송역에서 광주송정역까지 1단계 구간이 개통됨에 따라 용산역에서 오송역까지 경부고속선과 공용하다가 오송역 이후 호남고속선을 이용하여 광주송정역까지 내려오게 된다. 그리고 아직 2단계 구간이 건설되지 않았기 때문에 광주송정역에서 목포역까지는 그대로 기존 호남선을 이용한다. 2016년 12월 9일부터는 오송역 ~ 익산역 구간을 호남고속선이 아닌 기존의 호남선을 경유하여 운행하는 열차가 1일 왕복 9회 운행하고 있으며 각각 목포행, 익산행, 전주행, 여수엑스포행으로 운행된다. 경부고속철도로는 기존 경부선으로 서울에서 부산까지 4시간 10분이 걸렸던 것에 비하여 2시간 15분에서 2시간 53분이면 부산에 도착할 수 있다.\n\n확장\n\n2002년 6월 건설이 시작된 대구, 경주, 울산, 부산을 잇는 제2단계 건설 구간이 2010년 10월 28일에 완공되었다. 원래는 서울, 대전, 대구 시가지를 지나는 구간은 지하화하여 서울과 부산을 1시간 56분에 연결하려 하였으나, 건설자금 부담이 극심하여 대전과 대구의 시내구간 지하화는 백지화하고, 그 대신 기존 경부선 노선 옆으로 신선을 건설하는 것으로 계획이 변경되었다. 경부고속철도 2단계 구간이 완공됨에 따라 대전, 대구 시내 구간을 제외한 전 구간이 고속화되어 서울과 부산을 기존 2시간 40분에서 22분 단축된 2시간 18분에 주파하게 되었다. 호남선은 용산에서 광주송정까지는 약 1시간 31분에서 약 2시간 37분, 목포까지는 약 2시간 15분에서 약 3시간 15분 사이로 주파한다.\n2010년 12월 15일 경전선 복선 전철이 개통됨에 따라 서울역에서 동대구역까지 경부고속선을 이용하고, 동대구역에서 밀양역까지 경부선을 이용하며, 이후 진영역, 창원중앙역, 창원역, 마산역에 정차하는 경전선 KTX의 운행이 시작되었고, 2012년 12월 5일부터 일부 열차가 진주역까지 연장 운행하고 있다. 평균 소요 시간은 3시간에서 3시간 30분 정도이며, KTX 열차와 KTX-산천 열차가 운행중이다. 2011년 10월 10일 전라선 KTX 복선 전철이 개통, 용산역에서 여수엑스포역 구간에 고속철도가 운행하기 시작하였다. 2016년 12월 9일 기준으로 1일 왕복 28회 운행하고, 4개 열차가 기존의 호남선을 경유하여 운행한다. 12개 열차가 KTX로, 나머지 16개 열차가 KTX-산천으로 편성되며, 이 중 상행 6회, 하행 4회의 열차는 호남선 KTX-산천과 결합하여 운행한다. 오송역은 2012년 10월까지 전 열차가 통과하기도 하였다. 용산역에서 오송역까지 경부고속선을 공용으로 이용하고, 오송역에서 익산역까지 호남고속선 또는 기존의 호남선을 이용하고, 익산역에서 여수엑스포역까지 전라선을 이용하여 평균 2시간 40분에서 3시간 40분이 걸린다.\n2013년 1월 1일부터는 경부선 구포 경유 KTX와 경전선 KTX 중 102·203·110·105열차가 경산역에 정차하고 있다. 2014년 6월 30일부터 2018년 3월 23일까지는 전체 열차중 왕복 20회가 인천국제공항역까지 연장 운행하였다. 이렇게 되어 부산, 영남, 호남 지역에서 환승하지 않고 인천국제공항까지 갈 수 있게 되었다. 이와 함께 인천광역시에서도 KTX를 이용할 수 있게 되었다. 그러나 적자로 인해 2018년에 결국 폐지되었다. 2015년 4월 2일부터는 동해선 복선 전철의 개통으로 경부고속철도가 포항역까지 운행하는 노선이 운행하고 있다. 또한 호남고속선이 개통함에 따라 서대전역을 경유하는 노선도 신설되었으며 목포역 종착 열차, 서대전역 종착 열차, 여수엑스포역 종착 열차, 익산역 종착 열차, 전주역 종착 열차 등으로 다양하다. 그리고 김제역, 장성역, 광주역, 함안역의 KTX 여객 취급이 폐지되었다. 또한 같은 해 8월 1일부터는 경부고속철도 중 대전, 대구 도심 구간이 완공되어 평균 소요시간이 약 5분 단축되었다.\n2016년 12월 9일부터는 서울역에는 경부고속철도 계통만, 용산역에는 호남고속철도 계통만 정차하는 기존의 형태를 바꾸어 일부 경부고속철도 열차가 용산역에서 시종착하고, 일부 호남고속철도 열차가 서울역과 용산역에 모두 정차하게 되었다. 그리고 최소정차편성인 서울-대전-동대구-부산이 생기면서 2시간 16분으로 줄어들었다. 2017년 12월 22일에 서울역, 청량리역, 상봉역에서 강릉역으로 가는 강릉선 KTX가 개통되었다. 2018년 동계 올림픽과 2018년 동계 패럴림픽이 열리는 기간에는 인천공항2터미널역에서 출발하는 KTX를 이용할 수 있었다.\n2018년 4월 1일에는 인천국제공항행 KTX 운행이 폐지되었다. 2019년 9월 16일부터 김제역, 장성역의 KTX정차가 재개되었다. 2020년 3월 2일부터는 강릉선 KTX 강릉역과 영동선 동해역을 연결하는 남강릉~안인 구간이 개통하였다. 2021년 1월 5일부터 KTX-이음 열차가 중앙선 청량리역 ~ 안동역구간에 투입됨에 따라 중앙선에도 KTX가 본격적으로 운행이 시작되었다. 같은 해 12월 31일부터 중부내륙선의 1단계 구간 개통으로 부발역, 가남역, 감곡장호원역, 앙성온천역, 충주역등 총 5개역에 KTX-이음열차가 정차하기 시작하였다.\n2022년 3월 31일부터 경부선상의 서대구역이 운영을 개시하게 되면서 신동연결선~대구북연결선 간 KTX의 운행이 재개된다. 같은 해 7월 31일부터 중앙선 덕소역에 KTX-이음이 정차하기 시작한다. 2023년 12월 28일부터 중부내륙선 KTX-이음이 경강선 판교로 연장 운행되기 시작했으며, 다음날인 12월 29일부터 경부선 물금역에 KTX가 추가 정차하기 시작했다. 또한 중앙선 KTX-이음이 서울역으로 연장 운행됨과 동시에 왕복 1회 증설 및 경강선 KTX-이음과 복합 연결 운행하기 시작한다. 2024년 5월 1일부터 KTX-청룡 열차가 운행을 시작하였으며, 그해 12월 20일부터 KTX-이음이 동해선 부전역로 왕복 6회 연장 운행되기 시작했다.\n현재 경부고속철도는 경기도 고양시 덕양구의 경의선 행신역에 차량기지를 두고, 서울역에서 기존 경부선을 따라 서울 시내를 빠져나와 고속 신선을 타고 광명역, 천안아산역, 오송역을 거쳐, 대전광역시에서 기존 경부선으로 내려와 대전역을 거쳐서 고속 신선을 타고 김천(구미)역을 지나 대구광역시에서 기존 경부선으로 내려와 동대구역을 거쳐 또 다시 고속 신선을 타고 경주역, 울산역을 거쳐 종착역인 부산역까지 운행된다. 2010년 11월 1일부터는 일부 시간대에 한해 서울역 - 대전역 구간을 기존의 경부선을 이용하여 운행하는 고속철도가 하루 왕복 4회씩 운행을 시작하였다. 대부분 열차는 서울역에서 착발하며, 일부 열차는 영등포와 수원을 정차하여 곧바로 대전역으로 향한다.\n\n노선\n\n정차역\n필수정차역은 굵은 글씨로 표시하였다.\n\n경부고속선: 행신 - 서울 - 광명 - 천안아산 - 오송 - 대전 - 김천(구미) - 서대구 - 동대구 - 경주 - 울산 - 부산\n수서발 경부고속선: 수서 - 동탄 - 평택지제 - 천안아산 - 오송 - 대전 - 김천(구미) - 서대구 - 동대구 - 경주 - 울산 - 부산\n경부선 수원 경유: 서울 - 영등포 - 수원 - 대전 - 김천(구미) - 동대구 - 경주 - 울산 - 부산\n경부선 구포 경유: 행신 - 서울 - 광명 - 천안아산 - 오송 - 대전 - 김천(구미) - 서대구 - 동대구 - 경산 - 밀양 - 물금 - 구포 - 부산\n호남고속선: 행신 - 서울 - 용산 - 영등포 - 광명 - 천안아산 - 오송 - 공주 - 익산 - 정읍 - 광주송정 - 나주 - 목포\n호남선 서대전 경유: 행신 - 서울 - 용산 - 광명 - 천안아산 - 오송 - 서대전 - 계룡 - 논산 - 익산 - 김제 - 정읍 - 장성 - 광주송정 - 나주 - 목포\n수서발 호남선 서대전 경유: 수서 - 동탄 - 평택지제 - 천안아산 - 오송 - 서대전 - 계룡 - 논산 - 익산 - 김제 - 정읍 - 장성 - 광주송정 - 나주 - 목포\n동해선: 행신 - 서울 - 광명 - 천안아산 - 오송 - 대전 - 김천(구미) - 동대구 - 포항\n동해선: 부전 - 태화강 - 경주 - 포항 - 영덕 - 울진 - 삼척 - 동해 - 묵호 - 정동진 -강릉\n경전선: 행신 - 서울 - 광명 - 천안아산 - 오송 - 대전 - 김천(구미) - 서대구 - 동대구 -경산 - 밀양 - 진영 - 창원중앙 - 창원 - 마산 - 진주\n전라선  호남고속선 경유 : 행신 - 서울 - 용산 - 영등포 - 광명 - 천안아산 - 오송 - 공주 - 익산 - 전주 - 남원 - 곡성 - 구례구 - 순천 - 여천 - 여수엑스포\n전라선 서대전 경유: 행신 - 서울 - 용산 - 광명 - 천안아산 - 오송 - 서대전 - 계룡 - 논산 - 익산 - 전주 - 남원 - 곡성 - 구례구 - 순천 - 여천 - 여수엑스포\n",
+        "lang": "ko",
+        "wiki_title": "한국고속철도",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — KTX",
+        "url": "https://en.wikipedia.org/wiki/KTX",
+        "published": "2026-12-15",
+        "fetched_at": "2026-12-15",
+        "text": "KTX (Korea Train eXpress, Korean: 한국고속철도) is the first high-speed rail system in South Korea, and is operated by Korail. Construction began on the high-speed line from Seoul to Busan in 1992. KTX services were launched on April 1, 2004.\nThe KTX services now radiate from Seoul and Suseo stations toward destinations across the nation, except for Jungbunaeryuk Line services which depart from Pangyo.\nThe current maximum operating speed for trains in regular service is 305 km/h (190 mph), though the infrastructure is designed for 350 km/h (217 mph).\nThe initial rolling stock was based on Alstom's TGV Réseau, and was partly built in Korea. The domestically developed HSR-350x, which achieved 352.4 km/h (219.0 mph) in tests, resulted in a second type of high-speed trains now operated by Korail, the KTX-Sancheon, which entered into commercial service in 2010.\nThe next generation experimental electric multiple unit prototype, HEMU-430X, achieved 421.4 km/h (261.8 mph) in 2013, making South Korea the world's fourth country after Japan, France and China to develop a high-speed train running on conventional rail above 420 km/h (260 mph). It was further developed into commercialized variants, namely KTX-Eum and KTX-Cheongryong, with respective maximum service speeds of 260 km/h (160 mph) and 320 km/h (200 mph), which entered into KTX services in 2021 and 2024, respectively.\n\nHistory\n\nInitial planning\nThe Seoul–Busan axis is Korea's main traffic corridor. In 1982, it represented 65.8% of South Korea's population, a number that grew to 73.3% by 1995, along with 70% of freight traffic and 66% of passenger traffic. With both the Gyeongbu Expressway and Korail's Gyeongbu Line congested as of the late 1970s, the government saw the pressing need for another form of transportation.\nThe first proposals for a second Seoul–Busan railway line originated from a study prepared between 1972 and 1974 by experts from France's SNCF and the Japan Railway Technical Service on a request from the IBRD. A more detailed 1978–1981 study by KAIST, focusing on the needs of freight transport, also concluded that separating long-distance passenger traffic on a high-speed passenger railway would be advisable, and it was adopted in the following Korean Five Year Plan.\nDuring the subsequent years, several feasibility studies were conducted for a high-speed line that aimed to reduce the travel time between Seoul and Busan to just 1 hour and 30 minutes. These studies yielded positive results. In 1989, after receiving the green light for the project, the necessary institutions were established to oversee its preparation. These institutions included the Gyeongbu High-Speed Electric Railway & New International Airport Committee and the High-Speed Electric Railway Planning Department, which was later renamed the HSR Project Planning Board. By 1990, the planned travel time between Seoul and Busan had been reduced to 1 hour and 51 minutes, and the project was scheduled to be completed by August 1998. and costs were estimated at 5.85 trillion South Korean won (₩) in 1988 prices, 4.6 trillion of which were to be spent on infrastructure, the remainder on rolling stock.\nAs planning progressed, the Korea High-Speed Rail Construction Authority (KHSRCA) was established in March 1992 as a separate body with its own budget responsible for the project. In the 1993 reappraisal of the project, the completion date was pushed back to May 2002, and cost estimates grew to ₩10.74 trillion. 82% of the cost increase was due to a 90% increase in unit costs in the construction sector, mostly labor costs but also material costs, and the remainder due to alignment changes. To finance the project, the option of a build-operate-transfer (BOT) franchise was rejected as too risky. Funding included direct government grants (35%), government (10%) and foreign (18%) loans, domestic bond sales (31%) and private capital (6%).\n\nConstruction of Gyeongbu high-speed line\n\nStart of construction\n\nKHSRCA started construction of the Seoul–Busan Gyeongbu high-speed railway (Gyeongbu HSR) on June 30, 1992, on the 57 km (35 mi) long section from Cheonan to Daejeon, which was intended for use as test track.\nConstruction started before the choice of the main technology supplier; thus, alignment design was set out to be compatible with all choices. Of the planned 411 km (255 mi) line, 152.73 km (94.90 mi) would be laid on bridges, and another 138.68 km (86.17 mi) in tunnels. However, plans were changed repeatedly, in particular those for city sections, following disputes with local governments, while construction work suffered from early quality problems. Planned operating speed was also reduced from 350 km/h (217 mph) to the 300 km/h (186 mph) maximum of high-speed trains on the market. Three competitors bid for the supply of the core system, which included the rolling stock, catenary and signalling: consortia led by GEC-Alsthom, today Alstom, one of the builders of France's TGV trains; Siemens, one of the builders of Germany's ICE trains; and Mitsubishi Heavy Industries, one of the builders of Japan's Shinkansen trains. In 1994, the alliance of GEC-Alsthom and its Korean subsidiary Eukorail were chosen as winner.\nThe technology was almost identical to that found on the high-speed lines of France's TGV system. Track-related design specifications included a design speed of 350 km/h (217 mph) and standard gauge.\n\nPhase 1: Seoul–Daegu segment and conventional line upgrades\n\nFollowing the 1997 Asian financial crisis, the government decided to realise the Gyeongbu HSR in two phases. In the first phase, two-thirds of the high-speed line between the southwestern suburbs of Seoul and Daegu would be finished by 2004, with trains travelling along the parallel conventional line along the rest of the Seoul–Busan route. The upgrade and electrification of these sections of the Gyeongbu Line was added to the project, and the upgrade and electrification of the Honam Line from Daejeon to Mokpo, providing a second route for KTX services. The budget for the first phase was set at ₩12,737.7 billion, that for the entire project at ₩18,435.8 billion in 1998 prices. While the share of government contributions remained unchanged, the share of foreign loans, domestic bond sales and private capital changed to 24%, 29%, and 2%.\n",
+        "lang": "en",
+        "wiki_title": "KTX",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Korean KTX.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Korean_KTX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Korean_KTX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Korean_KTX.jpg",
+        "width": 1280,
+        "height": 853,
+        "license": "CC0",
+        "artist": "zheng2088",
+        "caption": "Korea Train Express Rail. South Korea, France, China and Japan, are the only country that has developed high-speed rail vehicles with its technology over 400 km",
+        "id": "P1"
+      },
+      {
+        "file": "File:KTX in Seoul.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/KTX_in_Seoul.jpg/1920px-KTX_in_Seoul.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/KTX_in_Seoul.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:KTX_in_Seoul.jpg",
+        "width": 3072,
+        "height": 2304,
+        "license": "CC0",
+        "artist": "Syced",
+        "caption": "KTX in Seoul",
+        "id": "P2"
+      },
+      {
+        "file": "File:KTX in Seoul 2.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/KTX_in_Seoul_2.jpg/1920px-KTX_in_Seoul_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/KTX_in_Seoul_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:KTX_in_Seoul_2.jpg",
+        "width": 3072,
+        "height": 2304,
+        "license": "CC0",
+        "artist": "Syced",
+        "caption": "KTX in Seoul",
+        "id": "P3"
+      },
+      {
+        "file": "File:KTX in Seoul 3.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/KTX_in_Seoul_3.jpg/1920px-KTX_in_Seoul_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/KTX_in_Seoul_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:KTX_in_Seoul_3.jpg",
+        "width": 3072,
+        "height": 2304,
+        "license": "CC0",
+        "artist": "Syced",
+        "caption": "KTX in Seoul",
+        "id": "P4"
+      },
+      {
+        "file": "File:Train toilet onboard Korea Train Express KTX.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Train_toilet_onboard_Korea_Train_Express_KTX.jpg/1920px-Train_toilet_onboard_Korea_Train_Express_KTX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Train_toilet_onboard_Korea_Train_Express_KTX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Train_toilet_onboard_Korea_Train_Express_KTX.jpg",
+        "width": 2592,
+        "height": 1944,
+        "license": "CC BY 3.0",
+        "artist": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+        "caption": "Train toilet. Lavatory onboard Korea Train Express (KTX) in South Korea.)",
+        "id": "P5"
+      },
+      {
+        "file": "File:KTX(구 SRT) 연결한 모습.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/KTX%28%EA%B5%AC_SRT%29_%EC%97%B0%EA%B2%B0%ED%95%9C_%EB%AA%A8%EC%8A%B5.jpg/1920px-KTX%28%EA%B5%AC_SRT%29_%EC%97%B0%EA%B2%B0%ED%95%9C_%EB%AA%A8%EC%8A%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/KTX%28%EA%B5%AC_SRT%29_%EC%97%B0%EA%B2%B0%ED%95%9C_%EB%AA%A8%EC%8A%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:KTX(%EA%B5%AC_SRT)_%EC%97%B0%EA%B2%B0%ED%95%9C_%EB%AA%A8%EC%8A%B5.jpg",
+        "width": 4000,
+        "height": 3000,
+        "license": "CC BY 3.0",
+        "artist": "블루라인",
+        "caption": "서울역 촬영",
+        "id": "P6"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-15T16:03:43Z"
+  }
+}

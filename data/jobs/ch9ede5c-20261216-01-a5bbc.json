@@ -1,0 +1,652 @@
+{
+  "id": "ch9ede5c-20261216-01-a5bbc",
+  "channel": "웃짬",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-15T16:04:57Z",
+  "topic": {
+    "title": "잃어버린 10년 (일본)",
+    "wiki_title": "잃어버린 10년 (일본)",
+    "category": "경제사",
+    "source": "seed",
+    "angle": "어떤 조건이면 다시 벌어질 수 있나(조건부로)",
+    "score": 0.762,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 0.974,
+      "evidence": 0.6,
+      "performance": 1.546,
+      "stimulus": 0.35,
+      "explore": 0.268
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 0.97 · 근거 0.60 · 성과prior 1.55(n=3) · 탐색 0.27 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.818,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.974,
+        "evidence": 1.0,
+        "performance": 1.546,
+        "stimulus": 0.35,
+        "explore": 0.268
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.97 · 근거 1.00 · 성과prior 1.55(n=3) · 탐색 0.27 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-15T16:04:57Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-15T16:04:57Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-15T16:05:03Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-15T16:05:11Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "surprising_fact",
+      "first_line": "금리 0%인데 기업은 투자를 포기했습니다",
+      "screen_text": "제로금리에도 투자 안 함",
+      "title": "돈이 남아도는데 기업이 투자 안 한 '제로금리의 역설'",
+      "evidence_quote": "Japanese companies began to cut wages, research and development, and other investments, opting to hold onto cash instead... a nominal rate of 0% effectively meant a positive real rate due to the increasing value of cash.",
+      "promise": "디플레 하에서 '현금이 수익 자산'이 되자 벌어진 투자 기피의 메커니즘",
+      "eval": {
+        "score": 1.0222,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 0.5,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.88,
+          "type_variety": 0.3
+        },
+        "experiment_bonus": 0.12
+      }
+    },
+    "candidates": [
+      {
+        "type": "surprising_fact",
+        "first_line": "금리 0%인데 기업은 투자를 포기했습니다",
+        "screen_text": "제로금리에도 투자 안 함",
+        "title": "돈이 남아도는데 기업이 투자 안 한 '제로금리의 역설'",
+        "evidence_quote": "Japanese companies began to cut wages, research and development, and other investments, opting to hold onto cash instead... a nominal rate of 0% effectively meant a positive real rate due to the increasing value of cash.",
+        "promise": "디플레 하에서 '현금이 수익 자산'이 되자 벌어진 투자 기피의 메커니즘",
+        "eval": {
+          "score": 1.0222,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.88,
+            "type_variety": 0.3
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "세계 1위 기업 32개가 단 1개로 줄었습니다",
+        "screen_text": "세계 1위 32→1개",
+        "title": "일본 기업 세계 지배력, 30년 만에 붕괴된 이유",
+        "promise": "1989년 시가총액 상위 50위 중 32개를 차지했던 일본 기업이 1개만 남은 과정",
+        "evidence_quote": "In 1989, of the world's top 50 companies by market capitalization, 32 were Japanese; by 2018, only 1 such company (Toyota) remains in the top 50.",
+        "eval": {
+          "score": 0.9882,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.88,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "명목 GDP가 30년 만에 2200조 원 증발했습니다",
+        "screen_text": "GDP 2200조 감소",
+        "title": "일본 경제 30년, 2200조 원이 사라졌다",
+        "promise": "버블 붕괴 후 일본 경제 규모가 어떻게 쪼그라들었는지 숫자로 확인합니다",
+        "evidence_quote": "the country's nominal GDP fell from $5.55 trillion to $4.27 trillion",
+        "eval": {
+          "score": 0.9838,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.84,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "미국은 정반대 정책으로 2년 만에 탈출했습니다",
+        "screen_text": "미일 정책 비교",
+        "title": "같은 버블 붕괴, 미국은 2년 일본은 30년 걸린 이유",
+        "evidence_quote": "미국은 버블경제가 무너졌을 때 이때의 일본과 반대의 정책을 펼쳐 빨리 극복할 수 있었다.",
+        "promise": "자산 버블 붕괴 직후 미국과 일본이 선택한 정반대 해법과 그 결과의 차이",
+        "eval": {
+          "score": 0.9592,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "실질 임금 13% 떨어질 때 현금 가치는 올랐습니다",
+        "screen_text": "임금 하락 vs 현금 가치",
+        "title": "디플레 30년, 월급쟁이만 손해 본 구조적 이유",
+        "promise": "물가 하락기에 현금 보유자와 임금 생활자 사이 발생한 결정적 격차",
+        "evidence_quote": "From their peak in 1997, real wages fell around 13% by 2013... Under deflation, the value of cash increases as time passes.",
+        "eval": {
+          "score": 0.9361,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "problem_solution",
+        "first_line": "좀비 기업을 살리느라 10년을 허비했습니다",
+        "screen_text": "좀비 기업 연명 10년",
+        "title": "부실 은행·기업 정리 늦어진 '정책 실패'의 대가",
+        "evidence_quote": "zombie banks... kept injecting new funds into unprofitable 'zombie firms' to keep them afloat... Japan's economy did not begin to recover until this practice had ended.",
+        "promise": "손실 인정을 미루고 부실 기업에 자금을 퍼부은 '좀비화'가 장기 불황을 연장한 과정",
+        "eval": {
+          "score": 0.9074,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "일본 '잃어버린 10년' 투자 포기 메커니즘",
+    "target_seconds": 35,
+    "category": "경제사",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "금리 0%인데 기업은 투자를 포기했습니다",
+        "visual": {
+          "type": "stat",
+          "big": "0%",
+          "small": "명목 금리 수준"
+        },
+        "claims": [
+          {
+            "text": "일본의 명목 금리가 0% 수준까지 내려갔다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "10년 넘게 0%의 성장률을 기록하였다"
+          }
+        ]
+      },
+      {
+        "narration": "디플레가 지속되자 현금 가치가 매년 상승했습니다",
+        "visual": {
+          "type": "chart",
+          "indicator": "inflation",
+          "countries": [
+            "JPN"
+          ],
+          "from": 1995,
+          "to": 2010
+        },
+        "claims": [
+          {
+            "text": "디플레 하에서 현금의 실질 구매력이 증가했다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "Under deflation, the value of cash increases as time passes"
+          }
+        ]
+      },
+      {
+        "narration": "기업은 투자보다 현금 보유가 더 유리하다고 판단했습니다",
+        "visual": {
+          "type": "steps",
+          "title": "투자 기피 메커니즘",
+          "items": [
+            "디플레 지속",
+            "현금 실질 수익↑",
+            "투자 기대 수익↓",
+            "현금 보유 선택"
+          ]
+        },
+        "claims": [
+          {
+            "text": "명목 금리 0%라도 디플레면 실질 금리는 양수가 된다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "a nominal rate of 0% effectively meant a positive real rate due to the increasing value of cash",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      },
+      {
+        "narration": "그 결과 임금·연구개발·설비 투자가 모두 줄었습니다",
+        "visual": {
+          "type": "compare",
+          "title": "기업 행동 변화",
+          "a": {
+            "label": "투자·임금",
+            "value": 1
+          },
+          "b": {
+            "label": "현금 보유",
+            "value": 2
+          },
+          "unit": "상대적 비중"
+        },
+        "claims": [
+          {
+            "text": "일본 기업들은 임금, 연구개발, 기타 투자를 줄이고 현금을 보유했다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "Japanese companies began to cut wages, research and development, and other investments, opting to hold onto cash instead"
+          }
+        ]
+      },
+      {
+        "narration": "잠재 성장률 저하와 경쟁력 약화로 이어졌습니다",
+        "visual": {
+          "type": "chart",
+          "indicator": "gdp_growth",
+          "countries": [
+            "JPN",
+            "USA",
+            "DEU"
+          ],
+          "from": 1991,
+          "to": 2003
+        },
+        "claims": [
+          {
+            "text": "1991~2003년 일본 실질 GDP 성장률은 연 1.14%에 그쳤다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "From 1991 to 2003, the Japanese economy, as measured by GDP, grew only 1.14% annually"
+          },
+          {
+            "text": "장기 디플레는 경제의 잠재 성장률을 점진적으로 낮춘다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "gradually diminished the competitiveness of the economy and the potential growth rate of the country",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "일본의 명목 금리가 0% 수준까지 내려갔다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 버블 붕괴",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%B2%84%EB%B8%94_%EB%B6%95%EA%B4%B4",
+        "published": "2026-11-05",
+        "checked_at": "2026-12-15",
+        "quote": "10년 넘게 0%의 성장률을 기록하였다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "디플레 하에서 현금의 실질 구매력이 증가했다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Lost Decades",
+        "source_url": "https://en.wikipedia.org/wiki/Lost_Decades",
+        "published": "2026-12-10",
+        "checked_at": "2026-12-15",
+        "quote": "Under deflation, the value of cash increases as time passes",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "명목 금리 0%라도 디플레면 실질 금리는 양수가 된다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Lost Decades",
+        "source_url": "https://en.wikipedia.org/wiki/Lost_Decades",
+        "published": "2026-12-10",
+        "checked_at": "2026-12-15",
+        "quote": "a nominal rate of 0% effectively meant a positive real rate due to the increasing value of cash",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 3,
+        "text": "일본 기업들은 임금, 연구개발, 기타 투자를 줄이고 현금을 보유했다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Lost Decades",
+        "source_url": "https://en.wikipedia.org/wiki/Lost_Decades",
+        "published": "2026-12-10",
+        "checked_at": "2026-12-15",
+        "quote": "Japanese companies began to cut wages, research and development, and other investments, opting to hold onto cash instead",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 4,
+        "text": "1991~2003년 일본 실질 GDP 성장률은 연 1.14%에 그쳤다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Lost Decades",
+        "source_url": "https://en.wikipedia.org/wiki/Lost_Decades",
+        "published": "2026-12-10",
+        "checked_at": "2026-12-15",
+        "quote": "From 1991 to 2003, the Japanese economy, as measured by GDP, grew only 1.14% annually",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 4,
+        "text": "장기 디플레는 경제의 잠재 성장률을 점진적으로 낮춘다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Lost Decades",
+        "source_url": "https://en.wikipedia.org/wiki/Lost_Decades",
+        "published": "2026-12-10",
+        "checked_at": "2026-12-15",
+        "quote": "gradually diminished the competitiveness of the economy and the potential growth rate of the country",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 131,
+      "est_seconds": 24.3,
+      "scenes": 5,
+      "avg_new_tokens_per_scene": 6.2,
+      "max_scene_similarity": 0.21,
+      "visual_mix": {
+        "stat": 1,
+        "chart": 2,
+        "compare": 1,
+        "steps": 1
+      },
+      "target_seconds_declared": 35
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "일본의 명목 금리가 0% 수준까지 내려갔다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 버블 붕괴",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%B2%84%EB%B8%94_%EB%B6%95%EA%B4%B4",
+      "published": "2026-11-05",
+      "checked_at": "2026-12-15",
+      "quote": "10년 넘게 0%의 성장률을 기록하였다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "디플레 하에서 현금의 실질 구매력이 증가했다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Lost Decades",
+      "source_url": "https://en.wikipedia.org/wiki/Lost_Decades",
+      "published": "2026-12-10",
+      "checked_at": "2026-12-15",
+      "quote": "Under deflation, the value of cash increases as time passes",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "명목 금리 0%라도 디플레면 실질 금리는 양수가 된다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Lost Decades",
+      "source_url": "https://en.wikipedia.org/wiki/Lost_Decades",
+      "published": "2026-12-10",
+      "checked_at": "2026-12-15",
+      "quote": "a nominal rate of 0% effectively meant a positive real rate due to the increasing value of cash",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 3,
+      "text": "일본 기업들은 임금, 연구개발, 기타 투자를 줄이고 현금을 보유했다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Lost Decades",
+      "source_url": "https://en.wikipedia.org/wiki/Lost_Decades",
+      "published": "2026-12-10",
+      "checked_at": "2026-12-15",
+      "quote": "Japanese companies began to cut wages, research and development, and other investments, opting to hold onto cash instead",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 4,
+      "text": "1991~2003년 일본 실질 GDP 성장률은 연 1.14%에 그쳤다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Lost Decades",
+      "source_url": "https://en.wikipedia.org/wiki/Lost_Decades",
+      "published": "2026-12-10",
+      "checked_at": "2026-12-15",
+      "quote": "From 1991 to 2003, the Japanese economy, as measured by GDP, grew only 1.14% annually",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 4,
+      "text": "장기 디플레는 경제의 잠재 성장률을 점진적으로 낮춘다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Lost Decades",
+      "source_url": "https://en.wikipedia.org/wiki/Lost_Decades",
+      "published": "2026-12-10",
+      "checked_at": "2026-12-15",
+      "quote": "gradually diminished the competitiveness of the economy and the potential growth rate of the country",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "surprising_fact"
+  },
+  "updated_at": "2026-12-15T16:05:11Z",
+  "pack": {
+    "topic": {
+      "title": "잃어버린 10년 (일본)",
+      "wiki_title": "잃어버린 10년 (일본)",
+      "category": "경제사",
+      "source": "seed",
+      "angle": "어떤 조건이면 다시 벌어질 수 있나(조건부로)",
+      "score": 0.762,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.974,
+        "evidence": 0.6,
+        "performance": 1.546,
+        "stimulus": 0.35,
+        "explore": 0.268
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.97 · 근거 0.60 · 성과prior 1.55(n=3) · 탐색 0.27 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.818,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 0.974,
+          "evidence": 1.0,
+          "performance": 1.546,
+          "stimulus": 0.35,
+          "explore": 0.268
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 0.97 · 근거 1.00 · 성과prior 1.55(n=3) · 탐색 0.27 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 버블 붕괴",
+        "url": "https://ko.wikipedia.org/wiki/%EB%B2%84%EB%B8%94_%EB%B6%95%EA%B4%B4",
+        "published": "2026-11-05",
+        "fetched_at": "2026-12-15",
+        "text": "버블 붕괴(일본어: バブル崩壊 (ほうかい) 바부루호카이[*])는 일본의 거품 경제가 1990년대 초반에 종료된 것을 의미한다. 그 뒤에 이어진 불황을 연도에 따라 잃어버린 10년, 잃어버린 20년, 잃어버린 30년 등으로 부르고 있다.\n통상의 경기변동처럼 약 5년을 주기로 호경기와 불경기가 교차하는 숏텀디플레이션과 5년 이상 최대 30년 이상 지속되는 불경기를 롱텀디플레이션이리고 명명하고 그 대책을 따로이 세워야 한다.즉 이제는 롱텀 디플레이션 전쟁을 치뤄야 한다. 그 당시 즉 일본의 롱텀디플레이션 초기 진입시기인, 1990년 주식 가격과 부동산 가격 급락으로 수많은 기업과 은행이 도산하였고 그로 인해 일본은 10년 넘게 0%의 성장률을 기록하였다. 잃어버린 10년은 거품 경제 후유증의 대표적인 예로 거론된다.\n\n원인 및 배경\n\n1980년대 이전의 경제\n1950년 한국 전쟁 발발과 1951년 미일안전보장조약에 의해 미국은 일본의 군수 산업에 엄청난 투자를 하였다. 이것은 일본 내 다른 산업에도 영향을 미쳐 1950년대 일본은 연평균 10%를 웃도는 경제 성장률을 보이게 되었다. 또한 일본 정부는 기업들이 투자 자금을 쉽게 확보할 수 있도록 저축 장려 정책을 펼쳤는데, 이것은 높은 투자 증가율로 이어졌다. 1960년 안보투쟁의 위기를 넘긴 일본은 성공적인 1964년 도쿄 하계 올림픽 개최, 경제 협력 개발 기구(OECD) 가입으로 세계 선진국 대열에 합류할 수 있었다.\n이러한 일본의 경제 호황은 1970년대에도 이어졌다. 1970년대의 두 차례 석유위기로 인해 일본 경제는 잠시 주춤하는 듯 보였으나, 일본 자동차가 타국 자동차보다 연비가 뛰어나다는 것이 알려지면서 자동차 산업을 중심으로 수출이 가파르게 성장하였다. 비록 리쿠르트 사건과 록히드 사건으로 인해 집권 자민당 내각이 퇴진하는 등 정치적 혼란이 있었지만 1970년대 일본은 높은 경제 성장률을 보였다.\n\n플라자 합의\n1970년대 두 차례의 석유파동, 특히 1978년의 제2차 석유파동은 미국 경제에 심각한 타격을 줘 70년대 미국은 깊은 경제 불황에 빠져 있었다. 1980년대 초, 당시 미국 대통령이던 로널드 레이건은 개인소득세를 대폭 감면하는 내용의 레이거노믹스 경제 정책을 시행하였는데, 이 정책은 초기에 큰 성공을 거두어 물가 상승률과 실업율이 대폭 감소하였으며 무역 적자도 해소되었다. 하지만 경기가 회복됨에 따라 미국의 무역적자 규모는 방대해졌으며 결국 레이건 정부는 1985년 9월 2일 미국 뉴욕 플라자 호텔에서 열린 G5회담에 압력을 넣어 ‘달러의 평가절하와 독일 마르크화, 일본 엔화의 평가절상’을 주된 내용으로 하는 플라자 합의를 발표하였다. 플라자 합의가 발표되자 환율 시장은 즉각적인 반응을 보였다. 플라자 합의 후 일주일 만에 독일 마르크화는 약 7%, 엔화는 8.3% 절상되었지만, 달러 가치는 급속도로 하락하여 1987년의 달러 가치는 1985년의 약 70%밖에 되지 않았다. 덕분에 미국은 강력한 수출경쟁력을 갖췄지만 독일과 일본은 수출에 막대한 타격을 입게 되었다.\n\n거품 경제\n지난 30년동안의 장기 호황은 1980년대에도 계속되었다. 플라자 합의 전, 엔화 가치는 실제보다 훨씬 저평가 되어있었다. 이로 인해 수출 업종은 호황을 누렸으며 경제 성장률은 평균 5%대를 유지하였다. 이런 호황경기에서 일본은 막대한 무역흑자를 지속했다. 또한 저축 억제정책으로 인한 저금리에도 불구, 매달 엄청난 액수의 돈이 은행으로 흘러들어갔다. 그러자 은행들은 대출 기준을 대폭 완화하여 많은 사람들이 돈을 빌릴 수 있도록 하였다. 플라자 합의 후 수출기업들이 환율의 급격한 하락으로 애로를 겪자 일본 정부는 금융완화법을 제정하여 기업들이 돈을 더 쉽게 빌릴 수 있도록 하였다. 무역흑자로 인해 유입된 막대한 외화가 자국내에서 엔화로 바뀜으로써 자금의 유동성은 지속적으로 더욱 풍부해졌고 이렇게 엄청난 액수의 돈이 시장으로 유입되지만, 이미 시장은 포화상태에 이르렀기 때문에 마땅한 투자처를 찾지 못한 투자가들은 주식과 부동산을 사들이기 시작하였다.\n\n부동산가격 급등과 주식시장 버블\n1980년대부터 시작된 유동성 자금의 증가는 부동산 가격의 상승을 불렀다. 또한 미국 경제의 불황과 유럽 동구권 붕괴로 인한 유럽의 경제·사회적 혼란이 그렇지 않은 일본과 대비되어 해외의 투기자금이 일본으로 쏟아져 들어가기 시작했다. 이러한 요소들 때문에 일본의 부동산 가격은 급등을 하기 시작하였고, 부동산 가격이 절정에 이르렀을 무렵 \"도쿄의 땅을 다 팔면 미국을 살 수 있다\"라는 말까지 나왔다. 이러한 부동산 가격급등은 \"땅값은 반드시 오른다\"라는 부동산불패신화를 탄생시켜 투자자들은 부동산가격이 계속 오를 것이란 믿음 하에 부동산을 구입하기 시작했다. 부동산 가격급등으로 인해 막대한 차익을 챙긴 투자자들은 또 다른 부동산을 대거 사들이는 한편 소비도 대폭 늘려 이는 '잃어버린 10년' 이전의 소비열풍으로 이어졌다. 시중에 넘쳐나는 자금유동성은 은행, 기업 등 자금을 가진 자금운용자들에게 고민을 안겨주었고, 특히 플라자합의 후 엔화의 환율 인하로 인해 수출 경기에 어려움을 겪으면서 부동산과 주식 이외에 마땅한 투자처를 찾기 힘들었다. 은행의 돈들이 부동산 투자와 주식투자 자금으로 지속적으로 대출되면서 부동산 가격거품과 주가버블은 극에 달하게 되었다. 이들 버블이 터지기 전까지는 그런 선순환이 언제까지나 이어질 거라는 환상을 가지고 있었다.\n\n진행 과정\n당시 일본의 수출경쟁력이 아무리 막강했다 하더라도 지속적으로 인하되는 엔화 환율은 수출경쟁력에서 일본 기업들에게 부담이 되기 시작했다. 그래서 일본 기업들은 서서히 해외에 공장을 짓는 방향으로 투자처를 변경하기 시작했다. 그리고 일본 부동산보다 싸 보이는 해외 부동산과 자산들에도 투자하게 되었다. 너무 가파르게 오른 부동산 가격과 주식도 투자가치에서 매력을 잃게 되고 가격 조정압력을 받게 되었다. 이렇게 일본은 해외에서 들어오던 무역 흑자의 유입량이 줄어들고, 시중의 돈들도 해외로 발길을 돌려 투자처로써의 매력을 잃어가기 시작했다.\n일본의 1980년대 호경기는 자산가격 상승으로 인한 소득증가로 지속적인 소비가 가능했었는데, 이제 자산가격이 붕괴하기 시작하자 그 소비까지 줄어드는 현상이 나타나 기업들의 불황이 심화되게 되었다.\n\n극복 과정\n엄청난 자산버블에는 그 대가가 따르게 된다. 그런데 일본 정부는 그 영향을 과소평가했다. 토건업자들과 밀착성이 강한 보수정권은 경기부양을 위해 지속적으로 노력했지만 그 효과는 일시적이었으며 개혁을 위한 시간만 낭비되는 결과를 초래했다. 자산버블이 해소되기까지는 더 많은 시간을 필요로 했다. 또, 이 경기부양 과정에서의 일본 정부의 재정적자는 크게 악화되었는데 이는 장기적으로 일본의 경제체질을 약화시키고 성장가능성을 더 악화시키는 결과가 되었다.\n2000년대 자유민주당 고이즈미 정권이 들어서면서 국민들에게 사태의 심각성을 알리고 진정한 고강도 개혁이 시작되었다. 그리고 그 개혁정책은 어느정도 효과를 봐 고이즈미 정권 후반기에 경기는 서서히 살아날 수 있었다. 그러나 2008년 세계 주가 대폭락으로 인해 시작된 전 세계적 경제 불황은 일본 경제에 또 다시 막대한 타격을 입혔다. 그래서 일본이 진정 불황을 극복하고 경제가 소생했는지 장담하기 어려워 '잃어버린 10년'이 '잃어버린 20년'이 될 수도 있다는 관측이 나왔다.\n\n의의와 교훈\n일본의 장기불황은 일본만의 특성이 담긴 경제구조와 정치경제정책의 영향이 있었지만, 전세계에 좋은 사례를 가진 연구의 케이스이기도 했다. 특히 2008년 시작된 전 세계의 경제불황은 많은 경제학자들의 시선을 일본으로 향하게 하였다. 이 불황이 자산버블붕괴로 인한 불황이기에 일본이 좋은 연구모델이 된 것이다. 미국은 버블경제가 무너졌을 때 이때의 일본과 반대의 정책을 펼쳐 빨리 극복할 수 있었다.\n\n같이 보기\n1997년 아시아 금융 위기\n일본의 경제사\n스태그네이션\n취업 빙하기\n대침체\n\n각주\n\n외부 링크\n失われた10年?1990年代日本を問い直す（東京大学社会科学研究所）\n千葉邦雄 ニュースの落とし穴 2004年4月25日「見えない軍隊とその戦場（2）」",
+        "lang": "ko",
+        "wiki_title": "버블 붕괴",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Lost Decades",
+        "url": "https://en.wikipedia.org/wiki/Lost_Decades",
+        "published": "2026-12-10",
+        "fetched_at": "2026-12-15",
+        "text": "The Lost Decades are a lengthy period of economic stagnation in Japan precipitated by the asset price bubble's collapse beginning in 1990. The term Lost Decade (失われた10年, Ushinawareta Jūnen) originally referred to the 1990s, but the term expanded as economic troubles continued in the 2000s (Lost 20 Years, 失われた20年) and the 2010s (Lost 30 Years, 失われた30年).\nFrom 1991 to 2003, the Japanese economy, as measured by GDP, grew only 1.14% annually, while the average real growth rate between 2000 and 2010 was about 1%, both well below other industrialized nations. Debt levels continued to rise due to the Great Recession, the 2011 Tōhoku earthquake and tsunami, and the COVID-19 recession. Broadly affecting the entire Japanese economy, over the period of 1995 to 2025, the country's nominal GDP fell from $5.55 trillion to $4.27 trillion, real wages fell around 11%, while the country experienced a stagnant or decreasing price level.\n\nUnder deflation, the value of cash increases as time passes. In such a situation, Japanese companies began to cut wages, research and development, and other investments, opting to hold onto cash instead. This tendency, coinciding with the acceleration of the aging population, gradually diminished the competitiveness of the economy and the potential growth rate of the country. The Bank of Japan (BoJ) and the Japanese government have focused on halting the deflation and eventually achieving the 2% inflation target since the early 2000s. However, as deflation persisted, the traditional monetary policy of setting low interest rates to stimulate investment and consumption, which typically causes inflation, became ineffective. This ineffectiveness arose because a nominal rate of 0% effectively meant a positive real rate due to the increasing value of cash. This phenomenon is known as the zero lower bound.\nIn 2013, the BoJ implemented the Quantitative and Qualitative Monetary Easing Policy, and in 2016, it introduced a negative bank rate of −0.1%. This policy achieved mild inflation of around 0–1.0% in the late 2010s. Japan's economy emerged from deflation in the 2020s, which was also accompanied by wage growth. The global inflation surge from 2021 to 2023 finally helped Japan reach an inflation rate of above 2%. However, while other major economies focus on suppressing inflation by raising interest rates, Japan aims to firmly establish inflation by maintaining low rates. As a side effect, the Japanese yen has become extremely weak, hitting a 37.5-year low of 161 yen/USD in July 2024. The real effective exchange rate was at 68.36 in June 2024, the lowest level since statistics began in 1970, with the 2020 average set at 100. This devaluation of the currency caused Japan to lose its status as the world's third largest economy to Germany in nominal terms, which was approximately half the size of the country's economy a decade earlier.\nWhile there is some debate on the extent and measurement of Japan's setbacks, the economic effect of the Lost Decades is well established, and Japanese policymakers continue to grapple with its consequences.\n\nCauses\n\nJapan's economic miracle in the second half of the 20th century ended abruptly at the start of the 1990s. By the late 1980s, the Japanese economy experienced an asset price bubble caused by loan growth quotas dictated upon the banks by Japan's central bank, the Bank of Japan, through a policy mechanism known as the \"window guidance\". As economist Paul Krugman explained, \"Japan's banks lent more, with less regard for quality of the borrower, than anyone else's. In doing so they helped inflate the bubble economy to grotesque proportions.\" Economist Richard Werner writes that external pressures such as the Plaza Accord and the policy of Ministry of Finance to reduce the official discount rate are insufficient to explain the actions taken by the Bank of Japan.\n\nTrying to deflate speculation and keep inflation in check, the Bank of Japan sharply raised inter-bank lending rates in late 1989. This sharp policy caused the bursting of the bubble, and the Japanese stock market crashed. Equity and asset prices fell, leaving overly-leveraged Japanese banks and insurance companies with books full of bad debt. As a result, bank credit growth stagnated. The financial institutions were bailed out through capital infusions from the Government of Japan, loans and cheap credit from the central bank, and the ability to postpone the recognition of losses, ultimately turning them into zombie banks. Yalman Onaran of Bloomberg News writing in Salon stated that the zombie banks were one of the reasons for the following long stagnation. Additionally, Michael Schuman of Time magazine wrote that these banks kept injecting new funds into unprofitable \"zombie firms\" to keep them afloat, arguing that they were too big to fail. However, most of these companies were too debt-ridden to do much more than survive on bail-out funds. Schuman believed that Japan's economy did not begin to recover until this practice had ended.\nEventually, many of these failing firms became unsustainable, and a wave of consolidation took place, resulting in four national banks in Japan. Many Japanese firms were burdened with heavy debts, and it became very difficult to obtain credit. Many borrowers turned to sarakin (loan sharks) for loans. As of 2012, the official interest rate was 0.1%; the interest rate has remained below 1% since 1994.\n\nEconomic effects\nDespite mild economic recovery in the 2000s, conspicuous consumption of the 1980s has not returned to the same pre-crash levels. Japanese firms such as Toyota, Sony, Panasonic, Sharp, and Toshiba, which had dominated their respective industries from the 1960s to the 1990s, had to fend off strong competition from rival firms based in other East Asian countries, particularly South Korea and China, since the 2000s. In 1989, of the world's top 50 companies by market capitalization, 32 were Japanese; by 2018, only 1 such company (Toyota) remains in the top 50. Many Japanese companies replaced a large part of their workforce with temporary workers, who had little job security and fewer benefits. As of 2009, these non-traditional employees made up more than a third of the labor force. For the wider Japanese workforce, wages have stagnated. From their peak in 1997, real wages fell around 13% by 2013, standing out even by international standards.",
+        "lang": "en",
+        "wiki_title": "Lost Decades",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Naiku 01.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Naiku_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Naiku_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Naiku_01.JPG",
+        "width": 1024,
+        "height": 768,
+        "license": "CC BY 2.5",
+        "artist": "No machine-readable author provided. N yotarou assumed (based on copyright claims).",
+        "caption": "Kōtai-jingū (Naiku) at Ise city, Mie prefecture, Japan.",
+        "id": "P1"
+      },
+      {
+        "file": "File:Japan real GDP growth rate.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Japan_real_GDP_growth_rate.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Japan_real_GDP_growth_rate.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Japan_real_GDP_growth_rate.png",
+        "width": 979,
+        "height": 601,
+        "license": "Public domain",
+        "artist": "Bình Giang",
+        "caption": "Japan's annual real GDP growth (in average). The source of original data is Hayashi, Fumio and Edward C. Prescott (2002), \"The 1990s in Japan: A Lost Decade,\" R",
+        "id": "P2"
+      },
+      {
+        "file": "File:Chuurei-tou Fujiyoshida 17025277650 c59733d6ba o.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Chuurei-tou_Fujiyoshida_17025277650_c59733d6ba_o.jpg/1920px-Chuurei-tou_Fujiyoshida_17025277650_c59733d6ba_o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Chuurei-tou_Fujiyoshida_17025277650_c59733d6ba_o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Chuurei-tou_Fujiyoshida_17025277650_c59733d6ba_o.jpg",
+        "width": 5004,
+        "height": 3336,
+        "license": "CC BY 2.0",
+        "artist": "https://www.flickr.com/photos/reggiepen/",
+        "caption": "Chūrei-tō pagoda and Mount Fuji with cherry blossoms in the Arakurayama Sengen Park, Fujiyoshida, Yamanashi, central Japan.",
+        "id": "P3"
+      },
+      {
+        "file": "File:G7 Countries GDP Per Capita (1990-2029).png",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/G7_Countries_GDP_Per_Capita_%281990-2029%29.png/1920px-G7_Countries_GDP_Per_Capita_%281990-2029%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/G7_Countries_GDP_Per_Capita_%281990-2029%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:G7_Countries_GDP_Per_Capita_(1990-2029).png",
+        "width": 2379,
+        "height": 1380,
+        "license": "CC0",
+        "artist": "NTMA",
+        "caption": "This chart shows the GDP per capita values from 1980 to 2020 for the G7 countries (Japan, Mexico, Angola), including forecasts by the IMF for the years 2024 to ",
+        "id": "P4"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-15T16:04:57Z"
+  }
+}
