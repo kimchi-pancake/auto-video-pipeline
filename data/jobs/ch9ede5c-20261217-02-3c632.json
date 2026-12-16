@@ -1,0 +1,305 @@
+{
+  "id": "ch9ede5c-20261217-02-3c632",
+  "channel": "웃짬",
+  "status": "NEEDS_REVIEW",
+  "created_at": "2026-12-16T16:04:18Z",
+  "topic": {
+    "title": "빅맥 지수",
+    "wiki_title": "빅맥 지수",
+    "category": "환율달러",
+    "source": "seed",
+    "angle": "어떤 조건이면 다시 벌어질 수 있나(조건부로)",
+    "score": 0.9008,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 2.887,
+      "stimulus": 0.35,
+      "explore": 0.269
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 2.89(n=4) · 탐색 0.27 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.9568,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 2.887,
+        "stimulus": 0.35,
+        "explore": 0.269
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 2.89(n=4) · 탐색 0.27 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-16T16:04:18Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-16T16:04:18Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-16T16:04:34Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "NEEDS_REVIEW",
+      "at": "2026-12-16T16:05:31Z",
+      "note": "script: LLMValidationError: JSON 응답을 얻지 못했습니다: 근거 자료에 없는 숫자 ['40'] (나레이션: 같은 빅맥인데 스위스는 미국보다 40% 비쌉니다.) — 자료에 있는 사실로 바꿔라"
+    }
+  ],
+  "attempts": {
+    "script": 1
+  },
+  "error": {
+    "stage": "script",
+    "class": "content_quality",
+    "message": "LLMValidationError: JSON 응답을 얻지 못했습니다: 근거 자료에 없는 숫자 ['40'] (나레이션: 같은 빅맥인데 스위스는 미국보다 40% 비쌉니다.) — 자료에 있는 사실로 바꿔라",
+    "at": "2026-12-16T16:05:31Z"
+  },
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "contrary_result",
+      "first_line": "같은 빅맥인데 스위스는 미국보다 40% 비쌉니다",
+      "screen_text": "같은 빅맥 다른 가격",
+      "title": "왜 스위스 빅맥은 미국보다 40% 비쌀까",
+      "promise": "단순 환율 차이가 아닌 임대료·인건비·세금 같은 구조적 비용이 가격에 어떻게 반영되는지 알 수 있습니다.",
+      "evidence_quote": "직원 월급, 점포 임대료, 세금, 정부 규제도 나라별로 제각각이기 때문이다.",
+      "eval": {
+        "score": 0.9912,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.91,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "contrary_result",
+        "first_line": "같은 빅맥인데 스위스는 미국보다 40% 비쌉니다",
+        "screen_text": "같은 빅맥 다른 가격",
+        "title": "왜 스위스 빅맥은 미국보다 40% 비쌀까",
+        "promise": "단순 환율 차이가 아닌 임대료·인건비·세금 같은 구조적 비용이 가격에 어떻게 반영되는지 알 수 있습니다.",
+        "evidence_quote": "직원 월급, 점포 임대료, 세금, 정부 규제도 나라별로 제각각이기 때문이다.",
+        "eval": {
+          "score": 0.9912,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "빅맥 하나가 각 나라 화폐 가치를 알려줍니다",
+        "screen_text": "햄버거로 환율 측정",
+        "title": "빅맥 하나로 보는 적정 환율의 비밀",
+        "promise": "빅맥 가격 비교만으로 내 통화가 고평가인지 저평가인지 판단하는 법을 알 수 있습니다.",
+        "evidence_quote": "빅맥처럼 품질, 크기, 재료가 같은 물건이 세계 여러 나라에서 팔릴 때, 나라별 가격을 달러로 환산해 비교한다면 나라별 물가를 비교할 수 있다.",
+        "eval": {
+          "score": 0.9383,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "환율 1,300원인데 빅맥 환율은 1,000원일 때",
+        "screen_text": "실제 vs 적정 환율 격차",
+        "title": "시장 환율과 빅맥 환율, 30% 차이의 의미",
+        "promise": "실제 환율과 빅맥 적정 환율 사이의 괴리가 무엇을 뜻하고 언제 해소될 수 있는지 알 수 있습니다.",
+        "evidence_quote": "만약 환율이 1 파운드 대 1.33 달러라면 1.25 < 1.33 로 파운드가 과대평가된 것을 알 수 있다.",
+        "eval": {
+          "score": 0.9074,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "원화가 싸면 수출 기업은 웃고 해외여행객은 웁니다",
+        "screen_text": "환율 저평가 손익 계산서",
+        "title": "저평가 통화가 만드는 승자와 패자",
+        "promise": "빅맥 지수로 본 통화 저평가가 수출 기업과 수입 물가, 해외 소비자에게 미치는 상반된 영향을 알 수 있습니다.",
+        "evidence_quote": "빅맥지수가 낮으면 물가도 낮고 화폐 가치가 낮다고 해석할 수 있다.",
+        "eval": {
+          "score": 0.7792,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 0.4,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "홍콩 9분 vs 케냐 173분, 같은 빅맥 노동 시간",
+        "screen_text": "노동 시간 19배 차이",
+        "title": "빅맥 하나 사려다 하루 종일 일하는 나라",
+        "promise": "빅맥 지수가 화폐 가치를 넘어 실제 구매력과 소득 격차를 어떻게 보여주는지 알 수 있습니다.",
+        "evidence_quote": "홍콩 - 8.7분 / 케냐, 나이로비 - 172.6분",
+        "eval": {
+          "score": 0.3266,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.97,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "problem_solution",
+        "first_line": "빅맥 지수가 틀리는 결정적 이유 세 가지",
+        "screen_text": "빅맥 지수의 함정",
+        "title": "햄버거로 환율을 재면 생기는 오류들",
+        "promise": "비교 불가능한 비거래재(임대료·인건비)와 기업 전략 차이가 지수에 끼치는 영향을 걸러내는 법을 알 수 있습니다.",
+        "evidence_quote": "맥도날드는 또한 다른 상업 전략을 사용하는데 이는 제품에 엄청난 차이를 초래할 수 있다.",
+        "eval": {
+          "score": 0.3266,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.97,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": null,
+  "claims": [],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "result_first"
+  },
+  "updated_at": "2026-12-16T16:05:31Z",
+  "pack": {
+    "topic": {
+      "title": "빅맥 지수",
+      "wiki_title": "빅맥 지수",
+      "category": "환율달러",
+      "source": "seed",
+      "angle": "어떤 조건이면 다시 벌어질 수 있나(조건부로)",
+      "score": 0.9008,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 2.887,
+        "stimulus": 0.35,
+        "explore": 0.269
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 2.89(n=4) · 탐색 0.27 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.9568,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 2.887,
+          "stimulus": 0.35,
+          "explore": 0.269
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 2.89(n=4) · 탐색 0.27 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 빅맥 지수",
+        "url": "https://ko.wikipedia.org/wiki/%EB%B9%85%EB%A7%A5_%EC%A7%80%EC%88%98",
+        "published": "2026-12-07",
+        "fetched_at": "2026-12-16",
+        "text": "]\n빅맥 지수(Big Mac Index)는 각 나라의 구매력 평가를 비교하는 경제지표로, 1986년 9월에 영국의 이코노미스트지에서 처음 사용하였다.\n\n원리\n맥도날드의 대표적 햄버거인 빅맥은 많은 나라의 매장에서 살 수 있다. 빅맥처럼 품질, 크기, 재료가 같은 물건이 세계 여러 나라에서 팔릴 때, 나라별 가격을 달러로 환산해 비교한다면 나라별 물가를 비교할 수 있다. 그리고 빅맥 가격 비교를 통해 나라별 환율의 적정 수준도 파악할 수 있다. 이런 점을 착안해 영국의 경제 주간지 '이코노미스트'가 물가 기준으로 개발한게 이 지수이다. 이 지수는 '일물일가의 법칙'(Law of one price)과 '구매력평가(PPP, Purchasing Power Parities) 환율' 이론을 바탕에 깔고 있다. 일물일가의 법칙은 모든 개별적인 상품은 전 세계 어느 나라에서나 고정적인 가격을 지니고 있어야 한다는 법칙이다. 구매력 평가는 환율이 양국 통화의 구매력에 의해 결정된다는 이론이다. 이코노미스트는 1986년부터 매년 120개국의 빅맥지수를 3개월에 한번씩 분기별로 발표하고 있다.\n빅맥지수가 높으면 물가도 높고 화폐 가치도 높으며, 빅맥지수가 낮으면 물가도 낮고 화폐 가치가 낮다고 해석할 수 있다. 빅맥지수를 통한 적정 환율을 계산해보면 다음과 같다. 예를 들어, 미국에서 빅맥 한 개의 가격이 5.00 달러이고 영국에서의 가격이 4.00 파운드 라면, 이 때의 구매력 비율은 '5.00/4.00 = 1.25'이다. 만약 환율이 1 파운드 대 1.33 달러라면 1.25 < 1.33 로 파운드가 과대평가된 것을 알 수 있다. 대개 미국과 비교했을 때 유럽 국가들이 빅맥 가격이 비싸고 아시아 국가들은 싼 편이다.\n\n단점\n그러나 빅맥지수에도 단점이 있다. 햄버거 업체가 많은 나라에서는 햄버거 가격이 낮아지고, 직원 월급, 점포 임대료, 세금, 정부 규제도 나라별로 제각각이기 때문이다. 그리고 나라별 빅맥의 규격이 똑같은지도 확실하지 않다. 이런 이유로 빅맥지수만으로는 물가를 판단하기는 어렵기에 각국의 물가를 비교할 때만 참고 자료로 이용한다.\n\n국가별 순위\n빅맥이 가장 비싼 6개국(2018년 7월 18일)\n\n  스위스 - $6.57 (6.50 스위스 프랑)\n 스웨덴 - $5.83 (51 스웨덴 크로나)\n 미국 - $5.06\n 노르웨이 - $5.22 (42 노르웨이 크로네)\n 캐나다 - $5.08 (6.65 캐나다 달러)\n 유럽 연합 지역 - $4.75 (4.56 유로)\n빅맥이 가장 싼 6개국(2018년 7월 18일)\n\n 이집트 - $1.75 (31.37 이집트 파운드)\n 우크라이나 - $1.91 (50 우크라이나 흐리우냐)\n 러시아 - $2.09 (130 러시아 루블)\n 말레이시아 - $2.10 (8.45 말레이시아 링깃)\n 인도네시아 - $2.19 (31,500 인도네시아 루피아)\n 대만 - $2.27 (26.32 신 대만 달러)\n빅맥 하나를 사기 위해 필요한 노동 시간(2015년 7월, 평균 최단 노동 시간)\n\n 홍콩 - 8.7분\n 룩셈부르크 - 10.3분\n 일본, 도쿄 - 10.4분\n  스위스, 취리히 - 10.6분\n 미국, 마이애미 - 10.7분\n  스위스, 제네바 - 10.8분\n빅맥 하나를 사기 위해 필요한 노동 시간(2015년 7월, 평균 최장 노동 시간)\n\n 케냐, 나이로비 - 172.6분\n 필리핀, 마닐라 - 87.5분\n 멕시코, 멕시코시티 - 78.4분\n 인도네시아, 자카르타 - 66.7분\n 이집트, 카이로 - 62.5분\n 우크라이나, 키이우 - 54.7분\n\n같이 보기\n리커창 지수\n\n각주\n\n외부 링크\n빅맥지수 페이지 - 이코노미스트",
+        "lang": "ko",
+        "wiki_title": "빅맥 지수",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Big Mac Index",
+        "url": "https://en.wikipedia.org/wiki/Big_Mac_Index",
+        "published": "2026-12-10",
+        "fetched_at": "2026-12-16",
+        "text": "The Big Mac Index is a price index published since 1986 by The Economist as an informal way of measuring the purchasing power parity (PPP) between two currencies and providing a test of the extent to which market exchange rates result in goods costing the same in different countries. It \"seeks to make exchange-rate theory a bit more digestible.\" The index compares the relative price worldwide to purchase the Big Mac, the flagship hamburger sold at McDonald's restaurants.\n\nOverview\n\nThe Big Mac index was introduced in The Economist in September 1986 by Pam Woodall as a semi-humorous illustration of PPP and has been published by that paper annually since then. Although the Big Mac Index was not intended to be a legitimate tool for exchange rate evaluation, it is now globally recognised and featured in many academic textbooks and reports. The index also gave rise to the word burgernomics.\nThe theory underpinning the Big Mac index stems from the concept of PPP, which states that the exchange rate between two currencies should equalize the prices charged for an identical basket of goods. However, in reality, sourcing an identical basket of goods in every country provides a complex challenge. According to the Organisation for Economic Co-operation and Development (OECD), over \"3,000 consumer goods and services, 30 occupations in government, 200 types of equipment goods and about 15 construction projects\" are included in the current PPP calculations. In an effort to simplify this important economic concept, The Economist proposed that a single McDonald's Big Mac could be used instead of a basket of goods. A McDonald's Big Mac was chosen because of the prevalence of the fast food chain worldwide, and because the sandwich remains largely the same across all countries. Although a single sandwich may seem overly simplistic for PPP theory, the price of a Big Mac is derived from the culmination of \"many local economic factors, such as the price of the ingredients, local wages, or how much it costs to put up billboards and buy TV ads\". As a result, the Big Mac index provides a \"reasonable measure of real-world purchasing power\".\nThe purpose of the Big Mac index is to calculate an implied exchange rate between two currencies. In order to calculate the Big Mac index, the price of a Big Mac in a foreign country (in the foreign country's currency) is divided by the price of Big Mac in a base country (in the base country's currency). Typically, the base country used is the United States.\nFor example, using figures from July 2023:\n\nIn Switzerland, a Big Mac costs 6.70 Swiss francs.\nIn the U.S., a Big Mac costs US$5.58.\nThe implied exchange rate is 1.20 francs per dollar, that is 6.70 francs/$5.58 = 1.20.\nConsistent with PPP economic theory, the Big Mac index also provides a method to analyse a currency's level of under/over-valuation against a base currency. In order to calculate whether a currency is under/over-valued, the implied exchange rate (as defined by the Big Mac index) must be compared to the actual exchange rate. If the implied exchange rate is greater than the actual exchange rate, then the analysed currency is overvalued against the base currency. If the implied exchange rate is less than the actual exchange rate, then the analysed currency is undervalued against the base currency.\nFor example, using figures for July 2023:\n\nThe implied exchange rate according to the Big Mac index is 1.20 francs per dollar\nThe actual exchange rate is 0.87 francs per dollar\nThe Swiss franc is overvalued by 38.5% against the U.S. dollar, that is (1.20-0.87)/0.87 = 38.5%\n\nVariants\nThe Economist sometimes produces variants on the theme.  For example, in January 2004, it showed a Tall Latte index with the Big Mac replaced by a cup of Starbucks coffee.\nBloomberg L.P. introduced the Billy index where they convert local prices of IKEA's Billy bookshelf into U.S. dollars and compare the prices.\n\nLimitations\nWhile economists widely cite the Big Mac index as a reasonable real-world measurement of purchasing power parity, the burger methodology has some limitations.\n\nThe Big Mac Index is limited by geographical coverage, due to the presence of the McDonald's franchise. For example, in Africa McDonald's is only present in Morocco, Egypt, South Africa and Mauritius (there has been a similar index created solely for Africa called the \"KFC Index\": as the name suggests, instead of using a Big Mac, this index uses KFC's Original 15-piece bucket to compile its data).\nIn many countries, eating at international fast-food chain restaurants such as McDonald's is relatively expensive in comparison to eating at a local restaurant, and the demand for Big Macs is not as large in countries such as India as in the United States. Social status of eating at fast food restaurants such as McDonald's in a local market, what proportion of sales might be to expatriates, local taxes, levels of competition, and import duties on selected items may not be representative of the country's economy as a whole.\nIn addition, there is no theoretical reason why non-tradable goods and services such as property costs should be equal in different countries: a pound of American beef used in the Big Mac's patties is not the same price as a pound of beef in China. This is the theoretical reason PPPs differ from market exchange rates over time. The relative cost of high-margin products, such as essential pharmaceutical products or cellular telephony, might compare local capacity and willingness to pay as much as relative currency values.\nNevertheless, McDonald's is also using different commercial strategies which can result in huge differences for a product. Overall, the price of a Big Mac will be a reflection of its local production and delivery cost, the cost of advertising (considerable in some areas), and most importantly what the local market will bear – quite different from country to country, and not all a reflection of relative currency values.\nIn some markets, a high-volume and low-margin approach makes most sense to maximize profit, while in others a higher margin will generate more profit. Thus the relative prices reflect more than currency values. For example, a hamburger costs only €1 in France, and €1.50 in Belgium, but overall, McDonald's restaurants in both countries cost roughly the same. Prices of Big Macs can also vary greatly between different areas within a country.",
+        "lang": "en",
+        "wiki_title": "Big Mac Index",
+        "id": "S2"
+      }
+    ],
+    "photos": [],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-16T16:04:18Z"
+  }
+}

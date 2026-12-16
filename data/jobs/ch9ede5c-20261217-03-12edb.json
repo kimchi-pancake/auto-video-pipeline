@@ -1,0 +1,501 @@
+{
+  "id": "ch9ede5c-20261217-03-12edb",
+  "channel": "웃짬",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-16T16:05:33Z",
+  "topic": {
+    "title": "SWIFT",
+    "wiki_title": "SWIFT",
+    "category": "국제정세",
+    "source": "seed",
+    "angle": "숫자로 보면 얼마나 심각했나",
+    "score": 0.6753,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.513,
+      "stimulus": 0.35,
+      "explore": 0.467
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.51(n=1) · 탐색 0.47 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.7313,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 0.513,
+        "stimulus": 0.35,
+        "explore": 0.467
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.51(n=1) · 탐색 0.47 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-16T16:05:33Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-16T16:05:33Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-16T16:05:47Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-16T16:06:35Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "who_wins",
+      "first_line": "이사회 의장이 JP모건, 부의장이 로이드은행입니다",
+      "screen_text": "활동량=의결권",
+      "title": "SWIFT 지배구조, 많이 쓰는 은행이 권력 쥔다",
+      "promise": "회비나 지분율이 아닌 '거래 활동량'으로 의결권이 결정되는 독특한 지배구조를 확인합니다.",
+      "evidence_quote": "SWIFT의 주식 보유 구조는 회원들이 발생시키는 활동량에 비례하여 3년마다 조정되며, 이를 통해 지리적 위치와 관계없이 가장 활동적인 회원들이 가장 큰 목소리를 낼 수 있도록 보장한다.",
+      "eval": {
+        "score": 0.9107,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 0.3,
+          "no_greeting": 1.0,
+          "novel": 0.95,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "who_wins",
+        "first_line": "이사회 의장이 JP모건, 부의장이 로이드은행입니다",
+        "screen_text": "활동량=의결권",
+        "title": "SWIFT 지배구조, 많이 쓰는 은행이 권력 쥔다",
+        "promise": "회비나 지분율이 아닌 '거래 활동량'으로 의결권이 결정되는 독특한 지배구조를 확인합니다.",
+        "evidence_quote": "SWIFT의 주식 보유 구조는 회원들이 발생시키는 활동량에 비례하여 3년마다 조정되며, 이를 통해 지리적 위치와 관계없이 가장 활동적인 회원들이 가장 큰 목소리를 낼 수 있도록 보장한다.",
+        "eval": {
+          "score": 0.9107,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "하루 3,200만 건, 이 숫자가 의미하는 건",
+        "screen_text": "하루 3,200만 건",
+        "title": "SWIFT 하루 메시지 3,200만 건의 무게",
+        "promise": "국제 결제의 절반을 쥐고 있는 네트워크의 실제 규모를 숫자로 확인합니다.",
+        "evidence_quote": "2015년에는 200여 개 국가 및 지역의 11,000개 이상의 금융 기관을 연결하여 하루 평균 3,200만 건 이상의 메시지를 교환했다(1995년 하루 평균 240만 건과 비교됨).",
+        "eval": {
+          "score": 0.9106,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "텔렉스 시절엔 사람이 직접 타이핑했습니다",
+        "screen_text": "수동 텔렉스 → 자동망",
+        "title": "SWIFT 이전, 국제 결제는 '수작업'이었다",
+        "promise": "자동화 이전, 텔렉스로 사람이 일일이 메시지를 주고받던 시절과 현재 시스템의 차이를 비교합니다.",
+        "evidence_quote": "SWIFT가 설립되기 전, 국제 금융 거래는 메시지를 수동으로 쓰고 읽는 공공 시스템인 텔렉스(Telex)를 통해 소통되었다.",
+        "eval": {
+          "score": 0.9063,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "돈이 움직이는 게 아니라 '메시지'가 움직입니다",
+        "screen_text": "메시지만 전달",
+        "title": "SWIFT는 돈을 보관하지 않습니다",
+        "promise": "결제망인 줄 알았던 SWIFT가 실제로는 메시지 운송자 역할만 한다는 사실을 확인합니다.",
+        "evidence_quote": "SWIFT는 '거래에 참여하는 금융 기관 간의 결제 지시가 포함된 메시지'를 전달하는 운송자 역할을 한다. 그러나 이 조직은 개인이나 금융 기관을 대신하여 계좌를 관리하지 않으며, 제3자의 자금을 보유하지도 않는다.",
+        "eval": {
+          "score": 0.9052,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "미국 은행 독점 막으려다 유럽이 만든 시스템",
+        "screen_text": "미국 독점 견제",
+        "title": "SWIFT, 미국 은행을 견제하려고 태어났다",
+        "promise": "단일 미국 은행이 세계 금융을 쥐는 걸 막기 위해 유럽과 미국 경쟁사들이 만든 협동조합의 역사를 봅니다.",
+        "evidence_quote": "SWIFT는 단일한 미국의 민간 법인(이전에는 뉴욕의 퍼스트 내셔널 시티 은행(FNCB), 이후의 씨티은행)이 전 세계 금융 흐름을 통제할 경우 발생할 수 있는 우려 때문에 설립되었다.",
+        "eval": {
+          "score": 0.8546,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "유럽 은행 데이터, 미국 서버에 안 갑니다",
+        "screen_text": "데이터 주권 분리",
+        "title": "SWIFT, 유럽 데이터 미국과 물리적 분리했다",
+        "promise": "2009년 이후 유럽 금융 데이터가 미국 데이터센터에 미러링되지 않도록 아키텍처를 바꾼 내막을 봅니다.",
+        "evidence_quote": "유럽 및 대서양 횡단의 두 가지 메시징 영역을 갖춘 새로운 분산 아키텍처를 도입하여 유럽 SWIFT 회원의 데이터가 더 이상 미국 데이터 센터에 미러링되지 않도록 했다.",
+        "eval": {
+          "score": 0.8541,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "스위프트 지배구조, 활동량이 힘이다",
+    "target_seconds": 30,
+    "category": "국제정세",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "이사회 의장이 제이피모건, 부의장이 로이드은행입니다.",
+        "visual": {
+          "type": "stat",
+          "big": "25명 이사",
+          "small": "주주들이 선출, 3년 임기"
+        },
+        "claims": [
+          {
+            "text": "2024년 5월 기준 이사회 의장은 JP모건 체이스, 부의장은 로이드 은행이다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "2024년 5월 기준으로 이사회에 직접 참여하는 회원사로는 JP모건 체이스(의장), 로이드 은행(부의장)"
+          }
+        ]
+      },
+      {
+        "narration": "회비나 지분율이 아닙니다. 3년마다 거래 활동량으로 의결권이 조정됩니다.",
+        "visual": {
+          "type": "steps",
+          "title": "지배구조 원리",
+          "items": [
+            "활동량 측정",
+            "3년마다 조정",
+            "최다 활동 회원 최다 의결권"
+          ]
+        },
+        "claims": [
+          {
+            "text": "주식 보유 구조는 회원들이 발생시키는 활동량에 비례하여 3년마다 조정된다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "SWIFT의 주식 보유 구조는 회원들이 발생시키는 활동량에 비례하여 3년마다 조정되며"
+          }
+        ]
+      },
+      {
+        "narration": "가장 많이 쓰는 은행이 가장 큰 목소리를 내는 구조입니다.",
+        "visual": {
+          "type": "text",
+          "headline": "활동량 = 의결권",
+          "sub": "지리적 다양성 별도 보장"
+        },
+        "claims": [
+          {
+            "text": "가장 활동적인 회원들이 가장 큰 목소리를 낼 수 있도록 보장한다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "이를 통해 지리적 위치와 관계없이 가장 활동적인 회원들이 가장 큰 목소리를 낼 수 있도록 보장한다"
+          }
+        ]
+      },
+      {
+        "narration": "이사회 25명 중 중국은행, 싱가포르은행연합 등 비서구 은행도 포함돼 있습니다.",
+        "visual": {
+          "type": "stat",
+          "big": "25명 이사",
+          "small": "지역 안배 규칙 적용"
+        },
+        "claims": [
+          {
+            "text": "이사회 25명에는 중국은행, 싱가포르은행연합 등 비서구 금융기관도 포함돼 있다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "이사회에 직접 참여하는 회원사로는 JP모건 체이스(의장), 로이드 은행(부의장), 중국은행, BNP 파리바, BPCE, 씨티, 클리어스트림, 코메르츠방크, 코먼웰스 뱅크, 도이체 방크, 유로클리어, 퍼스트랜드, HSBC, ING 그룹, 인테사 상파울로, KBC 그룹, MUFG, 내트웨스트, 노르디아, 캐나다 왕립은행, 산탄데르 은행, SEB 그룹, UBS(크레디트 스위스 인수에 따른 대표 2명) 및 싱가포르 은행 연합이 있다."
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "2024년 5월 기준 이사회 의장은 JP모건 체이스, 부의장은 로이드 은행이다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — SWIFT",
+        "source_url": "https://ko.wikipedia.org/wiki/SWIFT",
+        "published": "2026-11-26",
+        "checked_at": "2026-12-16",
+        "quote": "2024년 5월 기준으로 이사회에 직접 참여하는 회원사로는 JP모건 체이스(의장), 로이드 은행(부의장)",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "주식 보유 구조는 회원들이 발생시키는 활동량에 비례하여 3년마다 조정된다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — SWIFT",
+        "source_url": "https://ko.wikipedia.org/wiki/SWIFT",
+        "published": "2026-11-26",
+        "checked_at": "2026-12-16",
+        "quote": "SWIFT의 주식 보유 구조는 회원들이 발생시키는 활동량에 비례하여 3년마다 조정되며",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "가장 활동적인 회원들이 가장 큰 목소리를 낼 수 있도록 보장한다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — SWIFT",
+        "source_url": "https://ko.wikipedia.org/wiki/SWIFT",
+        "published": "2026-11-26",
+        "checked_at": "2026-12-16",
+        "quote": "이를 통해 지리적 위치와 관계없이 가장 활동적인 회원들이 가장 큰 목소리를 낼 수 있도록 보장한다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 3,
+        "text": "이사회 25명에는 중국은행, 싱가포르은행연합 등 비서구 금융기관도 포함돼 있다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — SWIFT",
+        "source_url": "https://ko.wikipedia.org/wiki/SWIFT",
+        "published": "2026-11-26",
+        "checked_at": "2026-12-16",
+        "quote": "이사회에 직접 참여하는 회원사로는 JP모건 체이스(의장), 로이드 은행(부의장), 중국은행, BNP 파리바, BPCE, 씨티, 클리어스트림, 코메르츠방크, 코먼웰스 뱅크, 도이체 방크, 유로클리어, 퍼스트랜드, HSBC, ING 그룹, 인테사 상파울로, KBC 그룹, MUFG, 내트웨스트, 노르디아, 캐나다 왕립은행, 산탄데르 은행, SEB 그룹, UBS(크레디트 스위스 인수에 따른 대표 2명) 및 싱가포르 은행 연합이 있다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 145,
+      "est_seconds": 26.9,
+      "scenes": 4,
+      "avg_new_tokens_per_scene": 7.2,
+      "max_scene_similarity": 0.1,
+      "visual_mix": {
+        "text": 1,
+        "stat": 2,
+        "steps": 1
+      },
+      "target_seconds_declared": 30
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "2024년 5월 기준 이사회 의장은 JP모건 체이스, 부의장은 로이드 은행이다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — SWIFT",
+      "source_url": "https://ko.wikipedia.org/wiki/SWIFT",
+      "published": "2026-11-26",
+      "checked_at": "2026-12-16",
+      "quote": "2024년 5월 기준으로 이사회에 직접 참여하는 회원사로는 JP모건 체이스(의장), 로이드 은행(부의장)",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "주식 보유 구조는 회원들이 발생시키는 활동량에 비례하여 3년마다 조정된다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — SWIFT",
+      "source_url": "https://ko.wikipedia.org/wiki/SWIFT",
+      "published": "2026-11-26",
+      "checked_at": "2026-12-16",
+      "quote": "SWIFT의 주식 보유 구조는 회원들이 발생시키는 활동량에 비례하여 3년마다 조정되며",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "가장 활동적인 회원들이 가장 큰 목소리를 낼 수 있도록 보장한다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — SWIFT",
+      "source_url": "https://ko.wikipedia.org/wiki/SWIFT",
+      "published": "2026-11-26",
+      "checked_at": "2026-12-16",
+      "quote": "이를 통해 지리적 위치와 관계없이 가장 활동적인 회원들이 가장 큰 목소리를 낼 수 있도록 보장한다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 3,
+      "text": "이사회 25명에는 중국은행, 싱가포르은행연합 등 비서구 금융기관도 포함돼 있다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — SWIFT",
+      "source_url": "https://ko.wikipedia.org/wiki/SWIFT",
+      "published": "2026-11-26",
+      "checked_at": "2026-12-16",
+      "quote": "이사회에 직접 참여하는 회원사로는 JP모건 체이스(의장), 로이드 은행(부의장), 중국은행, BNP 파리바, BPCE, 씨티, 클리어스트림, 코메르츠방크, 코먼웰스 뱅크, 도이체 방크, 유로클리어, 퍼스트랜드, HSBC, ING 그룹, 인테사 상파울로, KBC 그룹, MUFG, 내트웨스트, 노르디아, 캐나다 왕립은행, 산탄데르 은행, SEB 그룹, UBS(크레디트 스위스 인수에 따른 대표 2명) 및 싱가포르 은행 연합이 있다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "result_first"
+  },
+  "updated_at": "2026-12-16T16:06:35Z",
+  "pack": {
+    "topic": {
+      "title": "SWIFT",
+      "wiki_title": "SWIFT",
+      "category": "국제정세",
+      "source": "seed",
+      "angle": "숫자로 보면 얼마나 심각했나",
+      "score": 0.6753,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.513,
+        "stimulus": 0.35,
+        "explore": 0.467
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.51(n=1) · 탐색 0.47 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.7313,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 0.513,
+          "stimulus": 0.35,
+          "explore": 0.467
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.51(n=1) · 탐색 0.47 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — SWIFT",
+        "url": "https://ko.wikipedia.org/wiki/SWIFT",
+        "published": "2026-11-26",
+        "fetched_at": "2026-12-16",
+        "text": "국제 은행 간 통신 협회(영어: Society for Worldwide Interbank Financial Telecommunication, SWIFT)는 1973년 벨기에에 설립된 협동조합(프랑스어: Société Coopérative)으로, 서비스를 이용하는 은행 및 기타 회원사들이 소유하고 있다. SWIFT는 국제 결제가 시작되는 주요 메시징 네트워크를 제공한다. 또한 금융 기관에 소프트웨어와 서비스를 판매하며(주로 자체 전용망인 \"SWIFTNet\"에서 사용), 흔히 \"SWIFT 코드\"로 알려진 ISO 9362 비즈니스 식별 코드(BIC)를 할당한다.\n2018년 기준으로 전 세계 고액 국가 간 결제의 약 절반이 SWIFT 네트워크를 사용했으며, 2015년에는 200여 개 국가 및 지역의 11,000개 이상의 금융 기관을 연결하여 하루 평균 3,200만 건 이상의 메시지를 교환했다(1995년 하루 평균 240만 건과 비교됨).\nSWIFT 본사는 브뤼셀 인근의 라횔프에 위치해 있다. 매년 금융서비스 산업을 대상으로 하는 Sibos라는 연례 컨퍼런스를 개최한다.\n\n역사\nSWIFT가 설립되기 전, 국제 금융 거래는 메시지를 수동으로 쓰고 읽는 공공 시스템인 텔렉스(Telex)를 통해 소통되었다. SWIFT는 단일한 미국의 민간 법인(이전에는 뉴욕의 퍼스트 내셔널 시티 은행(FNCB), 이후의 씨티은행)이 전 세계 금융 흐름을 통제할 경우 발생할 수 있는 우려 때문에 설립되었다. FNCB의 프로토콜에 대응하여, 미국과 유럽의 FNCB 경쟁사들은 \"공공 제공자를 대체하고 결제 프로세스 속도를 높일 수 있는 대안적인 메시징 시스템\"을 추진했다.\nSWIFT는 1973년 5월 3일 브뤼셀에서 설립되었다. 창립에 핵심적인 역할을 한 인물로는 AMRO 은행의 얀 크라(Jan Kraa), 방크 드 뤼니옹 파리지엔의 프랑수아 덴츠(François Dentz), 그리고 각각 초대 의장과 최고 경영자가 된 칼 로이터스키외르드와 베셀 콕이 있다. 초기에는 15개국 239개 은행의 지원을 받았다. 곧 금융 거래를 위한 공통 표준과 공유 데이터 처리 시스템을 구축하기 시작했으며, 전 세계 통신 네트워크는 로지카(Logica)가 설계하고 버로스 코퍼레이션(Burroughs Corporation)이 개발했다. 기본적인 운영 절차와 법적 책임에 관한 규칙은 1975년에 제정되었으며, 1977년 5월 9일 벨기에의 알베르 왕자에 의해 첫 번째 메시지가 기념적으로 전송되었다.\nSWIFT의 첫 유럽 외 운영 센터는 1979년 버지니아 주지사 존 N. 달튼에 의해 개소되었다. 1989년 SWIFT는 리카르도 보필 타예르 데 아르키텍투라가 설계한 거대한 새 본사 건물을 라횔프에 완공했다.\n\n소유 구조 및 지배구조\nSWIFT의 주식 보유 구조는 회원들이 발생시키는 활동량에 비례하여 3년마다 조정되며, 이를 통해 지리적 위치와 관계없이 가장 활동적인 회원들이 가장 큰 목소리를 낼 수 있도록 보장한다. 추가적인 규칙을 통해 이사회 내의 지리적 다양성을 확보한다. 25명의 이사는 주주들에 의해 선출되며, 임기는 3년으로 매년 이사회의 3분의 1이 교체된다. 모든 이사는 회원사의 대표들이다.\n2024년 5월 기준으로 이사회에 직접 참여하는 회원사로는 JP모건 체이스(의장), 로이드 은행(부의장), 중국은행, BNP 파리바, BPCE, 씨티, 클리어스트림, 코메르츠방크, 코먼웰스 뱅크, 도이체 방크, 유로클리어, 퍼스트랜드, HSBC, ING 그룹, 인테사 상파울로, KBC 그룹, MUFG, 내트웨스트, 노르디아, 캐나다 왕립은행, 산탄데르 은행, SEB 그룹, UBS(크레디트 스위스 인수에 따른 대표 2명) 및 싱가포르 은행 연합이 있다.\n\n운영\n\nSWIFT는 \"거래에 참여하는 금융 기관 간의 결제 지시가 포함된 메시지\"를 전달하는 운송자 역할을 한다. 그러나 이 조직은 개인이나 금융 기관을 대신하여 계좌를 관리하지 않으며, 제3자의 자금을 보유하지도 않는다. 또한 청산이나 결제 기능을 수행하지 않는다. 결제가 시작된 후에는 유럽의 T2와 같은 결제 시스템을 통해 결제되어야 한다. 국가 간 거래의 맥락에서 이 단계는 종종 금융 기관들이 서로 개설한 환거래 계좌를 통해 이루어진다.\n금융계에서 SWIFT는 다음과 같은 몇 가지 의미를 갖는다.\n\n금융 기관 간 메시지 전송을 위한 보안 네트워크\n금융 메시지를 위한 통사론 표준 세트 (SWIFTNet 또는 다른 네트워크를 통한 전송용)\n금융 기관이 SWIFT 네트워크를 통해 메시지를 전송할 수 있게 해주는 연결 소프트웨어 및 서비스 세트\n위 3번 항목에 따라 SWIFT는 회원들에게 SWIFT 네트워크 연결을 용이하게 하는 연결 클라이언트와 메시지 송수신 관리에 사용하는 CBT 또는 \"컴퓨터 기반 터미널\"로 구성된 턴키 솔루션을 제공한다. 회원들에게 제공되는 주요 인터페이스와 CBT는 다음과 같다.\n\nSWIFTNet Link (SNL) 소프트웨어: 고객 사이트에 설치되어 SWIFTNet에 대한 연결을 연다. 다른 애플리케이션은 SNL을 통해서만 SWIFTNet과 통신할 수 있다.\nAlliance Gateway (SAG) 소프트웨어: 다른 소프트웨어 제품이 SNL을 사용하여 SWIFTNet에 연결할 수 있도록 하는 인터페이스(예: RAHA = Remote Access Host Adapter)를 갖추고 있다.\nAlliance WebStation (SAB) 데스크톱 인터페이스: 다음과 같은 여러 용도로 사용되는 SWIFT Alliance Gateway용 인터페이스이다.\nSAG에 대한 관리자 접근\nSWIFT 인증서 관리를 위한 SAG를 통한 SWIFTNet 직접 연결\n유로시스템의 T2와 같은 추가 서비스를 사용하기 위한 SAG를 통한 이른바 브라우즈(Browse) 연결\nAlliance Access (SAA) 및 Alliance Messaging Hub (AMH): SWIFT의 주요 메시징 소프트웨어 애플리케이션으로, FIN 메시지 생성, FIN 및 MX 메시지의 라우팅 및 모니터링을 가능하게 한다. 주요 인터페이스로는 FTA(자동 파일 전송)와 웹스피어 MQ 인터페이스인 MQSA가 있다.\nAlliance Workstation (SAW): 관리, 모니터링 및 FIN 메시지 생성을 위한 데스크톱 소프트웨어이다. Alliance Access가 아직 MX 메시지를 생성할 수 없으므로, 이 목적으로는 Alliance Messenger (SAM)를 사용해야 한다.\nAlliance Web Platform (SWP): 기존 Alliance WebStation, Alliance Workstation 및 Alliance Messenger를 대체하기 위해 제공되는 새로운 씬 클라이언트 데스크톱 인터페이스이다.\nAlliance Integrator: 오라클의 자바 캡스를 기반으로 구축되어 고객의 백오피스 애플리케이션이 Alliance Access 또는 Alliance Entry에 연결할 수 있도록 한다.\nAlliance Lite2: 트래픽 양이 적은 고객을 대상으로 하는 Alliance Access의 라이트 버전으로, SWIFT 네트워크에 연결하는 안전하고 신뢰할 수 있는 클라우드 기반 방식이다.\n\n서비스\n금융 시장에서 SWIFT 서비스가 적용되는 네 가지 주요 분야는 증권, 재무, 파생상품, 무역 서비스, 그리고 결제 및 현금 관리이다.\n\n글로벌 결제 참조 데이터 유틸리티인 SWIFTRef는 SWIFT의 독자적인 참조 데이터 서비스이다. SWIFTRef는 중앙은행, 코드 발행 기관 및 은행을 포함한 데이터 원천으로부터 직접 데이터를 소싱하여 발행자와 원천이 정기적으로 철저하게 데이터를 유지할 수 있도록 돕는다. SWIFTRef는 서로 다른 데이터 세트 간의 데이터를 지속적으로 검증하고 대조 확인한다.\n\n운영 센터\nSWIFT 보안 메시징 네트워크는 미국, 네덜란드, 스위스에 위치한 세 개의 데이터 센터에서 운영된다. 이 센터들은 근실시간으로 정보를 공유한다. 한 데이터 센터에 장애가 발생하더라도 다른 센터가 전체 네트워크의 트래픽을 처리할 수 있다. SWIFT는 데이터를 전송하기 위해 해저 통신 케이블을 사용한다.\n2009년 스위스에 세 번째 데이터 센터를 개설한 직후, SWIFT는 유럽 및 대서양 횡단의 두 가지 메시징 영역을 갖춘 새로운 분산 아키텍처를 도입하여 유럽 SWIFT 회원의 데이터가 더 이상 미국 데이터 센터에 미러링되지 않도록 했다. 유럽 구역 메시지는 네덜란드와 스위스 운영 센터의 일부에 저장되며, 대서양 횡단 구역 메시지는 미국과 유럽 구역 메시지로부터 격리된 스위스 운영 센터의 다른 부분에 저장된다. 유럽 이외의 국가들은 기본적으로 대서양 횡단 구역에 할당되지만, 메시지를 유럽 구역에 저장하도록 선택할 수 있다.\n\nSWIFTNet 네트워크\nSWIFT는 2001년부터 2005년까지 기존의 X.25 인프라를 완전히 대체하여 현재의 IP 네트워크 인프라인 SWIFTNet으로 이전했다. 이 과정에는 기존 및 신규 메시지 표준을 사용하여 효율적인 메시징을 가능하게 하는 새로운 프로토콜 개발이 포함되었다. 프로토콜 개발에 채택된 기술은 XML이며, 현재 기존 또는 현대적인 모든 메시지를 감싸는 래퍼 역할을 한다. 통신 프로토콜은 다음과 같이 나눌 수 있다.\n\nSWIFT는 일부 거래 관리 기능을 갖춘 중앙 집중식 저장 후 전달 메커니즘을 제공한다. 은행 A가 은행 B에 기관 C가 포함된 사본이나 승인과 함께 메시지를 보내려면, 표준에 따라 메시지 형식을 맞추어 SWIFT에 안전하게 전송한다. SWIFT는 C의 적절한 조치 후 B에 안전하고 신뢰할 수 있는 전달을 보장한다. SWIFT의 보장은 주로 하드웨어, 소프트웨어 및 인력의 높은 중복성을 기반으로 한다.\n2007년과 2008년 동안 전체 SWIFT 네트워크는 인프라를 SWIFTNet 페이즈 2(Phase 2)라는 새로운 프로토콜로 마이그레이션했다. 페이즈 2와 이전 방식의 주요 차이점은 페이즈 2가 네트워크에 연결하는 은행들에 이전의 양자 간 키 교환(BKE) 시스템 대신 관계 관리 애플리케이션(RMA)을 사용할 것을 요구한다는 점이다. 이 주제에 관한 SWIFT의 공개 정보 데이터베이스에 따르면, RMA 소프트웨어는 결국 더 안전하고 최신 상태를 유지하기 쉬운 것으로 입증되어야 한다. 하지만 RMA 시스템으로 전환한다는 것은 전 세계 수천 개의 은행이 새로운 표준을 준수하기 위해 국제 결제 시스템을 업데이트해야 함을 의미했다. RMA는 2009년 1월 1일에 BKE를 완전히 대체했다.\n\n표준\nSWIFT는 금융 메시지의 통사론에 대한 산업 표준이 되었다. SWIFT 표준에 맞게 형식이 지정된 메시지는 메시지가 SWIFT 네트워크를 거쳤는지 여부와 관계없이 많은 잘 알려진 금융 처리 시스템에서 읽고 처리할 수 있다. SWIFT는 메시지 형식과 내용에 대한 표준을 정의하기 위해 국제기구들과 협력한다. SWIFT는 또한 다음 ISO 표준에 대한 등록 기관(RA)이기도 하다.\n\nISO 9362: 1994 은행 – 은행 통신 메시지 – 은행 식별 코드\nISO 10383: 2003 증권 및 관련 금융 상품 – 거래소 및 시장 식별 코드 (MIC)\nISO 13616: 2003 IBAN 등록부\nISO 15022: 1999 증권 – 메시지 체계 (데이터 필드 사전) (ISO 7775 대체)\nISO 20022-1: 2004 및 ISO 20022-2:2007 금융 서비스 – 범용 금융 산업 메시지 체계\nRFC 3615에서 urn:swift:는 SWIFT FIN을 위한 URN으로 정의되었다.\n\n감독\nSWIFT는 결제 시스템이 아니므로 그 자체로 규제되거나 감독을 받지는 않지만, 시스템적으로 중요하다고 간주되어 공공 당국의 \"감시\"를 받는다. 1998년, 소위 G10 중앙은행들(벨기에 국립은행, 캐나다 은행, 프랑스 은행, 독일 연방은행, 이탈리아 은행, 일본은행, 네덜란드의 네덜란드 은행, 스웨덴 국립은행, 스위스 국립은행, 잉글랜드 은행, 미국의 연방준비제도 이사회 및 뉴욕 연방준비은행, 그리고 유럽 중앙은행)은 벨기에 국립은행(NBB)을 주도 역할로 하여 공동 감시자 역할을 하기 시작했다. 감시는 주로 시스템 리스크, 비밀 유지, 인프라 보안 및 비즈니스 연속성에 초점을 맞춘다. 이는 한편으로는 NBB와 SWIFT 사이, 다른 한편으로는 NBB와 각 G10 중앙은행 사이의 양자 간 문서에서 공식화되었다. 2018년 국제 통화 기금은 \"벨기에 국립은행은 추가적인 규제 및 감독 권한을 통해 감시를 강화하는 것을 고려해야 한다\"고 권고했다.\n2012년에 이 프레임워크는 추가 중앙은행들을 포함하는 \"SWIFT 감시 포럼\"으로 보완되었다. 2024년 기준으로 G10 중앙은행 외에도 아르헨티나 중앙은행, 오스트레일리아 준비은행, 브라질 중앙은행, 중국인민은행, 홍콩 금융관리국, 인도 준비은행, 인도네시아 은행, 한국은행, 멕시코 은행, 러시아 중앙은행, 사우디 중앙은행, 싱가포르 금융관리국, 남아프리카 준비은행, 스페인 은행 및 튀르키예 중앙은행이 SWIFT 감시 포럼에 포함되어 있다. SWIFT에 따르면 감시 포럼은 \"G10 중앙은행이 SWIFT 감시 활동에 관한 정보를 더 넓은 중앙은행 그룹과 공유하는 장을 제공한다.\"\n\n대안\n\n현재: SWIFT 시스템의 대안으로 알려진 것들은 다음과 같다.\n",
+        "lang": "ko",
+        "wiki_title": "SWIFT",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — SWIFT",
+        "url": "https://en.wikipedia.org/wiki/SWIFT",
+        "published": "2026-12-12",
+        "fetched_at": "2026-12-16",
+        "text": "The Society for Worldwide Interbank Financial Telecommunication (SWIFT), legally S.W.I.F.T. SC, is a co-operative established in 1973 in Belgium (French: Société Coopérative) and owned by the banks and other member firms that use its service. SWIFT provides the main messaging network through which international payments are initiated. It also sells software and services to financial institutions, mostly for use on its proprietary \"SWIFTNet\", and assigns ISO 9362 Business Identifier Codes (BICs), popularly known as \"SWIFT codes\".\nAs of 2018, around half of all high-value cross-border payments worldwide used the SWIFT network, and in 2015, SWIFT linked more than 11,000 financial institutions in over 200 countries and territories, which were exchanging an average of over 32 million messages per day (compared to an average of 2.4 million daily messages in 1995).\nSWIFT is headquartered in La Hulpe near Brussels. It hosts an annual conference, called Sibos, specifically aimed at the financial services industry.\n\nHistory\nBefore SWIFT's establishment, international financial transactions were communicated over Telex, a public system involving manual writing and reading of messages. The collapse of the Bretton Woods agreement in 1971, the decoupling of the US dollar's convertibility to gold, a period in economic history now known as the \"Nixon shock\", shifted major currencies to floating exchange rates and increased the volume of cross-border transactions. That in addition to already increasing amounts of international trade made the existing Telex system insufficient. In this novel period of international trade in a floating exchange rate environment, SWIFT was set up out of fear of what might happen if a single private and fully American entity controlled global financial flows – which before was First National City Bank (FNCB) of New York – later Citibank. In response to FNCB's protocol, FNCB's competitors in the US and Europe pushed an alternative \"messaging system that could replace the public providers and speed up the payment process\".\nSWIFT was founded in Brussels on 3 May 1973. Individuals who played a key role in its creation included bankers Jan Kraa (at AMRO Bank) and François Dentz (at the Banque de l'Union Parisienne) as well as Carl Reuterskiöld and Bessel Kok, who became respectively its first two chairmen and chief executives. It was initially supported by 239 banks in 15 countries. It soon started to establish common standards for financial transactions and a shared data processing system and worldwide communications network designed by Logica and developed by the Burroughs Corporation. Fundamental operating procedures and rules for liability were established in 1975, and the first message was ceremonially sent by Prince Albert of Belgium on 9 May 1977.\nSWIFT's first non-European operations centre was inaugurated by Governor John N. Dalton of Virginia in 1979. In 1989 SWIFT completed a monumental new head office building in La Hulpe, designed by Ricardo Bofill Taller de Arquitectura.\n\nOwnership and governance\nSWIFT's shareholding structure is adjusted every three years in proportion to volumes of activity incurred by the members, ensuring that the most active members get the most voice irrespective of geography; additional rules are aimed at ensuring some geographical diversity within the board of directors. The 25 directors are elected by the shareholders, on three-year terms with the renewal of one-third of the board every year; all directors are member representatives.\nAs of May 2024, the members directly represented on the board of directors were JPMorgan Chase (chair), Lloyds Bank (deputy chair), Bank of China, BNP Paribas, BPCE, Citi, Clearstream, Commerzbank, Commonwealth Bank, Deutsche Bank, Euroclear, FirstRand, HSBC, ING, Intesa Sanpaolo, KBC, MUFG, NatWest, Nordea, Royal Bank of Canada, Santander, SEB, UBS (2 representatives following the acquisition of Credit Suisse), as well as the Association of Banks in Singapore.\n\nOperations\n\nSWIFT acts as a carrier of the \"messages containing the payment instructions between financial institutions involved in a transaction\". However, the organisation does not manage accounts on behalf of individuals or financial institutions, and it does not hold funds from third parties. It also does not perform clearing or settlement functions. After payment has been initiated, it must be settled through a payment system, such as T2 in Europe. In the context of cross-border transactions, this step often takes place through correspondent banking accounts that financial institutions have with each other.\nSWIFT means several things in the financial world: \n\na secure network for transmitting messages between financial institutions;\na set of syntax standards for financial messages (for transmission over SWIFTNet or any other network)\na set of connection software and services allowing financial institutions to transmit messages over SWIFT network.\nUnder 3 above, SWIFT provides turn-key solutions for members, consisting of linkage clients to facilitate connectivity to the SWIFT network and CBTs or \"computer-based terminals\" which members use to manage the delivery and receipt of their messages. Some of the more well-known interfaces and CBTs provided to their members are:\n\nSWIFTNet Link (SNL) software which is installed on the SWIFT customer's site and opens a connection to SWIFTNet. Other applications can only communicate with SWIFTNet through the SNL.\nAlliance Gateway (SAG) software with interfaces (e.g., RAHA = Remote Access Host Adapter), allowing other software products to use the SNL to connect to SWIFTNet\nAlliance WebStation (SAB) desktop interface for SWIFT Alliance Gateway with several usage options:\nadministrative access to the SAG\ndirect connection SWIFTNet by the SAG, to administrate SWIFT Certificates\nso-called Browse connection to SWIFTNet (also by SAG) to use additional services, for example, the Eurosystem's T2\nAlliance Access (SAA) and Alliance Messaging Hub (AMH) are the main messaging software applications by SWIFT, which allow message creation for FIN messages, routing and monitoring for FIN and MX messages. The main interfaces are FTA (files transfer automated, not FTP) and MQSA, a WebSphere MQ interface.\nThe Alliance Workstation (SAW) is the desktop software for administration, monitoring and FIN message creation.",
+        "lang": "en",
+        "wiki_title": "SWIFT",
+        "id": "S2"
+      }
+    ],
+    "photos": [],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-16T16:05:33Z"
+  }
+}
