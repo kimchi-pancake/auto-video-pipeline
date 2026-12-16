@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261216-01-a5bbc",
   "channel": "웃짬",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-15T16:04:57Z",
   "topic": {
     "title": "잃어버린 10년 (일본)",
@@ -85,6 +85,11 @@
       "status": "SCHEDULED",
       "at": "2026-12-15T16:12:23Z",
       "note": "예약공개 12-16 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-16T21:06:38Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -683,7 +688,7 @@
     "variable": "hook_pref",
     "arm": "surprising_fact"
   },
-  "updated_at": "2026-12-15T16:12:23Z",
+  "updated_at": "2026-12-16T21:06:38Z",
   "pack": {
     "topic": {
       "title": "잃어버린 10년 (일본)",

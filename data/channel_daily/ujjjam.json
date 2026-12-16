@@ -354,15 +354,21 @@
   "views": 94
  },
  "2026-12-12": {
-  "engagedViews": 267,
+  "engagedViews": 266,
   "estimatedMinutesWatched": 177,
   "subscribersGained": 1,
-  "views": 670
+  "views": 664
  },
  "2026-12-13": {
   "engagedViews": 241,
   "estimatedMinutesWatched": 92,
   "subscribersGained": 0,
   "views": 634
+ },
+ "2026-12-14": {
+  "engagedViews": 15,
+  "estimatedMinutesWatched": 6,
+  "subscribersGained": 0,
+  "views": 87
  }
 }
