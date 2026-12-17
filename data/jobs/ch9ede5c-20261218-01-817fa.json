@@ -1,0 +1,669 @@
+{
+  "id": "ch9ede5c-20261218-01-817fa",
+  "channel": "웃짬",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-17T16:13:09Z",
+  "topic": {
+    "title": "G20",
+    "wiki_title": "G20",
+    "category": "국제정세",
+    "source": "wikipedia_top",
+    "views": 1349,
+    "fit": 0.92,
+    "angle": "주요 20개국이 글로벌 경제 위기 대응에서 어떤 역할을 하며, 한국은 어떤 입장을 취하는가",
+    "score": 0.6263,
+    "components": {
+      "interest": 0.391,
+      "fit": 0.92,
+      "novelty": 0.909,
+      "evidence": 0.6,
+      "performance": 0.513,
+      "stimulus": 0.35,
+      "explore": 0.385
+    },
+    "explain": "관심 0.39 · 적합 0.92 · 신선도 0.91 · 근거 0.60 · 성과prior 0.51(n=1) · 탐색 0.39 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.6823,
+      "components": {
+        "interest": 0.391,
+        "fit": 0.92,
+        "novelty": 0.909,
+        "evidence": 1.0,
+        "performance": 0.513,
+        "stimulus": 0.35,
+        "explore": 0.385
+      },
+      "explain": "관심 0.39 · 적합 0.92 · 신선도 0.91 · 근거 1.00 · 성과prior 0.51(n=1) · 탐색 0.39 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-17T16:13:09Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-17T16:13:09Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-17T16:13:25Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-17T16:14:09Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "surprising_fact",
+      "first_line": "주요 20개국이 전 세계 인구의 3분의 2를 차지합니다.",
+      "screen_text": "인구의 3분의 2",
+      "title": "G20, 전 세계 인구 3분의 2를 대표하는 모임",
+      "promise": "G20이 전 세계 인구와 경제에서 차지하는 비중과 역할을 설명합니다.",
+      "evidence_quote": "세계 인구의 3분의 2, 전 세계 국내총생산(GDP)의 85%, 세계 무역의 75%을 차지하고 있는 만큼",
+      "eval": {
+        "score": 0.9993,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 0.5,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 0.3,
+          "no_greeting": 1.0,
+          "novel": 0.93,
+          "type_variety": 1.0
+        },
+        "experiment_bonus": 0.12
+      }
+    },
+    "candidates": [
+      {
+        "type": "surprising_fact",
+        "first_line": "주요 20개국이 전 세계 인구의 3분의 2를 차지합니다.",
+        "screen_text": "인구의 3분의 2",
+        "title": "G20, 전 세계 인구 3분의 2를 대표하는 모임",
+        "promise": "G20이 전 세계 인구와 경제에서 차지하는 비중과 역할을 설명합니다.",
+        "evidence_quote": "세계 인구의 3분의 2, 전 세계 국내총생산(GDP)의 85%, 세계 무역의 75%을 차지하고 있는 만큼",
+        "eval": {
+          "score": 0.9993,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "G7만으로는 1997년 아시아 금융 위기를 막지 못했습니다.",
+        "screen_text": "G7 vs G20",
+        "title": "G7에서 G20로, 왜 범위를 넓혔나",
+        "promise": "아시아 금융 위기 이후 G7에서 G20로 확장된 배경을 설명합니다.",
+        "evidence_quote": "1997년 아시아 금융 위기 이후 금융·외환 등에 관련된 국제적 위기 대체 체계의 부재가 문제점으로 지적되면서, 1999년 9월 국제 통화 기금(IMF) 연차총회 당시 개최된 G8 재무장관회의에서 G8 국가와 주요 신흥국·경제대국이 참여하는 G20 창설에 합의하였다.",
+        "eval": {
+          "score": 0.9609,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "G20에는 별도의 사무국이 없습니다.",
+        "screen_text": "사무국 없는 모임",
+        "title": "G20, 사무국 없이 어떻게 운영되나",
+        "promise": "의장국이 1년간 사무국 역할을 하는 G20의 운영 방식을 설명합니다.",
+        "evidence_quote": "별도의 사무국은 없으며, 의장국이 1년 동안의 임기 동안에 사무국 역할을 한다.",
+        "eval": {
+          "score": 0.9069,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "대한민국은 2010년 G20 정상회의를 개최했습니다.",
+        "screen_text": "한국, 2010년 개최",
+        "title": "한국이 G20 정상회의를 개최한 의미",
+        "promise": "대한민국이 G20 정상회의를 개최한 배경과 국제적 위상을 설명합니다.",
+        "evidence_quote": "대한민국이 11월에 개최하기로 결정했으며 정상회의를 정례화하기로 했다.",
+        "eval": {
+          "score": 0.9054,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "신흥국이 글로벌 경제 논의에서 목소리를 내기 시작했습니다.",
+        "screen_text": "신흥국의 목소리",
+        "title": "G20에서 신흥국이 얻은 것과 잃은 것",
+        "promise": "선진국과 신흥국 간 공조 속에서 각국이 갖는 이익 구조를 분석합니다.",
+        "evidence_quote": "세계 금융 위기 발생으로 인한 위기 극복을 위해 선진국과 신흥국 간의 공조 필요성이 대두되면서",
+        "eval": {
+          "score": 0.9021,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.88,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "2008년 금융 위기 이후 G20은 정상급 회의로 격상되었습니다.",
+        "screen_text": "정상급 회의로 격상",
+        "title": "위기 이후 G20이 정상급 회의가 된 이유",
+        "promise": "2008년 금융 위기를 계기로 G20이 정상급 회의로 격상된 과정을 설명합니다.",
+        "evidence_quote": "2008년 11월 14일, 세계 금융 위기 발생으로 인한 위기 극복을 위해 선진국과 신흥국 간의 공조 필요성이 대두되면서 정상급 회의로 격상되어 처음으로 미국 워싱턴 D.C.에서 G20 정상회의가 개최되었다.",
+        "eval": {
+          "score": 0.8207,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "지20은 왜 세계 경제를 움직이는가",
+    "target_seconds": 36,
+    "category": "국제정세",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "주요 20개국이 전 세계 인구의 3분의 2를 차지합니다.",
+        "visual": {
+          "type": "stat",
+          "big": "인구의 3분의 2",
+          "small": "전 세계에서 두 세 사람이 주요 20개국에 속합니다"
+        },
+        "claims": [
+          {
+            "text": "주요 20개국은 전 세계 인구의 3분의 2를 차지한다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "세계 인구의 3분의 2, 전 세계 국내총생산(GDP)의 85%, 세계 무역의 75%을 차지하고 있는 만큼, G20에서 결정되는 현안은 국제적으로 끼치는 경제 영향력이 매우 크다고 할 수 있다."
+          }
+        ]
+      },
+      {
+        "narration": "전 세계 국내총생산의 85 퍼센트와 세계 무역의 75 퍼센트도 이들의 몫입니다.",
+        "visual": {
+          "type": "compare",
+          "title": "지20의 경제 비중",
+          "a": {
+            "label": "전 세계 국내총생산",
+            "value": 85
+          },
+          "b": {
+            "label": "세계 무역",
+            "value": 75
+          },
+          "unit": "퍼센트"
+        },
+        "claims": [
+          {
+            "text": "주요 20개국은 전 세계 국내총생산의 85 퍼센트와 세계 무역의 75 퍼센트를 차지한다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "세계 인구의 3분의 2, 전 세계 국내총생산(GDP)의 85%, 세계 무역의 75%을 차지하고 있는 만큼, G20에서 결정되는 현안은 국제적으로 끼치는 경제 영향력이 매우 크다고 할 수 있다."
+          }
+        ]
+      },
+      {
+        "narration": "1997년 아시아 금융 위기를 계기로 1999년에 만들어졌고, 2008년 금융 위기 이후 정상급 회의로 격상되었습니다.",
+        "visual": {
+          "type": "steps",
+          "title": "지20의 기원과 변화",
+          "items": [
+            "1997년 아시아 금융 위기",
+            "1999년 재무장관급 모임 출범",
+            "2008년 정상급 회의로 격상"
+          ]
+        },
+        "claims": [
+          {
+            "text": "G20은 1997년 아시아 금융 위기 이후 1999년에 창설됐으며 2008년 세계 금융 위기를 계기로 정상급 회의로 격상됐다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "1997년 아시아 금융 위기 이후… 1999년 9월 국제 통화 기금(IMF) 연차총회 당시 개최된 G8 재무장관회의에서 G8 국가와 주요 신흥국·경제대국이 참여하는 G20 창설에 합의하였다… 2008년 11월 14일, 세계 금융 위기 발생으로 인한 위기 극복을 위해 선진국과 신흥국 간의 공조 필요성이 대두되면서 정상급 회의로 격상되어 처음으로 미국 워싱턴 D.C.에서 G20 정상회의가 개최되었다."
+          }
+        ]
+      },
+      {
+        "narration": "회원은 스물한 개 나라와 지역 모임으로, 의장국이 1년 동안 사무국 역할을 대신합니다.",
+        "visual": {
+          "type": "stat",
+          "big": "21",
+          "small": "19개 주요국과 유럽연합, 아프리카 연합"
+        },
+        "claims": [
+          {
+            "text": "G20는 21개의 국가와 지역 모임이며, 의장국이 1년 동안 사무국 역할을 한다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "주요 20개국은 세계 경제를 이끄는 G7에 12개의 신흥국·주요경제국 및 유럽 연합(EU), 아프리카 연합(AU)을 더한 21개의 국가 및 지역 모임이다… 별도의 사무국은 없으며, 의장국이 1년 동안의 임기 동안에 사무국 역할을 한다."
+          }
+        ]
+      },
+      {
+        "narration": "강제할 권한은 없지만, 국제 경제 협력의 주요 무대로 쓰입니다. 강대국과 신흥국이 함께 논의할 때 합의가 나오면 전 세계에 파급력이 큽니다.",
+        "visual": {
+          "type": "text",
+          "headline": "강제 권한은 없지만 영향력은 크다",
+          "sub": "회원 간 합의가 국제 경제에 파급됩니다"
+        },
+        "claims": [
+          {
+            "text": "G20는 강제 권한이 없지만 국제 경제와 금융 협력의 주요 무대로 인정된다.",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "The group's stature has risen during the subsequent decade, and it is recognised by analysts as exercising considerable global influence; it is also criticised for its limited membership, lack of enforcement powers, and for the alleged undermining of existing international institutions.",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          },
+          {
+            "text": "회원 간 합의가 나오면 전 세계 경제에 큰 파급력을 낼 수 있다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "G20에서 결정되는 현안은 국제적으로 끼치는 경제 영향력이 매우 크다고 할 수 있다.",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "주요 20개국은 전 세계 인구의 3분의 2를 차지한다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — G20",
+        "source_url": "https://ko.wikipedia.org/wiki/G20",
+        "published": "2026-12-16",
+        "checked_at": "2026-12-17",
+        "quote": "세계 인구의 3분의 2, 전 세계 국내총생산(GDP)의 85%, 세계 무역의 75%을 차지하고 있는 만큼, G20에서 결정되는 현안은 국제적으로 끼치는 경제 영향력이 매우 크다고 할 수 있다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "주요 20개국은 전 세계 국내총생산의 85 퍼센트와 세계 무역의 75 퍼센트를 차지한다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — G20",
+        "source_url": "https://ko.wikipedia.org/wiki/G20",
+        "published": "2026-12-16",
+        "checked_at": "2026-12-17",
+        "quote": "세계 인구의 3분의 2, 전 세계 국내총생산(GDP)의 85%, 세계 무역의 75%을 차지하고 있는 만큼, G20에서 결정되는 현안은 국제적으로 끼치는 경제 영향력이 매우 크다고 할 수 있다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "G20은 1997년 아시아 금융 위기 이후 1999년에 창설됐으며 2008년 세계 금융 위기를 계기로 정상급 회의로 격상됐다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — G20",
+        "source_url": "https://ko.wikipedia.org/wiki/G20",
+        "published": "2026-12-16",
+        "checked_at": "2026-12-17",
+        "quote": "1997년 아시아 금융 위기 이후… 1999년 9월 국제 통화 기금(IMF) 연차총회 당시 개최된 G8 재무장관회의에서 G8 국가와 주요 신흥국·경제대국이 참여하는 G20 창설에 합의하였다… 2008년 11월 14일, 세계 금융 위기 발생으로 인한 위기 극복을 위해 선진국과 신흥국 간의 공조 필요성이 대두되면서 정상급 회의로 격상되어 처음으로 미국 워싱턴 D.C.에서 G20 정상회의가 개최되었다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 3,
+        "text": "G20는 21개의 국가와 지역 모임이며, 의장국이 1년 동안 사무국 역할을 한다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — G20",
+        "source_url": "https://ko.wikipedia.org/wiki/G20",
+        "published": "2026-12-16",
+        "checked_at": "2026-12-17",
+        "quote": "주요 20개국은 세계 경제를 이끄는 G7에 12개의 신흥국·주요경제국 및 유럽 연합(EU), 아프리카 연합(AU)을 더한 21개의 국가 및 지역 모임이다… 별도의 사무국은 없으며, 의장국이 1년 동안의 임기 동안에 사무국 역할을 한다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 4,
+        "text": "G20는 강제 권한이 없지만 국제 경제와 금융 협력의 주요 무대로 인정된다.",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — G20",
+        "source_url": "https://en.wikipedia.org/wiki/G20",
+        "published": "2026-12-17",
+        "checked_at": "2026-12-17",
+        "quote": "The group's stature has risen during the subsequent decade, and it is recognised by analysts as exercising considerable global influence; it is also criticised for its limited membership, lack of enforcement powers, and for the alleged undermining of existing international institutions.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 4,
+        "text": "회원 간 합의가 나오면 전 세계 경제에 큰 파급력을 낼 수 있다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — G20",
+        "source_url": "https://ko.wikipedia.org/wiki/G20",
+        "published": "2026-12-16",
+        "checked_at": "2026-12-17",
+        "quote": "G20에서 결정되는 현안은 국제적으로 끼치는 경제 영향력이 매우 크다고 할 수 있다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 267,
+      "est_seconds": 49.4,
+      "scenes": 5,
+      "avg_new_tokens_per_scene": 12.2,
+      "max_scene_similarity": 0.08,
+      "visual_mix": {
+        "stat": 2,
+        "steps": 1,
+        "text": 1,
+        "compare": 1
+      },
+      "target_seconds_declared": 36
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "주요 20개국은 전 세계 인구의 3분의 2를 차지한다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — G20",
+      "source_url": "https://ko.wikipedia.org/wiki/G20",
+      "published": "2026-12-16",
+      "checked_at": "2026-12-17",
+      "quote": "세계 인구의 3분의 2, 전 세계 국내총생산(GDP)의 85%, 세계 무역의 75%을 차지하고 있는 만큼, G20에서 결정되는 현안은 국제적으로 끼치는 경제 영향력이 매우 크다고 할 수 있다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "주요 20개국은 전 세계 국내총생산의 85 퍼센트와 세계 무역의 75 퍼센트를 차지한다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — G20",
+      "source_url": "https://ko.wikipedia.org/wiki/G20",
+      "published": "2026-12-16",
+      "checked_at": "2026-12-17",
+      "quote": "세계 인구의 3분의 2, 전 세계 국내총생산(GDP)의 85%, 세계 무역의 75%을 차지하고 있는 만큼, G20에서 결정되는 현안은 국제적으로 끼치는 경제 영향력이 매우 크다고 할 수 있다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "G20은 1997년 아시아 금융 위기 이후 1999년에 창설됐으며 2008년 세계 금융 위기를 계기로 정상급 회의로 격상됐다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — G20",
+      "source_url": "https://ko.wikipedia.org/wiki/G20",
+      "published": "2026-12-16",
+      "checked_at": "2026-12-17",
+      "quote": "1997년 아시아 금융 위기 이후… 1999년 9월 국제 통화 기금(IMF) 연차총회 당시 개최된 G8 재무장관회의에서 G8 국가와 주요 신흥국·경제대국이 참여하는 G20 창설에 합의하였다… 2008년 11월 14일, 세계 금융 위기 발생으로 인한 위기 극복을 위해 선진국과 신흥국 간의 공조 필요성이 대두되면서 정상급 회의로 격상되어 처음으로 미국 워싱턴 D.C.에서 G20 정상회의가 개최되었다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 3,
+      "text": "G20는 21개의 국가와 지역 모임이며, 의장국이 1년 동안 사무국 역할을 한다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — G20",
+      "source_url": "https://ko.wikipedia.org/wiki/G20",
+      "published": "2026-12-16",
+      "checked_at": "2026-12-17",
+      "quote": "주요 20개국은 세계 경제를 이끄는 G7에 12개의 신흥국·주요경제국 및 유럽 연합(EU), 아프리카 연합(AU)을 더한 21개의 국가 및 지역 모임이다… 별도의 사무국은 없으며, 의장국이 1년 동안의 임기 동안에 사무국 역할을 한다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 4,
+      "text": "G20는 강제 권한이 없지만 국제 경제와 금융 협력의 주요 무대로 인정된다.",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — G20",
+      "source_url": "https://en.wikipedia.org/wiki/G20",
+      "published": "2026-12-17",
+      "checked_at": "2026-12-17",
+      "quote": "The group's stature has risen during the subsequent decade, and it is recognised by analysts as exercising considerable global influence; it is also criticised for its limited membership, lack of enforcement powers, and for the alleged undermining of existing international institutions.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 4,
+      "text": "회원 간 합의가 나오면 전 세계 경제에 큰 파급력을 낼 수 있다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — G20",
+      "source_url": "https://ko.wikipedia.org/wiki/G20",
+      "published": "2026-12-16",
+      "checked_at": "2026-12-17",
+      "quote": "G20에서 결정되는 현안은 국제적으로 끼치는 경제 영향력이 매우 크다고 할 수 있다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "surprising_fact"
+  },
+  "updated_at": "2026-12-17T16:14:09Z",
+  "pack": {
+    "topic": {
+      "title": "G20",
+      "wiki_title": "G20",
+      "category": "국제정세",
+      "source": "wikipedia_top",
+      "views": 1349,
+      "fit": 0.92,
+      "angle": "주요 20개국이 글로벌 경제 위기 대응에서 어떤 역할을 하며, 한국은 어떤 입장을 취하는가",
+      "score": 0.6263,
+      "components": {
+        "interest": 0.391,
+        "fit": 0.92,
+        "novelty": 0.909,
+        "evidence": 0.6,
+        "performance": 0.513,
+        "stimulus": 0.35,
+        "explore": 0.385
+      },
+      "explain": "관심 0.39 · 적합 0.92 · 신선도 0.91 · 근거 0.60 · 성과prior 0.51(n=1) · 탐색 0.39 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.6823,
+        "components": {
+          "interest": 0.391,
+          "fit": 0.92,
+          "novelty": 0.909,
+          "evidence": 1.0,
+          "performance": 0.513,
+          "stimulus": 0.35,
+          "explore": 0.385
+        },
+        "explain": "관심 0.39 · 적합 0.92 · 신선도 0.91 · 근거 1.00 · 성과prior 0.51(n=1) · 탐색 0.39 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — G20",
+        "url": "https://ko.wikipedia.org/wiki/G20",
+        "published": "2026-12-16",
+        "fetched_at": "2026-12-17",
+        "text": "G20(영어: Group of 20) 또는 그룹 오브 트웬티(영어: Group of Twenty), 주요 20개국(主要二十個國)은 세계 경제를 이끄는 G7에 12개의 신흥국·주요경제국 및 유럽 연합(EU), 아프리카 연합(AU)을 더한 21개의 국가 및 지역 모임이다.\n세계 인구의 3분의 2, 전 세계 국내총생산(GDP)의 85%, 세계 무역의 75%을 차지하고 있는 만큼, G20에서 결정되는 현안은 국제적으로 끼치는 경제 영향력이 매우 크다고 할 수 있다.\n\n역사\n1997년 아시아 금융 위기 이후 금융·외환 등에 관련된 국제적 위기 대체 체계의 부재가 문제점으로 지적되면서, 1999년 9월 국제 통화 기금(IMF) 연차총회 당시 개최된 G8 재무장관회의에서 G8 국가와 주요 신흥국·경제대국이 참여하는 G20 창설에 합의하였다. 1999년 12월, 독일 베를린에서 처음으로 주요 선진국 및 신흥국의 재무장관 및 중앙은행 총재가 함께 모여 국제사회의 주요 경제·금융 이슈를 폭 넓게 논의하는 G20 재무장관회의가 개최되었다.\n이후 G20는 매년 정기적으로 회원국 재무장관과 중앙은행 총재들이 회의를 주도해오다가 조지 W. 부시 미국 행정부 시절이던 2008년 11월 14일, 세계 금융 위기 발생으로 인한 위기 극복을 위해 선진국과 신흥국 간의 공조 필요성이 대두되면서 정상급 회의로 격상되어 처음으로 미국 워싱턴 D.C.에서 G20 정상회의가 개최되었다. 이에 따라 G20 정상회의를 주재한 최초의 지도자는 조지 W. 부시 미국 대통령이다.\n이후 2009년 미국 버락 오바마 행정부 출범 이후 2차 런던 회의에 이어 3차 피츠버그 회의에서는, G20 체제로 전환되는 과도기인 2010년에 캐나다가 6월에 G8과 G20를 연계 개최하고 대한민국이 11월에 개최하기로 결정했으며 정상회의를 정례화하기로 했다. 이에 2011년 이후부터 연 1회 정상회의가 개최되고 있다.\n\n구성원\n\nG20의 구성원은 기존의 G7 참가국과 각 대륙의 신흥국 및 주요국 12개국, 유럽연합 의장국, 아프리카 연합을 포함해 총 21개국이다. 단, 그 해의 유럽연합 의장국이 기존의 구성원일 경우 20개국으로 회담이 이루어진다. 참가 기구로는 국제 통화 기금(IMF), 국제부흥개발은행, 유럽중앙은행, 국제통화금융위원회 등이 있다. 정상회의에는 19개국, 아프리카 연합, 유럽연합의 정상이 참석하며, 장관급 회의에는 19개국, 아프리카 연합, 유럽연합의 재무장관 및 중앙은행 총재가 참석한다.\n정상회의 영구초청국으로는 스페인과 그해 동남아시아 국가연합 의장국이 있다. 아프리카 개발을 위한 새로운 협력 관계(NEPAD) 대표와 대통령직이 초청한 국가도 초청국이다.\n별도의 사무국은 없으며, 의장국이 1년 동안의 임기 동안에 사무국 역할을 한다. G20의 각 나라들은 5개의 그룹으로 나뉘어 있고, 그룹별 순환 방식에 따라 그룹 내에서 우선 선정 후, 재무차관 회의에서 결정 및 재무장관회의에서 공식 발표한다. G20 의장국은 의장국 수임년도 전후 1년씩 G20 매니지먼트 트로이카의 일원으로 의장국의 자문단 역할을 한다.\n\n국가 정보\n\n정상회의\n\n보건장관 회의\n이상 생략\nG20 보건장관회의 - 2021년 9월 5일-6일, 이탈리아 로마\n\n같이 보기\nG2\nG7\nD-10 전략포럼\n삼극위원회\n지역강국\n선진국\n신흥공업국\n브릭스\n믹타\n세계화\n2007년 금융 위기\n아시아 금융 위기\n\n각주\n\n외부 링크\n\nG20  - 공식 웹사이트",
+        "lang": "ko",
+        "wiki_title": "G20",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — G20",
+        "url": "https://en.wikipedia.org/wiki/G20",
+        "published": "2026-12-17",
+        "fetched_at": "2026-12-17",
+        "text": "The Group of 20 (G20) is an intergovernmental forum comprising 19 sovereign countries, the European Union (EU), and the African Union (AU). It works to address major issues related to the global economy, such as international financial stability, climate change mitigation and sustainable development, through annual meetings of heads of state and heads of government.\nThe 19 member states of the G20 account for around 85% of gross world product (GWP), 75% of international trade, 56% of the global population, and 60% of the world's land area; including the EU and AU, the G20 comprises 78.9% of global population and 83.9% of global CO2 emissions from fossil energy.\nThe G20 was founded in 1999 in response to several world economic crises. Since 2008, it has convened at least once a year, with summits involving each member's head of government or state, finance minister, or foreign minister, and other high-ranking officials; the EU is represented by the European Commission and the European Central Bank. Other countries, international organizations, and nongovernmental organizations are invited to attend the summits, some permanently. The African Union joined as the 21st member at the 2023 summit in India and was officially represented at the 2024 summit in Brazil.\nIn its 2009 summit, the G20 declared itself the primary venue for international economic and financial cooperation. The group's stature has risen during the subsequent decade, and it is recognised by analysts as exercising considerable global influence; it is also criticised for its limited membership, lack of enforcement powers, and for the alleged undermining of existing international institutions. Summits are often met with protests, particularly by anti-globalization groups.\n\nHistory\nThe G20 is the latest in a series of post–World War II initiatives aimed at international coordination of economic policy, which include institutions such as the International Monetary Fund, the World Bank, and what is now the World Trade Organization.\nThe G20 was foreshadowed at the Cologne summit of the G7 in June 1999, and formally established at the G7 Finance Ministers' meeting on 26 September 1999 with an inaugural meeting on 15–16 December 1999 in Berlin. Canadian finance minister Paul Martin was chosen as the first chairman and German finance minister Hans Eichel hosted the \nmeeting.\nA 2004 report by Colin I. Bradford and Johannes F. Linn of the Brookings Institution asserted the group was founded primarily at the initiative of Eichel, the concurrent chair of the G7. However, Bradford later described then-Finance Minister of Canada (and future Prime Minister of Canada) Paul Martin as \"the crucial architect of the formation of the G20 at finance minister level\", and as the one who later \"proposed that the G20 countries move to leaders level summits\". Canadian academic and journalistic sources have also identified the G20 as a project initiated by Martin and his American counterpart then-Treasury Secretary Larry Summers. All acknowledge, however, that Germany and the United States played a key role in bringing their vision into reality.\nMartin and Summers conceived of the G20 in response to the series of massive debt crises that had spread across emerging markets in the late 1990s, beginning with the Mexican peso crisis and followed by the 1997 Asian financial crisis, the 1998 Russian financial crisis, and eventually impacting the United States, most prominently in the form of the collapse of the prominent hedge fund Long-Term Capital Management in the autumn of 1998. It illustrated to them that in a rapidly globalizing world, the G7, G8, and the Bretton Woods system would be unable to provide financial stability, and they conceived of a new, broader permanent group of major world economies that would give a voice and new responsibilities in providing it.\nThe G20 membership was decided by Eichel's deputy Caio Koch-Weser and Summers's deputy Timothy Geithner. According to the political economist Robert Wade:\n\n\"Geithner and Koch-Weser went down the list of countries saying, Canada in, Portugal out, South Africa in, Nigeria and Egypt out, and so on; they sent their list to the other G7 finance ministries; and the invitations to the first meeting went out.\"\n\nEarly topics\nThe G20's primary focus has been governance of the global economy. Summit themes have varied from year to year. The theme of the 2006 G20 ministerial meeting was \"Building and Sustaining Prosperity\". The issues discussed included domestic reforms to achieve \"sustained growth\", global energy and resource commodity markets, reform of the World Bank and IMF, and the impact of demographic changes.\nIn 2007, South Africa hosted the secretariat with Trevor A. Manuel, South African Minister of Finance as chairperson of the G20.\nIn 2008, Guido Mantega, Brazil's Minister of Finance, was the G20 chairman and proposed dialogue on competition in financial markets, clean energy, economic development and fiscal elements of growth and development.\nOn 11 October 2008 after a meeting of G8 finance ministers, US President George W. Bush stated that the next meeting of the G20 would be important in finding solutions to the burgeoning economic crisis of 2008.\n\nSummits\n\nThe Summit of G20 Finance Ministers and Central Bank Governors, who prepare the leaders' summit and implement their decisions, was created as a response both to the 2008 financial crisis and to a growing recognition that key emerging powers were not adequately included in the core of global economic discussion and governance. Additionally, G20 summits of heads of state or government were held.\nAfter the 2008 debut summit in Washington, DC, G20 leaders met twice a year: in London and Pittsburgh in 2009, and in Toronto and Seoul in 2010.\nSince 2011, when France chaired and hosted the G20, the summits have been held only once a year. The 2016 summit was held in Hangzhou, China, the 2017 summit was held in Hamburg, Germany, the 2018 summit was held in Buenos Aires, Argentina, the 2019 summit was held in Osaka, Japan, the 2020 summit was scheduled in Riyadh, Saudi Arabia but it was held virtually due to COVID-19, the 2021 summit was held in Rome, Italy, the 2022 summit was held in Bali, Indonesia, the 2023 summit was held in New Delhi, India, the 2024 summit was held in Rio de Janeiro, Brazil, and the 2025 summit was held in Johannesburg, South Africa.",
+        "lang": "en",
+        "wiki_title": "G20",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Equipe de Jair Bolsonaro e de Lee Hsien-Loong na 14.ª reunião de cúpula do G20.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Equipe_de_Jair_Bolsonaro_e_de_Lee_Hsien-Loong_na_14.%C2%AA_reuni%C3%A3o_de_c%C3%BApula_do_G20.jpg/1920px-Equipe_de_Jair_Bolsonaro_e_de_Lee_Hsien-Loong_na_14.%C2%AA_reuni%C3%A3o_de_c%C3%BApula_do_G20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Equipe_de_Jair_Bolsonaro_e_de_Lee_Hsien-Loong_na_14.%C2%AA_reuni%C3%A3o_de_c%C3%BApula_do_G20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Equipe_de_Jair_Bolsonaro_e_de_Lee_Hsien-Loong_na_14.%C2%AA_reuni%C3%A3o_de_c%C3%BApula_do_G20.jpg",
+        "width": 3506,
+        "height": 2337,
+        "license": "CC BY 2.0",
+        "artist": "Alan Santos",
+        "caption": "O Presidente da República Federativa do Brasil, Jair Bolsonaro, durante encontro Bilateral com o Primeiro-Ministro de Singapura, Lee Hsien-Loong",
+        "id": "P1"
+      },
+      {
+        "file": "File:20200326tv kaigi01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/20200326tv_kaigi01.jpg/1920px-20200326tv_kaigi01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/20200326tv_kaigi01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:20200326tv_kaigi01.jpg",
+        "width": 2600,
+        "height": 1781,
+        "license": "CC BY 4.0",
+        "artist": "内閣官房内閣広報室",
+        "caption": "G20 Leaders Video Conference",
+        "id": "P2"
+      },
+      {
+        "file": "File:Cumbre de Líderes del G20, que se realiza en Buenos Aires, Argentina, durante la cual firmó el T-MEC con Enrique Peña Nieto, Donald Trump, y Justin Trudeau.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Cumbre_de_L%C3%ADderes_del_G20%2C_que_se_realiza_en_Buenos_Aires%2C_Argentina%2C_durante_la_cual_firm%C3%B3_el_T-MEC_con_Enrique_Pe%C3%B1a_Nieto%2C_Donald_Trump%2C_y_Justin_Trudeau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Cumbre_de_L%C3%ADderes_del_G20%2C_que_se_realiza_en_Buenos_Aires%2C_Argentina%2C_durante_la_cual_firm%C3%B3_el_T-MEC_con_Enrique_Pe%C3%B1a_Nieto%2C_Donald_Trump%2C_y_Justin_Trudeau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Cumbre_de_L%C3%ADderes_del_G20,_que_se_realiza_en_Buenos_Aires,_Argentina,_durante_la_cual_firm%C3%B3_el_T-MEC_con_Enrique_Pe%C3%B1a_Nieto,_Donald_Trump,_y_Justin_Trudeau.jpg",
+        "width": 1618,
+        "height": 1236,
+        "license": "CC BY 2.0",
+        "artist": "Presidencia de la República Mexicana",
+        "caption": "El Presidente Enrique Peña Nieto participó en la Cumbre de Líderes del G20, que se realiza en Buenos Aires, Argentina, durante la cual firmó el T-MEC en compañí",
+        "id": "P3"
+      },
+      {
+        "file": "File:Maxus G20 019.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Maxus_G20_019.jpg/1920px-Maxus_G20_019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Maxus_G20_019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Maxus_G20_019.jpg",
+        "width": 3833,
+        "height": 2875,
+        "license": "CC0",
+        "artist": "JustAnotherCarDesigner",
+        "caption": "Maxus G20",
+        "id": "P4"
+      },
+      {
+        "file": "File:Maxus G20 020.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Maxus_G20_020.jpg/1920px-Maxus_G20_020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Maxus_G20_020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Maxus_G20_020.jpg",
+        "width": 4032,
+        "height": 3024,
+        "license": "CC0",
+        "artist": "JustAnotherCarDesigner",
+        "caption": "Maxus G20",
+        "id": "P5"
+      },
+      {
+        "file": "File:Global Council on Inequality, AIDS and Pandemics G20 2024.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Global_Council_on_Inequality%2C_AIDS_and_Pandemics_G20_2024.jpg/1920px-Global_Council_on_Inequality%2C_AIDS_and_Pandemics_G20_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Global_Council_on_Inequality%2C_AIDS_and_Pandemics_G20_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Global_Council_on_Inequality,_AIDS_and_Pandemics_G20_2024.jpg",
+        "width": 2048,
+        "height": 1328,
+        "license": "CC0",
+        "artist": "OceanicManta",
+        "caption": "Event at the G20 Health Ministerial meeting in Rio De Jeneiro featuring RtoL Joe Phalaa, Joseph Stiglitz, Monica Geingos, Michael Marmot, and Matthew Kavanagh",
+        "id": "P6"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-17T16:13:09Z"
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "id": "chcafc50-20261218-02-8614c",
+  "channel": "도개",
+  "status": "NEEDS_REVIEW",
+  "created_at": "2026-12-17T16:11:24Z",
+  "topic": {
+    "title": "삼성전자",
+    "wiki_title": "삼성전자",
+    "category": "첨단기술",
+    "source": "seed",
+    "angle": "숫자로 보면 얼마나 압도적인가",
+    "score": 0.6769,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 0.917,
+      "evidence": 0.6,
+      "performance": 0.807,
+      "stimulus": 0.35,
+      "explore": 0.252
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 0.92 · 근거 0.60 · 성과prior 0.81(n=3) · 탐색 0.25 · 자극 0.35",
+    "evidence": 0.867,
+    "rescored": {
+      "score": 0.7143,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.917,
+        "evidence": 0.867,
+        "performance": 0.807,
+        "stimulus": 0.35,
+        "explore": 0.252
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.92 · 근거 0.87 · 성과prior 0.81(n=3) · 탐색 0.25 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-17T16:11:24Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-17T16:11:24Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-17T16:11:39Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "NEEDS_REVIEW",
+      "at": "2026-12-17T16:12:33Z",
+      "note": "script: LLMValidationError: JSON 응답을 얻지 못했습니다: 장면 4: 이 주장을 뒷받침하는 문장을 근거 자료에서 찾지 못함 → '한국 기업 두 곳의 DRAM 점유율 합은 칠십이 점 삼 퍼센트다.'. 자료에"
+    }
+  ],
+  "attempts": {
+    "script": 1
+  },
+  "error": {
+    "stage": "script",
+    "class": "content_quality",
+    "message": "LLMValidationError: JSON 응답을 얻지 못했습니다: 장면 4: 이 주장을 뒷받침하는 문장을 근거 자료에서 찾지 못함 → '한국 기업 두 곳의 DRAM 점유율 합은 칠십이 점 삼 퍼센트다.'. 자료에 실제로 있는 사실만 쓰거나, 해석이면 kind를 interpretation으로 하고 '~로 해석됩니다'를 써라",
+    "at": "2026-12-17T16:12:33Z"
+  },
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "who_wins",
+      "first_line": "애플도 아이폰 메모리를 삼성전자에서 공급받고 있습니다.",
+      "screen_text": "애플도 삼성 메모리 사용",
+      "title": "애플과 삼성전자 부품 공급 관계에서 누가 얻는가",
+      "promise": "경쟁 관계인 애플과 삼성전자가 부품 공급 측면에서 맺는 상호 의존성을 설명합니다.",
+      "evidence_quote": "경쟁사인 애플도 삼성전자에서 메모리를 공급받고 있다.",
+      "eval": {
+        "score": 0.9925,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.93,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "who_wins",
+        "first_line": "애플도 아이폰 메모리를 삼성전자에서 공급받고 있습니다.",
+        "screen_text": "애플도 삼성 메모리 사용",
+        "title": "애플과 삼성전자 부품 공급 관계에서 누가 얻는가",
+        "promise": "경쟁 관계인 애플과 삼성전자가 부품 공급 측면에서 맺는 상호 의존성을 설명합니다.",
+        "evidence_quote": "경쟁사인 애플도 삼성전자에서 메모리를 공급받고 있다.",
+        "eval": {
+          "score": 0.9925,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "삼성전자 전체 매출의 60%를 휴대폰 사업이 차지합니다.",
+        "screen_text": "매출 60%는 휴대폰",
+        "title": "삼성전자 매출 60%가 휴대폰에서 나오는 이유",
+        "promise": "삼성전자의 사업 구조에서 휴대폰이 차지하는 비중과 수익 격차를 수치로 설명합니다.",
+        "evidence_quote": "스마트폰은 삼성전자의 전체 매출의 60%와 순이익의 약 70%의 비중을 차지하는 가장 중요한 사업",
+        "eval": {
+          "score": 0.9451,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 0.3
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "삼성전자는 2006년부터 매년 세계 TV 판매액 1위를 지키고 있습니다.",
+        "screen_text": "TV 매출 세계 1위 2006년부터",
+        "title": "삼성전자가 2006년부터 TV 세계 1위를 지킨 비결",
+        "promise": "TV 사업 세계 1위 달성 시점과 그 배경, 시장 지위를 설명합니다.",
+        "evidence_quote": "2006년, TV 사업에 진출하여 처음으로 세계 TV 시장 1위를 달성.",
+        "eval": {
+          "score": 0.9017,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "한국 기업 두 곳의 DRAM 시장 점유율을 합치면 72.3%에 달합니다.",
+        "screen_text": "한국 기업 DRAM 점유율 72.3%",
+        "title": "삼성전자와 SK하이닉스 DRAM 점유율 비교",
+        "promise": "한국 기업의 DRAM 세계 시장 점유율과 개별 기업 비중을 수치로 비교합니다.",
+        "evidence_quote": "27.9%로 2위를 차지한 SK하이닉스까지 합하면, 한국 기업의 DRAM 시장점유율은 72.3%로 압도적이다.",
+        "eval": {
+          "score": 0.8517,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.96,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "2013년 2분기 스마트폰 영업이익은 삼성전자가 52억 달러, 애플이 46억 달러였습니다.",
+        "screen_text": "삼성 52억불 vs 애플 46억불",
+        "title": "2013년 스마트폰 영업이익 삼성전자와 애플 차이",
+        "promise": "2013년 2분기 스마트폰 영업이익 수치를 비교해 당시 시장 상황을 설명합니다.",
+        "evidence_quote": "2013년 2분기 기준으로 스마트폰 부분 영업이익 면에서도 애플을 추월하여 1위를 달성하였다.(SA조사, 2013년 2분기, 삼성 52억불, 애플 46억불)",
+        "eval": {
+          "score": 0.8493,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "삼성전자 영업이익의 대부분은 휴대폰이 아니라 반도체에서 나옵니다.",
+        "screen_text": "영업이익은 반도체",
+        "title": "삼성전자 영업이익이 휴대폰보다 반도체에서 많은 이유",
+        "promise": "각 사업 부문의 매출과 영업이익 비중 차이를 비교해 수익 구조를 설명합니다.",
+        "evidence_quote": "매출은 IM 부문에서 많이 나오나, 영업이익은 반도체 부문에서 많이 나온다.",
+        "eval": {
+          "score": 0.8236,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": null,
+  "claims": [],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "surprising_fact"
+  },
+  "updated_at": "2026-12-17T16:12:33Z",
+  "pack": {
+    "topic": {
+      "title": "삼성전자",
+      "wiki_title": "삼성전자",
+      "category": "첨단기술",
+      "source": "seed",
+      "angle": "숫자로 보면 얼마나 압도적인가",
+      "score": 0.6769,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.917,
+        "evidence": 0.6,
+        "performance": 0.807,
+        "stimulus": 0.35,
+        "explore": 0.252
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.92 · 근거 0.60 · 성과prior 0.81(n=3) · 탐색 0.25 · 자극 0.35",
+      "evidence": 0.867,
+      "rescored": {
+        "score": 0.7143,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 0.917,
+          "evidence": 0.867,
+          "performance": 0.807,
+          "stimulus": 0.35,
+          "explore": 0.252
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 0.92 · 근거 0.87 · 성과prior 0.81(n=3) · 탐색 0.25 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 삼성전자",
+        "url": "https://ko.wikipedia.org/wiki/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90",
+        "published": "2026-12-16",
+        "fetched_at": "2026-12-17",
+        "text": "삼성전자(三星電子, 영어: Samsung Electronics Co., Ltd.)는 대한민국의 반도체, 전자제품, 디스플레이와 통신장비, 전자 부품들을 설계, 제조하는 종합 반도체 기업으로 삼성그룹 계열사다. 경기도 수원에 본사를 두고 있으며 휴대폰과 노트북 등의 소비자 전자제품, 에어컨과 냉장고의 가전제품, 디스플레이와 통신 장비, 컴퓨터, 사무용 제품의 제조, 메모리 반도체, 그리고 제조인 파운드리 사업을 중심으로 한 종합 반도체와 디스플레이, 전자 부품 제조 사업을 하고 있다.\n\n사업 분야\n2021년 12월 조직개편을 통해 CE부문과 IM부문을 DX부문으로 통합하였다.\n추가로 삼성 갤럭시 시리즈를 DX부문으로 추가를 했다\n엑시노스, 아이소셀, 메모리를 DS부문으로 바꿨다.\nharman부문은 사운드(JBL, AKG), 하만카돈, 마크 레빈스, 아캄, dbx, 렉시콘, Infinity으로 통합하거나 추가했다.\n삼성전자의 사업 분야는 제품의 특성에 따라 CE 부문(Consumer Electronics), IM 부문(Information technology & Mobile communications), DS 부문(Device Solutions) 3개의 부문, 전장부품사업 등을 영위하는 Harman 부문(Harman International Industries, Inc.과 그 종속회사)으로 나누어 독립 경영을 하고 있다. 자세한 사항은 다음 표와 같다. (사업보고서의 I - 1. 회사의 개요 및 II. 사업의 내용 참조)\n2017년 기준으로, 각 부문별 매출 및 영업이익, 총자산의 비중은 다음과 같다. 매출은 IM 부문에서 많이 나오나, 영업이익은 반도체 부문에서 많이 나온다. (사업보고서의 II. 사업의 내용 참조)\n\n휴대전화\n삼성전자에서는 스마트폰 분야에서 갤럭시 브랜드를 사용하는 휴대폰을 대표 상품으로 내놓고 있다. 스마트폰은 삼성전자의 전체 매출의 60%와 순이익의 약 70%의 비중을 차지하는 가장 중요한 사업이기 때문에, 삼성전자의 전망과 주가는 갤럭시 시리즈의 판매 실적에 따라 움직이는 경향이 있다.\n2013년을 정점으로 판매 호조를 보이던 스마트폰 사업은 후발주자의 공세 등으로 2014년 들어 실적이 급감했고, 때문에 앞으로의 전망 또한 다소 어둡다. 중저가폰 시장에서는 화웨이나 샤오미 등 중국 업체의 가파른 성장에 의해 더 이상 점유율을 올리기 어렵게 되고 있고, 높은 가격의 폰 시장에서는 애플의 아이폰 시리즈와 대결해야하는 상황이라 다른 기업들에게 끼여 있는 상황이다.\n\n가전 및 반도체\n삼성전자의 제품은 텔레비전 등의 음향영상기기(AV), TV, 냉장고, 세탁기, 에어컨, 가전제품, 스마트폰 등 각종 휴대전화, 컴퓨터, 하드디스크 등의 컴퓨터 및 주변기기에서부터 반도체에 이르기까지 그 종류가 매우 다양하여, 소수의 제품에만 역량을 집중하는 애플과 대비되고 있다. 가전제품 중 매출의 비중이 큰 것은 LED TV를 비롯한 다양한 TV 제품들이다.\n삼성전자의 반도체는 전세계적으로 TV와 휴대폰, 컴퓨터는 물론 각종 전자제품에 광범위하게 사용되고 있으며 경쟁사인 애플도 삼성전자에서 메모리를 공급받고 있다. 반도체 중 DRAM의 시장점유율은 2017년 3분기 기준 44.5%로 세계 1위를 지켜오고 있다. 27.9%로 2위를 차지한 SK하이닉스까지 합하면, 한국 기업의 DRAM 시장점유율은 72.3%로 압도적이다.\nTV 부문에서 삼성전자는 2013년까지 8년 연속 TV 판매량에서 1위를 지키고 있다. 세계 LCD 패널 시장에서는 9년 연속 시장점유율 1위를 기록하고 있다.\n\n역사\n\n1938년 설립된 삼성물산을 모태로 삼성은 식품과 의복을 주력으로 해 오다가 박정희 대통령과의 회동을 계기로, 1969년 삼성전자를 창립하면서 전자산업에 진출하게 되며 똑같이 전자 사업을 하고 있는 LG그룹과 함께 첫 모체 진로그룹의 부도로 위기에 놓인 GTV 인수 물망에 거론됐으나 가격 협상에서 의견차를 좁히지 못해 무산됐다.\n이듬해인 1970년 삼성NEC가 설립되어 백색가전 및 AV 기기의 생산이 이루어졌다. 1974년에는 한국반도체를 인수하여 반도체 사업에 진출하였고 1980년에는 한국전자통신을 인수, 그리고 1983년 2월에는 창업주인 이병철 회장이 DRAM 사업에 진출한다는 ‘동경 선언’을 발표하였다. 1983년 미국과 일본에 이어 세계에서 3번째 64K DRAM을 개발하였다. 이때의 메모리 반도체 부문의 투자는 1990년대와 2000년대로 이어지며 지금의 삼성전자 발전 기틀을 잡았다고 평가된다.\n삼성은 1990년대까지만 하더라도 재계 상위권에 속하는 대한민국 내 여러 대기업 중 하나에 불과하였다. 그러나 1997년 불어 닥친 경제위기를 계기로 삼성은 광범위한 구조조정을 통해 대한민국 내에서 재계서열 1위의 대기업으로 자리를 굳히게 된다. 이는 당시 경제위기로 대한민국 내 30대 대규모 기업집단 중 16곳이 부도를 맞아 해체된 것과 대비된다. 이후 애플의 아이폰을 필두로 스마트폰 시장이 폭발적으로 확대되자 삼성전자는 소위 패스트 팔로워(Fast Follower) 전략을 사용하여 스마트폰 시장의 강자로 자리매김하게 된다.\n1980년대~1990년대만 하더라도 삼성전자의 목표는 경쟁사인 일본 기업을 따라잡는 것이었다. 그러나 2010년 삼성의 세계 점유율은 평면 TV와 반도체 메모리에서 1위를 차지하며 모두 일본 업체들을 앞서고 있다. 또한 삼성은 2007년에는 휴대폰 부문에서 모토로라를 누르고 세계 2위의 핸드폰 제조업체에 등재되었다.\n스마트 헬스케어 분야에서 새 성장동력을 모색해오던 삼성은 2010년 12월에 메디슨을 인수함으로써 헬스케어사업부문에도 진출하게 되었다.\n2009년 스마트폰 시장에도 뛰어들어 갤럭시 라인업을 발표하였으며, 스마트폰 시장에 뛰어든지 2년만인 2011년 3/4분기 스마트폰 세계 1위에 오른다. 삼성전자는, 2012년부터, 노키아와 애플을 제치고, 전체 휴대 전화 점유율 1위, 휴대 전화 부문 매출액 2위를 유지하고 있다.\n2013년 2분기 기준으로 스마트폰 부분 영업이익 면에서도 애플을 추월하여 1위를 달성하였다.(SA조사, 2013년 2분기, 삼성 52억불, 애플 46억불) 또한 애플과 삼성을 제외한 다른 휴대폰 회사의 순이익은 삼성과 애플의 1/100도 안되는 수준으로 휴대폰 부분 전체 영업이익의 1%마저도 채 점유하지 못하고 있다.\n2013년 판매호조를 보이던 스마트폰 사업은 2014년 들어 급격하게 수익이 악화되었다. 이는 스마트폰 시장이 더 이상 성장하지 못하고 있고, 기술의 상향평준화로 샤오미 등 중국 업체들과의 경쟁 또한 심화되고 있기 때문이다. 스마트폰은 삼성전자의 전체 영업이익의 70% 이상을 차지하고 있기 때문에, 이는 삼성전자 전체의 위기로 받아들여지고 있다. 2021년 1분기 전세계 매출 기준 스마트 폰 점유율도 17.5%로 45%를 차지하고 있는 애플에 크게 뒤쳐져있다.\n2022년엔 미국에서 특허소송 피소기업 1위에 올랐다. 승률은 2022년까진 그리 높진 않다.\n2023년에 89형 마이크로 LED TV를 출시하였다.\n\n연표\n창업기 (1969년 ~ 1971년)\n1969년 1월 삼성전자공업주식회사 설립\n1969년 12월 삼성-산요전기 설립\n1970년 1월 삼성NEC 설립\n1970년 11월 흑백 텔레비전 생산 시작\n가전 기반 성장기 (1972년 ~ 1982년)\n1972년 11월 내수용 흑백 텔레비전 생산 시작\n1973년 8월 수원으로 본사 이전, 생산과 관리업무의 합리화 추진\n1973년 12월 가전제품 생산공장 준공\n1974년 3월 냉장고 생산 시작\n1974년 12월 세탁기 생산 시작\n1975년 11월 모니터 생산공장 준공\n1976년 2월 절전형 하이콜드 냉장고 생산 시작\n1976년 4월 컬러 텔레비전 자체 개발\n1978년 7월 미국 현지 판매법인 설립\n1978년 12월 수출 1억 달러 돌파\n1979년 6월 전자레인지 생산 시작\n1980년 5월 에어컨 생산 시작\n1981년 1월 CIP 시행\n1982년 9월 포르투갈 최초의 현지 생산법인 준공\n1982년 12월 \"한국 전자통신(주)\"에서 \"삼성반도체통신주식회사\"로 상호 변경\n반도체 부문 태동기 (1983년 ~ 1990년)\n1983년 3월 개인용 컴퓨터 생산 시작\n1983년 4월 64K디램 개발.\n1983년 8월 수출 5억불탑 수상\n1984년 3월 \"삼성전자주식회사\"로 상호 변경\n1985년 11월 영국 현지 판매법인 설립\n1985년 12월 미국 현지 생산법인 설립\n1986년 7월 1메가디램 개발\n1987년 5월 미국 산타클라라, 일본 동경에 연구분소 설립\n1987년 10월 영국 현지 생산법인 준공, 생산 개시\n1988년 10월 프랑스 합작 판매회사와 태국 현지 생산법인 설립, 멕시코 현지 생산법인 준공, 생산 개시\n1988년 11월 \"삼성반도체통신주식회사\" 흡수합병.\n1989년 5월 4메가 마스크롬 개발\n반도체 부문 성장기 (1991년 ~ 2003년)\n1991년 세계 최초로 문자표시 카세트 생산 시판\n1992년 세계 최초로 64M 디램 완전 동작 시제품 개발\n1993년 제2창업 5주년을 기념해 현재의 CI로 변경 (타원 속 SΛMSUNG)\n1994년 세계 최초로 256M 디램 개발\n1996년 세계 최초 1기가 디램 개발\n1996년 96광고캠페인 新현모양처 TV광고 개시\n1998년 세계 최초로 고선명 디지털 VCR, 256M 디램(2세대), 4기가 반도체 전공정기술, 64M 램버스 D램 모듈 개발\n1999년 홈오토사업 서울통신기술(주)로 H/A사업 이관\n1999년 세계 최초로 256M 디램 양산과 텔레비전 폰 개발\n2000년 9월 정보통신 전제품 세계 최초 TL 9000 인증 획득\n2002년 7월 고급 백색가전 브랜드 \"하우젠\" 발표\n2003년 12월 플래시메모리 전체, 첫 세계 1위 달성\n스마트폰 및 TV 사업 성장기 (2004년 ~ 현재)\n2004년에 소니와 공동출자하여 LCD 패널 제조회사 에스 엘시디를 설립.\n2004년 결산 결과 순이익 100억 달러 클럽에 처음으로 가입.\n2006년, TV 사업에 진출하여 처음으로 세계 TV 시장 1위를 달성.\n2007년에 세계 최초 30나노 64GB 낸드 플래시 개발 성공.\n2007년 초, 정보통신총괄 이기태 사장의 후임에 최지성 사장이 임명됨.\n2008년 6월, 삼성 옴니아 출시.\n2009년, 1,174억달러의 매출 달성.\n2010년 2월, 키자니아 서울 내 '휴대전화 디자인 연구소' 체험관 오픈.\n2010년 6월, 삼성 갤럭시 S 출시\n2011년 1월, 가전계열사인 삼성광주전자를 흡수합병.\n2011년에 세계 최초 20나노 SSD 830시리즈 개발.\n2011년에 전 세계 히트작 삼성 갤럭시 S2와 갤럭시 넥서스, 갤럭시 노트 출시.\n2012년 상반기에 쿼드코어AP를 탑재한 삼성 갤럭시 S3 출시.\n2012년 하반기에 쿼드코어AP와 1024단계의 필압을 갖춘 스타일러스 펜을 탑재한 삼성 갤럭시 노트2 출시.\n2013년 상반기에 32비트 옥타코어와 FHD 디스플레이를 탑재한 삼성 갤럭시 S4와 파생모델들 출시\n2013년 하반기에 삼성 갤럭시 노트3 및 삼성전자 최초의 스마트 시계인 삼성 갤럭시 기어 출시\n2013년 9월, 키자니아 서울 내 '삼성 공기청정기 연구센터' 체험관 오픈.\n2014년 상반기에 삼성 갤럭시 S5 및 스마트 시계인 삼성 기어2, 삼성 기어Fit 출시\n2014년 하반기에 삼성 갤럭시 노트 4 및 스마트 시계인 삼성 기어S 출시\n2015년 상반기에 삼성 갤럭시 S6 및 삼성 갤럭시 S6 엣지 출시\n2015년 하반기에 삼성 갤럭시 S6 엣지 플러스 및 삼성 갤럭시 노트 5 출시\n2016년 상반기에 삼성 갤럭시 S7 및 삼성 갤럭시 S7 엣지 출시\n2016년 하반기에 삼성 갤럭시 노트 7 출시\n2017년 상반기에 삼성 갤럭시 A5 (2017) 출시\n2017년 상반기에 삼성 갤럭시 S8 및 삼성 갤럭시 S8 플러스 출시\n2017년 상반기에 삼성 갤럭시 노트 FE 출시\n2017년 3월 하만 인터내셔널 인수완료\n2017년 하반기에 삼성 갤럭시 노트 8 출시\n2018년 상반기에 삼성 갤럭시 S9 및 삼성 갤럭시 S9 플러스 출시\n2018년 하반기에 삼성 갤럭시 노트 9, 삼성 갤럭시 워치 출시\n2019년 상반기에 삼성 갤럭시 S10e/S10/S10+/S10 5G, 삼성 갤럭시 폴드, 삼성 갤럭시 탭 S5e, 삼성 갤럭시 워치 액티브, 삼성 갤럭시 핏/핏e, 삼성 갤럭시 버즈 출시\n2022년 2030 부산 엑스포 공식후원사 지정\n2023년 세계 최초로 32Gb D램 을 개발\n2025년 상반기에 삼성 갤럭시 S25 출시\n\n주요 제품\nDX 부문\n\nTV\n\n세계 TV 시장에서 삼성전자는 16년째 부동의 1위를 차지하고 있으며 연이어 베스트셀러 제품들을 내놓고 있는 히트 제조기다. 2009년 삼성전자는 3,100만 대의 평면 TV를 판매해 4년 연속 세계 시장 점유율 1위를 유지했다. 2010년 초 삼성전자는 LED TV 1,000만 대와 더불어 총 3,900만 대의 TV를 판매하는 것을 목표로 세웠다가 다시 이를 28%나 늘어난 5,000만 대로 높여 설정했다 삼성전자는 핑거 슬림의 디자인 혁명이라 일컬어지는 LED TV로 한발 앞서 새로운 시장을 창출하고 있다.",
+        "lang": "ko",
+        "wiki_title": "삼성전자",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Samsung Electronics",
+        "url": "https://en.wikipedia.org/wiki/Samsung_Electronics",
+        "published": "2026-12-16",
+        "fetched_at": "2026-12-17",
+        "text": "Samsung Electronics Co., Ltd. (SEC; stylized as SΛMSUNG; Korean: 삼성전자) is a South Korean multinational consumer electronics and semiconductor corporation founded in 1969 and headquartered in Yeongtong District, Suwon, South Korea. It is the flagship listed company of the Samsung chaebol and a major supplier of memory chips, displays, smartphones and home appliances.\nIn 2025 the company reported record revenue of ₩333.61 trillion (US$248.91 billion) and operating profit of ₩43.6 trillion (US$32.53 billion). As of September 2026, its market capitalization was about US$1.2 trillion, making it one of the biggest in the world. It is the world's largest manufacturer of semiconductor memory, including DRAM and NAND flash, and has been the largest television manufacturer by revenue every year since 2006. Together with Apple Inc., it is one of the two largest smartphone vendors; Samsung has frequently led global unit shipments since 2012.\nSamsung is best known for the Samsung Galaxy brand, including the flagship Galaxy S series, Galaxy A series, Galaxy M series, and foldable Galaxy Z Fold and Galaxy Z Flip lines. It also makes Galaxy Tab tablets, and previously pioneered the phablet form with the discontinued Galaxy Note family. Related software and services include Samsung Wallet and Samsung TV Plus. Samsung was the largest phone manufacturer in the world from 2012 to 2022, and still is the largest one making Android phone (and its market share is still close to Apple's). The company supplies commercial and hospitality televisions and large-format displays for venues, and is a major vendor of washing machines, refrigerators, monitors and soundbars.\nSamsung Electronics also manufactures components such as semiconductors, image sensors, camera modules and display panels for other companies, including Apple. It operates assembly plants and sales networks in 76 countries and employed 259,149 people at the end of 2025.\n\nHistory\n\n1969–1987: early years\nSamsung Electric Industries was established as an industrial part of Samsung Group on 13 January 1969 in Suwon, South Korea. At the time, Samsung Group was known to the South Korean public as a trading company specialized in fertilizers and sweeteners. Despite the lack of technology and resources, falling shorter even than the domestic competitors, Samsung Group improved its footing in the manufacturing industry by cooperating with the Japanese companies, a decision that led to a significant amount of anti-Japanese public outcry and huge backlashes from the competitors fearing the outright subordination of the industry by the Japanese. The strategy was able to take off only after the government and Samsung declared that the company would exclusively focus on exports. Toshio Iue, the founder of Sanyo, played a role as an advisor to Lee Byung-chul, Samsung's founder, who was a novice in the electronics business. In December of the same year, Samsung Electric established a joint venture named Samsung-Sanyo Electric with Sanyo and Sumitomo Corporation. This is the direct predecessor of today's Samsung Electronics.\nThe joint venture's early products were electronic and electrical appliances including televisions, calculators, refrigerators, air conditioners, and washing machines. In 1970, Samsung established the joint venture Samsung-NEC with Japan's NEC Corporation and Sumitomo Corporation to manufacture home appliances and audiovisual devices. Samsung-NEC later became Samsung SDI, the group's display and battery business unit. In 1973, Samsung and Sanyo created Samsung-Sanyo Parts, the predecessor of Samsung Electro-Mechanics. By 1981, Samsung Electric had manufactured over 10 million black-and-white televisions.\nIn 1974, Samsung Group expanded into the semiconductor business by acquiring Korea Semiconductor, which was on the verge of bankruptcy while building one of the first chip-making facilities in the country at the time. Soon after, Korea Telecommunications, an electronic switching system producer and a Samsung Group company, took over the semiconductor business and became Samsung Semiconductor & Communications.\nIn February 1983, Lee, along with the board of the Samsung industry and corporation agreement and help by sponsoring the event, made an announcement later dubbed the \"Tokyo declaration\", in which he declared that Samsung intended to become a dynamic random-access memory (DRAM) vendor. One year later, Samsung announced that it had successfully developed a 64 kb DRAM, reducing the technological gap between the companies from first-world countries and the young electronics maker from more than a decade to approximately four years. In the process, Samsung used technologies imported from Micron Technology of the U.S. for the development of DRAM and Sharp Corporation of Japan for its SRAM and ROM. In 1988, Samsung Electric Industries merged with Samsung Semiconductor & Communications to form Samsung Electronics, as before that, they had not been one company and had not been a leading corporation together, but they were not rivals, as they had been in talks for a time until they finally merged.\nIn the 1980s and early 1990s, Samsung sold personal computers under the Leading Technology brand. However, the equipment was manufactured by Samsung, and the FCC filings from this period typically refer to Samsung products.\n\n1988–2000: component manufacturing and design strategy\nIn 1988, Samsung Electronics launched its first mobile phone in the South Korean market. Sales were initially poor, and by the early 1990s, Motorola held a market share of over 60 percent in the country's mobile phone market compared to just 10 percent for Samsung. Samsung struggled with poor quality and brand image issues into the mid-1990s, and exit from the sector was a frequent topic of discussion within the company.\nLee Kun-Hee decided that Samsung needed to change its strategy. The company shelved the production of many under-selling product lines and instead pursued a process of designing and manufacturing components and investing in new technologies for other companies. In addition, Samsung outlined a 10-year plan to shrug off its image as a \"budget brand\" and to challenge Sony as the world's largest consumer electronics manufacturer. It was hoped that, in this way, Samsung would gain an understanding of how products are made and give a technological lead sometime in the future.",
+        "lang": "en",
+        "wiki_title": "Samsung Electronics",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Samsung Galaxy S4 (8764981144).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Samsung_Galaxy_S4_%288764981144%29.jpg/1920px-Samsung_Galaxy_S4_%288764981144%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Samsung_Galaxy_S4_%288764981144%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S4_(8764981144).jpg",
+        "width": 3872,
+        "height": 2592,
+        "license": "CC BY 2.0",
+        "artist": "Maurizio Pesce from Milan, Italia",
+        "caption": "Samsung Galaxy S4",
+        "id": "P1"
+      },
+      {
+        "file": "File:17456805020661182164462740776729 samsung phone.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/17456805020661182164462740776729_samsung_phone.jpg/1920px-17456805020661182164462740776729_samsung_phone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/17456805020661182164462740776729_samsung_phone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:17456805020661182164462740776729_samsung_phone.jpg",
+        "width": 3072,
+        "height": 4080,
+        "license": "CC0",
+        "artist": "Techbubble",
+        "caption": "samsung phone",
+        "id": "P2"
+      },
+      {
+        "file": "File:Samsung washing and dry machine.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Samsung_washing_and_dry_machine.jpg/1920px-Samsung_washing_and_dry_machine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Samsung_washing_and_dry_machine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Samsung_washing_and_dry_machine.jpg",
+        "width": 3024,
+        "height": 4032,
+        "license": "CC0",
+        "artist": "Lkivbywiki",
+        "caption": "samsung washing and dry machine",
+        "id": "P3"
+      },
+      {
+        "file": "File:Samsung Ecosystem (2) (phone,Watch,tablets).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Samsung_Ecosystem_%282%29_%28phone%2CWatch%2Ctablets%29.jpg/1920px-Samsung_Ecosystem_%282%29_%28phone%2CWatch%2Ctablets%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Samsung_Ecosystem_%282%29_%28phone%2CWatch%2Ctablets%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Samsung_Ecosystem_(2)_(phone,Watch,tablets).jpg",
+        "width": 3060,
+        "height": 3276,
+        "license": "CC BY 4.0",
+        "artist": "เวียร์",
+        "caption": "An Example of Samsung Ecosystem (From Top To Bottom) Top: Galaxy Watch 5 (44mm) , Bottom; Left :Galaxy Tab S6 Lite (2024) Right :Galaxy A26 5G",
+        "id": "P4"
+      }
+    ],
+    "evidence": 0.867,
+    "ok": true,
+    "built_at": "2026-12-17T16:11:24Z"
+  }
+}

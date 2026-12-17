@@ -1,0 +1,559 @@
+{
+  "id": "chcafc50-20261218-01-acfc0",
+  "channel": "도개",
+  "status": "NEEDS_REVIEW",
+  "created_at": "2026-12-17T16:09:43Z",
+  "topic": {
+    "title": "백제 금동대향로",
+    "wiki_title": "백제 금동대향로",
+    "category": "역사유산",
+    "source": "seed",
+    "angle": "불가능하다던 일을 어떻게 해냈나",
+    "score": 0.6588,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.512,
+      "stimulus": 0.35,
+      "explore": 0.193
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.51(n=8) · 탐색 0.19 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.7148,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 0.512,
+        "stimulus": 0.35,
+        "explore": 0.193
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.51(n=8) · 탐색 0.19 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-17T16:09:43Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-17T16:09:43Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-17T16:10:00Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "NEEDS_REVIEW",
+      "at": "2026-12-17T16:11:20Z",
+      "note": "script: LLMValidationError: JSON 응답을 얻지 못했습니다: 근거 자료에 없는 숫자 ['1400'] (나레이션: 1400년 넘게 보존된 비결은 돌무더기 속 진공 상태였습니다.) — 자료에 있는 사실로 바꿔라"
+    }
+  ],
+  "attempts": {
+    "script": 1
+  },
+  "error": {
+    "stage": "script",
+    "class": "content_quality",
+    "message": "LLMValidationError: JSON 응답을 얻지 못했습니다: 근거 자료에 없는 숫자 ['1400'] (나레이션: 1400년 넘게 보존된 비결은 돌무더기 속 진공 상태였습니다.) — 자료에 있는 사실로 바꿔라",
+    "at": "2026-12-17T16:11:20Z"
+  },
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "hidden_tech",
+      "first_line": "1400년 넘게 보존된 비결은 돌무더기 속 진공 상태였습니다.",
+      "screen_text": "돌무더기 속 진공 보존",
+      "title": "백제 금동대향로, 1400년 보존된 숨은 원리",
+      "promise": "백제 금동대향로가 오랜 세월 보존될 수 있었던 이유로 돌무더기에 잠긴 진공 상태가 추정된다는 사실을 알 수 있습니다.",
+      "evidence_quote": "또, 대향로가 오랜 세월에도 완벽하게 보존될 수 있었던 이유는 돌무더기에 잠긴 진공 상태에서 보관되었기 때문으로 보고 있다.",
+      "eval": {
+        "score": 0.9607,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 0.5,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.91,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "hidden_tech",
+        "first_line": "1400년 넘게 보존된 비결은 돌무더기 속 진공 상태였습니다.",
+        "screen_text": "돌무더기 속 진공 보존",
+        "title": "백제 금동대향로, 1400년 보존된 숨은 원리",
+        "promise": "백제 금동대향로가 오랜 세월 보존될 수 있었던 이유로 돌무더기에 잠긴 진공 상태가 추정된다는 사실을 알 수 있습니다.",
+        "evidence_quote": "또, 대향로가 오랜 세월에도 완벽하게 보존될 수 있었던 이유는 돌무더기에 잠긴 진공 상태에서 보관되었기 때문으로 보고 있다.",
+        "eval": {
+          "score": 0.9607,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "이 향로가 주차장 공사 현장의 돌무더기 속에서 발견되었습니다.",
+        "screen_text": "주차장 공사 중 발견",
+        "title": "백제 금동대향로, 주차장 공사 현장에서 출토된 사연",
+        "promise": "백제 금동대향로가 1993년 부여군 능산리 주차장 공사 현장 돌무더기 속에서 발견된 경위를 알 수 있습니다.",
+        "evidence_quote": "백제금동대향로는 1993년 12월 12일 충청남도 부여군 부여읍 능산리의 어느 주차장을 건설하던 곳에서 발견되었다. 주차장 공사가 임박한 시점에 출토된 것이다. 당시 백제금동대향로는 돌무더기 속에 있었고, 바닥에서는 기와 조각과 토기 조각이 발견되었다.",
+        "eval": {
+          "score": 0.9429,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 0.3
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "당나라보다 100년 पहले 등장한 악기가 백제 향로에 새겨져 있습니다.",
+        "screen_text": "당나라보다 100년 빨라",
+        "title": "당나라보다 100년 먼저 쓰인 악기가 백제 향로에?",
+        "promise": "완함(阮咸)이 당나라에 7세기 introducer된 뒤 8세기 유행했다는 사실과 백제 향로에 새겨진 시점의 차이를 알 수 있습니다.",
+        "evidence_quote": "The musical instrument called 'Wanham' (완함; 阮咸) was first introduced to the Tang dynasty in the 7th century after the Baekje kingdom disappeared into oblivion. The musical instrument came to be widely popular later in the 8th century, during the Tang dynasty",
+        "eval": {
+          "score": 0.9317,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "금시조가 용을 잡아먹으려 하지만 풍륜을 넘지 못합니다.",
+        "screen_text": "금시조 vs 용, 풍륜이 가른다",
+        "title": "금시조와 용의 대립, 풍륜이 매개하는 공존",
+        "promise": "금시조가 용을 잡아먹으려 하나 풍륜을 지나가지 못한다는 불교 설화를 바탕으로 향로 정상의 금시조와 하단부 용의 공간 배치를 알 수 있습니다.",
+        "evidence_quote": "이 설화집에 따르면, '금시조가 용을 잡아먹으려고 하나, 풍륜을 지나가지 못한다'고 한다. 이에 근거하여 향로 정상부에 위치한 금시조와 향로 하단부의 용이 풍륜을 중심으로 공간적 배치가 이루어졌을 것이라고 본다.",
+        "eval": {
+          "score": 0.911,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "높이 61.8센티미터에 무게 11.8킬로그램, 압도적인 크기입니다.",
+        "screen_text": "높이 61.8cm, 무게 11.8kg",
+        "title": "백제 금동대향로, 수치가 증명하는 거대한 규모",
+        "promise": "백제 금동대향로의 전체 높이 61.8센티미터와 무게 11.8킬로그램 등 구체적 수치를 알 수 있습니다.",
+        "evidence_quote": "백제금동대향로는 전체 높이가 61.8cm이며 황룡 모양의 향 받침, 연꽃이 새겨져 있는 향로의 몸체, 산악도가 솟아있는 향로 뚜껑, 뚜껑 위의 봉황 장식의 네 부분으로 이루어져 있다.",
+        "eval": {
+          "score": 0.881,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "중국 박산 향로를 모방했다는 상식은 정밀함에서 뒤처집니다.",
+        "screen_text": "중국 모방작은 아닙니다",
+        "title": "중국 박산 향로 모방설, 정밀함으로 반박된 이유",
+        "promise": "백제 금동대향로가 중국 박산 향로와 형식은 유사하지만 심미성과 정밀함에서 월등하다는 비교 근거를 알 수 있습니다.",
+        "evidence_quote": "중국의 박산형 향로에 비하여 백제 금속 대향로는 그 심미성과 정밀함이 월등하기 때문이다.",
+        "eval": {
+          "score": 0.2824,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": null,
+  "claims": [],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "surprising_fact"
+  },
+  "updated_at": "2026-12-17T16:11:20Z",
+  "pack": {
+    "topic": {
+      "title": "백제 금동대향로",
+      "wiki_title": "백제 금동대향로",
+      "category": "역사유산",
+      "source": "seed",
+      "angle": "불가능하다던 일을 어떻게 해냈나",
+      "score": 0.6588,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.512,
+        "stimulus": 0.35,
+        "explore": 0.193
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.51(n=8) · 탐색 0.19 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.7148,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 0.512,
+          "stimulus": 0.35,
+          "explore": 0.193
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.51(n=8) · 탐색 0.19 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 백제 금동대향로",
+        "url": "https://ko.wikipedia.org/wiki/%EB%B0%B1%EC%A0%9C_%EA%B8%88%EB%8F%99%EB%8C%80%ED%96%A5%EB%A1%9C",
+        "published": "2026-12-05",
+        "fetched_at": "2026-12-17",
+        "text": "백제 금동대향로(百濟金銅大香爐)는 백제에서 만들어진 금동제 박산로다. 1993년 충청남도 부여군 능산리 절터의 목곽 수로 안에서 발견되었으며 국보 제287호로 지정되었다. 현재 국립부여박물관에 소장되어 있다. 백제 금동대향로는 최고의 기술적 성과라는 평가가 있다.\n\n발굴 과정\n백제금동대향로는 1993년 12월 12일 충청남도 부여군 부여읍 능산리의 어느 주차장을 건설하던 곳에서 발견되었다. 주차장 공사가 임박한 시점에 출토된 것이다. 당시 백제금동대향로는 돌무더기 속에 있었고, 바닥에서는 기와 조각과 토기 조각이 발견되었다. 주변에서는 섬유 조각이 발굴되었는데, 발굴단은 이 섬유 조각이 백제금동대향로를 감쌌던 것으로 추정했다. 또, 대향로가 오랜 세월에도 완벽하게 보존될 수 있었던 이유는 돌무더기에 잠긴 진공 상태에서 보관되었기 때문으로 보고 있다.\n1995년의 발굴 조사로 대향로가 발견된 일대가 백제 시대 왕실 절터였음이 입증되었다. 발굴된 석탑 흔적에서 발견된 부여 능산리사지 석조사리감에서 \"창왕(위덕왕) 13년(567년)에 정해공주가 이 절을 지었다\"는 기록이 발견된 것이다. 학계는 이 점에 주목하여 백제 금동대향로가 단순한 향로가 아니라 백제 왕실 의식이나 제사용으로 사용된 신물로 추정하고 있다.\n\n구성\n백제금동대향로는 전체 높이가 61.8cm이며 황룡 모양의 향 받침, 연꽃이 새겨져 있는 향로의 몸체, 산악도가 솟아있는 향로 뚜껑, 뚜껑 위의 봉황 장식의 네 부분으로 이루어져 있다. 향로 본체의 가운데 테두리의 구름 문양 아래에는 연꽃이 핀 연못이 있고, 그 위인 뚜껑에는 봉우리가 세 개 있는 산들이 있다. 이 산에는 말을 타고 사냥하는 사람, 신선으로 보이는 사람들, 호랑이, 사자, 원숭이, 멧돼지, 코끼리, 낙타 등 많은 동물들이 장식되어 있다. 또한 곳곳에 폭포, 나무, 불꽃 무늬, 귀면상 등이 있다. 제단 모양으로 꾸며진 정상에는 봉황이 날개를 펴고 춤추고 있고, 그 아래에는 7악사가 있는데 이들은 단소, 피리, 비파, 북, 현금 등을 연주하고 있다. 그 주위의 다섯 봉우리에는 각각 갈매기로 보이는 새가 봉황과 함께 춤추는 형상이 있다. 향로의 몸체에는 연꽃이 있는데 그 위에 갖가지 새와 물고기가 새겨져 있다. 또 한쪽에는 무예를 하는 인물도 있다. 그리고 그 아래에 발가락이 네 개 있는 용이 위의 연꽃을 물고 하늘로 날아가려는 듯 용틀임을 하고 있다.\n\n체계\n중국에 서역의 향품이 전해져서 전국시대 말기부터 악취를 없애고 부정을 쫓기 위해 향로를 만들었다. 백제 금동대향로의 기원을 중국에서 찾는 사람도 있는데, 이들에 의하면 백제 금동대향로는 한나라의 영향을 받아 백제적인 요소가 가미되어 제작되었다고 한다. 하지만 이는 길쭉한 하대에 알의 모양을 얹은 박산 향로의 형식에 있어서만 유효한 논증이다. 중국의 박산형 향로에 비하여 백제 금동 대향로는 그 심미성과 정밀함이 월등하기 때문이다.\n불교문화연구가들은 백제금동대향로가 불교의 연화화생설과 관련있다고 하는데, 불교의 이상향인 연화장의 세계는 비로자나불이 있는 광대하고 장엄한 이상세계를 말한다. 연화장 세계의 맨 아래에는 풍륜이 있고, 풍륜 위에는 향수해가 있어 그 향수해에 큰 연꽃이 핀 것을 연화장이라 하는 이상세계이다. 즉, 대향로를 받치고 있는 용은 향수해를 의미하고 연꽃잎 위의 세계가 이상세계라는 설명이다.\n봉황을 고대 동북아에서 신성시해 온 천계(天界)로 보고, 5악사와 기러기를 백제의 5부로 보아 백제대향로에 고대 동북아의 전통사상이 반영되었다.\n한편 최근에는 백제 금동대향로가 '도교와 불교의 습합'을 반영했다는 기존 견해에 반론하기도 한다. 당시 불교계에서 전승되었을 문헌 가운데 '가루라(금시조) 목 아래에 여의주가 있다[如意者, 此鳥頸下有如意珠.]'라는 기록이 있기 때문이다. 또한 《대반열반경》 중 '신선이 기악을 연주한다[神仙呪術，作倡伎樂]'는 기록이 있고, 《묘법연화경》에도 '사람이 북, 퉁소, 거문고, 비파 등을 연주한다[若使人作樂, 擊鼓吹角貝, 簫笛琴箜篌, 琵琶鐃銅鈸]'라는 문구가 있다. 즉, 백제 금동대향로의 도상을 불전(佛典) 내에서 찾을 수 있다는 주장이 제기된 것이다.\n2024년도 논문에서는 양무제의 칙명에 의해 편찬된 《경률이상》이라는 불교 설화집에 근거하여 향로의 도상을 분석한다. 향로의 뚜껑과 몸체 경계부에는 구름 문양이 음각되어 있는데, 이것을 '풍륜(風輪)'으로 풀이한다. 이 설화집에 따르면, '금시조가 용을 잡아먹으려고 하나, 풍륜을 지나가지 못한다'고 한다. 이에 근거하여 향로 정상부에 위치한 금시조와 향로 하단부의 용이 풍륜을 중심으로 공간적 배치가 이루어졌을 것이라고 본다. 전통적으로 가루다와 용은 대립적인 관계로 묘사되지만 풍륜이라는 매개체를 통해 공존할 수 있다고 주장한다. 이외에도 향로에 나타난 천추(千秋), 활을 쏘는 인물 등 다소 불교적이지 않아 보이는 것들도 실은 불교 설화 속에서 기인했을 수 있음을 전거로 제시한다.\n\n세부 모습\n\n같이 보기\n국립부여박물관\n삼국 시대\n\n각주\n\n참고 자료\n백제 금동대향로 - 국가유산청 국가유산포털\n\n외부 링크\n백제금동대향로 디지털재현관\n백제금동대향로 소개 동영상(유튜브), 국립부여박물관",
+        "lang": "ko",
+        "wiki_title": "백제 금동대향로",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Gilt-bronze Incense Burner of Baekje",
+        "url": "https://en.wikipedia.org/wiki/Gilt-bronze_Incense_Burner_of_Baekje",
+        "published": "2026-12-15",
+        "fetched_at": "2026-12-17",
+        "text": "The Gilt-bronze Incense Burner of Baekje was designated as the 287th National Treasure of Korea on May 30, 1996. Currently housed at the Buyeo National Museum, it was originally excavated at an ancient temple site in Neungsan-ri, Buyeo County in South Chungcheong Province in 1993. The incense burner was the largest find among the 450 artifacts excavated.\nThe Gilt-bronze Incense Burner of Baekje is a symbol of the artistry of the Baekje people and a masterpiece of Korean art.\nThe incense burner measures 64 centimeters in height, the body is 19 centimeters in diameter, and weighs 11.8 kilograms. It was probably made in the 6th century.\n\nHistory\n\"One of the crowning excavation achievements in the past century, the Baekje Gilt-Bronze Incense Burner, gave a critical turning point to the studies in the Baekje dynasty history. The Burner embraces the mind of the Baekje people who delicately chased their ideal world with exquisite techniques and keen appreciation. The Incense Burner of this kind has not been found anywhere in the world since then. It is no wonder that it can be really called a masterpiece\", according to the Culture and Tourism website published by Chungcheongnam-do.\nIt had been widely believed the Baekje incense burner might have been copied from the Baksan (Korean: 박산 향로; Hanja: 博山香爐) burners of Han dynasty until recently when a Korean research team comprising historians and archaeologists made a great discovery that it differed from the ancient Chinese prototypes in its structure and designs, particularly in view of its five musicians in relief, which did not constitute the ornamental design element of the Han dynasty incense burners. In addition, one musical instrument in relief gave another clue to the study. The musical instrument called 'Wanham' (완함; 阮咸) was first introduced to the Tang dynasty in the 7th century after the Baekje kingdom disappeared into oblivion. \nThe musical instrument came to be widely popular later in the 8th century, during the Tang dynasty, according to the New Book of Tang, which also showed the name of the instrument 'Wanham', named eponymically after a then-prominent artist of the Tang period about a century later than when the Baekje incense burner was made. The 'Wanham' originated from Kucha, where in the Kizil Caves the earliest form of this musical instrument can still be seen.\nThe Baekje burner uses realism and is three-dimensional. The incense burner incorporates Buddhist and Taoist themes but some theorize that the burner symbolizes themes of Northeast Asian culture. The dragon and phoenix suggest a yin and yang motif, and because it was excavated from what was probably a Buddhist temple, this theory has some weight. However, the uniqueness of the artifact suggests that the burner may have been used for ancestral rites or other unique ceremonies.\nBut in her paper \"A Re-examination of the Top of Baekje Incense Burner Icon - The Possibility of Being Interpreted as Garuḍa —\" published in East Asian Buddhist Culture, Vol. 42 (2020)—Korean researcher Chin Young-ah argued that the bird perched atop the incense burner is neither a Phoenix nor a Heavenly Rooster, but a Golden-Winged Bird (Geumsijo), also known as the Garuda from Indian mythology. This claim is based on the fact that the Garuda is described as having a jewel at its throat, and the bird atop the incense burner is similarly depicted clutching a jewel between its beak and neck.\nFurthermore, the extent to which Taoism had spread within Baekje and whether the Buddhist community was favorable toward Taoism require reexamination. In fact, Buddhist scriptures often adopt a critical stance toward Taoism. Moreover, the \"Five Musicians\" depicted on the Gilt-Bronze Incense Burner also appear in various Buddhist sutras. As noted in footnotes 61 and 63 of the aforementioned paper, the Mahāyāna Mahāparinirvāṇa Sūtra, which circulated in Baekje, contains the record, \"Immortals perform spells and play instrumental music,\" and the Lotus Sutra mentions, \"If people make music, beating drums, blowing horns and conches, playing flutes, lutes, harps, and cymbals...\" Therefore, the individual symbolic elements depicted on the incense burner are interpreted as being grounded in Buddhist scriptures. Excessive speculation and imagination regarding the burner's iconography should be avoided, and future studies must examine it by citing specific textual evidence.\nA 2024 paper titled \"Baekje Gilt-Bronze Incense Burner Interpreted from a Buddhist Perspective: Focus on the Jing-lu-yixiang and the Paintings Originated in the Buddhist Stories\" analyzes the burner's iconography based on the Jinglu Yixiang (Classified Anthology of Literary Works from the Sutras and Vinayas), a collection of Buddhist tales compiled by imperial decree of Emperor Wu of Liang. A cloud pattern is incised at the boundary between the lid and the body of the burner, which is interpreted as the \"Wind Wheel\" (Fenglun). According to this collection, \"The Golden-Winged Bird attempts to devour the dragon but cannot pass through the Wind Wheel.\" Based on this, the paper posits that the spatial arrangement—with the Golden-Winged Bird at the summit and the dragon at the base—is organized around the Wind Wheel. It argues that while the Garuda and the dragon are traditionally depicted as adversaries, they are able to coexist through the mediating element of the Wind Wheel. Additionally, the paper provides evidence suggesting that figures such as the Qianqiu (a mythical bird) and the archer—which may appear somewhat non-Buddhist at first glance—may actually originate from Buddhist tales.\n\nAppearance\nThe incense burner can be classified in four parts: the body, lid, the phoenix-shaped knob, and the support plate.\nThe lid is encircled by 74 mountains thinly cast in five layers reaching the top. The lid also contains various figures cast in relief including five musicians with different instruments, sixteen other figures, and thirty-nine animals including tigers, dragons, and deer. The lid also has different kinds of scenery including six types of trees, boulders, trails, waterfalls, and lakes which may symbolize the ideal landscape of a Taoist hermit. Five birds sit at the top of the five highest peaks of the mountain, and the top of the lid is crowned with a dragon. The lid is also ventilated with five holes, one in the chest of the phoenix, to release the scent of the incense.\n",
+        "lang": "en",
+        "wiki_title": "Gilt-bronze Incense Burner of Baekje",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Celadon Water dropper duck shape.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Celadon_Water_dropper_duck_shape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Celadon_Water_dropper_duck_shape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Celadon_Water_dropper_duck_shape.jpg",
+        "width": 1668,
+        "height": 1228,
+        "license": "Public domain",
+        "artist": "Unknown authorUnknown author",
+        "caption": "Celadon Water dropper duck shape",
+        "id": "P1"
+      },
+      {
+        "file": "File:Five-story Stone Pagoda at Tamni-ri in Uiseong, Korea.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Five-story_Stone_Pagoda_at_Tamni-ri_in_Uiseong%2C_Korea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Five-story_Stone_Pagoda_at_Tamni-ri_in_Uiseong%2C_Korea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Five-story_Stone_Pagoda_at_Tamni-ri_in_Uiseong,_Korea.jpg",
+        "width": 1884,
+        "height": 2508,
+        "license": "Public domain",
+        "artist": "Unknown authorUnknown author",
+        "caption": "Five-story Stone Pagoda at Tamni-ri in Uiseong, Korea",
+        "id": "P2"
+      },
+      {
+        "file": "File:Buncheong Placenta Jar Stamped Chrysanthemum Designs.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Buncheong_Placenta_Jar_Stamped_Chrysanthemum_Designs.jpg/1920px-Buncheong_Placenta_Jar_Stamped_Chrysanthemum_Designs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Buncheong_Placenta_Jar_Stamped_Chrysanthemum_Designs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Buncheong_Placenta_Jar_Stamped_Chrysanthemum_Designs.jpg",
+        "width": 2364,
+        "height": 2459,
+        "license": "Public domain",
+        "artist": "Unknown authorUnknown author",
+        "caption": "Buncheong Placenta Jar Stamped Chrysanthemum Designs",
+        "id": "P3"
+      },
+      {
+        "file": "File:Celadon Prunus Vase with Inscription of \"Hyomun\" and Incised Lotus Design.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Celadon_Prunus_Vase_with_Inscription_of_%22Hyomun%22_and_Incised_Lotus_Design.jpg/1920px-Celadon_Prunus_Vase_with_Inscription_of_%22Hyomun%22_and_Incised_Lotus_Design.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Celadon_Prunus_Vase_with_Inscription_of_%22Hyomun%22_and_Incised_Lotus_Design.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Celadon_Prunus_Vase_with_Inscription_of_%22Hyomun%22_and_Incised_Lotus_Design.jpg",
+        "width": 2059,
+        "height": 2599,
+        "license": "Public domain",
+        "artist": "Unknown authorUnknown author",
+        "caption": "Celadon Prunus Vase with Inscription of \"Hyomun\" and Incised Lotus Design",
+        "id": "P4"
+      },
+      {
+        "file": "File:Celadon Seated Arhat with Underglaze White Slip.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Celadon_Seated_Arhat_with_Underglaze_White_Slip.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Celadon_Seated_Arhat_with_Underglaze_White_Slip.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Celadon_Seated_Arhat_with_Underglaze_White_Slip.jpg",
+        "width": 1656,
+        "height": 2299,
+        "license": "Public domain",
+        "artist": "Unknown authorUnknown author",
+        "caption": "Celadon Seated Arhat with Underglaze White Slip",
+        "id": "P5"
+      },
+      {
+        "file": "File:Blue-and-white Porcelain Bottle with Underglaze Iron and Copper Grass and Insects Design.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Blue-and-white_Porcelain_Bottle_with_Underglaze_Iron_and_Copper_Grass_and_Insects_Design.jpg/1920px-Blue-and-white_Porcelain_Bottle_with_Underglaze_Iron_and_Copper_Grass_and_Insects_Design.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Blue-and-white_Porcelain_Bottle_with_Underglaze_Iron_and_Copper_Grass_and_Insects_Design.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Blue-and-white_Porcelain_Bottle_with_Underglaze_Iron_and_Copper_Grass_and_Insects_Design.jpg",
+        "width": 1959,
+        "height": 2457,
+        "license": "Public domain",
+        "artist": "Unknown authorUnknown author",
+        "caption": "Blue-and-white Porcelain Bottle with Underglaze Iron and Copper Grass and Insects Design",
+        "id": "P6"
+      },
+      {
+        "file": "File:Donggwol-do.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Donggwol-do.jpg/1920px-Donggwol-do.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Donggwol-do.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Donggwol-do.jpg",
+        "width": 2500,
+        "height": 1185,
+        "license": "Public domain",
+        "artist": "Unknown authorUnknown author",
+        "caption": "Painting of Eastern Palaces. Painting depicting the layout of Changdeok and Changgyeong Palaces (Donggwol-do). 1828-30. Sixteen fold-screen, colors on silk ; 27",
+        "id": "P7"
+      },
+      {
+        "file": "File:Family Register of Hwaryeong-bu Prefecture Written in the Late Goryeo Dynasty.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Family_Register_of_Hwaryeong-bu_Prefecture_Written_in_the_Late_Goryeo_Dynasty.jpg/1920px-Family_Register_of_Hwaryeong-bu_Prefecture_Written_in_the_Late_Goryeo_Dynasty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Family_Register_of_Hwaryeong-bu_Prefecture_Written_in_the_Late_Goryeo_Dynasty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Family_Register_of_Hwaryeong-bu_Prefecture_Written_in_the_Late_Goryeo_Dynasty.jpg",
+        "width": 2597,
+        "height": 1912,
+        "license": "KOGL Type 1",
+        "artist": "National Museum of Korea",
+        "caption": "Family Register of Hwaryeong-bu Prefecture Written in the Late Goryeo Dynasty, National Treasure of South Korea No.131",
+        "id": "P8"
+      },
+      {
+        "file": "File:Buddhist Stele of Amitabha with Inscription of \"Gyeyu Year\", Offered by Jeon.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Buddhist_Stele_of_Amitabha_with_Inscription_of_%22Gyeyu_Year%22%2C_Offered_by_Jeon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Buddhist_Stele_of_Amitabha_with_Inscription_of_%22Gyeyu_Year%22%2C_Offered_by_Jeon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Buddhist_Stele_of_Amitabha_with_Inscription_of_%22Gyeyu_Year%22,_Offered_by_Jeon.jpg",
+        "width": 1213,
+        "height": 1820,
+        "license": "KOGL Type 1",
+        "artist": "National Museum of Korea",
+        "caption": "Buddhist Stele of Amitabha with Inscription of \"Gyeyu Year\", Offered by Jeon, National Treasure of Republic of Korea No. 106",
+        "id": "P9"
+      },
+      {
+        "file": "File:Cheonsang.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Cheonsang.jpg/1920px-Cheonsang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Cheonsang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Cheonsang.jpg",
+        "width": 3008,
+        "height": 4584,
+        "license": "CC0",
+        "artist": "Motoko C. K.",
+        "caption": "Cheonsang Yeolcha Bunyajido carved on the flat stone",
+        "id": "P10"
+      },
+      {
+        "file": "File:Front view of Seokguram from front chamber.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Front_view_of_Seokguram_from_front_chamber.jpg/1920px-Front_view_of_Seokguram_from_front_chamber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Front_view_of_Seokguram_from_front_chamber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Front_view_of_Seokguram_from_front_chamber.jpg",
+        "width": 3804,
+        "height": 2781,
+        "license": "KOGL Type 1",
+        "artist": "Seok-Hong, Han",
+        "caption": "Front view of Seokguram from front chamber",
+        "id": "P11"
+      },
+      {
+        "file": "File:Gyeongbokgung-Gyeonghoeru-02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Gyeongbokgung-Gyeonghoeru-02.jpg/1920px-Gyeongbokgung-Gyeonghoeru-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Gyeongbokgung-Gyeonghoeru-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Gyeongbokgung-Gyeonghoeru-02.jpg",
+        "width": 2272,
+        "height": 1704,
+        "license": "CC BY 2.0",
+        "artist": "eimoberg (a flickr user)",
+        "caption": "Gyeonghoeru(pavllion) in Gyeongbokgung Palace in Seoul, South Korea. The pavilion are designated as the 224th National Treasure of South Korea.",
+        "id": "P12"
+      },
+      {
+        "file": "File:Hyewon-Dano.pungjeong.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Hyewon-Dano.pungjeong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Hyewon-Dano.pungjeong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Hyewon-Dano.pungjeong.jpg",
+        "width": 1079,
+        "height": 870,
+        "license": "Public domain",
+        "artist": "Shin Yunbok or Hyewon, his pen name (1758- early 19c)",
+        "caption": "단오풍정 (端午風情) ewon pungsokdo]] held by Gansong Art Museum in Seoul, South Korea",
+        "id": "P13"
+      },
+      {
+        "file": "File:Gilt-bronze Standing Bodhisattva, National Treasure No 200 of South Korea.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Gilt-bronze_Standing_Bodhisattva%2C_National_Treasure_No_200_of_South_Korea.jpg/1920px-Gilt-bronze_Standing_Bodhisattva%2C_National_Treasure_No_200_of_South_Korea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Gilt-bronze_Standing_Bodhisattva%2C_National_Treasure_No_200_of_South_Korea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Gilt-bronze_Standing_Bodhisattva,_National_Treasure_No_200_of_South_Korea.jpg",
+        "width": 2848,
+        "height": 4272,
+        "license": "CC BY 2.0",
+        "artist": "https://www.flickr.com/photos/nyello8/",
+        "caption": "A gilt bronze bodhisattva at the Busan Municipal Museum. A national treasure of South Korea.",
+        "id": "P14"
+      },
+      {
+        "file": "File:Joseon white porcelain jar with underglaze iron grape design.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Joseon_white_porcelain_jar_with_underglaze_iron_grape_design.jpg/1920px-Joseon_white_porcelain_jar_with_underglaze_iron_grape_design.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Joseon_white_porcelain_jar_with_underglaze_iron_grape_design.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Joseon_white_porcelain_jar_with_underglaze_iron_grape_design.jpg",
+        "width": 2196,
+        "height": 2468,
+        "license": "Public domain",
+        "artist": "Unknown authorUnknown author",
+        "caption": "Joseon porcelain pot to draw pattern of grapes and monkey wtith Iron oxide",
+        "id": "P15"
+      },
+      {
+        "file": "File:Gilt-bronze Amitābha at the Geungnakjeon Hall of Bulguksa Temple, Korea.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Gilt-bronze_Amit%C4%81bha_at_the_Geungnakjeon_Hall_of_Bulguksa_Temple%2C_Korea.jpg/1920px-Gilt-bronze_Amit%C4%81bha_at_the_Geungnakjeon_Hall_of_Bulguksa_Temple%2C_Korea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Gilt-bronze_Amit%C4%81bha_at_the_Geungnakjeon_Hall_of_Bulguksa_Temple%2C_Korea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Gilt-bronze_Amit%C4%81bha_at_the_Geungnakjeon_Hall_of_Bulguksa_Temple,_Korea.jpg",
+        "width": 1944,
+        "height": 2536,
+        "license": "Public domain",
+        "artist": "Unknown authorUnknown author",
+        "caption": "Gilt-bronze Amitābha at the Geungnakjeon Hall of Bulguksa Temple, Korea.",
+        "id": "P16"
+      },
+      {
+        "file": "File:Journal of the Royal Secretariat in museum.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Journal_of_the_Royal_Secretariat_in_museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Journal_of_the_Royal_Secretariat_in_museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Journal_of_the_Royal_Secretariat_in_museum.jpg",
+        "width": 1600,
+        "height": 1200,
+        "license": "Public domain",
+        "artist": "Salamander724",
+        "caption": "Journal of the Royal Secretariat displayed in Seoul National University Kyujanggak Institute for Koreanology Studies",
+        "id": "P17"
+      },
+      {
+        "file": "File:Ilseongnok in museum.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Ilseongnok_in_museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Ilseongnok_in_museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Ilseongnok_in_museum.jpg",
+        "width": 1600,
+        "height": 1200,
+        "license": "Public domain",
+        "artist": "Salamander724",
+        "caption": "Ilseongnok displayed in Seoul National University Kyujanggak Institute for Koreanology Studies",
+        "id": "P18"
+      },
+      {
+        "file": "File:Hanging Painting (for Outdoor Rite) of Nosana Buddha at Sinwonsa temple in Gongju, Korea.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Hanging_Painting_%28for_Outdoor_Rite%29_of_Nosana_Buddha_at_Sinwonsa_temple_in_Gongju%2C_Korea.jpg/1920px-Hanging_Painting_%28for_Outdoor_Rite%29_of_Nosana_Buddha_at_Sinwonsa_temple_in_Gongju%2C_Korea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Hanging_Painting_%28for_Outdoor_Rite%29_of_Nosana_Buddha_at_Sinwonsa_temple_in_Gongju%2C_Korea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Hanging_Painting_(for_Outdoor_Rite)_of_Nosana_Buddha_at_Sinwonsa_temple_in_Gongju,_Korea.jpg",
+        "width": 4457,
+        "height": 7054,
+        "license": "Public domain",
+        "artist": "Eung'yeol(응열; 應悅), Hakjeon(학전; 學全), Ilcheuk(일측; 一測), Seokneung(석능; 釋能); Photo taken by Korean Cultural heritage Administ",
+        "caption": "Hanging Painting (for Outdoor Rite) of Nosana Buddha at Sinwonsa temple in Gongju, Korea. 11.18 m x 6.88 m",
+        "id": "P19"
+      },
+      {
+        "file": "File:Gold Waist Belt from the North Mound of Hwangnamdaechong Tomb.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Gold_Waist_Belt_from_the_North_Mound_of_Hwangnamdaechong_Tomb.jpg/1920px-Gold_Waist_Belt_from_the_North_Mound_of_Hwangnamdaechong_Tomb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Gold_Waist_Belt_from_the_North_Mound_of_Hwangnamdaechong_Tomb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Gold_Waist_Belt_from_the_North_Mound_of_Hwangnamdaechong_Tomb.jpg",
+        "width": 3000,
+        "height": 2234,
+        "license": "KOGL Type 1",
+        "artist": "National Museum of Korea",
+        "caption": "Gold Waist Belt from the North Mound of Hwangnamdaechong Tomb, National Treasure of Republic of Korea No. 192",
+        "id": "P20"
+      },
+      {
+        "file": "File:Gold Necklace from the South Mound of Hwangnamdaechong Tomb.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Gold_Necklace_from_the_South_Mound_of_Hwangnamdaechong_Tomb.jpg/1920px-Gold_Necklace_from_the_South_Mound_of_Hwangnamdaechong_Tomb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Gold_Necklace_from_the_South_Mound_of_Hwangnamdaechong_Tomb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Gold_Necklace_from_the_South_Mound_of_Hwangnamdaechong_Tomb.jpg",
+        "width": 2210,
+        "height": 3000,
+        "license": "KOGL Type 1",
+        "artist": "National Museum of Korea",
+        "caption": "Gold Necklace from the South Mound of Hwangnamdaechong Tomb, National Treasure of Republic of Korea No. 194",
+        "id": "P21"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-17T16:09:43Z"
+  }
+}

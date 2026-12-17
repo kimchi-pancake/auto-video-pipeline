@@ -1,0 +1,597 @@
+{
+  "id": "chcafc50-20261218-03-ebd40",
+  "channel": "도개",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-17T16:12:36Z",
+  "topic": {
+    "title": "쇼트트랙 스피드스케이팅",
+    "wiki_title": "쇼트트랙 스피드스케이팅",
+    "category": "스포츠",
+    "source": "seed",
+    "angle": "돈으로 환산하면 얼마나 큰 일인가",
+    "score": 0.6747,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.503,
+      "stimulus": 0.35,
+      "explore": 0.472
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.50(n=1) · 탐색 0.47 · 자극 0.35",
+    "evidence": 0.8,
+    "rescored": {
+      "score": 0.7027,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.8,
+        "performance": 0.503,
+        "stimulus": 0.35,
+        "explore": 0.472
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.80 · 성과prior 0.50(n=1) · 탐색 0.47 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-17T16:12:36Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-17T16:12:36Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-17T16:12:50Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-17T16:13:00Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "surprising_fact",
+      "first_line": "쇼트트랙 링크 한 바퀴는 단 111.12m에 불과합니다.",
+      "screen_text": "한 바퀴 111.12m",
+      "title": "쇼트트랙 링크 한 바퀴가 111.12m인 이유",
+      "promise": "쇼트트랙 링크가 왜 이렇게 짧은지, 그리고 그 길이로 경기 속도와 규칙이 어떻게 결정되는지 설명합니다.",
+      "evidence_quote": "스케이트를 신고 111.12m의 아이스링크를 돌아 순위를 겨루는 스포츠 경기이다.",
+      "eval": {
+        "score": 1.001,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 0.5,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 0.3,
+          "no_greeting": 1.0,
+          "novel": 0.95,
+          "type_variety": 1.0
+        },
+        "experiment_bonus": 0.12
+      }
+    },
+    "candidates": [
+      {
+        "type": "surprising_fact",
+        "first_line": "쇼트트랙 링크 한 바퀴는 단 111.12m에 불과합니다.",
+        "screen_text": "한 바퀴 111.12m",
+        "title": "쇼트트랙 링크 한 바퀴가 111.12m인 이유",
+        "promise": "쇼트트랙 링크가 왜 이렇게 짧은지, 그리고 그 길이로 경기 속도와 규칙이 어떻게 결정되는지 설명합니다.",
+        "evidence_quote": "스케이트를 신고 111.12m의 아이스링크를 돌아 순위를 겨루는 스포츠 경기이다.",
+        "eval": {
+          "score": 1.001,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 1.0
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "쇼트트랙 스케이트 날은 왼쪽으로 치우쳐 있고 중심부가 볼록합니다.",
+        "screen_text": "날이 왼쪽으로 치우친 이유",
+        "title": "쇼트트랙 스케이트 날의 숨은 디자인 원리",
+        "promise": "날이 왼쪽으로 치우쳐 있고 중심부가 볼록한 구조가 코너링과 마찰 감소에 어떤 역할을 하는지 설명합니다.",
+        "evidence_quote": "쇼트트랙의 스케이트화는 날이 왼쪽으로 치우쳐 있다. 빙판과 마찰을 줄이기 위해 중심부가 볼록하다.",
+        "eval": {
+          "score": 0.907,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "한국 선수들에게 유리하다는 쇼트트랙, 키가 작은 이유가 있습니다.",
+        "screen_text": "키가 작은 선수에게 유리",
+        "title": "쇼트트랙이 키 작은 선수에게 유리한 원리",
+        "promise": "코너링 시 원심력과 신체 균형 원리를 바탕으로 키가 작은 선수가 유리한 이유를 설명합니다.",
+        "evidence_quote": "키가 작은 한국 선수들에게 유리한 운동이다. 코너에서 속도를 내야하기 때문에 키가 작아서 튕겨나갈 위험이 적기 때문이다.",
+        "eval": {
+          "score": 0.8777,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "쇼트트랙 1500m는 13.5바퀴, 롱 트랙과 완전히 다른 경기 방식입니다.",
+        "screen_text": "1500m = 13.5바퀴",
+        "title": "쇼트트랙과 롱 트랙, 경기 방식의 결정적 차이",
+        "promise": "쇼트트랙과 롱 트랙의 트랙 길이, 출발 방식, 주행 규칙을 비교해 설명합니다.",
+        "evidence_quote": "1500m(13.5바퀴) / 롱 트랙 스피드 스케이팅이 2인이 1조가 되어 인과 아웃에서 시간에 의한 기록을 겨루는 단조로움을 피해 여러 명이 한꺼번에 출발하여 그 순위를 겨루어",
+        "eval": {
+          "score": 0.85,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "추월할 때 충돌이 나면, 대부분 추월한 선수가 책임을 집니다.",
+        "screen_text": "추월 시 책임은 추월 선수에게",
+        "title": "쇼트트랙 추월 시 책임 소재는 어떻게 가려지나",
+        "promise": "추월 선수가 책임을 지는 규칙의 이유와 예외 상황까지 설명합니다.",
+        "evidence_quote": "추월은 어느 때나 허용된다. 그러나 각 선수/계주 팀끼리 옆으로 서 있을 때까지는 추월을 당하는 선수가 부적절하게 행동을 하지 않는 경우 모든 장애나 충돌의 책임은 추월하는 선수/계주 팀에게 있다",
+        "eval": {
+          "score": 0.8251,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "올림픽 공식 종목이 되기 4년 전, 쇼트트랙은 시범 종목에 불과했습니다.",
+        "screen_text": "시범 종목에서 정식 종목으로",
+        "title": "쇼트트랙, 시범 종목에서 올림픽 정식 종목이 된 과정",
+        "promise": "1988년 캘거리 시범 종목에서 1992년 알베르빌 정식 종목으로 승격되기까지의 변화 과정을 설명합니다.",
+        "evidence_quote": "1988년 캐나다 캘거리에서 열린 제15회 동계 올림픽에서 시범 종목으로 채택되었고, 1992년 프랑스 알베르빌에서 열린 제16회 동계 올림픽에서 정식 종목으로 채택된 이후",
+        "eval": {
+          "score": 0.7609,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "111.12미터 쇼트트랙 링크의 비밀",
+    "target_seconds": 35,
+    "category": "스포츠",
+    "bgm_mood": "tense",
+    "scenes": [
+      {
+        "narration": "쇼트트랙 링크 한 바퀴는 단 111.12미터에 불과합니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P1"
+        },
+        "claims": [
+          {
+            "text": "쇼트트랙 링크 한 바퀴 거리는 111.12미터이다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "쇼트트랙 스피드 스케이팅(영어: short-track speed skating, 문화어: 짧은주로속도빙상(짧은走路速度氷上))은 스케이트를 신고 111.12m의 아이스링크를 돌아 순위를 겨루는 스포츠 경기이다.",
+            "quote_found_by": "code"
+          }
+        ]
+      },
+      {
+        "narration": "링크 전체 크기는 아이스하키 링크와 같은 가로 60미터, 세로 30미터입니다.",
+        "visual": {
+          "type": "stat",
+          "big": "60 × 30미터",
+          "small": "아이스하키 링크와 같은 크기"
+        },
+        "claims": [
+          {
+            "text": "링크 전체 크기는 60미터 곱하기 30미터이다.",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "The rink itself is 60 metres long by 30 metres wide, which is the same size as an Olympic-sized figure skating rink and an international-sized ice hockey rink."
+          }
+        ]
+      },
+      {
+        "narration": "반시계방향으로 달리며 추월은 언제든 가능합니다. 대신 추월 선수가 충돌 책임을 집니다.",
+        "visual": {
+          "type": "steps",
+          "title": "추월 규칙",
+          "items": [
+            "반시계방향 주행",
+            "추월은 언제든 허용",
+            "충돌 책임은 추월 선수에게"
+          ]
+        },
+        "claims": [
+          {
+            "text": "경기는 반시계방향으로 진행되며 추월 책임은 추월하는 선수에게 있다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "경기는 반시계 방향으로 진행되는데, 이는 트랙의 안쪽부분이 선수/계주 팀 왼쪽편이 되는 것이다",
+            "quote_found_by": "code"
+          }
+        ]
+      },
+      {
+        "narration": "남녀 5백미터는 4.5바퀴, 1천미터는 9바퀴, 1천5백미터는 13.5바퀴를 돕니다.",
+        "visual": {
+          "type": "compare",
+          "title": "올림픽 세부 종목 바퀴 수",
+          "a": {
+            "label": "500미터",
+            "value": 4.5
+          },
+          "b": {
+            "label": "1500미터",
+            "value": 13.5
+          },
+          "unit": "바퀴"
+        },
+        "claims": [
+          {
+            "text": "500미터는 4.5바퀴, 1500미터는 13.5바퀴를 돕는다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "세부 종목으로는 남녀 500m(4.5바퀴), 1000m(9바퀴), 1500m(13.5바퀴), 3000m(27바퀴), 여자 계주 3000m(27바퀴), 남자 계주 5000m(45바퀴), 혼성계주 2000m(18바퀴)가 있다.",
+            "quote_found_by": "code"
+          }
+        ]
+      },
+      {
+        "narration": "링크가 짧은 이유는 여러 선수가 한꺼번에 출발해 순위를 겨루는 박진감 때문입니다.",
+        "visual": {
+          "type": "text",
+          "headline": "짧은 링크가 만드는 접전",
+          "sub": "여러 선수가 동시에 출발해 순위로 승부를 가린다"
+        },
+        "claims": [
+          {
+            "text": "짧은 링크는 여러 선수가 한꺼번에 출발해 순위를 겨루게 하기 위해 고안되었다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "여러 명이 한꺼번에 출발하여 그 순위를 겨루어 박진감을 느낄 수 있도록 고안되었다.",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "쇼트트랙 링크 한 바퀴 거리는 111.12미터이다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 쇼트트랙",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%87%BC%ED%8A%B8%ED%8A%B8%EB%9E%99",
+        "published": "2026-11-24",
+        "checked_at": "2026-12-17",
+        "quote": "쇼트트랙 스피드 스케이팅(영어: short-track speed skating, 문화어: 짧은주로속도빙상(짧은走路速度氷上))은 스케이트를 신고 111.12m의 아이스링크를 돌아 순위를 겨루는 스포츠 경기이다.",
+        "verified": true,
+        "note": "출처 본문에서 코드가 근거 문장을 찾아 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "링크 전체 크기는 60미터 곱하기 30미터이다.",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Short-track speed skating",
+        "source_url": "https://en.wikipedia.org/wiki/Short-track_speed_skating",
+        "published": "2026-12-10",
+        "checked_at": "2026-12-17",
+        "quote": "The rink itself is 60 metres long by 30 metres wide, which is the same size as an Olympic-sized figure skating rink and an international-sized ice hockey rink.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "경기는 반시계방향으로 진행되며 추월 책임은 추월하는 선수에게 있다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 쇼트트랙",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%87%BC%ED%8A%B8%ED%8A%B8%EB%9E%99",
+        "published": "2026-11-24",
+        "checked_at": "2026-12-17",
+        "quote": "경기는 반시계 방향으로 진행되는데, 이는 트랙의 안쪽부분이 선수/계주 팀 왼쪽편이 되는 것이다",
+        "verified": true,
+        "note": "출처 본문에서 코드가 근거 문장을 찾아 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 3,
+        "text": "500미터는 4.5바퀴, 1500미터는 13.5바퀴를 돕는다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 쇼트트랙",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%87%BC%ED%8A%B8%ED%8A%B8%EB%9E%99",
+        "published": "2026-11-24",
+        "checked_at": "2026-12-17",
+        "quote": "세부 종목으로는 남녀 500m(4.5바퀴), 1000m(9바퀴), 1500m(13.5바퀴), 3000m(27바퀴), 여자 계주 3000m(27바퀴), 남자 계주 5000m(45바퀴), 혼성계주 2000m(18바퀴)가 있다.",
+        "verified": true,
+        "note": "출처 본문에서 코드가 근거 문장을 찾아 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 4,
+        "text": "짧은 링크는 여러 선수가 한꺼번에 출발해 순위를 겨루게 하기 위해 고안되었다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 쇼트트랙",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%87%BC%ED%8A%B8%ED%8A%B8%EB%9E%99",
+        "published": "2026-11-24",
+        "checked_at": "2026-12-17",
+        "quote": "여러 명이 한꺼번에 출발하여 그 순위를 겨루어 박진감을 느낄 수 있도록 고안되었다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 215,
+      "est_seconds": 39.8,
+      "scenes": 5,
+      "avg_new_tokens_per_scene": 10.4,
+      "max_scene_similarity": 0.09,
+      "visual_mix": {
+        "stat": 1,
+        "compare": 1,
+        "text": 1,
+        "photo": 1,
+        "steps": 1
+      },
+      "target_seconds_declared": 35
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "쇼트트랙 링크 한 바퀴 거리는 111.12미터이다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 쇼트트랙",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%87%BC%ED%8A%B8%ED%8A%B8%EB%9E%99",
+      "published": "2026-11-24",
+      "checked_at": "2026-12-17",
+      "quote": "쇼트트랙 스피드 스케이팅(영어: short-track speed skating, 문화어: 짧은주로속도빙상(짧은走路速度氷上))은 스케이트를 신고 111.12m의 아이스링크를 돌아 순위를 겨루는 스포츠 경기이다.",
+      "verified": true,
+      "note": "출처 본문에서 코드가 근거 문장을 찾아 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "링크 전체 크기는 60미터 곱하기 30미터이다.",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Short-track speed skating",
+      "source_url": "https://en.wikipedia.org/wiki/Short-track_speed_skating",
+      "published": "2026-12-10",
+      "checked_at": "2026-12-17",
+      "quote": "The rink itself is 60 metres long by 30 metres wide, which is the same size as an Olympic-sized figure skating rink and an international-sized ice hockey rink.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "경기는 반시계방향으로 진행되며 추월 책임은 추월하는 선수에게 있다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 쇼트트랙",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%87%BC%ED%8A%B8%ED%8A%B8%EB%9E%99",
+      "published": "2026-11-24",
+      "checked_at": "2026-12-17",
+      "quote": "경기는 반시계 방향으로 진행되는데, 이는 트랙의 안쪽부분이 선수/계주 팀 왼쪽편이 되는 것이다",
+      "verified": true,
+      "note": "출처 본문에서 코드가 근거 문장을 찾아 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 3,
+      "text": "500미터는 4.5바퀴, 1500미터는 13.5바퀴를 돕는다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 쇼트트랙",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%87%BC%ED%8A%B8%ED%8A%B8%EB%9E%99",
+      "published": "2026-11-24",
+      "checked_at": "2026-12-17",
+      "quote": "세부 종목으로는 남녀 500m(4.5바퀴), 1000m(9바퀴), 1500m(13.5바퀴), 3000m(27바퀴), 여자 계주 3000m(27바퀴), 남자 계주 5000m(45바퀴), 혼성계주 2000m(18바퀴)가 있다.",
+      "verified": true,
+      "note": "출처 본문에서 코드가 근거 문장을 찾아 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 4,
+      "text": "짧은 링크는 여러 선수가 한꺼번에 출발해 순위를 겨루게 하기 위해 고안되었다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 쇼트트랙",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%87%BC%ED%8A%B8%ED%8A%B8%EB%9E%99",
+      "published": "2026-11-24",
+      "checked_at": "2026-12-17",
+      "quote": "여러 명이 한꺼번에 출발하여 그 순위를 겨루어 박진감을 느낄 수 있도록 고안되었다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "surprising_fact"
+  },
+  "updated_at": "2026-12-17T16:13:00Z",
+  "pack": {
+    "topic": {
+      "title": "쇼트트랙 스피드스케이팅",
+      "wiki_title": "쇼트트랙 스피드스케이팅",
+      "category": "스포츠",
+      "source": "seed",
+      "angle": "돈으로 환산하면 얼마나 큰 일인가",
+      "score": 0.6747,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.503,
+        "stimulus": 0.35,
+        "explore": 0.472
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.50(n=1) · 탐색 0.47 · 자극 0.35",
+      "evidence": 0.8,
+      "rescored": {
+        "score": 0.7027,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 0.8,
+          "performance": 0.503,
+          "stimulus": 0.35,
+          "explore": 0.472
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.80 · 성과prior 0.50(n=1) · 탐색 0.47 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 쇼트트랙",
+        "url": "https://ko.wikipedia.org/wiki/%EC%87%BC%ED%8A%B8%ED%8A%B8%EB%9E%99",
+        "published": "2026-11-24",
+        "fetched_at": "2026-12-17",
+        "text": "쇼트트랙 스피드 스케이팅(영어: short-track speed skating, 문화어: 짧은주로속도빙상(짧은走路速度氷上))은 스케이트를 신고 111.12m의 아이스링크를 돌아 순위를 겨루는 스포츠 경기이다.\n기존의 스피드 스케이팅(롱 트랙)에 대하여 이 종목은 짧은 링크를 돌아 경기를 하므로 쇼트트랙 스피드 스케이팅이라고도 하나, 주로 줄여서 쇼트트랙(영어: Short track, 문화어: 짧은주로(짧은走路))이라 칭하고 있다. 롱 트랙 스피드 스케이팅이 2인이 1조가 되어 인과 아웃에서 시간에 의한 기록을 겨루는 단조로움을 피해 여러 명이 한꺼번에 출발하여 그 순위를 겨루어 박진감을 느낄 수 있도록 고안되었다.\n1967년 국제 빙상 연맹에서 공인했고 1976년 첫 국제대회 그리고 1981년에 첫 세계선수권이 열렸다. 그리고 1988년 캐나다 캘거리에서 열린 제15회 동계 올림픽에서 시범 종목으로 채택되었고, 1992년 프랑스 알베르빌에서 열린 제16회 동계 올림픽에서 정식 종목으로 채택된 이후 국제적으로 그 인기가 높아지고 있다.\n키가 작은 한국 선수들에게 유리한 운동이다. 코너에서 속도를 내야하기 때문에 키가 작아서 튕겨나갈 위험이 적기 때문이다. 4~6명이 같이 달리는 경기로 결승점에 들어오는 순서에 따라 메달을 결정한다. 쇼트트랙의 스케이트화는 날이 왼쪽으로 치우쳐 있다. 빙판과 마찰을 줄이기 위해 중심부가 볼록하다.\n주법에도 한국만의 독특함이 존재한다. 바로 ‘호리병 주법’이다. ‘한국 쇼트트랙의 선구자’로 불리는 알베르빌-릴레함메르 동계올림픽 금메달리스트 김기훈이 처음 활용한 ‘호리병 주법’은 직선주로에서 인코스 쪽으로 바짝 들어왔다가 다시 바깥쪽으로 빠지는 주법이다. 주행 모양이 호리병을 닮았다 해 ‘호리병 주법’으로 불리고 있다.\n\n세부 소개\n\n세부 종목\n1992년 동계 올림픽에는 쇼트트랙 스피드 스케이팅 세부종목이 4개에 불과했지만, 1994년과 1998년에는 6개, 2002년 동계 올림픽에서 마침내 8개 세부종목으로 확대되었다. 세부 종목으로는 남녀 500m(4.5바퀴), 1000m(9바퀴), 1500m(13.5바퀴), 3000m(27바퀴), 여자 계주 3000m(27바퀴), 남자 계주 5000m(45바퀴), 혼성계주 2000m(18바퀴)가 있다. 이 중 3000m는 선수권 대회에서만 시행된다.\n\n주요 경기규칙\n\n개인 경기 규칙\n경기는 반시계 방향으로 진행되는데, 이는 트랙의 안쪽부분이 선수/계주 팀 왼쪽편이 되는 것이다\n추월은 어느 때나 허용된다. 그러나 각 선수/계주 팀끼리 옆으로 서 있을 때까지는 추월을 당하는 선수가 부적절하게 행동을 하지 않는 경우 모든 장애나 충돌의 책임은 추월하는 선수/계주 팀에게 있다\n한 바퀴이상 뒤쳐지는 선수/계주 팀은, 바깥쪽으로 이동해야 하며 그들을 추월하고자 하는 선수/계주 팀을 방해해서는 안 된다. 방해 위반 행위가 발생하면 옐로우 카드 또는 레드 카드가 주어진다\n만약 선수/계주 팀이 두 랩을 뒤처진 경우라면, 그 선수/계주 팀은 자신이 있는 현재의 위치 인근에서 한 명 또는 더 많은 다른 선수들이 레이스를 하지 않는 이상, 그 레이스에서 나가야 한다. 이런 규칙을 근거로 해서 레이스에서 나간 선수/계주 팀들은 완주하지 못한 것으로 기록된다. 만약 레프리는 선수/계주 팀이 자신의 통제 범위를 벗어난 이유로 결승선을 통과할 수 없다고 판단하면, 그 레프리는 선수/계주 팀에게 결승선을 통과하였음을 선언할 수 있으나, 단 노타임으로 기록된다\n선수나 계주 팀은 선수의 스케이트 날 앞부분이 결승선에 닿아야 그 종목의 경기를 끝낸 것이다.\n\n위반 행위\n오프트랙 : 트랙을 나타내는 블록으로 표시한 커브의 왼쪽으로 한쪽 또는 양쪽 스케이트를 스케이팅 하는 것\n임페딩 : 방해, 가로막기 (블로킹), 차징 (공격), 또는 몸의 어느 부분으로 다른 선수를 미는 것, 다른 선수의 코스를 가로 막아서 방해하는 것\n어시스턴스 : 각 선수는 각자 경쟁하여야 한다. 다른 선수에게 어떤 도움을 주면 해당 선수/계주 팀들은 모두 실격된다. 이는 계주경기에서 팀원들간에 밀어주고 받고 하는 행위에는 적용되지 않는다\n킥킹아웃 : 결승선을 포함해 경기 중 어떠한 부분에서든 킥킹아웃을 가해 위험을 초래하거나, 결승선으로 몸을 던지는 것은 금지되고, 이러한 행위는 실격된다\n\n계주 경기 규칙\n각 팀의 4명의 선수는 필히 경기에 참가하여야 한다\n팀의 모든 멤버는 같은 유니폼을 착용하여야 한다. 이 규칙을 지키지 않는 팀은 해당 경기의 출전에서 제외된다\n선수는 팀 멤버에게 교대할 때까지 경기에 남아 있을 책임을 가지고 있다. 교대는 터치로 이루어지며, 이는 즉, 한 명의 선수가 다른 선수에게 터치를 한 이후에도 경기에 남아있으라는 의미는 아니다\n마지막 두 바퀴만 제외하고는 선수는 아무 때나 교대를 할 수 있다. 마지막 두 바퀴는 같은 한 선수가 뛰어야 한다. 나머지 세 바퀴가 남은 시점에는 신호 총소리가 발포된다\n교대는 다른 팀을 방해하지 않아야 한다. 교대하는 동안, 레인을 바꾸는 것은 허용되지 않으며, 미는 선수 앞에서 곧바로 교대해야 하며, 다른 선수들을 가로막지 않아야 한다.\n\n계주 경기 위반 행위\n터치를 하지 않거나 또는 심판과 보조 심판에게 터치가 분명하게, 명백하게 보여지지 않는 것\n나머지 두 바퀴 남기고 교대를 한 것. 마지막 두 바퀴가 시작하기 전에 마지막 교대가 분명히 시작되지 않은 것\n\n경기 규칙 위반\n페널티 : 일반적인 경기 규칙 위반에 대한 실격 처리\n옐로 카드 : 안전하지 못하거나, 해롭거나 또는 위험한 공격, 한 경기 내에서 페널티로 귀결되는 상호 독립적인 “임페딩” 또는 “킥킹 아웃”에 해당하는 경기 규칙을 둘 이상 위반한 경우\n레드 카드 : 위험하거나 중대한 과실이 있다고 판단되는 경기 규칙을 위반한 경우, 선수가 동일한 대회에서 2 장의 옐로우 카드를 받은 경우\n만일 어떤 선수가 12개월 이내에 2장의 레드 카드가 누적될 경우, 해당 선수는 자동적으로 2~3개월간 자격이 정지되며 추가 징계로 최소 1년의 자격 정지가 고려될 수 있는데 이 기간 동안 동계 올림픽을 포함해 모든 ISU 선수권 대회와 국제대회에 출전할 수 없다.\n\n세계 기록\n\n남자\n\n여자\n\n혼성\n\n주목할만한 선수들\n동계올림픽 개인종목 금메달리스트 또는 세계선수권 종합우승자인 선수들 중에서 올림픽 금메달+세계선수권 종합우승=3회 이상인 선수들 명단\n굵은 글씨로 표시한 선수들은 아직 현역으로 활동하는 선수들이다.\n\n남자\n\n여자\n\n7각주\n\n같이 보기\n올림픽 쇼트트랙\n\n외부 링크\n\n(영어) 국제빙상경기연맹\n(한국어) 대한빙상경기연맹 보관됨 2010-10-06 - 웨이백 머신",
+        "lang": "ko",
+        "wiki_title": "쇼트트랙",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Short-track speed skating",
+        "url": "https://en.wikipedia.org/wiki/Short-track_speed_skating",
+        "published": "2026-12-10",
+        "fetched_at": "2026-12-17",
+        "text": "Short-track speed skating is a form of competitive ice speed skating. In competitions, multiple skaters (typically between four and six) skate on an oval ice track with a length of 111.12 metres (364.57 ft). The rink itself is 60 metres (196.85 ft) long by 30 metres (98.43 ft) wide, which is the same size as an Olympic-sized figure skating rink and an international-sized ice hockey rink. Related sports include long-track speed skating and inline speed skating.\n\nHistory\nShort-track skating developed from speed skating events that were held with mass starts. This form of speed skating was mainly practised in the United States and Canada, as opposed to the international form (derived from Europe), where athletes skated in pairs. At the 1932 Winter Olympics, speed skating events were conducted in the mass start form. Competitions in North America tended to be held indoors, for example in New York's Madison Square Garden III within the arena's ice hockey configuration, requiring a compressed setup reminiscent of the style of roller derby.\nIn 1967, the International Skating Union (ISU) adopted short-track speed skating, although it did not organize international competitions until 1976. World Championships in short-track speed skating have been officially held since 1981, although events held in 1976–1980 under different names have since received the status of World Championships retrospectively. The name of the competition was changed several times before it was eventually titled the \"World Short Track Speed Skating Championships\" in 1989; the championships are now held annually.\nShort-track speed skating was introduced as a demonstration sport at the 1988 Winter Olympics in Calgary, Canada. It was upgraded to a full Olympic sport in 1992 and has been part of the Winter Olympics ever since. There were only four short-track events in the 1992 Winter Games, but the program was expanded to include six events in 1994 and 1998, and eight events in the 2002 Winter Games. The events are the same for both men and women: 500 meters, 1000 meters, 1500 meters, plus the relay event (5000 meters for men, 3000 meters for women). Since the 2018–19 World Cup season, a 2000-meter mixed-team relay was added, and debuted in the 2022 Winter Olympics. A 3,000-meter super-final event is included in the European Championships, but this is not currently part of the Olympic short-track program.\n\nRules\nSkaters who commit one of the following offenses risk immediate disqualification from a race and having their times rendered invalid and being suspended from playing for a short time.\n\nImpeding: Intentionally pushing, blocking, tripping or otherwise causing an impediment for another skater\nOff track: Skating outside or inside the designated track\nAssistance: Giving physical assistance to another skater. For example: pushing a teammate from behind for an extra boost, or allowing a teammate to lean on another for stability in corners.\nShooting the line or Kicking out: Driving the foot in lead ahead to reach the finish faster, resulting in the lead foot lifting off the ice and creating a dangerous situation for others\nUnsportsmanlike conduct: Acting in a manner not befitting an athlete or a role model. Including cursing at a competitor, kicking your feet, striking other skaters or officials, etc.\nEquipment: Not wearing the proper safety equipment, losing equipment during the race, or exposure of skin not on face or neck.\nFalse Start: Leaving before firing of the starter's pistol. The updated 2023 ISU regulations state that after the first false start, the offender would have to leave.\nDid not finish: Usually due to a fall, the skater did not finish the race.\nDid not skate: The skater did not go to the starting line.\nFinish not timed: The skater's finishing time was not recorded, usually when a skater takes too long to finish the race.\n\nIn relay races, each team has four skaters, who can take turns freely by tagging or pushing. A skater may be relayed at any time except during the last two laps. Usually, the outgoing skater pushes the incoming skater to help the teammate to gain speed. If a team member falls, the next person needs to be tagged. A relay team would be penalized if they committed the following:\n\nNot abiding by previous rules that applied to individual skaters\nNot receiving a tag from a teammate\nExchanging after the center red line when there are three laps to go\n\nWorld records\n\nMen\n\nWomen\n\nMixed\n\nNotable skaters\nThe following is the list of athletes who are Individual gold medalist at the Olympic Winter Games or Overall World Champion and have won Olympic Winter Games or Overall World Championships at least three times.\n\nMen\n\nWomen\n\nSee also\nShort-track speed skating at the Winter Olympics\nList of short-track speed skaters\n\nReferences\n\nExternal links\n\nIOC – Short-track speed skating\nISU – Short-track speed skating\nSpeed Skating Canada\nUS Speed Skating\nItalian short-track speed skating\nAustralian Ice Racing",
+        "lang": "en",
+        "wiki_title": "Short-track speed skating",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Patins de short-track sur un affûteur.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Patins_de_short-track_sur_un_aff%C3%BBteur.jpg/1920px-Patins_de_short-track_sur_un_aff%C3%BBteur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Patins_de_short-track_sur_un_aff%C3%BBteur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Patins_de_short-track_sur_un_aff%C3%BBteur.jpg",
+        "width": 4000,
+        "height": 3000,
+        "license": "CC BY 4.0",
+        "artist": "Exilexi",
+        "caption": "patins de short-track sur un affûteur",
+        "id": "P1"
+      },
+      {
+        "file": "File:Patins de short-track.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Patins_de_short-track.jpg/1920px-Patins_de_short-track.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Patins_de_short-track.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Patins_de_short-track.jpg",
+        "width": 4000,
+        "height": 3000,
+        "license": "CC BY 4.0",
+        "artist": "Exilexi",
+        "caption": "patins de short-track",
+        "id": "P2"
+      },
+      {
+        "file": "File:Patins de short-track sur un affûteur et avec une pierre à affuter posée sur la lame.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Patins_de_short-track_sur_un_aff%C3%BBteur_et_avec_une_pierre_%C3%A0_affuter_pos%C3%A9e_sur_la_lame.jpg/1920px-Patins_de_short-track_sur_un_aff%C3%BBteur_et_avec_une_pierre_%C3%A0_affuter_pos%C3%A9e_sur_la_lame.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Patins_de_short-track_sur_un_aff%C3%BBteur_et_avec_une_pierre_%C3%A0_affuter_pos%C3%A9e_sur_la_lame.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Patins_de_short-track_sur_un_aff%C3%BBteur_et_avec_une_pierre_%C3%A0_affuter_pos%C3%A9e_sur_la_lame.jpg",
+        "width": 4000,
+        "height": 3000,
+        "license": "CC BY 4.0",
+        "artist": "Exilexi",
+        "caption": "patins de short-track sur un affûteur et avec une pierre à affuter posée sur la lame",
+        "id": "P3"
+      }
+    ],
+    "evidence": 0.8,
+    "ok": true,
+    "built_at": "2026-12-17T16:12:36Z"
+  }
+}
