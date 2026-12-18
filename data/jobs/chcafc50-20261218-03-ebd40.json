@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20261218-03-ebd40",
   "channel": "도개",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-17T16:12:36Z",
   "topic": {
     "title": "쇼트트랙 스피드스케이팅",
@@ -85,6 +85,11 @@
       "status": "SCHEDULED",
       "at": "2026-12-17T16:18:58Z",
       "note": "예약공개 12-18 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-18T12:50:18Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -640,7 +645,7 @@
     "variable": "hook_pref",
     "arm": "surprising_fact"
   },
-  "updated_at": "2026-12-17T16:18:58Z",
+  "updated_at": "2026-12-18T12:50:18Z",
   "pack": {
     "topic": {
       "title": "쇼트트랙 스피드스케이팅",

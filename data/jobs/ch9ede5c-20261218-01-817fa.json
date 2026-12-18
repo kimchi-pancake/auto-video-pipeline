@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261218-01-817fa",
   "channel": "웃짬",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-17T16:13:09Z",
   "topic": {
     "title": "G20",
@@ -87,6 +87,11 @@
       "status": "SCHEDULED",
       "at": "2026-12-17T16:18:21Z",
       "note": "예약공개 12-18 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-18T12:50:21Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -667,7 +672,7 @@
     "variable": "hook_pref",
     "arm": "surprising_fact"
   },
-  "updated_at": "2026-12-17T16:18:21Z",
+  "updated_at": "2026-12-18T12:50:21Z",
   "pack": {
     "topic": {
       "title": "G20",
