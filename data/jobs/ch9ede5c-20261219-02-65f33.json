@@ -1,0 +1,306 @@
+{
+  "id": "ch9ede5c-20261219-02-65f33",
+  "channel": "웃짬",
+  "status": "NEEDS_REVIEW",
+  "created_at": "2026-12-18T16:13:22Z",
+  "topic": {
+    "title": "국제통화기금",
+    "wiki_title": "국제통화기금",
+    "category": "국제정세",
+    "source": "seed",
+    "angle": "어떤 조건이면 다시 벌어질 수 있나(조건부로)",
+    "score": 0.6407,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 0.857,
+      "evidence": 0.6,
+      "performance": 0.503,
+      "stimulus": 0.35,
+      "explore": 0.335
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 0.86 · 근거 0.60 · 성과prior 0.50(n=1) · 탐색 0.33 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.6967,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.857,
+        "evidence": 1.0,
+        "performance": 0.503,
+        "stimulus": 0.35,
+        "explore": 0.335
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.86 · 근거 1.00 · 성과prior 0.50(n=1) · 탐색 0.33 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-18T16:13:22Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-18T16:13:22Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-18T16:13:45Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "NEEDS_REVIEW",
+      "at": "2026-12-18T16:14:30Z",
+      "note": "script: LLMValidationError: JSON 응답을 얻지 못했습니다: 장면 2 steps 항목에 한자/알파벳이 있음 — 한글로 써라"
+    }
+  ],
+  "attempts": {
+    "script": 1
+  },
+  "error": {
+    "stage": "script",
+    "class": "content_quality",
+    "message": "LLMValidationError: JSON 응답을 얻지 못했습니다: 장면 2 steps 항목에 한자/알파벳이 있음 — 한글로 써라",
+    "at": "2026-12-18T16:14:30Z"
+  },
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "hidden_tech",
+      "first_line": "IMF가 쓰는 특별한 단위, 특별인출권(SDR)은 화폐가 아닙니다.",
+      "screen_text": "IMF의 SDR, 화폐가 아니다",
+      "title": "IMF 특별인출권(SDR)의 정체는?",
+      "promise": "특별인출권이 무엇이며 IMF 회원국 간 결제와 투표권에서 어떤 역할을 하는지 설명합니다.",
+      "evidence_quote": "또한 국제유동성의 부족문제를 타개하기 위하여 1970년에는 특별인출권(SDR：Special Drawing Right)의 창출이 발효되었다.",
+      "eval": {
+        "score": 0.9657,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 0.5,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.96,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "hidden_tech",
+        "first_line": "IMF가 쓰는 특별한 단위, 특별인출권(SDR)은 화폐가 아닙니다.",
+        "screen_text": "IMF의 SDR, 화폐가 아니다",
+        "title": "IMF 특별인출권(SDR)의 정체는?",
+        "promise": "특별인출권이 무엇이며 IMF 회원국 간 결제와 투표권에서 어떤 역할을 하는지 설명합니다.",
+        "evidence_quote": "또한 국제유동성의 부족문제를 타개하기 위하여 1970년에는 특별인출권(SDR：Special Drawing Right)의 창출이 발효되었다.",
+        "eval": {
+          "score": 0.9657,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.96,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "IMF는 가난한 나라의 구세주이자 동시에 가장 강력한 채권자입니다.",
+        "screen_text": "IMF, 구원자이자 채권자",
+        "title": "IMF는 왜 돈을 빌려주고 조건을 달까",
+        "promise": "IMF가 자금을 빌려주고 국가 정책에 개입하는 구조와 그 조건이 어떻게 결정되는지 설명합니다.",
+        "evidence_quote": "회원국의 요청이 있을 때는 기술 및 금융 지원을 직접 제공한다.",
+        "eval": {
+          "score": 0.9077,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "1997년 IMF 외환위기, 한국은 195억 달러를 모두 갚고 졸업했습니다.",
+        "screen_text": "한국, IMF 195억 달러 전액 상환",
+        "title": "한국은 어떻게 IMF 위기에서 벗어났나",
+        "promise": "한국이 IMF 구제금융을 상환하게 된 배경과 조건부 개혁의 결과를 설명합니다.",
+        "evidence_quote": "대한민국에서 IMF 사태라고 부르는 1997년 외환위기 당시 IMF로부터 돈을 빌렸으나 범국민적인 금모으기 운동 등으로 195억 달러 전액을 모두 상환하였다.",
+        "eval": {
+          "score": 0.9072,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.87,
+            "type_variety": 0.3
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "IMF 구제금융을 받는 나라보다 더 많은 이익을 보는 곳이 있습니다.",
+        "screen_text": "IMF 구제금융, 누가 이득인가",
+        "title": "IMF 구제금융, 실제 이익은 누가 보는가",
+        "promise": "IMF 자금 지원 시 채권국과 차입국의 손익 구조와 조건부 개혁이 맞바뀌는 이유를 설명합니다.",
+        "evidence_quote": "As a condition for loans, the IMF often requires borrowing countries to undertake policy reforms, known as structural adjustment.",
+        "eval": {
+          "score": 0.9053,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "IMF 회원국은 190개국이지만 투표권은 절대 평등하지 않습니다.",
+        "screen_text": "IMF 투표권, 같은 1표가 아니다",
+        "title": "IMF 투표권, 경제 규모에 따라 다르다",
+        "promise": "IMF의 특별인출권 지분에 따라 투표권이 어떻게 달라지는지 설명합니다.",
+        "evidence_quote": "각 회원국들은 국가별로 할당된 특별인출권(SDRs)의 지분만큼 투표권을 가진다. 한국은 15위권이다.",
+        "eval": {
+          "score": 0.8754,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "IMF와 세계은행은 비슷해 보이지만 rôles이 완전히 다릅니다.",
+        "screen_text": "IMF vs 세계은행 차이",
+        "title": "IMF와 세계은행, 무엇이 다른가",
+        "promise": "IMF와 세계은행의 설립 목적과 지원 대상이 어떻게 구분되는지 비교 설명합니다.",
+        "evidence_quote": "1944년 7월 22일, 미국 뉴햄프셔주의 브레턴우즈에서 유엔 금융·재정 회의의 브레턴우즈 체제에 의해 전후 부흥책의 일환으로서 국제부흥개발은행(IBRD)과 함께 창설되었다.",
+        "eval": {
+          "score": 0.8075,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 0.4,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": null,
+  "claims": [],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "result_first"
+  },
+  "updated_at": "2026-12-18T16:14:30Z",
+  "pack": {
+    "topic": {
+      "title": "국제통화기금",
+      "wiki_title": "국제통화기금",
+      "category": "국제정세",
+      "source": "seed",
+      "angle": "어떤 조건이면 다시 벌어질 수 있나(조건부로)",
+      "score": 0.6407,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.857,
+        "evidence": 0.6,
+        "performance": 0.503,
+        "stimulus": 0.35,
+        "explore": 0.335
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.86 · 근거 0.60 · 성과prior 0.50(n=1) · 탐색 0.33 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.6967,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 0.857,
+          "evidence": 1.0,
+          "performance": 0.503,
+          "stimulus": 0.35,
+          "explore": 0.335
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 0.86 · 근거 1.00 · 성과prior 0.50(n=1) · 탐색 0.33 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 국제 통화 기금",
+        "url": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EC%A0%9C_%ED%86%B5%ED%99%94_%EA%B8%B0%EA%B8%88",
+        "published": "2026-12-18",
+        "fetched_at": "2026-12-18",
+        "text": "국제 통화 기금(國際通貨基金, International Monetary Fund, IMF, 아이엠에프)은 환율과 국제 수지를 감시함으로써 국제 금융 체계를 감독하는 것을 위임받은 국제 기구이다. 회원국의 요청이 있을 때는 기술 및 금융 지원을 직접 제공한다. 본부는 미국 워싱턴 D.C.에 있다.\n\n조직과 목표\n국제 통화 협력과 환율안정, 환율조정, 경제성장과 낮은 실업률을 조성; 즉각적인 재정보충을 통해 국가들의 지불적응을 쉽게 해주기 위해 조성되었다. IMF가 창설된 이후, 설립취지는 바뀌지 않았으나 감독과 재정지원, 기술지원의 처리방식은 발전하는 참가국의 요구에 맞게 시정, 발전하게 되었다.\n\n총 190개국으로 구성된 이 조직은, 국제통화협력을 육성하고, 재정상황을 안정시키며, 국제무역을 촉진시키고, 높은취업률과 견실한 경제성장을 진행하며 빈부격차를 줄이기 위해 노력하고 있다. 하지만, 북한과 쿠바, 안도라, 모나코, 리히텐슈타인, 투발루, 나우루는 IMF에서 배제되었다.\n\n역사\n1944년 7월 22일, 미국 뉴햄프셔주의 브레턴우즈에서 유엔 금융·재정 회의의 브레턴우즈 체제에 의해 전후 부흥책의 일환으로서 국제부흥개발은행(IBRD)과 함께 창설되었다.\n1945년 12월 27일, 첫 29개 참가국의 동의서와 함께 국제통화기금은 공식적으로 인정되었다.\n1947년 3월 1일, IMF 협정이 발효해 실제의 업무를 개시하였고 유엔과 협정을 맺어 전문 기관이 되었다. 법정상 목표는 1944년 설립 당시와 같다.\n\n오늘날\n국제통화기금은 점점 가입국의 숫자가 늘어남에 따라 국제 사회에서의 영향력이 증대되었다. 국제통화기금의 가입국 수는 설립에 관련된 44개국의 4배 이상이다. 그 이유는 늘어나는 개발도상국의 독립과 소비에트 사회주의 공화국 연방의 몰락 때문이다. 국제통화기금이 증대되고 세계경제가 변화함에 따라 국제통화기금은 좀 더 다양한 방식으로 효과적인 목적달성이 필요하게 되었다. 갑작스러운 금값상승과 US달러가치의 하락을 막기 위해 국제통화기금의 행정위원에서는 400톤이 조금 넘는 막대한 금 공급을 점점 시행하는 계획에 동의하였다. 국제통화기금의 총재 도미니크 스트로스칸(Dominique Strauss-Kahn)은 새로운 기금시스템으로 $400백만에 달하는 근 몇 년간 산출될 재정적자를 없애기 위한 2008년 4월 7일에 이루어진 결정을 환영하였다. 이 결정은 2011년까지 $100백만의 삭감과 380명 스태프의 해고로 이어질 것이다.\n이 곳에서 2011년 5월 21일 포르투갈에 260억 유로의 구제금융 지원을 승인했다.\n\n대한민국과 IMF\n\n대한민국에서 IMF 사태라고 부르는 1997년 외환위기 당시 IMF로부터 돈을 빌렸으나 범국민적인 금모으기 운동 등으로 195억 달러 전액을 모두 상환하였다. 그 당시 대우그룹, 한보그룹 등 많은 대기업들과 중소기업들이 부도를 맞았다.\n\n회원국의 투표권\n\n각 회원국들은 국가별로 할당된 특별인출권(SDRs)의 지분만큼 투표권을 가진다. 한국은 15위권이다. 주요국의 지분은 다음과 같다.\n\n총재\n\nIMF 통화체제\n관리통화제도의 단점인 외국환시세의 대폭적인 변동은 국제경제가 정상을 회복하고 무역의 확대, 발전을 도모하려고 할 때에 큰 문제가 되지 않을 수 없다. 그래서 관리통화제도의 국내 균형 중시라는 장점을 살리면서 한편 금본위제의 룰을 통화의 관리기준(管理基準) 안에도 도입함으로써 관리통화제의 단점을 보완하려고 하는 국제관리통화제도 사상이 등장하게 되었다. 제2차 세계대전 후의 국제통화기금(IMF)체제는 이러한 사상을 배경으로 하여 등장하였다.\n즉 IMF 통화체제는 ① 각국이 모두 외환시세의 중심이 되는 자국통화의 환평가(換平價)를 금(金)과의 관계에서 정한다. 다시 말하면 각국의 평가비율을 각국 통화 속애서 포함되어 있는 순금량(純金量)의 비율과 같게 정하여 금을 국제통화의 핵으로 하는 원칙을 채용함과 동시에 ② 한번 결정한 환평가는 이를 가급적으로 유지하는 것으로 하고 있다. 이 점 환율안정을 위해 금본위제의 룰을 어느 정도 채용함을 뜻하고 있다. 그러나 ③ 각국의 경제구조의 변화로부터 국제수지의 구조적 불균형이 발생했을 경우에는 ― 실세환율이 환평가로부터 대폭적으로 괴리되어 버렸을 경우 ― 국제적 협력체제 아래 평가의 변경을 인정하는 것으로 하여, 이 점 금본위제가 갖는 결점을 보완하도록 배려되어 있다.  이에 덧붙여 관리통화(管理通貨) 사상은 경제학자 케인스에 의해 1923년의 『화폐개혁론』에서 처음으로 주장된 것이었다. 그는 금본위를 미개시대의 유물이라 하여 공격하고 금에 대한 통화의 합리적 조정을 인위(人爲)에 의한 통화의 합리적 관리에 위임하여야 한다는 주장으로 일관했다.\n그러나 IMF 통화체제는 달러화를 기축통화로 하는 금환본위제도로서 그것의 자율적인 수지조정 기능은 고정환율제도에서의 자율적인 조정기능에 따르게 된다. 고정환율제도에서는 수지불균형에 따른 국민소득 및 물가의 자율적이며 신축적인 변화에 의해 국제수지 불균형이 조정된다. 대내적인 금융 및 재정정책이 국제수지 불균형에 수동적으로 적응한다면 수지불균형은 소득 및 물가의 자동조절적인 기능에 의해 해소될 것이며 국제유동성에 대한 수요도 감소될 것이다. 그러나 2차 대전이후 전 세계의 모든 국가들은 자국의 경제성장과 안정을 위주로 한 대내 경제정책을 수립하여 왔다. 따라서 모든 국가들은 대외수지와 독립적으로 대내정책을 수립하기 위해 대외지불금 보유확대를 추구하여 왔다. 이리하여 IMF 체제의 자동조절적인 수지조정 기능은 마비되고 국제유동성에 대한 수요만 증가하게 되었다.  그러나 국제유동성의 공급원의 하나인 금의 양은 대체로 안정되어 있어 매년 급속하게 증가하는 국제유동성의 수요를 충당시키는 데에는 이미 한계점이 주어져 있었다. 뿐만 아니라 1950년대에 들어서면서 유럽 제국 및 일본의 급속한 경제성장으로 미국의 대외경쟁력이 위협을 받게 되고 더욱이 1950년대의 한국전쟁과 1960년대의 월남전쟁 등의 결과는 미국으로 하여금 지속적인 대외수지 적자를 당면하게 함으로써 달러화 과잉상태로 변전(變轉)케 하여 결국 이들 요인이 상호작용하여 국제금융시장에서 기축통화인 달러화의 신인도(信認度)를 저하시키게 하였다. 결국 유동성의 수요증대와 기축통화에 대한 신인도가 상호모순되는 이른바 유동성 딜레마에 빠지게 됨으로써 IMF 체제의 기반은 동요되기 시작하였다.\n이리하여 동요되는 IMF 통화체제를 안정시키기 위하여 달러화의 신인도 회복과 유동성 공급증가 및 수지조절의 세 측면에서 일련의 구제책이 강구되게 되었다. 즉 금시세안정협정, 금풀제 및 금이중가격제 등의 제반정책을 통해 금가격 등귀를 억제시키는 한편으로 1961년의 바슬협정(The Basle Agreements), 1962년의 일반차입협정(GAB：General Agreement to Borrow) 및 스왑협정(Swap Agreemenrs) 등을 통화달러화 방어를 위한 일련의 정책이 실시되었다. 또한 국제유동성의 부족문제를 타개하기 위하여 1970년에는 특별인출권(SDR：Special Drawing Right)의 창출이 발효되었다.  그러나 이상에서 설명한 바와 같은 여러 가지 달러화 방어정책과 국제유동성의 증진을 위한 SDR의 창출에도 불구하고 미국 달러화의 신인도는 회복되지 못한 채 국제금융시장에서의 금가격은 계속적으로 상승하여 드디어 1971년 8월 닉슨 행정부의 금태환(金胎換) 정지 선언으로 IMF 통화체제는 사실상 붕괴하게 되었다.  이와 같은 달러의 금불태환조치 이후 주요국의 통화가치는 일대 혼란이 야기되고 그 결과 대부분의 나라들은 자국화폐의 평가유지가 힘들어 불가피하게 변동환율제를 채택하게 되었다. 그러나 이러한 국제통화 불안을 청산하고 정상적인 국제거래를 위한 신평가 설정을 위한 스미소니언 협정(Smithonion Agree­ment)이 타결되었다.  ‘다각적 평가조정’으로 불리는 이 스미소니언 협정은 환율변동폭을 종전보다 확대시키고 금에 대한 평가절하를 실시하여 금가격을 어느 정도 안정시키는 한편으로 각국의 평가조정을 사전에 협의하여 양해를 얻은 점을 그 내용으로 하여 국제통화 질서는 어느 정도 안정을 찾게 되었다. 그러나 1972년 영국 파운드화 위기에 따라 국제통화질서는 또 다시 불안에 휩싸이게 되었고 그 결과 또 다시 그 가치가 급락하였다. 그러나 국제금융시장은 지속적인 불안을 보이게 되고 대부분 주요 통화국은 변동환율제를 실시하게 되었다.\n\n같이 보기\n대한민국의 IMF 구제금융 요청\n브레튼우즈 체제\n파리 클럽\n국제회계기준위원회(IASB)\n\n각주\n\n외부 링크\n 위키미디어 공용에 국제 통화 기금 관련 미디어 분류가 있습니다.\n(영어/아랍어/스페인어/프랑스어/…) 국제 통화 기금  - 공식 웹사이트",
+        "lang": "ko",
+        "wiki_title": "국제 통화 기금",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — International Monetary Fund",
+        "url": "https://en.wikipedia.org/wiki/International_Monetary_Fund",
+        "published": "2026-12-18",
+        "fetched_at": "2026-12-18",
+        "text": "The International Monetary Fund (IMF) is an international financial institution and a specialized agency of the United Nations, headquartered in Washington, D.C. It consists of 191 member countries, and its stated mission is \"working to foster global monetary cooperation, secure financial stability, facilitate international trade, promote high employment and sustainable economic growth, and reduce poverty around the world\". The IMF acts as a lender of last resort to its members experiencing actual or potential balance of payments crises.\nEstablished in July 1944 at the Bretton Woods Conference based on the ideas of Harry Dexter White and John Maynard Keynes, the IMF came into formal existence in 1945 with 29 member countries and the goal of reconstructing the international monetary system. For its first three decades, the IMF oversaw the Bretton Woods system of fixed exchange rate arrangements. Following the collapse of this system in 1971, the Fund's role shifted to managing balance-of-payments difficulties and international financial crises, becoming a key institution in the era of globalization.\nThrough a quota system, countries contribute funds to a pool from which they can borrow if they experience balance-of-payments problems; a country's quota also determines its voting power. As a condition for loans, the IMF often requires borrowing countries to undertake policy reforms, known as structural adjustment. The organization also provides technical assistance and economic surveillance of its members' economies.\nThe IMF's loan conditions have been criticized for imposing austerity measures that can hinder economic recovery and harm the most vulnerable populations. Critics argue that the Fund's policies limit the economic sovereignty of borrowing nations and that its governance structure is dominated by Western countries, which hold a disproportionate share of voting power. The current managing director is Bulgarian economist Kristalina Georgieva, who has served since 1 October 2019 and began a second five-year term on 1 October 2024.\n\nHistory\n\n20th century\n\nThe IMF was originally laid out as a part of the Bretton Woods system exchange agreement in the year 1944. During the Great Depression, countries sharply raised barriers to trade in an attempt to improve their failing economies. This led to the devaluation of national currencies and a decline in world trade.\nThis breakdown in international monetary cooperation created a need for oversight. The representatives of 45 governments met at the Bretton Woods Conference in the Mount Washington Hotel in Bretton Woods, New Hampshire, in the United States, to discuss a framework for postwar international economic cooperation and how to rebuild Europe.\nThere were two views on the role the IMF should assume as a global economic institution. American delegate Harry Dexter White foresaw an IMF that functioned more like a bank, making sure that borrowing states could repay their debts on time. Most of White's plan was incorporated into the final acts adopted at Bretton Woods. British economist John Maynard Keynes, on the other hand, imagined that the IMF would be a cooperative fund upon which member states could draw to maintain economic activity and employment through periodic crises. This view suggested an IMF that helped governments and act as the United States government had during the New Deal to the great depression of the 1930s.\nThe agreement at Bretton Woods implied that both the IMF and the World Bank would be headquartered in the United States. US Treasury Secretary Henry Morgenthau Jr. intended them to be located in New York, but his successor Fred M. Vinson unilaterally decided that they would be in Washington, D.C. instead, noting that \"the institutions would be fatally prejudiced in American opinion if they were placed in New York, since they would then come under the taint of 'international finance'\". The IMF formally came into existence on 27 December 1945, when the first 29 countries ratified its Articles of Agreement. By the end of 1946 the IMF had grown to 39 members. On 1 March 1947, the IMF began its financial operations, and on 8 May France became the first country to borrow from it.\nThe IMF was one of the key organizations of the international economic system; its design allowed the system to balance the rebuilding of international capitalism with the maximization of national economic sovereignty and human welfare, also known as embedded liberalism. The IMF's influence in the global economy steadily increased as it accumulated more members. Its membership began to expand in the late 1950s and during the 1960s as many African countries became independent and applied for membership. But the Cold War limited the Fund's membership, with most countries in the Soviet sphere of influence not joining until the 1970s and 1980s.\nThe Bretton Woods exchange rate system prevailed until 1971 when the United States government suspended the convertibility of the US$ (and dollar reserves held by other governments) into gold. This is known as the Nixon Shock. The changes to the IMF articles of agreement reflecting these changes were ratified in 1976 by the Jamaica Accords. Later in the 1970s, large commercial banks began lending to states because they were awash in cash deposited by oil exporters. The lending of the so-called money center banks led to the IMF changing its role in the 1980s after a world recession provoked a crisis that brought the IMF back into global financial governance.\nIn the mid-1980s, the IMF shifted its narrow focus from currency stabilization to a broader focus of promoting market-liberalizing reforms through structural adjustment programs. This shift occurred without a formal renegotiation of the organization's charter or operational guidelines. The Ronald Reagan administration, in particular Treasury Secretary James Baker, his assistant secretary David Mulford and deputy assistant secretary Charles Dallara, pressured the IMF to attach market-liberal reforms to the organization's conditional loans.\nDuring the 20th century, the IMF shifted its position on capital controls. Whereas the IMF permitted capital controls at its founding and throughout the 1970s, IMF staff increasingly favored free capital movement from 1980s onwards.",
+        "lang": "en",
+        "wiki_title": "International Monetary Fund",
+        "id": "S2"
+      }
+    ],
+    "photos": [],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-18T16:13:22Z"
+  }
+}

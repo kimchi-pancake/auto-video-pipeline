@@ -259,6 +259,14 @@
   "ch9ede5c-20261218-01-817fa": {
    "exp_id": "웃짬-hook_pref-20261206",
    "arm": "surprising_fact"
+  },
+  "chcafc50-20261219-01-6b61e": {
+   "exp_id": "도개-hook_pref-20261206",
+   "arm": "result_first"
+  },
+  "ch9ede5c-20261219-03-0afff": {
+   "exp_id": "웃짬-hook_pref-20261206",
+   "arm": "result_first"
   }
  },
  "history": [

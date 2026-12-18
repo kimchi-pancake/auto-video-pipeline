@@ -1,0 +1,307 @@
+{
+  "id": "ch9ede5c-20261219-01-5e239",
+  "channel": "웃짬",
+  "status": "NEEDS_REVIEW",
+  "created_at": "2026-12-18T16:11:39Z",
+  "topic": {
+    "title": "석유수출국기구",
+    "wiki_title": "석유수출국기구",
+    "category": "에너지자원",
+    "source": "seed",
+    "angle": "그때 국민이 실제로 잃은 것",
+    "score": 0.7221,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 0.9,
+      "evidence": 0.6,
+      "performance": 1.209,
+      "stimulus": 0.35,
+      "explore": 0.387
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 0.90 · 근거 0.60 · 성과prior 1.21(n=2) · 탐색 0.39 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.7781,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.9,
+        "evidence": 1.0,
+        "performance": 1.209,
+        "stimulus": 0.35,
+        "explore": 0.387
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.90 · 근거 1.00 · 성과prior 1.21(n=2) · 탐색 0.39 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-18T16:11:39Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-18T16:11:39Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-18T16:11:51Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "NEEDS_REVIEW",
+      "at": "2026-12-18T16:13:21Z",
+      "note": "script: LLMValidationError: JSON 응답을 얻지 못했습니다: scenes 배열이 없음"
+    }
+  ],
+  "attempts": {
+    "script": 1
+  },
+  "error": {
+    "stage": "script",
+    "class": "content_quality",
+    "message": "LLMValidationError: JSON 응답을 얻지 못했습니다: scenes 배열이 없음",
+    "at": "2026-12-18T16:13:21Z"
+  },
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "result_first",
+      "first_line": "OPEC은 설립 이후 60년 가까이 석유 시장에서 영향력을 유지해 왔습니다.",
+      "screen_text": "OPEC 60년 영향력",
+      "title": "OPEC이 60년 동안 유지된 비결",
+      "promise": "OPEC이 창립된 목적과 회원국 간 협력이 어떻게 지속되어 왔는지 설명합니다.",
+      "evidence_quote": "석유 수출국 기구(OPEC)는 주요 산유국 및 석유 의존 국가들의 협력을 가능하게 하여 공동으로 세계 석유 시장에 영향력을 행사하고 이익을 극대화하는 정부간 국제 기구이자 카르텔이다.",
+      "eval": {
+        "score": 0.9699,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 0.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 0.3,
+          "no_greeting": 1.0,
+          "novel": 0.94,
+          "type_variety": 1.0
+        },
+        "experiment_bonus": 0.12
+      }
+    },
+    "candidates": [
+      {
+        "type": "result_first",
+        "first_line": "OPEC은 설립 이후 60년 가까이 석유 시장에서 영향력을 유지해 왔습니다.",
+        "screen_text": "OPEC 60년 영향력",
+        "title": "OPEC이 60년 동안 유지된 비결",
+        "promise": "OPEC이 창립된 목적과 회원국 간 협력이 어떻게 지속되어 왔는지 설명합니다.",
+        "evidence_quote": "석유 수출국 기구(OPEC)는 주요 산유국 및 석유 의존 국가들의 협력을 가능하게 하여 공동으로 세계 석유 시장에 영향력을 행사하고 이익을 극대화하는 정부간 국제 기구이자 카르텔이다.",
+        "eval": {
+          "score": 0.9699,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "유가가 오를 때 산유국은 이득을 보지만 수입 국가는 손해를 봅니다.",
+        "screen_text": "유가 상승 손익 구조",
+        "title": "유가 변동이 가져오는 승자와 패자",
+        "promise": "유가 변동에 따라 산유국과 수입국이 각각 어떤 영향을 받는지 설명합니다.",
+        "evidence_quote": "1970년대에 단행된 석유 생산 제한은 세계 경제에 장기적이고 광범위한 영향을 미친 유가의 급격한 상승을 초래했다.",
+        "eval": {
+          "score": 0.9069,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "OPEC 회원국들끼리 약속을 자주 어겨도 막을 방법이 없습니다.",
+        "screen_text": "OPEC 약속 위반 문제",
+        "title": "OPEC 합의가 잘 지켜지지 않는 이유",
+        "promise": "OPEC 내 약속 위반이 빈번한 구조적 이유와 처벌 부재 문제를 설명합니다.",
+        "evidence_quote": "회원국들이 약속을 어기고 가능한 한 많은 석유를 생산하는 것이 개별적으로는 합리적이라는 점이다.",
+        "eval": {
+          "score": 0.8792,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "석유를 팔아 부자가 된 산유국이 오히려 경제 위기에 빠질 수 있습니다.",
+        "screen_text": "자원의 저주와 OPEC",
+        "title": "석유 부국이 위기에 빠지는 역설",
+        "promise": "자원 의존도가 높은 국가가 겪는 경제적 위험과 OPEC의 구조적 한계를 설명합니다.",
+        "evidence_quote": "석유 매장량 그 자체가 경제학자들이 말하는 \"자원의 저주\" 현상을 통해 심각한 갈등, 불안정 및 불균형의 원인이 될 수 있다.",
+        "eval": {
+          "score": 0.8753,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "산유국들끼리 모인 단체가 전 세계 석유 생산의 거의 40%를 좌우합니다.",
+        "screen_text": "OPEC 전 세계 산유량 38%",
+        "title": "OPEC이 전 세계 석유 시장을 좌우하는 이유",
+        "promise": "OPEC이 설립된 배경과 석유 시장에서 산유국이 힘을 갖게 된 과정을 설명합니다.",
+        "evidence_quote": "현재 11개 회원국으로 구성된 이 기구는 2022년 기준으로 세계 석유 생산량의 38%를 차지했다.",
+        "eval": {
+          "score": 0.7896,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "과거에는 서구 석유 기업들이 가격을 정했다면, 이제는 산유국들이 정합니다.",
+        "screen_text": "세븐 시스터즈 vs OPEC",
+        "title": "세븐 시스터즈와 OPEC의 차이점",
+        "promise": "서구 석유 기업 과점에서 산유국 주도로 석유 시장이 재편된 과정을 설명합니다.",
+        "evidence_quote": "OPEC은 세계 석유 생산 체계를 지배적인 영미권 석유 기업들의 과점인 \"세븐 시스터즈\"로부터 산유국들에게 유리한 방향으로 재편했다.",
+        "eval": {
+          "score": 0.2949,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": null,
+  "claims": [],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "result_first"
+  },
+  "updated_at": "2026-12-18T16:13:21Z",
+  "pack": {
+    "topic": {
+      "title": "석유수출국기구",
+      "wiki_title": "석유수출국기구",
+      "category": "에너지자원",
+      "source": "seed",
+      "angle": "그때 국민이 실제로 잃은 것",
+      "score": 0.7221,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.9,
+        "evidence": 0.6,
+        "performance": 1.209,
+        "stimulus": 0.35,
+        "explore": 0.387
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.90 · 근거 0.60 · 성과prior 1.21(n=2) · 탐색 0.39 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.7781,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 0.9,
+          "evidence": 1.0,
+          "performance": 1.209,
+          "stimulus": 0.35,
+          "explore": 0.387
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 0.90 · 근거 1.00 · 성과prior 1.21(n=2) · 탐색 0.39 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 석유 수출국 기구",
+        "url": "https://ko.wikipedia.org/wiki/%EC%84%9D%EC%9C%A0_%EC%88%98%EC%B6%9C%EA%B5%AD_%EA%B8%B0%EA%B5%AC",
+        "published": "2026-12-18",
+        "fetched_at": "2026-12-18",
+        "text": "석유 수출국 기구(OPEC)는 주요 산유국 및 석유 의존 국가들의 협력을 가능하게 하여 공동으로 세계 석유 시장에 영향력을 행사하고 이익을 극대화하는 정부간 국제 기구이자 카르텔이다. 1960년 9월 14일 바그다드에서 이란, 이라크, 쿠웨이트, 사우디아라비아, 베네수엘라 등 5개 창립 회원국이 설립했다. 현재 11개 회원국으로 구성된 이 기구는 2022년 기준으로 세계 석유 생산량의 38%를 차지했다. 세계 가채 석유 매장량의 79.5%가 OPEC 국가 내에 위치하며, 중동 지역이 OPEC 전체 매장량의 67.2%를 차지하는 것으로 추정된다.\n1960년대와 1970년대에 걸친 일련의 단계적 조치를 통해, OPEC은 세계 석유 생산 체제를 지배적인 영미권 석유 기업들의 과점인 \"세븐 시스터즈\"로부터 산유국들에게 유리한 방향으로 재편했다. 1970년대에 단행된 석유 생산 제한은 세계 경제에 장기적이고 광범위한 영향을 미친 유가의 급격한 상승을 초래했다. 1980년대 이후로 OPEC이 세계 석유 공급과 유가 안정에 미치는 영향은 제한적이었는데, 이는 회원국들이 서로 간의 약속을 어기는 일이 잦았고, 회원국들의 약속이 OPEC이 존재하지 않았더라도 수행했을 활동들을 반영했기 때문이다.\nOPEC의 형성은 천연자원에 대한 국가 주권을 향한 전환점이 되었다. OPEC의 결정은 세계 석유 시장과 국제 관계에서 중요한 역할을 하게 되었다. 경제학자들은 OPEC을 카르텔(시장 경쟁을 줄이기 위해 회원들이 협력하는 집단)의 교과서적인 사례로 규정해 왔으나, 이들의 협의는 국제법상 국가면제 원칙에 의해 보호받을 수도 있다.\n현재 OPEC 회원국은 알제리, 적도 기니, 가봉, 이란, 이라크, 쿠웨이트, 리비아, 나이지리아, 콩고 공화국, 사우디아라비아, 아랍에미리트, 베네수엘라이다. 이전 회원국으로는 앙골라, 에콰도르, 인도네시아, 카타르가 있다. OPEC+는 OPEC 회원국과 기타 산유국들로 구성된 더 큰 집단이다. 이는 2016년 말에 세계 원유 시장을 더 잘 통제하기 위해 형성되었다. 캐나다, 이집트, 노르웨이, 오만은 옵서버 국가이다. 2026년 4월 28일, 아랍에미리트는 60년 만에 2026년 5월 1일부로 OPEC을 탈퇴할 의사를 발표했다.\n\n조직 및 구조\n1960년대와 1970년대에 걸친 일련의 단계적 조치를 통해, OPEC은 세계 석유 생산 체제를 지배적인 영미권 석유 기업인 세븐 시스터즈의 과점으로부터 산유국에 유리한 방향으로 재편했다. OPEC 내 산유국들 간의 조정은 이들이 서구 정부와 기업들의 처벌을 받지 않고 석유 생산을 국유화하고 자신들에게 유리하게 석유 가격을 책정하는 것을 더 쉽게 만들었다.\nOPEC이 창설되기 전에는 개별 산유국들이 자국 내 석유 생산 관리 체제를 변경하려는 조치를 취할 경우 처벌을 받았다. 국가들이 세븐 시스터즈와 그들 정부의 이익에 반하는 행동을 할 때 군사적으로 강압을 받거나(예: 1953년 모하마드 모사데크에 대한 쿠데타 배후에 미국과 영국이 있었음), 경제적으로 압박을 받았다(예: 세븐 시스터즈가 비협조적인 국가의 생산을 늦추고 다른 곳의 생산을 늘림).\nOPEC을 지탱하는 조직적 논리는 더 높은 유가를 누리기 위해 세계 석유 공급을 제한하는 것이 회원국들의 공동 이익에 부합한다는 것이다. 그러나 OPEC 내의 주요 문제점은 회원들이 약속을 어기고 가능한 한 많은 석유를 생산하는 것이 개별적으로는 합리적이라는 점이다.\n정치학자 제프 콜건은 1980년대 이후 OPEC이 목표(세계 석유 공급 제한, 가격 안정, 장기적 평균 수익 증대)를 달성하는 데 대체로 실패했다고 주장해 왔다. 그는 회원국들이 약속의 96%를 어겼다는 것을 발견했다. 이 분석은 1982년부터 2009년까지의 기간을 대상으로 한다. 회원국들이 약속을 준수하는 범위가 있다면, 그것은 그 약속이 OPEC이 존재하지 않았더라도 그들이 수행했을 활동을 반영하기 때문이다. 빈번한 약속 위반의 큰 이유 중 하나는 OPEC이 약속 미준수에 대해 회원국을 처벌하지 않기 때문이다.\n2020년 6월, OPEC+ 체제에 참여하는 모든 국가는 합의된 석유 생산 감산을 완전히 준수하고 이행하기 위한 보상 메커니즘(Compensation Mechanism) 도입에 공동으로 합의했다. 이 이니셔티브는 안정적인 석유 시장을 유지한다는 OPEC의 명시된 목표 중 하나와 일치하며, 특히 석유 시장은 다른 에너지 원자재보다 상대적으로 더 안정적인 모습을 보여왔다.\n\n리더십 및 의사결정\n\nOPEC 총회(OPEC Conference)는 기구의 최고 권위 기관이며, 통상적으로 회원국의 석유 장관들이 이끄는 대표단으로 구성된다. 기구의 행정 책임자는 OPEC 사무총장이다. 총회는 보통 빈 본부에서 최소 연 2회 개최되며, 필요시 추가 임시 회의를 갖는다. 일반적으로 만장일치 원칙과 \"1국 1표\" 원칙에 따라 운영되며, 각 국가는 연간 예산에 동일한 회원비를 납부한다. 그러나 사우디아라비아는 세계에서 가장 크고 수익성이 높은 석유 수출국으로서 세계 시장의 균형을 맞추는 전통적인 스윙 프로듀서 역할을 수행할 충분한 능력을 갖추고 있기 때문에, 사실상 \"OPEC의 실질적 리더\" 역할을 한다.\n\n국제 카르텔\n시기별로 OPEC 회원국들은 석유 생산 및 가격 수준에 관한 기구의 합의를 통해 명백한 반경쟁적 카르텔 행위를 보여왔다. 경제학자들은 OECD의 산업 조직 경제학 및 경쟁법 용어집에 정의된 대로, 시장 경쟁을 줄이기 위해 협력하는 카르텔의 교과서적 사례로 OPEC을 자주 인용한다.\n\n커피, 설탕, 주석 및 최근의 석유(OPEC: 석유 수출국 기구)와 같은 제품을 다루는 국제 상품 협정은 서로 다른 국가 정부 간의 합의를 공개적으로 수반하는 국제 카르텔의 예시이다.\nOPEC이 때때로 카르텔의 교과서적 사례로 인용되기도 하지만, 여러 권위 있는 학술적 소스들은 기구의 역할에 대해 더 넓은 관점을 제공한다. 예를 들어, 미국 에너지 관리청의 용어집은 OPEC을 다음과 같이 설명한다.\n\n'회원국들의 석유 정책을 조정하고 통합하는 것'을 명시적 목적으로 하는 정부간 기구.\n옥스퍼드 에너지 과학 사전(2017)은 OPEC을 다음과 같이 정의한다.\n\n초기에는 자본 투자에 대한 공정한 수익을 제공하는 가격으로 소비국에 정기적인 공급을 보장하는 것을 목표로, 회원국 간의 석유 정책을 조정하기 위해 1960년에 설립된 조직.\nOPEC 회원국들은 자신들의 조직을 강력한 반경쟁적 카르텔이라기보다는 시장 안정을 위한 완만한 세력으로 묘사하는 것을 선호한다. 기구를 옹호하는 입장에서는, 이 조직이 이전의 다국적 석유 기업 카르텔이었던 \"세븐 시스터즈\"에 대항하기 위한 균형추로서 설립되었으며, 비OPEC 에너지 공급자들이 상당 수준의 전 세계적 경쟁이 유지될 만큼 충분한 시장 점유율을 유지해 왔다는 점을 든다. 각 회원국이 개별적으로 가격을 낮추고 생산 할당량을 초과하도록 부추기는 경제적 \"죄수의 딜레마\" 때문에, OPEC 내에 만연한 약속 위반은 종종 집단 행동을 통해 세계 유가에 영향을 미치는 능력을 약화시킨다. 정치학자 제프 콜건은 기구 내의 고질적인 약속 위반을 지적하며 OPEC이 카르텔이라는 관념에 이의를 제기했다. \"카르텔은 엄격한 목표를 설정하고 이를 달성해야 한다. OPEC은 쉬운 목표를 설정하고 그것조차 달성하지 못한다.\"\n두 기구의 목적, 행동, 원칙이 상당히 다름에도 불구하고, OPEC은 세계무역기구의 경쟁 규칙과 관련된 분쟁에 휘말린 적이 없다. 미국의 한 연방지방법원 판결은 OPEC의 협의가 외국주권면제법에 의해 국가의 \"통치적\" 행위로 보호받으며, 따라서 \"상업적\" 행위를 다루는 미국의 경쟁법의 법적 범위 밖에 있다고 판결했다. OPEC에 대한 대중의 부정적인 정서에도 불구하고, NOPEC 법안과 같이 기구의 주권 면제를 제한하려는 입법 제안들은 지금까지 성공하지 못했다.\n\n갈등\nOPEC은 회원국 간의 석유 수출 능력, 생산 비용, 매장량, 지질학적 특징, 인구, 경제 발전, 재정 상황 및 정치적 환경이 크게 다르기 때문에 정책 결정에 합의하는 데 종종 어려움을 겪는다. 시장 사이클이 진행되는 동안 석유 매장량 그 자체가 경제학자들이 말하는 \"자원의 저주\" 현상을 통해 심각한 갈등, 불안정 및 불균형의 원인이 될 수 있다. 추가적인 복합 요인으로는 석유가 풍부한 이 지역의 지정학적 지형에서 반복되는 특징인 중동의 종교 관련 분쟁이 있다.\nOPEC 역사에서 국제적으로 중요한 갈등으로는 제3차 중동 전쟁(1967년), 욤키푸르 전쟁(1973년), 팔레스타인 무장 세력에 의한 인질극(1975년), 이란 혁명(1979년), 이란-이라크 전쟁(1980~1988년), 이라크의 쿠웨이트 점령(1990~1991년), 9·11 테러(2001년), 미국의 이라크 점령(2003~2011년), 나이저강 삼각주 분쟁(2004년~현재), 아랍의 봄(2010~2012년), 리비아 위기(2011년~현재), 이란에 대한 금수 조치(2012~2016년) 등이 있다. 이와 같은 사건들은 일시적으로 석유 공급을 중단시키고 가격을 높일 수 있지만, 잦은 분쟁과 불안정성은 OPEC의 장기적인 결속력과 효과를 제한하는 경향이 있다.\n\n각주",
+        "lang": "ko",
+        "wiki_title": "석유 수출국 기구",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — OPEC",
+        "url": "https://en.wikipedia.org/wiki/OPEC",
+        "published": "2026-12-17",
+        "fetched_at": "2026-12-18",
+        "text": "The Organization of the Petroleum Exporting Countries (OPEC  OH-pek) is an intergovernmental cartel enabling the co-operation of leading oil-producing and oil-dependent countries in order to collectively influence the global oil market and maximize profit. It was founded on 14 September 1960 in Baghdad by the first five members: Iran, Iraq, Kuwait, Saudi Arabia and Venezuela. The organization, which currently comprises 11 member countries, accounted for 38 percent of global oil production in 2022. It is estimated that 79.5 percent of the world's proven oil reserves are located within OPEC nations, with the Middle East alone accounting for 67.2 percent of OPEC's total reserves.\nIn a series of steps in the 1960s and 1970s, OPEC restructured the global system of oil production in favor of oil-producing states and away from an oligopoly of dominant Anglo-American oil firms, the \"Seven Sisters\". In the 1970s, restrictions in oil production led to a dramatic rise in oil prices with long-lasting and far-reaching consequences for the global economy. Since the 1980s, OPEC has had a limited impact on world oil-supply and oil-price stability, as there is frequent cheating by members on their commitments to one another, and as member commitments reflect what they would do even in the absence of OPEC.\nThe formation of OPEC marked a turning point toward national sovereignty over natural resources. OPEC decisions have come to play a prominent role in the global oil market and in international relations. Economists have characterized OPEC as a textbook example of a cartel, a group whose members cooperate to reduce market competition and obtain monopoly profits.\nThe current OPEC members are Algeria, Equatorial Guinea, Gabon, Iran, Iraq, Kuwait, Libya, Nigeria, the Republic of the Congo, Saudi Arabia, and Venezuela. The former members are Angola, Ecuador, Indonesia, Qatar, and the United Arab Emirates. OPEC+ is a larger group consisting of OPEC members and other oil-producing countries. It was formed in late 2016 to better control the global crude oil market. Canada, Egypt, Norway, and Oman have attended some meetings as observers. The United Arab Emirates left both OPEC and OPEC+ in 2026.\n\nOrganization and structure\nIn a series of steps in the 1960s and 1970s, OPEC restructured the global system of oil production in favor of oil-producing states and away from an oligopoly of dominant Anglo-American oil firms, the Seven Sisters. Coordination among oil-producing states within OPEC made it easier for them to nationalize oil production and structure oil prices in their favor without incurring punishment by Western governments and firms.\nPrior to the creation of OPEC, individual oil-producing states were punished for taking steps to alter the governing arrangements of oil production within their borders. States were coerced militarily (e.g. in 1953, the US and UK sponsored a coup against Mohammad Mosaddegh after his government nationalized Iran's oil production) or economically (e.g. the Seven Sisters slowed down oil production in one non-compliant state and ramped up oil production elsewhere) when they acted contrary to the interests of the Seven Sisters and their governments.\nThe organisational logic that underpins OPEC is that it is in the collective interest of its members to limit the world oil supply in order to reap higher prices. However, the main problem within OPEC is that it is individually rational for members to cheat on commitments and produce as much oil as possible.\nPolitical scientist Jeff Colgan has argued that OPEC has since the 1980s largely failed to achieve its goals (limits on world oil supply, stabilized prices, and raising of long-term average revenues). He finds that members have cheated on 96% of their commitments. The analysis spans over the period 1982–2009. To the extent that member states comply with their commitments, it is because the commitments reflect what they would do even if OPEC did not exist. One large reason for the frequent cheating is that OPEC does not punish members for non-compliance with commitments.\n\nLeadership and decision-making\n\nThe OPEC Conference is the supreme authority of the organisation, and consists of delegations normally headed by the oil ministers of member countries. The chief executive of the organisation is the OPEC secretary general. The conference ordinarily meets at the Vienna headquarters, at least twice a year and in additional extraordinary sessions when necessary. It generally operates on the principles of unanimity and \"one member, one vote\", with each country paying an equal membership fee into the annual budget. However, since Saudi Arabia is by far the largest and most-profitable oil exporter in the world, with enough capacity to function as the traditional swing producer to balance the global market, it serves as \"OPEC's de facto leader\".\n\nInternational cartel\nAt various times, OPEC members have displayed apparent anti-competitive cartel behavior through the organisation's agreements about oil production and price levels. Economists often cite OPEC as a textbook example of a cartel that cooperates to reduce market competition, as in this definition from OECD's Glossary of Industrial Organisation Economics and Competition Law:\n\nInternational commodity agreements covering products such as coffee, sugar, tin and more recently oil (OPEC: Organisation of Petroleum Exporting Countries) are examples of international cartels which have publicly entailed agreements between different national governments.\nWhile OPEC is at times cited as a textbook example of a cartel, various authoritative and academic sources provide a broader perspective on the organization's role. For instance, the US Energy Information Administration's glossary explains OPEC as:\n\nAn intergovernmental organization whose stated objective is to 'coordinate and unify the petroleum policies of member countries'.\nThe Oxford Dictionary of Energy Science (2017) defines OPEC as:\n\nAn organization set up in 1960 to coordinate petroleum policies among its member countries, initially with the aim of securing a regular supply to consuming countries at a price that gave a fair return on capital investment.\nOPEC members strongly prefer to describe their organisation as a modest force for market stabilisation, rather than a powerful anti-competitive cartel.",
+        "lang": "en",
+        "wiki_title": "OPEC",
+        "id": "S2"
+      }
+    ],
+    "photos": [],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-18T16:11:39Z"
+  }
+}

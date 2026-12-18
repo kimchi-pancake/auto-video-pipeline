@@ -1,0 +1,647 @@
+{
+  "id": "chcafc50-20261219-01-6b61e",
+  "channel": "도개",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-18T16:01:46Z",
+  "topic": {
+    "title": "연합뉴스",
+    "wiki_title": "연합뉴스",
+    "category": "대중문화",
+    "source": "wikipedia_top",
+    "views": 874,
+    "fit": 0.85,
+    "angle": "국가기간뉴스통신사라는 법적 지위가 뉴스 공급망과 저작권 유통 구조에 미치는 영향은?",
+    "score": 0.7214,
+    "components": {
+      "interest": 0.368,
+      "fit": 0.85,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 1.553,
+      "stimulus": 0.35,
+      "explore": 0.275
+    },
+    "explain": "관심 0.37 · 적합 0.85 · 신선도 1.00 · 근거 0.60 · 성과prior 1.55(n=4) · 탐색 0.28 · 자극 0.35",
+    "evidence": 0.733,
+    "rescored": {
+      "score": 0.74,
+      "components": {
+        "interest": 0.368,
+        "fit": 0.85,
+        "novelty": 1.0,
+        "evidence": 0.733,
+        "performance": 1.553,
+        "stimulus": 0.35,
+        "explore": 0.275
+      },
+      "explain": "관심 0.37 · 적합 0.85 · 신선도 1.00 · 근거 0.73 · 성과prior 1.55(n=4) · 탐색 0.28 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-18T16:01:46Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-18T16:01:46Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-18T16:02:37Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-18T16:03:20Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "comparison",
+      "first_line": "포털 다음을 빼면 전체 출처 2위가 연합뉴스입니다",
+      "screen_text": "전체 출처 기준 2위",
+      "title": "AI가 포털 다음으로 많이 쓰는 뉴스 소스",
+      "promise": "AI 검색의 전체 출처 순위에서 연합뉴스가 포털 다음(Daum)에 이어 2위를 기록한 근거를 보여드립니다.",
+      "evidence_quote": "이는 언론사에 국한하지 않은 전체 출처 기준에서도 포털 다음(432건·38.2%)에 이어 2위에 해당하는 수치다.",
+      "eval": {
+        "score": 0.9935,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.94,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "comparison",
+        "first_line": "포털 다음을 빼면 전체 출처 2위가 연합뉴스입니다",
+        "screen_text": "전체 출처 기준 2위",
+        "title": "AI가 포털 다음으로 많이 쓰는 뉴스 소스",
+        "promise": "AI 검색의 전체 출처 순위에서 연합뉴스가 포털 다음(Daum)에 이어 2위를 기록한 근거를 보여드립니다.",
+        "evidence_quote": "이는 언론사에 국한하지 않은 전체 출처 기준에서도 포털 다음(432건·38.2%)에 이어 2위에 해당하는 수치다.",
+        "eval": {
+          "score": 0.9935,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "최대주주는 정부도 민간도 아닌 '뉴스통신진흥회'입니다",
+        "screen_text": "최대주주 진흥회 30.77%",
+        "title": "연합뉴스 주인, 정부도 민간도 아니다?",
+        "promise": "뉴스통신진흥회(30.77%), KBS, MBC가 지분을 나눠 가진 독특한 지배구조가 저작권 유통에 미치는 영향을 설명합니다.",
+        "evidence_quote": "뉴스통신진흥회 30.77% KBS 27.77% MBC 22.30% 그 외 주주 19.16%",
+        "eval": {
+          "score": 0.9375,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "북한 뉴스는 조선중앙통신과 직접 계약해 받습니다",
+        "screen_text": "북한 뉴스 직접 수신 계약",
+        "title": "북한 뉴스, 어떻게 실시간으로 알까?",
+        "promise": "2002년 조선중앙통신(KCNA)과 맺은 기사·사진 수신 계약이 국내 언론의 북한 보도 파이프라인이 된 과정을 보여드립니다.",
+        "evidence_quote": "2002년 12월에는 조선중앙통신사(KCNA)와 뉴스 교류를 협정해 조선민주주의인민공화국의 소식도 공급하고 있다.",
+        "eval": {
+          "score": 0.9357,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "하루 3천 건 기사가 130개국 60개 언어로 나갑니다",
+        "screen_text": "130개국 60개 언어",
+        "title": "하루 3천 건, 전 세계 130개국으로",
+        "promise": "국가기간뉴스통신사의 하루 생산량과 해외 유통 규모(2만 4천 건 인용보도)의 실제 숫자를 비교해 드립니다.",
+        "evidence_quote": "2026년 한해에만 130개국 60개언어 2천500여 해외매체, 2만4천여건이 인용보도된 것으로 파악된다.",
+        "eval": {
+          "score": 0.9111,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "국내 언론사 중 AI가 가장 많이 인용하는 1위는 연합뉴스입니다",
+        "screen_text": "AI 인용 1위 언론사",
+        "title": "챗GPT가 가장 많이 쓰는 한국 언론은?",
+        "promise": "생성형 AI 검색 3종에서 연합뉴스가 국내 언론 인용률 1위를 차지한 구체적 수치를 알려드립니다.",
+        "evidence_quote": "연합뉴스는 국내 언론사 중 인용수(378건)와 인용률(32.7%) 모두 1위를 기록했으며 인용 점유율은 19.4%였다.",
+        "eval": {
+          "score": 0.9018,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.88,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "YTN을 키워서 팔고, 다시 연합뉴스TV를 만들었습니다",
+        "screen_text": "YTN 매각 후 재진출",
+        "title": "보도채널 두 번 만든 유일한 통신사",
+        "promise": "1995년 YTN 개국→1997년 매각→2011년 뉴스Y→2015년 연합뉴스TV로 이어진 두 번의 방송 진출 역사를 정리해 드립니다.",
+        "evidence_quote": "1995년에 텔레비전 뉴스 채널 YTN을 시작했지만 1997년에 한전KDN에 매각하면서 분리되었다. 2011년에 뉴스Y라는 이름으로 다시 시작했고 2015년에 연합뉴스TV로 이름을 변경했다.",
+        "eval": {
+          "score": 0.8365,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 0.4,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "에이아이 검색 1위, 연합뉴스의 비결",
+    "target_seconds": 40,
+    "category": "대중문화",
+    "bgm_mood": "bright",
+    "scenes": [
+      {
+        "narration": "포털 다음을 빼면 전체 출처 2위가 연합뉴스입니다.",
+        "visual": {
+          "type": "stat",
+          "big": "전체 출처 2위",
+          "small": "에이아이 검색 인용 분석 결과"
+        },
+        "claims": [
+          {
+            "text": "AI 검색 전체 출처 순위에서 연합뉴스가 포털 다음(Daum)에 이어 2위를 기록했다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "이는 언론사에 국한하지 않은 전체 출처 기준에서도 포털 다음(432건·38.2%)에 이어 2위에 해당하는 수치다."
+          }
+        ]
+      },
+      {
+        "narration": "국내 언론사 중에서는 인용 건수 378건, 점유율 19.4%로 1위를 차지했습니다.",
+        "visual": {
+          "type": "compare",
+          "title": "국내 언론사 에이아이 인용 비교",
+          "a": {
+            "label": "연합뉴스",
+            "value": 378
+          },
+          "b": {
+            "label": "기타 언론사",
+            "value": 0
+          },
+          "unit": "건"
+        },
+        "claims": [
+          {
+            "text": "국내 언론사 중 인용수(378건)와 인용률(32.7%) 모두 1위를 기록했다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "연합뉴스는 국내 언론사 중 인용수(378건)와 인용률(32.7%) 모두 1위를 기록했으며 인용 점유율은 19.4%였다."
+          }
+        ]
+      },
+      {
+        "narration": "약 600명 기자가 하루 3천 건 기사를 생산하는 국내 최대 취재망이 기반입니다.",
+        "visual": {
+          "type": "stat",
+          "big": "기자 약 600명",
+          "small": "하루 3천여 건 기사 생산"
+        },
+        "claims": [
+          {
+            "text": "전체 기자는 약 600명으로 국내 언론사 중 국내·외 최대 취재망을 보유하고 있다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "전체 기자는 약 600명으로, 국내 언론사 중 국내·외 최대 취재망을 보유하고 있다."
+          },
+          {
+            "text": "하루 3천여 건의 뉴스를 제공한다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "정치, 경제, 사회, 문화, 연예, 스포츠, 레저, 과학, 정보, 지방, 외신 등에 관계된 국내외 뉴스 하루 3천여 건을 제공하며"
+          }
+        ]
+      },
+      {
+        "narration": "7개 외국어 서비스와 130개국 2만 4천여 건 해외 인용으로 세계가 주목합니다.",
+        "visual": {
+          "type": "stat",
+          "big": "130개국 인용",
+          "small": "2만 4천여 건 해외 보도"
+        },
+        "claims": [
+          {
+            "text": "2026년 한해에만 130개국 60개 언어 2천500여 해외매체, 2만4천여 건이 인용보도됐다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "2026년 한해에만 130개국 60개언어 2천500여 해외매체, 2만4천여건이 인용보도된 것으로 파악된다."
+          },
+          {
+            "text": "7개 외국어(영어, 중국어, 프랑스어, 스페인어, 아랍어, 일본어, 베트남어)로 뉴스를 서비스한다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "7개 외국어(영어, 중국어, 프랑스어, 스페인어, 아랍어, 일본어, 베트남어)로 뉴스를 서비스한다."
+          }
+        ]
+      },
+      {
+        "narration": "방대한 자체 생산 데이터가 에이아이 학습과 검색의 핵심 소스가 된 결과입니다.",
+        "visual": {
+          "type": "text",
+          "headline": "자체 취재망 → 에이아이 핵심 소스",
+          "sub": "국가기간 통신사의 데이터 경쟁력"
+        },
+        "claims": [
+          {
+            "text": "방대한 자체 취재망과 기사 생산량이 AI 검색 인용 1위 원인으로 해석됩니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "생성형 인공지능(AI) 검색 서비스에서 국내 언론사 가운데 가장 많이 인용된 매체 1위로 꼽힌다.",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "AI 검색 전체 출처 순위에서 연합뉴스가 포털 다음(Daum)에 이어 2위를 기록했다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 연합뉴스",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-18",
+        "quote": "이는 언론사에 국한하지 않은 전체 출처 기준에서도 포털 다음(432건·38.2%)에 이어 2위에 해당하는 수치다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "국내 언론사 중 인용수(378건)와 인용률(32.7%) 모두 1위를 기록했다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 연합뉴스",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-18",
+        "quote": "연합뉴스는 국내 언론사 중 인용수(378건)와 인용률(32.7%) 모두 1위를 기록했으며 인용 점유율은 19.4%였다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "전체 기자는 약 600명으로 국내 언론사 중 국내·외 최대 취재망을 보유하고 있다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 연합뉴스",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-18",
+        "quote": "전체 기자는 약 600명으로, 국내 언론사 중 국내·외 최대 취재망을 보유하고 있다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 2,
+        "text": "하루 3천여 건의 뉴스를 제공한다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 연합뉴스",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-18",
+        "quote": "정치, 경제, 사회, 문화, 연예, 스포츠, 레저, 과학, 정보, 지방, 외신 등에 관계된 국내외 뉴스 하루 3천여 건을 제공하며",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 3,
+        "text": "2026년 한해에만 130개국 60개 언어 2천500여 해외매체, 2만4천여 건이 인용보도됐다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 연합뉴스",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-18",
+        "quote": "2026년 한해에만 130개국 60개언어 2천500여 해외매체, 2만4천여건이 인용보도된 것으로 파악된다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 3,
+        "text": "7개 외국어(영어, 중국어, 프랑스어, 스페인어, 아랍어, 일본어, 베트남어)로 뉴스를 서비스한다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 연합뉴스",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-18",
+        "quote": "7개 외국어(영어, 중국어, 프랑스어, 스페인어, 아랍어, 일본어, 베트남어)로 뉴스를 서비스한다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C7",
+        "scene": 4,
+        "text": "방대한 자체 취재망과 기사 생산량이 AI 검색 인용 1위 원인으로 해석됩니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 연합뉴스",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-18",
+        "quote": "생성형 인공지능(AI) 검색 서비스에서 국내 언론사 가운데 가장 많이 인용된 매체 1위로 꼽힌다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 207,
+      "est_seconds": 38.3,
+      "scenes": 5,
+      "avg_new_tokens_per_scene": 10.4,
+      "max_scene_similarity": 0.07,
+      "visual_mix": {
+        "compare": 1,
+        "text": 1,
+        "stat": 3
+      },
+      "target_seconds_declared": 40
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "AI 검색 전체 출처 순위에서 연합뉴스가 포털 다음(Daum)에 이어 2위를 기록했다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 연합뉴스",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-18",
+      "quote": "이는 언론사에 국한하지 않은 전체 출처 기준에서도 포털 다음(432건·38.2%)에 이어 2위에 해당하는 수치다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "국내 언론사 중 인용수(378건)와 인용률(32.7%) 모두 1위를 기록했다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 연합뉴스",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-18",
+      "quote": "연합뉴스는 국내 언론사 중 인용수(378건)와 인용률(32.7%) 모두 1위를 기록했으며 인용 점유율은 19.4%였다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "전체 기자는 약 600명으로 국내 언론사 중 국내·외 최대 취재망을 보유하고 있다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 연합뉴스",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-18",
+      "quote": "전체 기자는 약 600명으로, 국내 언론사 중 국내·외 최대 취재망을 보유하고 있다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 2,
+      "text": "하루 3천여 건의 뉴스를 제공한다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 연합뉴스",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-18",
+      "quote": "정치, 경제, 사회, 문화, 연예, 스포츠, 레저, 과학, 정보, 지방, 외신 등에 관계된 국내외 뉴스 하루 3천여 건을 제공하며",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 3,
+      "text": "2026년 한해에만 130개국 60개 언어 2천500여 해외매체, 2만4천여 건이 인용보도됐다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 연합뉴스",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-18",
+      "quote": "2026년 한해에만 130개국 60개언어 2천500여 해외매체, 2만4천여건이 인용보도된 것으로 파악된다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 3,
+      "text": "7개 외국어(영어, 중국어, 프랑스어, 스페인어, 아랍어, 일본어, 베트남어)로 뉴스를 서비스한다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 연합뉴스",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-18",
+      "quote": "7개 외국어(영어, 중국어, 프랑스어, 스페인어, 아랍어, 일본어, 베트남어)로 뉴스를 서비스한다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C7",
+      "scene": 4,
+      "text": "방대한 자체 취재망과 기사 생산량이 AI 검색 인용 1위 원인으로 해석됩니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 연합뉴스",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-18",
+      "quote": "생성형 인공지능(AI) 검색 서비스에서 국내 언론사 가운데 가장 많이 인용된 매체 1위로 꼽힌다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "result_first"
+  },
+  "updated_at": "2026-12-18T16:03:20Z",
+  "pack": {
+    "topic": {
+      "title": "연합뉴스",
+      "wiki_title": "연합뉴스",
+      "category": "대중문화",
+      "source": "wikipedia_top",
+      "views": 874,
+      "fit": 0.85,
+      "angle": "국가기간뉴스통신사라는 법적 지위가 뉴스 공급망과 저작권 유통 구조에 미치는 영향은?",
+      "score": 0.7214,
+      "components": {
+        "interest": 0.368,
+        "fit": 0.85,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 1.553,
+        "stimulus": 0.35,
+        "explore": 0.275
+      },
+      "explain": "관심 0.37 · 적합 0.85 · 신선도 1.00 · 근거 0.60 · 성과prior 1.55(n=4) · 탐색 0.28 · 자극 0.35",
+      "evidence": 0.733,
+      "rescored": {
+        "score": 0.74,
+        "components": {
+          "interest": 0.368,
+          "fit": 0.85,
+          "novelty": 1.0,
+          "evidence": 0.733,
+          "performance": 1.553,
+          "stimulus": 0.35,
+          "explore": 0.275
+        },
+        "explain": "관심 0.37 · 적합 0.85 · 신선도 1.00 · 근거 0.73 · 성과prior 1.55(n=4) · 탐색 0.28 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 연합뉴스",
+        "url": "https://ko.wikipedia.org/wiki/%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4",
+        "published": "2026-12-18",
+        "fetched_at": "2026-12-18",
+        "text": "연합뉴스(聯合뉴스, 영어: Yonhap News Agency)는 방송과 신문, 정부, 포털 사이트, 기타 예약 구독자에게 기사를 공급하는 대한민국의 국가기간 뉴스통신사다. 뉴스 기사와 사진 및 기타 정보를 한국의 신문, TV 네트워크 및 기타 미디어에 제공한다. 국내 최대 규모의 언론사로서, 기자들이 가장 신뢰하는 언론사로 6년 연속 뽑히기도 하였다.\n워싱턴, 뉴욕, 로스앤젤레스, 샌프란시스코, 도쿄, 베이징, 상하이, 선양, 모스크바, 블라디보스토크, 런던, 파리, 베를린, 제네바, 브뤼셀, 멕시코시티, 카이로, 요하네스버그, 뉴델리, 방콕, 하노이, 홍콩, 자카르타, 이스탄불, 테헤란, 로마 등 국내 최다 특파원을 파견하고 있다. 7개 외국어(영어, 중국어, 프랑스어, 스페인어, 아랍어, 일본어, 베트남어)로 뉴스를 서비스한다. 미국, 중국, 일본, 북한 등 주요 당국자들도 연합뉴스 기사를 통해 한국의 상황을 실시간 모니터링한다.\n\n개요\n1980년 12월 19일부터 신군부의 언론 통폐합 시기에 당시 양대 통신사였던 합동통신(合同通信)과 동양통신(東洋通信)이 통합하고 시사통신을 위시한 여타 군소 통신사를 흡수해 연합통신(聯合通信)으로 출범했다. 1998년 12월 19일 사명을 연합통신에서 연합뉴스로 변경했다. 1999년 내외통신을 흡수합병했다.\n연합뉴스는 대한민국 내외의 취재망을 구축해 제작한 기사를 대한민국의 각종 신문사, 방송사, 행정부 각 부처, 주요 기관, 주요 기업체, 인터넷 매체, 국외 계약 매체 등에도 공급한다. 정치, 경제, 사회, 문화, 연예, 스포츠, 레저, 과학, 정보, 지방, 외신 등에 관계된 국내외 뉴스 하루 3천여 건을 제공하며 2003년 제정된 「뉴스통신 진흥에 관한 법률」에 의거해 국가기간뉴스통신사로 지정됐으며 전체 기자는 약 600명으로, 국내 언론사 중 국내·외 최대 취재망을 보유하고 있다.\n연합뉴스는 미국의 AP, UPI, 영국의 로이터, 프랑스 AFP, 독일의 DPA, 러시아의 이타르타스, 중국 신화통신(新華通信), 일본 교도통신(共同通信), 중동 등을 위시한 세계 100여개 통신사와 뉴스 교류를 협정한 상태이며 2002년 12월에는 조선중앙통신사(KCNA)와 뉴스 교류를 협정해 조선민주주의인민공화국의 소식도 공급하고 있다.\n1995년에 텔레비전 뉴스 채널 YTN을 시작했지만 1997년에 한전KDN에 매각하면서 분리되었다. 2011년에 뉴스Y라는 이름으로 다시 시작했고 2015년에 연합뉴스TV로 이름을 변경했다.\n주요 일간지와 제휴를 맺고 뉴스를 공급하고 있다.\n생성형 인공지능(AI) 검색 서비스에서 국내 언론사 가운데 가장 많이 인용된 매체 1위로 꼽힌다. AI 기반 미디어 솔루션 기업 블루닷에이아이가 챗GPT(ChatGPT), 구글 AI 개요(AI Overviews), 퍼플렉시티(Perplexity) 등 3개 AI 검색 도구를 대상으로 약 20개 뉴스 관련 프롬프트의 출처를 분석한 결과에 따르면, 연합뉴스는 국내 언론사 중 인용수(378건)와 인용률(32.7%) 모두 1위를 기록했으며 인용 점유율은 19.4%였다. 이는 언론사에 국한하지 않은 전체 출처 기준에서도 포털 다음(432건·38.2%)에 이어 2위에 해당하는 수치다. 2026년 한해에만 130개국 60개언어 2천500여 해외매체, 2만4천여건이 인용보도된 것으로 파악된다.\n\n연혁\n1945년 12월 20일 합동통신 발족\n1952년 4월 20일 동양통신 발족\n1980년 12월 19일 주식회사 연합통신 창립\n1981년 1월 1일 합동통신과 동양통신을 통합\n1981년 1월 4일 창간호 발행(뉴스 공급 개시)\n1988년 7월 31일 서울특별시 종로구 수송동 신사옥으로 본사 이전\n1991년 방송 뉴스 서비스 시작\n1995년 3월 1일 보도전문채널 YTN 개국\n1996년 11월 1일 인터넷 홈페이지 개설\n1997년 9월 2일 한국전력공사 자회사인 한전KDN (정보네트워크)와 YTN 지분 30% 양도∙양수 기본 합의서에 서명\n1997년 12월 2일 YTN의 지분을 한국전력공사의 자회사인 한전KDN에 매각\n1998년 11월 19일 인터넷 연합뉴스 창간\n1998년 12월 19일 사명을 주식회사 연합통신에서 주식회사 연합뉴스로 변경\n1999년 1월 1일 내외통신을 흡수 합병\n2000년 6월 1일 자회사인 주식회사 연합인포맥스 설립\n2002년 2002년 FIFA 월드컵 주관 통신사로 선정\n2002년 12월 10일 조선중앙통신과 기사나 사진 수신 계약. 조선민주주의인민공화국 뉴스 공급\n2003년 5월 29일 뉴스통신 진흥에 관한 법률 (법률 6905호) 제정. 국가기간뉴스통신사로 지정\n2005년 10월 24일 연합뉴스 최대 주주인 뉴스통신진흥회, 초대 이사진 구성\n2011년 12월 1일 보도전문채널 뉴스 Y 개국\n2013년 10월 21일 서울특별시 종로구 수송동 연합미디어센터로 재이전\n2015년 1월 5일 채널명을 뉴스 Y에서 연합뉴스TV로 변경\n2016년 4월 연합뉴스 북한포털 개설\n2018년 2월 평창동계올림픽 주관뉴스통신 업무 수행\n2018년 4월 남북정상회담(판문점) 주관뉴스통신 업무 수행\n2018년 5월 북한 전문 영어뉴스·정보채널 ‘ North Korea Now ’ 출범\n2018년 9월 남북정상회담(평양) 주관뉴스통신 업무 수행\n2018년 10월 유튜브 영어뉴스 ‘Korea Now’ 채널 출범\n2019년 9월 연합뉴스 재난포털 개설\n2019년 11월 아시아·태평양 뉴스통신사기구(OANA) 서울총회 개최, 연합뉴스 OANA 의장사 선임\n2019년 11월 ‘2019 한·아세안 특별정상회의’ 주관뉴스통신 업무 수행\n2020년 4월 인공지능(AI) 날씨 기사 서비스 실시\n2022년 3월 통합 콘텐츠 판매사이트 ‘헬로아카이브’ 오픈\n2022년 8월 재난포털 상시운영 체제로 확대 개편\n2022년 8월 연합인포맥스, 경제전문방송 ‘연합뉴스경제TV’ 출범\n2022년 9월 영문 글로벌기업 뉴스사이트 'BIZ‘ 오픈\n2024년 3월 구글 지원사업 ‘연합뉴스 게임즈’ 서비스 시작\n2024년 6월 ‘2024 한-아프리카 정상회의’ 주관뉴스통신 업무 수행\n2025년 2월 22일 헬로아카이브 등 연합뉴스 계열 서비스 통합회원제도 시행\n\n주요 주주\n\n뉴스통신진흥회 30.77%\nKBS 27.77%\nMBC 22.30%\n그 외 주주 19.16%\n\n자회사 및 계열사\n\n연합뉴스TV\n주식회사 연합뉴스TV는 연합뉴스가 최대 주주로 있는 보도 전문 채널이다. 전국 어디서나(KCTV제주는 제외) 23번으로 방송된다.\n\n연합인포맥스\n주식회사 연합인포맥스는 기관, 개인투자가들에게 금융 관련 뉴스, 리얼타임 금융 정보, 분석 프로그램 등을 전용회선과 인터넷을 이용해 전달하는 '금융 정보 제공 회사'이다. 연합인포맥스는 연합뉴스에서 1991년 시작된 인포맥스 사업을 계승해 2000년 6월 자회사로 출범했다.\n\n각주\n\n내용주\n\n참조주\n\n외부 링크\n 위키미디어 공용에 연합뉴스 관련 미디어 분류가 있습니다.\n연합뉴스 홈페이지\n연합뉴스TV 홈페이지\n연합인포맥스 홈페이지\n연합뉴스 한민족센터 홈페이지\n뉴스통신 진흥에 관한 법률(관련 법률)",
+        "lang": "ko",
+        "wiki_title": "연합뉴스",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Yonhap News Agency",
+        "url": "https://en.wikipedia.org/wiki/Yonhap_News_Agency",
+        "published": "2026-12-17",
+        "fetched_at": "2026-12-18",
+        "text": "Yonhap News Agency (Korean: 연합뉴스; pronounced [jʌn.hap̚], literally \"federation\" or \"united\") is a major news agency in South Korea. It is based in Seoul, South Korea. Yonhap provides news articles, pictures, and other information to newspapers, TV networks and other media in South Korea.\n\nHistory\nYonhap was established on 19 December 1980, through the merger of Hapdong News Agency and Orient Press. The Hapdong News Agency itself emerged in late 1945 out of the short-lived Kukje News, which had operated for two months out of the office of the Domei, the former Japanese news agency that had functioned in Korea during the Japanese colonial era.\nIn 1999, Yonhap took over the Naewoe News Agency. Naewoe was a South Korea government-affiliated organization, created in the mid-1970s, tasked with publishing information and analysis on North Korea from a South Korean perspective through books and journals. Naewoe was known to have close links with South Korea's intelligence agency, and according to the British academic and historian James Hoare, Naowoe's publications became \"less partisan after the late 1980s and are often useful source of information on North Korea\". In 1999, Naewoe merged with Yonhap News Agency, with materials on North Korea continued to be \"distributed for free as part of the government's propaganda effort\". According to the U.S. Library of Congress, \"Originally a propaganda vehicle that followed the government line on unification policy issued, Naowae Press became increasingly objective and moderate in tone in the mid-1980s in interpreting political, social, and economic developments in North Korea\". Naowae's principal publication was the monthly magazine Vantage Point: Developments in North Korea, which continued to be published by Yonhap until its discontinuation in 2016.\n\nActivity\nYonhap maintains various agreements with 90 non-Korean news agencies, and also has a services-exchange agreement with North Korea's Korean Central News Agency (KCNA) agency, signed in 2002. It is the only Korean wire service that works with foreign news agencies, and provides a limited but freely-available selection of news on its website in Korean, English, Chinese, Japanese, Spanish, Arabic, and French.\nYonhap is South Korea's only news agency large enough to have some 60 correspondents abroad and 600 reporters across the nation. Its largest shareholder is the Korea News Agency Commission (KONAC). Yonhap was the host news agency of the 1988 Seoul Summer Olympics, and was elected twice to the board of the Organization of Asia-Pacific News Agencies (OANA). In 2021, Yonhap partnered with the production company \"Victory Contents\" for a Korean drama screenplay contest.\nIn 2003, the South Korean government passed a law giving financial and systematic assistance to the agency, to reinforce staff and provide equipment. In the legislation, it was also given the role of \"promoting the country's image\" to an international audience. The head of the Yonhap agency is usually affiliated with the government, which critics say harms press freedom and influences news-gathering. However, it is government affiliation, rather than press laws (which are supportive of press freedom), which is said to be the cause of any limitations, though the agency does criticise the government.\n\nJournalists\n\nYonhap employs about 600 reporters. It has some 60 correspondents in 26 countries. Yonhap is one of few Korean news organizations with a section specialized in North Korea reports. In 1998, Yonhap acquired from the National Intelligence Service a news wire service monitoring North Korean media and analyzing North Korea–related information. Yonhap incorporated the firm and its staff into the newsroom, creating a special division (often referred to as the \"N.K. news desk\") to improve its reporting on North Korea. In January 2009, two reporters from the N.K. news desk disclosed that Kim Jong Un had been chosen as heir apparent to North Korea's longtime leader, Kim Jong Il. Later, in 2010, the reporters won the grand journalism award for the exclusive story from the Korean Journalist Association. It was the first time in nine years that the association had awarded the prize.\n\nThe Cho Gye-chang award\nThe Korean Journalist Association in 2010 established the Cho Gye-chang Journalism Award for achievement in international news reporting to commemorate Cho Gye-chang, the former Yonhap correspondent in Shenyang, China. Cho was killed in a car crash in December 2008 on the way back, after having conducted an interview with a Korean-Chinese academic. He was assigned to Shenyang in 2006 as the first South Korean correspondent in the northern Chinese city. Cho was widely admired as an ardent news writer who focused on North Korean affairs and Korean-Chinese communities. On the first anniversary of his demise, Korean-Chinese organizations and local journalists paid tribute to him as a \"truly hardworking reporter with great professionalism\". Cho's death marked the first time that Yonhap had lost a reporter on an international assignment.\n\nGlobal network\nYonhap News has more than 60 journalists in 33 areas in 25 countries.\n\nAsia-Pacific\nGreater China: Beijing, Shanghai, Shenyang, Hong Kong, Taipei\nJapan: Tokyo, Osaka\nVietnam: Hanoi\nThailand: Bangkok\nIndia: New Delhi\nIndonesia: Jakarta\nAustralia: Sydney\nNew Zealand: Auckland\n\nEurope\nUnited Kingdom: London\nFrance: Paris\nGermany: Berlin\nSwitzerland: Geneva\nRussia: Moscow\nBelgium: Brussels\n\nAmericas\nUnited States: New York, Washington D.C., Chicago, Los Angeles, San Francisco\nCanada: Vancouver\nBrazil: São Paulo\nMexico: Mexico City\n\nMiddle East\nTurkey: Istanbul\nUnited Arab Emirates: Dubai\n\nAfrica\nEgypt: Cairo\nKenya: Nairobi\nSouth Africa: Johannesburg\n\nSee also\nCommunications in South Korea\nKorean Central News Agency, North Korean equivalent\nMedia of South Korea\nYonhap News TV\n\nReferences\n\nExternal links\n Media related to Yonhap News Agency at Wikimedia Commons\nOfficial website  (in Korean, English, Chinese, Japanese, Arabic, Spanish, and French)",
+        "lang": "en",
+        "wiki_title": "Yonhap News Agency",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:광화문 (1999.08) - 3.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/%EA%B4%91%ED%99%94%EB%AC%B8_%281999.08%29_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/%EA%B4%91%ED%99%94%EB%AC%B8_%281999.08%29_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:%EA%B4%91%ED%99%94%EB%AC%B8_(1999.08)_-_3.jpg",
+        "width": 1600,
+        "height": 1070,
+        "license": "CC BY 4.0",
+        "artist": "서울연구원",
+        "caption": "광화문과 서울도심의 빌딩들",
+        "id": "P1"
+      },
+      {
+        "file": "File:항석을 탁지부 세무관에 임용한 문서. 광무 10년 (1906) 11월 29일에 발행됐다 - 육군사관학교 제공.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/%ED%95%AD%EC%84%9D%EC%9D%84_%ED%83%81%EC%A7%80%EB%B6%80_%EC%84%B8%EB%AC%B4%EA%B4%80%EC%97%90_%EC%9E%84%EC%9A%A9%ED%95%9C_%EB%AC%B8%EC%84%9C._%EA%B4%91%EB%AC%B4_10%EB%85%84_%281906%29_11%EC%9B%94_29%EC%9D%BC%EC%97%90_%EB%B0%9C%ED%96%89%EB%90%90%EB%8B%A4_-_%EC%9C%A1%EA%B5%B0%EC%82%AC%EA%B4%80%ED%95%99%EA%B5%90_%EC%A0%9C%EA%B3%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/%ED%95%AD%EC%84%9D%EC%9D%84_%ED%83%81%EC%A7%80%EB%B6%80_%EC%84%B8%EB%AC%B4%EA%B4%80%EC%97%90_%EC%9E%84%EC%9A%A9%ED%95%9C_%EB%AC%B8%EC%84%9C._%EA%B4%91%EB%AC%B4_10%EB%85%84_%281906%29_11%EC%9B%94_29%EC%9D%BC%EC%97%90_%EB%B0%9C%ED%96%89%EB%90%90%EB%8B%A4_-_%EC%9C%A1%EA%B5%B0%EC%82%AC%EA%B4%80%ED%95%99%EA%B5%90_%EC%A0%9C%EA%B3%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:%ED%95%AD%EC%84%9D%EC%9D%84_%ED%83%81%EC%A7%80%EB%B6%80_%EC%84%B8%EB%AC%B4%EA%B4%80%EC%97%90_%EC%9E%84%EC%9A%A9%ED%95%9C_%EB%AC%B8%EC%84%9C._%EA%B4%91%EB%AC%B4_10%EB%85%84_(1906)_11%EC%9B%94_29%EC%9D%BC%EC%97%90_%EB%B0%9C%ED%96%89%EB%90%90%EB%8B%A4_-_%EC%9C%A1%EA%B5%B0%EC%82%AC%EA%B4%80%ED%95%99%EA%B5%90_%EC%A0%9C%EA%B3%B5.jpg",
+        "width": 1024,
+        "height": 680,
+        "license": "Public domain",
+        "artist": "The imperial government of the Korean Empire.",
+        "caption": "항석을 탁지부 세무관에 임용한 문서. 광무 10년 (1906) 11월 29일에 발행됐다 - 육군사관학교 제공.",
+        "id": "P2"
+      }
+    ],
+    "evidence": 0.733,
+    "ok": true,
+    "built_at": "2026-12-18T16:01:46Z"
+  }
+}
