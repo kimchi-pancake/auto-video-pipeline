@@ -1,0 +1,621 @@
+{
+  "id": "chcafc50-20261220-01-0023d",
+  "channel": "도개",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-19T16:07:15Z",
+  "topic": {
+    "title": "초코파이",
+    "wiki_title": "초코파이",
+    "category": "음식문화",
+    "source": "seed",
+    "angle": "실패에서 뒤집힌 반전",
+    "score": 0.6714,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.52,
+      "stimulus": 0.35,
+      "explore": 0.391
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.52(n=1) · 탐색 0.39 · 자극 0.35",
+    "evidence": 0.681,
+    "rescored": {
+      "score": 0.6828,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.681,
+        "performance": 0.52,
+        "stimulus": 0.35,
+        "explore": 0.391
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.68 · 성과prior 0.52(n=1) · 탐색 0.39 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-19T16:07:15Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-19T16:07:15Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-19T16:07:24Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-19T16:07:49Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "hidden_tech",
+      "first_line": "초콜릿을 입힌 후 2~3일 숙성시켜 비스킷을 빵처럼 만듭니다.",
+      "screen_text": "숙성 2~3일의 비밀",
+      "title": "초코파이 속 숨은 숙성 기술",
+      "promise": "마시멜로의 습기가 비스킷으로 스며들게 하는 초코파이의 독특한 제조 원리를 알려드립니다.",
+      "evidence_quote": "초콜릿을 입힌 후에도 숙성 시간을 두고 (약 2~3일간) 보관함으로써 마시멜로의 습기가 비스킷으로 고르게 옮아가게 만듦으로서 비스킷의 질감이 빵과 유사한 질감이 된다.",
+      "eval": {
+        "score": 0.9653,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 0.5,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.95,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "hidden_tech",
+        "first_line": "초콜릿을 입힌 후 2~3일 숙성시켜 비스킷을 빵처럼 만듭니다.",
+        "screen_text": "숙성 2~3일의 비밀",
+        "title": "초코파이 속 숨은 숙성 기술",
+        "promise": "마시멜로의 습기가 비스킷으로 스며들게 하는 초코파이의 독특한 제조 원리를 알려드립니다.",
+        "evidence_quote": "초콜릿을 입힌 후에도 숙성 시간을 두고 (약 2~3일간) 보관함으로써 마시멜로의 습기가 비스킷으로 고르게 옮아가게 만듦으로서 비스킷의 질감이 빵과 유사한 질감이 된다.",
+        "eval": {
+          "score": 0.9653,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "초코파이의 원조는 한국이 아니라 1917년 미국의 문파이입니다.",
+        "screen_text": "초코파이는 미국산?",
+        "title": "초코파이 원조는 미국이었다",
+        "promise": "초코파이가 미국 문파이에서 영감을 받아 한국에서 어떻게 재탄생했는지 설명합니다.",
+        "evidence_quote": "초코파이와 유사한 파이는 처음 1917년 미국에서 출시되었다 (문파이).",
+        "eval": {
+          "score": 0.9419,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 0.3
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "초코파이 정 소송에서 동양제과는 법원 판결에 패했습니다.",
+        "screen_text": "초코파이 상표 소송 결과",
+        "title": "초코파이 상표권 소송 결과는?",
+        "promise": "왜 '초코파이'라는 이름이 상표가 아닌 보통 명사로 인정됐는지 법적 배경을 비교해 설명합니다.",
+        "evidence_quote": "법원은 \"초코파이라는 이름은 빵과자에 마시멜로를 넣고 초콜릿을 바른 과자류를 뜻하는 보통 명칭이다.\"면서 소송을 기각하였다.",
+        "eval": {
+          "score": 0.9037,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "problem_solution",
+        "first_line": "딱딱한 비스킷에 마시멜로를 붙였더니 과자가 눅눅해졌습니다.",
+        "screen_text": "초코파이 개발 실패 극복기",
+        "title": "초코파이 개발 실패에서 성공으로",
+        "promise": "초코파이 개발 초기의 습기 문제를 어떻게 1년간의 실험으로 해결했는지 과정을 공개합니다.",
+        "evidence_quote": "1년 여간 실험한 결과 딱딱한 비스킷이 마시멜로와 만나 촉촉해진 초코파이가 탄생했다.",
+        "eval": {
+          "score": 0.8765,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "러시아에서 2016년 초코파이 6억 개가 팔려 국민 파이로 불렸습니다.",
+        "screen_text": "러시아 국민 파이 초코파이",
+        "title": "러시아에서 초코파이 6억 개 팔린 이유",
+        "promise": "러시아 시장에서 초코파이가 얼마나 큰 점유율을 차지하며 인기를 끌었는지 수치로 설명합니다.",
+        "evidence_quote": "러시아에서 2016년 6억 개가 팔린 초코파이는 ‘국민 파이’로 불린다.",
+        "eval": {
+          "score": 0.8469,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "출시 40주년인 2014년 전 세계에서 초코파이 21억 개가 팔렸습니다.",
+        "screen_text": "전 세계 21억 개 판매",
+        "title": "초코파이 40년 판매량 21억 개",
+        "promise": "초코파이가 한국을 넘어 글로벌 시장에서 어떤 성장 경로를 거쳤는지 연대순으로 설명합니다.",
+        "evidence_quote": "출시 40주년인 2014년 전 세계에서 21억 개가 팔렸다.",
+        "eval": {
+          "score": 0.8464,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "초코파이, 비스킷을 빵처럼 만드는 3일",
+    "target_seconds": 30,
+    "category": "음식문화",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "초콜릿을 입힌 후 2~3일 숙성시켜 비스킷을 빵처럼 만듭니다.",
+        "visual": {
+          "type": "stat",
+          "big": "2~3일",
+          "small": "초콜릿 입힌 후 숙성 기간"
+        },
+        "claims": [
+          {
+            "text": "초콜릿을 입힌 후 2~3일 숙성시킨다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "초콜릿을 입힌 후에도 숙성 시간을 두고 (약 2~3일간) 보관함으로써"
+          }
+        ]
+      },
+      {
+        "narration": "원형 비스킷 두 장 사이를 마시멜로로 접착시킵니다.",
+        "visual": {
+          "type": "steps",
+          "title": "초코파이 구조",
+          "items": [
+            "비스킷 두 장",
+            "마시멜로 접착",
+            "초콜릿 코팅"
+          ]
+        },
+        "claims": [
+          {
+            "text": "두 개의 원형 비스킷을 마시멜로로 접착시킨다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "두 개의 원형 비스킷을 마시멜로로 접착시킨 후, 그 표면에 초콜릿을 씌운 형식"
+          }
+        ]
+      },
+      {
+        "narration": "1973년 동양제과 김용찬 팀장이 미국 조지아주 호텔에서 힌트를 얻었습니다.",
+        "visual": {
+          "type": "stat",
+          "big": "1973년",
+          "small": "초코파이 개발 시작"
+        },
+        "claims": [
+          {
+            "text": "1973년 동양제과 김용찬 팀장이 개발을 시작했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "1973년 대한민국에서 동양제과 (현재 오리온)의 김용찬 과자개발팀장 (1990년 퇴사)은 미국 조지아주 출장길에 들른 한 호텔 카페에서 초콜릿을 입힌 과자를 먹어 보고, 대한민국에 돌아와 이와 유사한 과자를 개발했다.",
+            "quote_found_by": "code"
+          }
+        ]
+      },
+      {
+        "narration": "1년여 실험 끝에 1974년 4월 초코파이가 처음 나왔습니다.",
+        "visual": {
+          "type": "stat",
+          "big": "1974년 4월",
+          "small": "초코파이 첫 출시"
+        },
+        "claims": [
+          {
+            "text": "1년여 실험 끝에 1974년 4월 출시됐다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "1년 여간 실험한 결과 딱딱한 비스킷이 마시멜로와 만나 촉촉해진 초코파이가 탄생했다. 1974년 4월에 동양제과에서 처음으로 초코파이가 출시되었다"
+          }
+        ]
+      },
+      {
+        "narration": "마시멜로의 습기가 비스킷으로 스며들어 식감이 부드러워집니다.",
+        "visual": {
+          "type": "steps",
+          "title": "숙성의 원리",
+          "items": [
+            "마시멜로 수분 이동",
+            "비스킷 연화",
+            "빵 같은 식감"
+          ]
+        },
+        "claims": [
+          {
+            "text": "마시멜로의 습기가 비스킷으로 옮겨가 비스킷이 부드러워진다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "마시멜로의 습기가 비스킷으로 고르게 옮아가게 만듦으로서 비스킷의 질감이 빵과 유사한 질감이 된다"
+          }
+        ]
+      },
+      {
+        "narration": "마시멜로의 습기가 비스킷으로 스며들어, 딱딱한 과자가 부드러운 간식이 됩니다.",
+        "visual": {
+          "type": "text",
+          "headline": "숙성 3일의 비밀",
+          "sub": "마시멜로 수분이 비스킷을 부드럽게"
+        },
+        "claims": [
+          {
+            "text": "초콜릿 입힌 후 2~3일 숙성하면 비스킷이 빵처럼 부드러워진다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "마시멜로의 습기가 비스킷으로 고르게 옮아가게 만듦으로서 비스킷의 질감이 빵과 유사한 질감이 된다",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "초콜릿을 입힌 후 2~3일 숙성시킨다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 초코파이",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%B4%88%EC%BD%94%ED%8C%8C%EC%9D%B4",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-19",
+        "quote": "초콜릿을 입힌 후에도 숙성 시간을 두고 (약 2~3일간) 보관함으로써",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "두 개의 원형 비스킷을 마시멜로로 접착시킨다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 초코파이",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%B4%88%EC%BD%94%ED%8C%8C%EC%9D%B4",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-19",
+        "quote": "두 개의 원형 비스킷을 마시멜로로 접착시킨 후, 그 표면에 초콜릿을 씌운 형식",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "1973년 동양제과 김용찬 팀장이 개발을 시작했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 초코파이",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%B4%88%EC%BD%94%ED%8C%8C%EC%9D%B4",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-19",
+        "quote": "1973년 대한민국에서 동양제과 (현재 오리온)의 김용찬 과자개발팀장 (1990년 퇴사)은 미국 조지아주 출장길에 들른 한 호텔 카페에서 초콜릿을 입힌 과자를 먹어 보고, 대한민국에 돌아와 이와 유사한 과자를 개발했다.",
+        "verified": true,
+        "note": "출처 본문에서 코드가 근거 문장을 찾아 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 3,
+        "text": "1년여 실험 끝에 1974년 4월 출시됐다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 초코파이",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%B4%88%EC%BD%94%ED%8C%8C%EC%9D%B4",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-19",
+        "quote": "1년 여간 실험한 결과 딱딱한 비스킷이 마시멜로와 만나 촉촉해진 초코파이가 탄생했다. 1974년 4월에 동양제과에서 처음으로 초코파이가 출시되었다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 4,
+        "text": "마시멜로의 습기가 비스킷으로 옮겨가 비스킷이 부드러워진다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 초코파이",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%B4%88%EC%BD%94%ED%8C%8C%EC%9D%B4",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-19",
+        "quote": "마시멜로의 습기가 비스킷으로 고르게 옮아가게 만듦으로서 비스킷의 질감이 빵과 유사한 질감이 된다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 5,
+        "text": "초콜릿 입힌 후 2~3일 숙성하면 비스킷이 빵처럼 부드러워진다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 초코파이",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%B4%88%EC%BD%94%ED%8C%8C%EC%9D%B4",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-19",
+        "quote": "마시멜로의 습기가 비스킷으로 고르게 옮아가게 만듦으로서 비스킷의 질감이 빵과 유사한 질감이 된다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 214,
+      "est_seconds": 39.6,
+      "scenes": 6,
+      "avg_new_tokens_per_scene": 7.7,
+      "max_scene_similarity": 0.49,
+      "visual_mix": {
+        "stat": 3,
+        "text": 1,
+        "steps": 2
+      },
+      "target_seconds_declared": 30
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "초콜릿을 입힌 후 2~3일 숙성시킨다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 초코파이",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%B4%88%EC%BD%94%ED%8C%8C%EC%9D%B4",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-19",
+      "quote": "초콜릿을 입힌 후에도 숙성 시간을 두고 (약 2~3일간) 보관함으로써",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "두 개의 원형 비스킷을 마시멜로로 접착시킨다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 초코파이",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%B4%88%EC%BD%94%ED%8C%8C%EC%9D%B4",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-19",
+      "quote": "두 개의 원형 비스킷을 마시멜로로 접착시킨 후, 그 표면에 초콜릿을 씌운 형식",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "1973년 동양제과 김용찬 팀장이 개발을 시작했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 초코파이",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%B4%88%EC%BD%94%ED%8C%8C%EC%9D%B4",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-19",
+      "quote": "1973년 대한민국에서 동양제과 (현재 오리온)의 김용찬 과자개발팀장 (1990년 퇴사)은 미국 조지아주 출장길에 들른 한 호텔 카페에서 초콜릿을 입힌 과자를 먹어 보고, 대한민국에 돌아와 이와 유사한 과자를 개발했다.",
+      "verified": true,
+      "note": "출처 본문에서 코드가 근거 문장을 찾아 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 3,
+      "text": "1년여 실험 끝에 1974년 4월 출시됐다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 초코파이",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%B4%88%EC%BD%94%ED%8C%8C%EC%9D%B4",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-19",
+      "quote": "1년 여간 실험한 결과 딱딱한 비스킷이 마시멜로와 만나 촉촉해진 초코파이가 탄생했다. 1974년 4월에 동양제과에서 처음으로 초코파이가 출시되었다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 4,
+      "text": "마시멜로의 습기가 비스킷으로 옮겨가 비스킷이 부드러워진다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 초코파이",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%B4%88%EC%BD%94%ED%8C%8C%EC%9D%B4",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-19",
+      "quote": "마시멜로의 습기가 비스킷으로 고르게 옮아가게 만듦으로서 비스킷의 질감이 빵과 유사한 질감이 된다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 5,
+      "text": "초콜릿 입힌 후 2~3일 숙성하면 비스킷이 빵처럼 부드러워진다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 초코파이",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%B4%88%EC%BD%94%ED%8C%8C%EC%9D%B4",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-19",
+      "quote": "마시멜로의 습기가 비스킷으로 고르게 옮아가게 만듦으로서 비스킷의 질감이 빵과 유사한 질감이 된다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "surprising_fact"
+  },
+  "updated_at": "2026-12-19T16:07:49Z",
+  "pack": {
+    "topic": {
+      "title": "초코파이",
+      "wiki_title": "초코파이",
+      "category": "음식문화",
+      "source": "seed",
+      "angle": "실패에서 뒤집힌 반전",
+      "score": 0.6714,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.52,
+        "stimulus": 0.35,
+        "explore": 0.391
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.52(n=1) · 탐색 0.39 · 자극 0.35",
+      "evidence": 0.681,
+      "rescored": {
+        "score": 0.6828,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 0.681,
+          "performance": 0.52,
+          "stimulus": 0.35,
+          "explore": 0.391
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.68 · 성과prior 0.52(n=1) · 탐색 0.39 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 초코파이",
+        "url": "https://ko.wikipedia.org/wiki/%EC%B4%88%EC%BD%94%ED%8C%8C%EC%9D%B4",
+        "published": "2026-12-18",
+        "fetched_at": "2026-12-19",
+        "text": "초코파이(영어: Choco Pie)는 두 개의 원형 비스킷을 마시멜로로 접착시킨 후, 그 표면에 초콜릿을 씌운 형식의 오리온의 과자이다.\n\n역사\n초코파이와 유사한 파이는 처음 1917년 미국에서 출시되었다 (문파이). 1958년 일본의 모리나가 제과에서 출시하였다. 1973년 대한민국에서 동양제과 (현재 오리온)의 김용찬 과자개발팀장 (1990년 퇴사)은 미국 조지아주 출장길에 들른 한 호텔 카페에서 초콜릿을 입힌 과자를 먹어 보고, 대한민국에 돌아와 이와 유사한 과자를 개발했다. 1년 여간 실험한 결과 딱딱한 비스킷이 마시멜로와 만나 촉촉해진 초코파이가 탄생했다.\n1974년 4월에 동양제과에서 처음으로 초코파이가 출시되었다 (당시 가격은 50원). 이것이 큰 인기를 얻자, 1978년에는 롯데제과가, 1986년에는 해태제과가, 1989년에는 크라운제과가 각각 \"초코파이\"를 생산하였다. 동양제과는 롯데제과에 상표등록 취소를 요구하는 소송을 제기하였지만, 법원은 \"초코파이라는 이름은 빵과자에 마시멜로를 넣고 초콜릿을 바른 과자류를 뜻하는 보통 명칭이다.\"면서 소송을 기각하였다. 이에 따라, 1995년 동양제과는 기존의 본사 초코파이를 \"초코파이 정\"(情)이라는 이름으로 변경하였고, 롯데제과의 자사 프리미엄 초코파이인 '몽쉘통통'의 경우, 마시멜로가 들어있지 않은 프리미엄 초코파이로 1991년 출시하였다.\n문파이의 영향을 받은 과자는 초코파이 뿐만이 아니다. 영연방 국가들(영국, 호주, 캐나다)에서 판매되는 웨건 휠스(Wagon Wheels), 캐나다의 조 루이(Jos Louis), 미국의 스쿠터 파이(Scoopter Pie), 일본의 (Angel Pie), 그리고 (Whoopie Pie) 등이 초코파이와 유사하다. 초코파이와 문파이가 크게 다른 점은 비스킷 (혹은 파이의 빵)의 습도와 부드러운 정도의 차이가 크다는 점이다. 초코파이의 경우는 원조의 문파이보다도 부드러운 비스킷 반죽과, 초콜릿을 입힌 후에도 숙성 시간을 두고 (약 2~3일간) 보관함으로써 마시멜로의 습기가 비스킷으로 고르게 옮아가게 만듦으로서 비스킷의 질감이 빵과 유사한 질감이 된다. 하지만 이러한 특징은 캐나다의 조 루이나 일본의 엔젤 파이에서도 발견되는 것으로 특별히 독창적이라고 말하기는 어렵다.\n\n인기\n\n중국, 베트남, 러시아 등에서 큰 인기를 끌고 있다.\n러시아에서 2016년 6억 개가 팔린 초코파이는 ‘국민 파이’로 불린다.\n북한에서는 개성공단에서 간식으로 사용되었으며, 야시장에서 10달러에 유통되고 있다.\n출시 40주년인 2014년 전 세계에서 21억 개가 팔렸다.\n\n같이 보기\n몽쉘\n오예스\n초코파이 정\n초코키스\n\n각주",
+        "lang": "ko",
+        "wiki_title": "초코파이",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Choco pie",
+        "url": "https://en.wikipedia.org/wiki/Choco_pie",
+        "published": "2026-12-10",
+        "fetched_at": "2026-12-19",
+        "text": "A choco pie is a snack cake consisting of two small round layers of cake with marshmallow filling and a chocolate covering. The term originated in the United States but is now also used widely in South Korea, Japan, India, and countries to which it exports, and many other countries as either a brand name or a generic term. Names for similar confections in other places include chocolate marshmallow pie, Wagon Wheels, angel pie (in Japan), and moon pie.\n\nHistory\nVariations of the original go back to as far as 1917 in the southern United States. In 1929, Chattanooga Bakery created the Moon Pie with marshmallow filling and Graham crackers for local miners in Chattanooga, Tennessee.\nIn 1961, a Japanese confectionery company Morinaga & Company started selling Angel Pie (エンゼルパイ, Enzeru Pai) which was developed with reference to Scooter Pie, a version of Moon Pie.\nIn 1973, a member of the R&D team of the Korean firm Tongyang Confectionery visited a hotel in Georgia, US, and was inspired by the chocolate-coated sweets available in the hotel's restaurant. He returned to South Korea and began experimenting with a chocolate biscuit cake, creating the \"choco pie\" as it is known to South Koreans. The name \"Choco Pie\"(초코 파이) became popular when Tongyang first released the Orion Choco Pie, and was well received by South Korean children, as well as the elderly, because of its affordable price and white marshmallow filling. Tongyang Confectionery later renamed the company Orion Confectionery thanks to the success of the Orion Choco Pie brand.\nIn 1979, Lotte Confectionery began to sell a similar confection. When Lotte Confectionery put the Lotte Choco Pie on the market, it chose to spell the prefix slightly differently in Hangul from how Tongyang was spelling it. Tongyang had been using \"쵸\" (\"Chyo\"), while Lotte began using \"초\" (\"Cho\"). Haitai and Crown Confectionery also began selling their own versions of choco pies. Lotte also began selling as Choco Pie in Japan in 1983.\nIn 1999, after many years of sales of different \"Choco Pie\" products, Tongyang (Orion) filed a lawsuit against Lotte for their use of the term \"Choco Pie\", claiming that the name was their intellectual property. The court ruled, however, that Tongyang was responsible for having allowed its brand name to become, over time, a generic trademark and that the term \"choco pie\" was to be considered a common noun due to its generic descriptive sense in reference to confections of similar composition.\n\nExport\n\nChoco Pie entered the Russian market in the Far East region after the fall of Soviet Union in the beginning of the 1990s and quickly became popular among Russian population, kids and adults alike. Starting in the 2000s, Orion began using the Choco Pie to gain a foothold in foreign markets, and now controls a two-thirds share of the Chinese snack market, with a third of Orion's revenue coming from outside Korea in 2006. Around 12.1 billion Choco Pies have been sold all over the world.\nOrion has a share in five major markets – South Korea, Russia, Vietnam, China and Canada. In 2016 Choco Pie sold 600 million packs in Russia. Vietnam also consumed 600 million packs in 2018. The snack has also been particularly successful in India, Pakistan and Taiwan.\n\nNorth Korea\nIn the early 2010s, exports of choco pies to North Korea were reportedly very popular, with North Korean workers at the Kaeseong Industrial Complex in North Korea receiving choco pies in lieu of cash bonuses, which were seen as too capitalistic.  Prior to the closing of the complex during the 2013 Korean crisis, workers received choco pies, which had become a favorite snack at Kaeseong (개성시) and also a symbol of capitalism, in addition to their wages.  However, the workers at Kaeseong (개성시) would often resell their pies on the black market. In 2010, The Chosun Ilbo reported that choco pies could fetch as much as US$9.50 on the North Korean black market. Between 2008 and 2014, the Lotte corporation estimated that it sent 1.2 million boxes of Choco Pie to North Korea.\nIn the wake of tensions surrounding its nuclear tests, the North Korean government temporarily shut down the Kaeseong (개성시) complex in 2013. This cut the supply of choco pies and drove the price in North Korea even higher. When the complex resumed operations after a five-month halt, employers were forbidden from paying choco pie bonuses, and advised to instead give bonuses of \"sausages, noodles, coffee and chocolate\". North Korea also responded to the choco pie speculation by producing its own variant of the snack.\nIn 2014, South Korean activists used helium balloons to launch 10,000 choco pies over the border to North Korea. Artist Jin Joo Chae made the controversy a subject of her prints and sculptures the same year, printing, with chocolate, real and imagined Choco Pie slogans onto North Korean newspapers and simulating a black market for the snack in the gallery.\n\nSee also\nDing Dong\n\nReferences\n\nExternal links\n Media related to Choco pies of Korea at Wikimedia Commons\nForbes article on the Choco Pie and Orion's growth",
+        "lang": "en",
+        "wiki_title": "Choco pie",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Hostess-Cupcake-Whole.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Hostess-Cupcake-Whole.jpg/1920px-Hostess-Cupcake-Whole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Hostess-Cupcake-Whole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Hostess-Cupcake-Whole.jpg",
+        "width": 2940,
+        "height": 2430,
+        "license": "CC0",
+        "artist": "Evan-Amos",
+        "caption": "A Hostess CupCake, shown whole.",
+        "id": "P1"
+      },
+      {
+        "file": "File:LOTTE - CHOCO PIE.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/LOTTE_-_CHOCO_PIE.jpg/1920px-LOTTE_-_CHOCO_PIE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/LOTTE_-_CHOCO_PIE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:LOTTE_-_CHOCO_PIE.jpg",
+        "width": 3484,
+        "height": 2324,
+        "license": "CC0",
+        "artist": "Quercus acuta",
+        "caption": "日本のロッテが日本国内で販売しているチョコレートケーキ「チョコパイ」",
+        "id": "P2"
+      }
+    ],
+    "evidence": 0.681,
+    "ok": true,
+    "built_at": "2026-12-19T16:07:15Z"
+  }
+}

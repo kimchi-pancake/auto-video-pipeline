@@ -1,0 +1,726 @@
+{
+  "id": "ch9ede5c-20261220-01-a7e37",
+  "channel": "웃짬",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-19T16:07:57Z",
+  "topic": {
+    "title": "금호아시아나그룹",
+    "wiki_title": "금호아시아나그룹",
+    "category": "금융위기",
+    "source": "wikipedia_top",
+    "views": 928,
+    "fit": 0.85,
+    "angle": "재벌 구조조정과 채권단 관리가 반복되는 항공·금융그룹의 위기는 어떤 산업 생태계를 반영하는가?",
+    "score": 0.5811,
+    "components": {
+      "interest": 0.371,
+      "fit": 0.85,
+      "novelty": 0.875,
+      "evidence": 0.6,
+      "performance": 0.369,
+      "stimulus": 0.35,
+      "explore": 0.276
+    },
+    "explain": "관심 0.37 · 적합 0.85 · 신선도 0.88 · 근거 0.60 · 성과prior 0.37(n=3) · 탐색 0.28 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.6371,
+      "components": {
+        "interest": 0.371,
+        "fit": 0.85,
+        "novelty": 0.875,
+        "evidence": 1.0,
+        "performance": 0.369,
+        "stimulus": 0.35,
+        "explore": 0.276
+      },
+      "explain": "관심 0.37 · 적합 0.85 · 신선도 0.88 · 근거 1.00 · 성과prior 0.37(n=3) · 탐색 0.28 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-19T16:07:57Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-19T16:07:57Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-19T16:08:11Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-19T16:09:07Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "surprising_fact",
+      "first_line": "금호아시아나는 아시아나항공을 판 뒤 재벌 명단에서 빠졌습니다.",
+      "screen_text": "재벌에서 빠진 그룹",
+      "title": "금호아시아나는 왜 대기업 집단에서 빠졌나",
+      "promise": "아시아나항공을 매각하고 2025년 2월 27일 공정거래위원회가 대기업 집단에서 제외한 배경을 설명합니다.",
+      "evidence_quote": "2025년 2월 27일에 대한민국 공정거래위원회가 금호아시아나를 대기업 집단에서 제외했다.",
+      "eval": {
+        "score": 1.0823,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 0.5,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.92,
+          "type_variety": 1.0
+        },
+        "experiment_bonus": 0.12
+      }
+    },
+    "candidates": [
+      {
+        "type": "surprising_fact",
+        "first_line": "금호아시아나는 아시아나항공을 판 뒤 재벌 명단에서 빠졌습니다.",
+        "screen_text": "재벌에서 빠진 그룹",
+        "title": "금호아시아나는 왜 대기업 집단에서 빠졌나",
+        "promise": "아시아나항공을 매각하고 2025년 2월 27일 공정거래위원회가 대기업 집단에서 제외한 배경을 설명합니다.",
+        "evidence_quote": "2025년 2월 27일에 대한민국 공정거래위원회가 금호아시아나를 대기업 집단에서 제외했다.",
+        "eval": {
+          "score": 1.0823,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "금호아시아나가 내준 항공사, 결국 대한항공이 가져갔습니다.",
+        "screen_text": "아시아나의 새 주인은?",
+        "title": "금호아시아나 위기, 누가 얻고 누가 잃었나",
+        "promise": "아시아나항공과 자회사 매각 과정에서 대한항공, HDC현대산업개발, 채권단 각각의 손익 구조를 설명합니다.",
+        "evidence_quote": "결국 한국산업은행이 대한항공에 아시아나항공을 매각하기로 결정했고, EU와 미국 당국으로부터 기업 결합이 최종 승인되면서 아시아나항공은 금호아시아나에서 분리됐다.",
+        "eval": {
+          "score": 0.9629,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "항공사 부채가 눈덩이처럼 불어난 숨은 원인은 리스 계약이었습니다.",
+        "screen_text": "리스가 부른 부채",
+        "title": "아시아나항공 위기와 리스 계약의 연결고리",
+        "promise": "항공기 90%가 리스로 운영된 사실이 부채를 늘리고 매각을 촉발한 배경을 설명합니다.",
+        "evidence_quote": "또한 항공기 운영방법에 따른 자금계산법도 원인으로 떠오르는데, 아시아나항공의 항공기의 90%가 리스 방식으로 운영되었다. 직접구매가 아닌 리스는 부채로 적용됨에 따라 부채가 기하급수적으로 늘어나게 되었다.",
+        "eval": {
+          "score": 0.9029,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "규모를 키우려 인수했는데, 그 인수가 그룹을 해체로 이끌었습니다.",
+        "screen_text": "인수가 부른 해체",
+        "title": "금호아시아나 인수 경쟁이 불러온 결과",
+        "promise": "대우건설과 대한통운 인수 등 무리한 M&A가 유동성 위기와 자산 매각, 그룹 해체로 이어진 과정을 구조적으로 풀이합니다.",
+        "evidence_quote": "금호아시아나그룹은 2006년 11월 한국자산관리공사와 대우건설의 주식매매 계약을 체결하여, 대우건설 주식 72.1%을 6조4천255억원에 인수하였고, 2008년 3월 대한통운을 4조1천40억에 인수하면서 거침없이 질주하게 되었다.",
+        "eval": {
+          "score": 0.8186,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "금호아시아나는 그룹 실체를 해체했고, 아시아나항공은 다른 회사의 품에 안겼습니다.",
+        "screen_text": "그룹 해체 후 항공사 매각",
+        "title": "금호아시아나 해체 결과가 말해주는 것",
+        "promise": "전략경영실 해체와 대기업 집단 제외 후 남은 계열사와 항공사 매각 결과를 원인과 함께 설명합니다.",
+        "evidence_quote": "2020년 12월 8일에 전략경영실을 해체하며 실질적으로 그룹 해체를 선언했다.",
+        "eval": {
+          "score": 0.7929,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "한진은 운송업 기반을 지켰지만, 금호아시아나는 항공과 건설을 거의 모두 내줬습니다.",
+        "screen_text": "한진과 금호의 갈림길",
+        "title": "한진과 금호아시아나의 다른 결말",
+        "promise": "두 운송 기반 재벌의 위기 대응과 매각 결과를 비교해 산업 구조의 차이를 설명합니다.",
+        "evidence_quote": "금호산업을 모기업으로 삼으며 금호타이어를 모체로 했던 대한민국의 재벌 기업 겸 기업 집단이었다. ... 아시아나항공, 에어부산, 에어서울, 금호리조트를 매각한 후 금호산업과 금호건설이 주축이 되었다.",
+        "eval": {
+          "score": 0.7783,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 0.4,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "금호아시아나, 재벌에서 빠진 배경",
+    "target_seconds": 35,
+    "category": "금융위기",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "금호아시아나는 아시아나항공을 판 뒤 재벌 명단에서 빠졌습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P2"
+        },
+        "claims": [
+          {
+            "text": "아시아나항공을 매각하고 재벌 명단에서 빠졌다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "금호아시아나그룹은 금호산업을 모기업으로 삼으며 금호타이어를 모체로 했던 대한민국의 재벌 기업 겸 기업 집단이었다."
+          }
+        ]
+      },
+      {
+        "narration": "아시아나항공 매각 작업이 끝난 직후, 공정거래위원회가 이 그룹을 대기업 집단에서 제외한 날은 두 천 이십오 년 이월 이십칠 일입니다.",
+        "visual": {
+          "type": "stat",
+          "big": "2025년 2월 27일",
+          "small": "공정거래위원회 대기업 집단 제외일"
+        },
+        "claims": [
+          {
+            "text": "공정거래위원회가 대기업 집단에서 제외한 날짜",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "아시아나항공의 매각 작업이 끝난 직후인 2025년 2월 27일에 대한민국 공정거래위원회가 금호아시아나를 대기업 집단에서 제외했다."
+          }
+        ]
+      },
+      {
+        "narration": "이전에는 이미 두 천 이십 년 십이 월 팔 일에 전략경영실을 해체하며 사실상 그룹 해체를 선언했습니다.",
+        "visual": {
+          "type": "steps",
+          "title": "그룹 해체 수순",
+          "items": [
+            "전략경영실 해체",
+            "아시아나항공 매각",
+            "대기업 집단 제외"
+          ]
+        },
+        "claims": [
+          {
+            "text": "전략경영실 해체 날짜와 사실상 해체 선언",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "2020년 12월 8일에 전략경영실을 해체하며 실질적으로 그룹 해체를 선언했다."
+          }
+        ]
+      },
+      {
+        "narration": "원인은 과도한 인수합병이 부채를 키웠고, 유동성 위기로 자산을 잇달아 팔아야 했기 때문입니다.",
+        "visual": {
+          "type": "text",
+          "headline": "무리한 인수합병이 부채를 키웠다",
+          "sub": ""
+        },
+        "claims": [
+          {
+            "text": "무리한 인수합병이 과다한 부채의 원인으로 꼽힘",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "금호아시아나그룹은 지난 무리한 M&A가 과다한 부채의 원인으로 꼽히며, 2006년 대우건설 인수, 2008년 대한통운 인수 등 당시 무리한 인수 및 합병을 강행하였다."
+          }
+        ]
+      },
+      {
+        "narration": "결국 아시아나항공과 자회사들이 대한항공에 넘어가면서 그룹의 중심축이 사라졌습니다.",
+        "visual": {
+          "type": "steps",
+          "title": "아시아나항공 매각 경로",
+          "items": [
+            "매각 무산",
+            "대한항공 재매각 결정",
+            "기업 결합 승인"
+          ]
+        },
+        "claims": [
+          {
+            "text": "아시아나항공이 대한항공에 매각되고 분리됨",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "결국 한국산업은행이 대한항공에 아시아나항공을 매각하기로 결정했고, EU와 미국 당국으로부터 기업 결합이 최종 승인되면서 아시아나항공은 금호아시아나에서 분리됐다."
+          }
+        ]
+      },
+      {
+        "narration": "남은 주력사는 금호산업과 금호건설 두 곳뿐입니다. 앞으로 어떤 사업을 키우느냐에 따라 재도약 여부가 달라질 수 있습니다.",
+        "visual": {
+          "type": "text",
+          "headline": "남은 주력사는 금호산업과 금호건설",
+          "sub": ""
+        },
+        "claims": [
+          {
+            "text": "주력사는 금호산업과 금호건설 두 곳뿐임",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "아시아나항공, 에어부산, 에어서울, 금호리조트를 매각한 후 금호산업과 금호건설이 주축이 되었다."
+          },
+          {
+            "text": "사업 방향에 따라 재도약 여부가 달라질 수 있음",
+            "kind": "forecast",
+            "source": "",
+            "quote": ""
+          }
+        ]
+      },
+      {
+        "narration": "금호아시아나는 자산을 매각하고 몸집을 줄인 끝에 대기업 집단에서 벗어났습니다.",
+        "visual": {
+          "type": "stat",
+          "big": "재벌 명단 제외",
+          "small": "아시아나항공 매각 후 대기업 집단에서 벗어남"
+        },
+        "claims": [
+          {
+            "text": "자산 매각과 몸집 줄이기를 통해 대기업 집단에서 벗어남",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "아시아나항공, 에어부산, 에어서울, 금호리조트를 매각한 후 금호산업과 금호건설이 주축이 되었다."
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "아시아나항공을 매각하고 재벌 명단에서 빠졌다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 금호아시아나그룹",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%88%ED%98%B8%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%EA%B7%B8%EB%A3%B9",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-19",
+        "quote": "금호아시아나그룹은 금호산업을 모기업으로 삼으며 금호타이어를 모체로 했던 대한민국의 재벌 기업 겸 기업 집단이었다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "공정거래위원회가 대기업 집단에서 제외한 날짜",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 금호아시아나그룹",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%88%ED%98%B8%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%EA%B7%B8%EB%A3%B9",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-19",
+        "quote": "아시아나항공의 매각 작업이 끝난 직후인 2025년 2월 27일에 대한민국 공정거래위원회가 금호아시아나를 대기업 집단에서 제외했다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "전략경영실 해체 날짜와 사실상 해체 선언",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 금호아시아나그룹",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%88%ED%98%B8%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%EA%B7%B8%EB%A3%B9",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-19",
+        "quote": "2020년 12월 8일에 전략경영실을 해체하며 실질적으로 그룹 해체를 선언했다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 3,
+        "text": "무리한 인수합병이 과다한 부채의 원인으로 꼽힘",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 금호아시아나그룹",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%88%ED%98%B8%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%EA%B7%B8%EB%A3%B9",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-19",
+        "quote": "금호아시아나그룹은 지난 무리한 M&A가 과다한 부채의 원인으로 꼽히며, 2006년 대우건설 인수, 2008년 대한통운 인수 등 당시 무리한 인수 및 합병을 강행하였다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 4,
+        "text": "아시아나항공이 대한항공에 매각되고 분리됨",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 금호아시아나그룹",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%88%ED%98%B8%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%EA%B7%B8%EB%A3%B9",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-19",
+        "quote": "결국 한국산업은행이 대한항공에 아시아나항공을 매각하기로 결정했고, EU와 미국 당국으로부터 기업 결합이 최종 승인되면서 아시아나항공은 금호아시아나에서 분리됐다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 5,
+        "text": "주력사는 금호산업과 금호건설 두 곳뿐임",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 금호아시아나그룹",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%88%ED%98%B8%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%EA%B7%B8%EB%A3%B9",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-19",
+        "quote": "아시아나항공, 에어부산, 에어서울, 금호리조트를 매각한 후 금호산업과 금호건설이 주축이 되었다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C7",
+        "scene": 5,
+        "text": "사업 방향에 따라 재도약 여부가 달라질 수 있음",
+        "kind": "forecast",
+        "source_id": "",
+        "source_title": null,
+        "source_url": null,
+        "published": null,
+        "checked_at": "2026-12-19",
+        "quote": "",
+        "verified": true,
+        "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+      },
+      {
+        "id": "C8",
+        "scene": 6,
+        "text": "자산 매각과 몸집 줄이기를 통해 대기업 집단에서 벗어남",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 금호아시아나그룹",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%88%ED%98%B8%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%EA%B7%B8%EB%A3%B9",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-19",
+        "quote": "아시아나항공, 에어부산, 에어서울, 금호리조트를 매각한 후 금호산업과 금호건설이 주축이 되었다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 372,
+      "est_seconds": 68.9,
+      "scenes": 7,
+      "avg_new_tokens_per_scene": 10.6,
+      "max_scene_similarity": 0.23,
+      "visual_mix": {
+        "stat": 2,
+        "text": 2,
+        "photo": 1,
+        "steps": 2
+      },
+      "target_seconds_declared": 35
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "아시아나항공을 매각하고 재벌 명단에서 빠졌다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 금호아시아나그룹",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%88%ED%98%B8%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%EA%B7%B8%EB%A3%B9",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-19",
+      "quote": "금호아시아나그룹은 금호산업을 모기업으로 삼으며 금호타이어를 모체로 했던 대한민국의 재벌 기업 겸 기업 집단이었다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "공정거래위원회가 대기업 집단에서 제외한 날짜",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 금호아시아나그룹",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%88%ED%98%B8%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%EA%B7%B8%EB%A3%B9",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-19",
+      "quote": "아시아나항공의 매각 작업이 끝난 직후인 2025년 2월 27일에 대한민국 공정거래위원회가 금호아시아나를 대기업 집단에서 제외했다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "전략경영실 해체 날짜와 사실상 해체 선언",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 금호아시아나그룹",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%88%ED%98%B8%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%EA%B7%B8%EB%A3%B9",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-19",
+      "quote": "2020년 12월 8일에 전략경영실을 해체하며 실질적으로 그룹 해체를 선언했다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 3,
+      "text": "무리한 인수합병이 과다한 부채의 원인으로 꼽힘",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 금호아시아나그룹",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%88%ED%98%B8%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%EA%B7%B8%EB%A3%B9",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-19",
+      "quote": "금호아시아나그룹은 지난 무리한 M&A가 과다한 부채의 원인으로 꼽히며, 2006년 대우건설 인수, 2008년 대한통운 인수 등 당시 무리한 인수 및 합병을 강행하였다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 4,
+      "text": "아시아나항공이 대한항공에 매각되고 분리됨",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 금호아시아나그룹",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%88%ED%98%B8%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%EA%B7%B8%EB%A3%B9",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-19",
+      "quote": "결국 한국산업은행이 대한항공에 아시아나항공을 매각하기로 결정했고, EU와 미국 당국으로부터 기업 결합이 최종 승인되면서 아시아나항공은 금호아시아나에서 분리됐다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 5,
+      "text": "주력사는 금호산업과 금호건설 두 곳뿐임",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 금호아시아나그룹",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%88%ED%98%B8%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%EA%B7%B8%EB%A3%B9",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-19",
+      "quote": "아시아나항공, 에어부산, 에어서울, 금호리조트를 매각한 후 금호산업과 금호건설이 주축이 되었다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C7",
+      "scene": 5,
+      "text": "사업 방향에 따라 재도약 여부가 달라질 수 있음",
+      "kind": "forecast",
+      "source_id": "",
+      "source_title": null,
+      "source_url": null,
+      "published": null,
+      "checked_at": "2026-12-19",
+      "quote": "",
+      "verified": true,
+      "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+    },
+    {
+      "id": "C8",
+      "scene": 6,
+      "text": "자산 매각과 몸집 줄이기를 통해 대기업 집단에서 벗어남",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 금호아시아나그룹",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B8%88%ED%98%B8%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%EA%B7%B8%EB%A3%B9",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-19",
+      "quote": "아시아나항공, 에어부산, 에어서울, 금호리조트를 매각한 후 금호산업과 금호건설이 주축이 되었다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "surprising_fact"
+  },
+  "updated_at": "2026-12-19T16:09:07Z",
+  "pack": {
+    "topic": {
+      "title": "금호아시아나그룹",
+      "wiki_title": "금호아시아나그룹",
+      "category": "금융위기",
+      "source": "wikipedia_top",
+      "views": 928,
+      "fit": 0.85,
+      "angle": "재벌 구조조정과 채권단 관리가 반복되는 항공·금융그룹의 위기는 어떤 산업 생태계를 반영하는가?",
+      "score": 0.5811,
+      "components": {
+        "interest": 0.371,
+        "fit": 0.85,
+        "novelty": 0.875,
+        "evidence": 0.6,
+        "performance": 0.369,
+        "stimulus": 0.35,
+        "explore": 0.276
+      },
+      "explain": "관심 0.37 · 적합 0.85 · 신선도 0.88 · 근거 0.60 · 성과prior 0.37(n=3) · 탐색 0.28 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.6371,
+        "components": {
+          "interest": 0.371,
+          "fit": 0.85,
+          "novelty": 0.875,
+          "evidence": 1.0,
+          "performance": 0.369,
+          "stimulus": 0.35,
+          "explore": 0.276
+        },
+        "explain": "관심 0.37 · 적합 0.85 · 신선도 0.88 · 근거 1.00 · 성과prior 0.37(n=3) · 탐색 0.28 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 금호아시아나그룹",
+        "url": "https://ko.wikipedia.org/wiki/%EA%B8%88%ED%98%B8%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%EA%B7%B8%EB%A3%B9",
+        "published": "2026-12-18",
+        "fetched_at": "2026-12-19",
+        "text": "금호아시아나그룹(錦湖아시아나그룹, Kumho Asiana Group)은 금호산업을 모기업으로 삼으며 금호타이어를 모체로 했던 대한민국의 재벌 기업 겸 기업 집단이었다. 본사는 서울특별시 종로구 우정국로 26 (공평동) 센트로폴리스빌딩에 있으며 한진그룹처럼 운송업이 그룹의 기반이지만, 아시아나항공, 에어부산, 에어서울, 금호리조트를 매각한 후 금호산업과 금호건설이 주축이 되었다. 나주 출신의 박인천이 1946년에 세운 광주택시(현재의 금호고속)가 그룹의 시점이다. 2006년 2월 그룹 창립 60주년을 맞아 20년 동안 사용해 오던 CI를 마감하고, 날개 모양을 단 새로운 CI를 선포하였다. 2020년 3월 금호아시아나그룹 이사회에서 아시아나항공을 HDC현대산업개발에 매각하기로 했으나, 코로나19로 인한 경기불황 및 인수 지연 등으로 인해 2020년 9월 11일 M&A 협상이 무산되었다. 결국 한국산업은행이 대한항공에 아시아나항공을 매각하기로 결정했고, EU와 미국 당국으로부터 기업 결합이 최종 승인되면서 아시아나항공은 금호아시아나에서 분리됐다.\n본사는 2008년 종로구 신문로1가에 신축한 사옥을 이용했으나, 유동성 위기로 2018년에 도이치자산운용에 4,180억 원에 매각한 후 2019년 1월에 종각역 근처의 공평동 센트로폴리스 빌딩 A동으로 이전했다. 센트로폴리스의 20층에서 26층까지 7개층을 임차해서 사용 중이다. 옛 신문로1가 사옥은 콘코디언빌딩으로 개칭됐다.\n2020년 12월 8일에 전략경영실을 해체하며 실질적으로 그룹 해체를 선언했다.\n아시아나항공의 매각 작업이 끝난 직후인 2025년 2월 27일에 대한민국 공정거래위원회가 금호아시아나를 대기업 집단에서 제외했다.\n\n계열사\n\n물류, 운송 및 건설 분야\n금호고속\n금호익스프레스\n금호건설\n충주보라매\n제2외곽순환고속도로\n금호고속관광(경기법인 한정)\n\n서비스 분야\n금호아시아나문화재단\n금호아트홀\n금호미술관\n학교법인 죽호학원\n\n과거 계열사\n금호고속관광 (서울 전남 법인 한정으로 동부고속 파이오니아 컨소시엄에서 인수)\n속리산고속 (동부고속 컨소시엄에서 인수)\n금호타이어 (중국 더블스타에서 인수)\n금호종합금융 (현 우리투자증권)\n금호생명보험 (현 KDB생명보험)\n대우건설 - 한국산업은행이 인수\n금호에스티 (현 대우에스티)\n금호환경기술 - LG전자가 인수 (현 하이엔텍)\n대한통운 - 2011년 CJ그룹이 인수 (현 CJ대한통운)\n한국복합물류 - CJ그룹이 인수 (현 CJ한국복합물류)\n금호알에이시(주) 금호렌터카 (KT에 인수되었다가 롯데그룹이 다시 인수, 현 롯데렌터카)\n금호전기 - 1982년 박인천 창업회장 시절에 계열 분리\n서울고속버스터미널 - 신세계그룹이 인수\n금호석유화학 - 2008년 금호가 형제의 난 이후 2011년 4월 10일 금호석유화학을 포함한 화학계열이 모두 계열 분리 신청, 현재는 금호석유화학그룹으로 분리\n금호리조트 - 금호석유화학그룹이 인수\n금호케미칼 - 2001년 금호석유화학이 합병\n금호티앤아이 - 금호석유화학그룹이 인수\n아시아나IDT - 대한항공이 인수\n아시아나항공 - 대한항공이 인수\n에어부산 - 대한항공이 인수\n에어서울 - 대한항공이 인수\n아시아나에어포트 - 대한항공이 인수\n아시아나카고 - 에어제타(전 에어인천)이 인수\n\n연혁\n1946년 - 박인천이 광주택시를 창립함\n1948년 - 광주여객자동차 설립\n1959년 - 죽호학원 설립\n1960년 - 금호타이어 설립\n1970년 - 한국합성고무 설립\n1972년 - 광주여객자동차, 광주고속으로 상호 변경\n1973년 - 금호그룹 출범, 제 1대 박인천 회장 취임\n1974년 - 금호전자 설립\n1977년 - 금호문화재단 설립\n1984년 - 제 2대 박성용 회장 취임\n1988년 - 아시아나항공 설립, 취항\n1990년 - 금호렌터카 설립\n1993년 - 광주고속, 금호건설로 상호 변경\n1996년 - 제 3대 박정구 회장 취임. 아주생명 인수\n1999년 - 금호건설과 금호타이어, 금호산업으로 통합\n2000년 - 금호생명보험이 동아생명보험 흡수 합병함\n2001년 - 금호석유화학, 금호케미칼 흡수 합병\n2002년 - 제 4대 박삼구 회장 취임\n2003년 - 금호타이어, 금호산업에서 분할하고 법인 설립\n2004년 - 그룹 명칭 변경 (금호그룹 → 금호아시아나그룹)\n2006년 - 창립 60주년. 신 CI 제정. 대우건설 인수\n2007년 - 금호종합금융이 우리금융그룹에 매각되어 2013년에 우리종합금융으로 사명 변경\n2008년 - 금호아시아나와 KBS와 함께 포기하지 않는다면 불가능은 없습니다의 공익 캠페인 스폰서를 방영개시, 대한통운 및 속리산고속 인수, 종로구 신문로1가에 그룹 사옥 신축\n2009년 - 경영권 분쟁 발생. 제 5대 박찬법 회장 취임. 대우건설·금호에스티·금호환경기술, 금호아시아나 계열에서 제외, 이후 대우건설과 금호에스티를 한국산업은행에, 금호환경기술을 LG그룹에 각각 매각\n2010년 1월 - 금호아시아나, 금호타이어 워크아웃 실시 및 금호석유화학, 아시아나항공 자율협약절차 진행\n2010년 3월 - 금호생명보험이 한국산업은행 계열로 편입, KDB생명보험으로 사명 변경\n2010년 11월 - 제 6대 박삼구 회장 취임\n2011년 4월 10일 - 금호석유화학, 금호피앤비화학, 금호미쓰이화학, 금호폴리켐, 금호개발상사, 금호티앤엘 여섯개의 화학부문 계열회사를 분리하여 금호석유화학그룹 출범.\n2011년 7월 - 대한통운 지분 전량을 CJ그룹에 매각, CJ대한통운으로 사명 변경\n2018년 - 신문로1가 사옥 매각\n2019년 1월 - 종로구 신문로1가에서 공평동 센트로폴리스로 본사 이전.\n2019년 3월 - 박삼구 회장 사임\n2019년 4월 - 경영진, 아시아나항공을 포함한 5개 계열사 전면 매각 결정\n2019년 12월 - 아시아나항공을 비롯한 8개 계열사를 HDC현대산업개발에 매각\n2020년 9월 - 아시아나항공 및 8개 계열사 매각 무산. 6년만에 채권단 관리 체제로 편입.\n2020년 12월 - 대규모기업집단 지정 제외, 전략경영실 해체\n2021년 3월 31일 - 금호리조트 매각(금호리조트가 금호석유화학그룹 계열사로 편입함)\n2021년 9월 7일 - 금호고속관광, 금호속리산고속 매각\n\n위기\n\n대우건설 인수\n2006년 금호아시아나그룹은 새로운 성장 동력을 찾기 시작했다. 당시 박삼구 회장은 아시아나항공과 금호타이어를 글로벌 기업으로 육성하며, 석유화학과 금융을 기반으로 건설을 주력 업종으로 키우고자 했다.\n금호아시아나그룹은 2006년 11월 한국자산관리공사와 대우건설의 주식매매 계약을 체결하여, 대우건설 주식 72.1%을 6조4천255억원에 인수하였고, 2008년 3월 대한통운을 4조1천40억에 인수하면서 거침없이 질주하게 되었다. 그러나 리먼 사태로 촉발된 글로벌 경제위기와 건설경기 불황으로 금호그룹이 유동성 위기를 겪게 되면서 2009년 6월 금호아시아나그룹은 산업은행과 재무구조개선약정을 체결하여 대우건설을 재매각하겠다고 발표했지만 이를 인수할 만큼 여력이 있는 곳은 많지 않았다. 이무렵 형제 사이에 금이 가기 시작하였는데, 박삼구 회장의 동생인 박찬구 당시 금호아시아나그룹 화학부문 회장은 2009년 3월 유동성 위기에 빠져 있던 금호산업 지분을 전량 매각하고 금호석유화학 지분을 대폭 늘려 그간 지분을 똑같이 쥐고 있던 형제간의 규칙을 깨뜨렸다.\n2009년 7월 박삼구 회장은 동생 박찬구 회장을 해임하고, 박삼구 회장 본인도 경영 일선에서 물러나게 되었고, 그룹은 금호아시아나와 금호석유화학 2개로 쪼개지게 된다. 이어 서울고속버스터미널, 금호생명 매각 결정을 하는 등 재무구조 개선에 집중하게 되었지만 대우건설 재매각이 무산되면서, 2009년 12월 30일 금호산업과 금호타이어는 워크아웃을, 아시아나항공은 자율협약을 선언한다. 이듬해인 2010년 상반기 금호산업과 금호타이어는 채권단과 경영 정상화 양해각서(MOU)를 체결하고 구조조정에 들어가게 되면서 박삼구 회장이 경영에 복귀한다. 구조조정의 과정에서 대한통운을 CJ그룹에 매각하고 금호산업 자산인 금호고속, 서울고속버스터미널, 대우건설 등 주식을 패키지 딜로 매각한 것도 재무구조 개선에 큰 도움이 됐다. 이런 노력으로 2014년 10월 금호산업은 자본잠식에서 벗어나 워크아웃을 마쳤으며, 금호타이어와 아시아나항공도 12월도 워크아웃과 자율협약을 마치게 되었다.\n2015년 2월 금호산업의 채권단은 금호산업의 지분 57.4%에 대한 매각공고를 내고 입찰에 들어갔다. 금호산업은 금호아시아나그룹의 지주사 격으로 아시아나항공의 지분 30.08%을 가진 최대주주이다. 따라서 금호산업을 인수하면 아시아나항공의 경영권이 추가로 발생하게 된다. .\n\n아시아나항공 매각시도\n2019년 4월 15일 금호아시아나그룹의 채무 자구안으로 아시아나항공의 매각을 결정하게 된다. 2019년 안에 금호아시아나그룹은 전체 채무의 일부인 1조 3000억원을 상환해야하지만, 총 채무가 8조원이어 현실적으로 상환이 불가능하자 아시아나항공의 매각을 결정하였다.\n금호아시아나그룹은 지난 무리한 M&A가 과다한 부채의 원인으로 꼽히며, 2006년 대우건설 인수, 2008년 대한통운 인수 등 당시 무리한 인수 및 합병을 강행하였다. 당시 3조원 가량이었던 그룹 자본에 비해 무리한 인수를 강행하여 적자가 나기 시작하였다. 또한 항공기 운영방법에 따른 자금계산법도 원인으로 떠오르는데, 아시아나항공의 항공기의 90%가 리스 방식으로 운영되었다. 직접구매가 아닌 리스는 부채로 적용됨에 따라 부채가 기하급수적으로 늘어나게 되었다.\n2020년 9월 11일, 최대주주인 금호산업과 주 채권인 한국산업은행은 아시아나항공 및 자회사의 매각을 HDC현대산업개발-미래에셋대우 컨소시엄에 M&A 계약 해제를 통보하였다. 산업은행은 아시아나항공에 2조 4,000억원의 기간산업안정기금 투입을 시작으로 경영정상화 방안을 본격 실행한 뒤 재매각에 나설 방침이다.\n\n회장\n1대 박인천(창업회장)\n2대 박성용(명예회장)\n3대 박정구\n4대 박삼구(그룹회장) 박찬구(석유화학부문회장)\n5대 박찬법\n6대 박삼구 (2019년 3월 금호아시아나그룹 회장직 사임)\n권한대행 이원태 (2019년 3월 전임회장인 박삼구 회장의 사임으로 권한대행 겸 부회장)\n\n같이 보기\n대한민국의 경제\n대한민국의 재벌\n\n각주\n\n외부 링크\n금호아시아나그룹 웹사이트 보관됨 2006-07-21 - 웨이백 머신",
+        "lang": "ko",
+        "wiki_title": "금호아시아나그룹",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Kumho Asiana Group",
+        "url": "https://en.wikipedia.org/wiki/Kumho_Asiana_Group",
+        "published": "2026-12-18",
+        "fetched_at": "2026-12-19",
+        "text": "Kumho Asiana Group was a large South Korean Chaebol (conglomerate), with subsidiaries in the construction, electronics, IT, leisure, logistics, manufacturing, tourism and transportation sectors. The group is headquartered at the Kumho Asiana Main Tower in Sinmunno 1-ga, Jongno-gu, Seoul, South Korea. As of 2014, the largest shareholder is Park Sam-koo, the third son of the company's founder, who stepped down as CEO in 2010.\n\nHistory\nAfter World War II, Park In-chon began a taxi service, based out of Geumnamno in Seo-gu, Gwangju. By the 1950s, operations had expanded to include bus and coach services, operating as Gwangju Passenger Service (today, Kumho Buslines).\nThe company began vertical integration in 1960 with the establishment of Samyang Tire, today Kumho Tire. Facing a shortage of raw material, Kumho Synthetic Rubber (today Kumho Petrochemical) was established in 1971. The group expanded considerably as the Korean economy boomed, adding subsidiary companies in aviation, construction, culture,  logistics, information technology, and tourism business sectors. It was the parent company of the entertainment company On-Media (along with Tongyang Group and Orion Group), until its acquisition by the CJ Group in 2010.\nSurviving the 1997 Asian financial crisis in a position of strength, it acquired several companies from cash-strapped competitors in the 2000s, including Daewoo Engineering & Construction and Korea Express. These acquisitions were heavily leveraged, leading to cash flow issues as the 2008 financial crisis began to impact the economy. The group was forced to sell off assets and begin a debt workout program in late 2009 after an attempt to sell Daewoo E&C failed on the open market.\nIn December 2015, Kumho Petrochemical was spun off from Kumho Asiana Group in order to raise capital for the company's remaining subsidiaries.\nIn an effort to restructure, the group sold its controlling 45 percent stake in Kumho Tire to Chinese tire company Doublestar in July 2018.\nIn April 2019, the company sold its controlling stake in Asiana Airlines to help pay down mounting credit debt which eventually resulted to the merger of Asiana with Korean Air in 2024. On February 27, 2025, the Kumho Asiana Group was delisted from the list of large conglomerates by the Fair Trade Commission.\n\nSubsidiaries\n\nSee also\n\nEconomy of South Korea\nChaebol\nList of South Korean companies\n\nReferences\n\nExternal links\n\nMain\nKumho Asiana Group Homepage Archived 2006-07-21 at the Wayback Machine (in Korean, English, and Chinese)\nGroup\nAsiana Abacus Archived 1998-01-30 at the Wayback Machine\nKumho Constructions\nKumho Asiana Cultural Foundation\nKumho Arthall\nKumho Art Museum\nKumho Resort",
+        "lang": "en",
+        "wiki_title": "Kumho Asiana Group",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Hyundai car assembly line.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Hyundai_car_assembly_line.jpg/1920px-Hyundai_car_assembly_line.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Hyundai_car_assembly_line.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Hyundai_car_assembly_line.jpg",
+        "width": 2848,
+        "height": 2144,
+        "license": "CC BY 2.5",
+        "artist": "User: Anonyme",
+        "caption": "Assembly line at Hyundai Motor Company’s car factory in Ulsan, South Korea.",
+        "id": "P1"
+      },
+      {
+        "file": "File:Gangnam Seoul January 2009.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Gangnam_Seoul_January_2009.jpg/1920px-Gangnam_Seoul_January_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Gangnam_Seoul_January_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Gangnam_Seoul_January_2009.jpg",
+        "width": 2713,
+        "height": 1484,
+        "license": "CC BY 2.0",
+        "artist": "Joop",
+        "caption": "Gangnam area is located in the South of Seoul.",
+        "id": "P2"
+      },
+      {
+        "file": "File:Hanjin Spain (7892310174).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Hanjin_Spain_%287892310174%29.jpg/1920px-Hanjin_Spain_%287892310174%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Hanjin_Spain_%287892310174%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Hanjin_Spain_(7892310174).jpg",
+        "width": 2784,
+        "height": 1848,
+        "license": "CC BY 2.0",
+        "artist": "Bernhard Fuchs",
+        "caption": "Von Hamburg kommend vor Cuxhaven in richtung See",
+        "id": "P3"
+      },
+      {
+        "file": "File:Hyundai Heavy Industries ship yard, South Korea (15037403187).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Hyundai_Heavy_Industries_ship_yard%2C_South_Korea_%2815037403187%29.jpg/1920px-Hyundai_Heavy_Industries_ship_yard%2C_South_Korea_%2815037403187%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Hyundai_Heavy_Industries_ship_yard%2C_South_Korea_%2815037403187%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Hyundai_Heavy_Industries_ship_yard,_South_Korea_(15037403187).jpg",
+        "width": 2048,
+        "height": 1536,
+        "license": "CC BY 2.0",
+        "artist": "SarahTz from Richmond, United Kingdom",
+        "caption": "Hyundai Heavy Industries ship yard, South Korea",
+        "id": "P4"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-19T16:07:57Z"
+  }
+}
