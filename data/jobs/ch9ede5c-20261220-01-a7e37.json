@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261220-01-a7e37",
   "channel": "웃짬",
-  "status": "SCRIPT_READY",
+  "status": "SCHEDULED",
   "created_at": "2026-12-19T16:07:57Z",
   "topic": {
     "title": "금호아시아나그룹",
@@ -57,6 +57,36 @@
       "status": "SCRIPT_READY",
       "at": "2026-12-19T16:09:07Z",
       "note": "대본·주장 검증 완료"
+    },
+    {
+      "status": "ASSETS_READY",
+      "at": "2026-12-19T16:10:09Z",
+      "note": "장면 자료 7개 확보"
+    },
+    {
+      "status": "RENDERING",
+      "at": "2026-12-19T16:10:09Z",
+      "note": "합성 시작"
+    },
+    {
+      "status": "QUALITY_CHECK",
+      "at": "2026-12-19T16:10:58Z",
+      "note": "합성 완료"
+    },
+    {
+      "status": "READY_TO_UPLOAD",
+      "at": "2026-12-19T16:11:02Z",
+      "note": "품질 검사 통과"
+    },
+    {
+      "status": "UPLOADING",
+      "at": "2026-12-19T16:11:53Z",
+      "note": "업로드 시작"
+    },
+    {
+      "status": "SCHEDULED",
+      "at": "2026-12-19T16:12:44Z",
+      "note": "예약공개 12-20 20:00"
     }
   ],
   "attempts": {},
@@ -598,20 +628,146 @@
       "note": "출처 본문에서 인용 확인"
     }
   ],
-  "assets": null,
-  "files": {},
-  "qc": null,
+  "assets": [
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Gangnam Seoul January 2009.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Gangnam_Seoul_January_2009.jpg",
+          "license": "CC BY 2.0",
+          "artist": "Joop",
+          "caption": "Gangnam area is located in the South of Seoul."
+        }
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    }
+  ],
+  "files": {
+    "video": "/tmp/v2_work/ch9ede5c-20261220-01-a7e37/out/video.mp4",
+    "thumbnail": "/tmp/v2_work/ch9ede5c-20261220-01-a7e37/out/thumbnail_shorts.jpg",
+    "ass": "/tmp/v2_work/ch9ede5c-20261220-01-a7e37/out/subtitles.ass",
+    "bgm": "ambient_piano.mp3",
+    "voice": "ko-KR-HyunsuMultilingualNeural"
+  },
+  "qc": {
+    "passed": true,
+    "failed": [],
+    "checks": [
+      {
+        "name": "claims_verified",
+        "ok": true,
+        "detail": "8개 중 미검증 0개"
+      },
+      {
+        "name": "photo_licenses",
+        "ok": true,
+        "detail": "사진 1장, 라이선스 기록 누락 0장"
+      },
+      {
+        "name": "not_duplicate",
+        "ok": true,
+        "detail": "최근 제목과 최대 유사도 0.31"
+      },
+      {
+        "name": "visual_fallbacks",
+        "ok": true,
+        "detail": "대체된 장면 0개"
+      },
+      {
+        "name": "playable",
+        "ok": true,
+        "detail": "58.4s"
+      },
+      {
+        "name": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "name": "duration",
+        "ok": true,
+        "detail": "58.4s (허용 8~75초)"
+      },
+      {
+        "name": "audio_stream",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "first_frame",
+        "ok": true,
+        "detail": "밝기 63/편차 55; 밝기 63/편차 55"
+      },
+      {
+        "name": "last_frame",
+        "ok": true,
+        "detail": "밝기 29/편차 25"
+      },
+      {
+        "name": "no_long_silence",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "audible",
+        "ok": true,
+        "detail": "평균 -18.1dB"
+      },
+      {
+        "name": "subtitle_sync",
+        "ok": true,
+        "detail": "자막 27개, 마지막 57.9s / 영상 58.4s"
+      }
+    ]
+  },
   "youtube": {
-    "video_id": null,
-    "scheduled_at": null,
-    "privacy": null
+    "video_id": "S6uDKe_Tf54",
+    "scheduled_at": "2026-12-20T20:00:00+09:00",
+    "privacy": "private"
   },
   "experiment": {
     "id": "웃짬-hook_pref-20261206",
     "variable": "hook_pref",
     "arm": "surprising_fact"
   },
-  "updated_at": "2026-12-19T16:09:07Z",
+  "updated_at": "2026-12-19T16:12:44Z",
   "pack": {
     "topic": {
       "title": "금호아시아나그룹",
