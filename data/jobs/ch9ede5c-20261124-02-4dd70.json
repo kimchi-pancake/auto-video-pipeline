@@ -669,7 +669,7 @@
     "variable": "length_bucket",
     "arm": "short"
   },
-  "updated_at": "2026-12-20T23:23:11Z",
+  "updated_at": "2026-12-20T23:26:29Z",
   "pack": {
     "topic": {
       "title": "스무트-홀리 관세법",
@@ -804,6 +804,19 @@
     "built_at": "2026-11-23T16:05:32Z"
   },
   "i18n": {
-    "done": {}
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Smoot-Hawley Tariff Act: Why It Passed Despite Expert Opposition",
+      "summary": "Retaliation from major countries including Canada led to a 31% drop in U.S. exports, deepening the Great Depression.",
+      "sentences": [
+        "1,028 economists urged the president to veto the bill.",
+        "Ford and Morgan leaders called it \"economic folly\" and begged him to stop it.",
+        "Hoover called it \"vicious and absurd\" but signed under party and cabinet pressure.",
+        "The Senate passed the bill 44 to 42, just two votes apart.",
+        "Retaliation from major countries like Canada caused U.S. exports to fall 31%, deepening the Great Depression."
+      ]
+    }
   }
 }

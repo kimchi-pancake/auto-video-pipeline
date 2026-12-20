@@ -639,7 +639,7 @@
     "variable": "hook_pref",
     "arm": "result_first"
   },
-  "updated_at": "2026-12-08T02:03:39Z",
+  "updated_at": "2026-12-20T23:26:50Z",
   "pack": {
     "topic": {
       "title": "플랜테이션 경제",
@@ -796,5 +796,21 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-12-06T16:09:59Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "The Truth About Plantation Efficiency",
+      "summary": "In the end, plantations only beat small farmers when supervision costs and crop characteristics aligned.",
+      "sentences": [
+        "It was a misconception that large plantations were more efficient than small farms.",
+        "The cost of supervising workers over vast land was too high.",
+        "They could only reduce volume through processing to save on shipping costs when the distance to the market was long.",
+        "Economies of scale in mechanical processing were possible only with crops harvested year-round, such as sugarcane or tea.",
+        "In the end, plantations only beat small farmers when supervision costs and crop characteristics aligned."
+      ]
+    }
   }
 }

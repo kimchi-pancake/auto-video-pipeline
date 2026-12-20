@@ -782,7 +782,7 @@
     "variable": "length_bucket",
     "arm": "medium"
   },
-  "updated_at": "2026-12-20T23:23:28Z",
+  "updated_at": "2026-12-20T23:26:44Z",
   "pack": {
     "topic": {
       "title": "플라자 합의",
@@ -869,6 +869,19 @@
     "built_at": "2026-11-26T16:09:11Z"
   },
   "i18n": {
-    "done": {}
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Why Only Korea Benefited from the Plaza Accord",
+      "summary": "The US-Japan trade deficit did not shrink, but Korea gained structural benefits.",
+      "sentences": [
+        "Japan-US trade deficit did not shrink, but only Korea enjoyed the 3-low boom.",
+        "As the yen surged against the dollar, Japanese products lost price competitiveness.",
+        "Korea benefited from the spillover as export items overlapped with Japan.",
+        "Low oil prices, low interest rates, and 1988 Seoul Olympics investment brought the 3-low boom.",
+        "The Japan-US trade deficit did not shrink, but Korea gained structural benefits."
+      ]
+    }
   }
 }

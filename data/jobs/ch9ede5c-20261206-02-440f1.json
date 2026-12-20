@@ -641,7 +641,7 @@
     "variable": "length_bucket",
     "arm": "medium"
   },
-  "updated_at": "2026-12-06T20:34:28Z",
+  "updated_at": "2026-12-20T23:26:48Z",
   "pack": {
     "topic": {
       "title": "세계무역기구",
@@ -714,5 +714,21 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-12-05T16:05:15Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "WTO Dispute Settlement: Privilege for the Strong",
+      "summary": "The WTO dispute settlement system is criticized for working like a privilege only for major powers.",
+      "sentences": [
+        "The WTO ruled US cotton subsidies illegal, but the US ignored it.",
+        "Even if the dispute settlement body rules against a country, only retaliatory tariffs are allowed, with no enforcement power.",
+        "A powerful country faces little impact from retaliatory tariffs, so it has strong incentive to ignore rulings.",
+        "Weak countries have no effective means of retaliation, so they must comply in an asymmetric structure.",
+        "Ultimately, the WTO dispute settlement system is criticized for working like a privilege only for major powers."
+      ]
+    }
   }
 }

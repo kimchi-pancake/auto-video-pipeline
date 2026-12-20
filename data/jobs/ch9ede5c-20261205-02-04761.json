@@ -685,7 +685,7 @@
     "variable": "length_bucket",
     "arm": "short"
   },
-  "updated_at": "2026-12-05T20:32:29Z",
+  "updated_at": "2026-12-20T23:26:45Z",
   "pack": {
     "topic": {
       "title": "자원의 저주",
@@ -745,5 +745,20 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-12-05T03:44:57Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "How Resource-Poor Nations Chose Democracy",
+      "summary": "Resources were not the curse; they enabled dictators to avoid liberalization.",
+      "sentences": [
+        "Ghana and Taiwan democratized because they lacked resources.",
+        "Resource-rich dictators only needed to buy loyalty, while resource-poor dictators needed economic efficiency.",
+        "The Spectator noted poverty amid plenty in 1711, and the term \"resource curse\" emerged in 1993.",
+        "Resources were not the curse itself, but a condition that let dictators evade liberalization."
+      ]
+    }
   }
 }
