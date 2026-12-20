@@ -83,6 +83,8 @@ def check_numbers(ko: str, en: str) -> Optional[str]:
     """한국어에 있는 숫자는 영어에도 같은 값으로 있어야 한다(순위·연도·퍼센트·금액)."""
     en_vals = _en_values(en)
     for val in ko_numbers(ko):
+        if val == 1:  # '1온스·1위·제1차'는 영어에서 a/per/top/first 로 흡수되는 경우가 많아 검사하지 않는다
+            continue
         if not _has(en_vals, val):
             return f"숫자 {val:g} 가 영어에 없음"
     return None
