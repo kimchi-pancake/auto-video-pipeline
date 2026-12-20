@@ -742,7 +742,7 @@
     "variable": "hook_pref",
     "arm": "surprising_fact"
   },
-  "updated_at": "2026-12-13T04:30:21Z",
+  "updated_at": "2026-12-20T23:30:53Z",
   "pack": {
     "topic": {
       "title": "국가 부도",
@@ -827,5 +827,23 @@
     "evidence": 0.966,
     "ok": true,
     "built_at": "2026-12-11T16:05:15Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "How National Bankruptcy Works",
+      "summary": "Instead of legal punishment, national default costs credit and bargaining power.",
+      "sentences": [
+        "A country is not legally punished for bankruptcy.",
+        "A sovereign nation cannot take itself to court.",
+        "In 1882, Britain sent troops to recover debts from Egypt.",
+        "The UN Charter now bans the use of force.",
+        "Instead, debtor nations face credit rating cuts and asset seizure pressure.",
+        "So most choose renegotiation and debt restructuring instead of full refusal.",
+        "National default costs credit and bargaining power instead of legal punishment."
+      ]
+    }
   }
 }

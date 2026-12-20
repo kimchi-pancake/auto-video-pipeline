@@ -769,7 +769,7 @@
     "variable": "hook_pref",
     "arm": "surprising_fact"
   },
-  "updated_at": "2026-12-20T23:26:57Z",
+  "updated_at": "2026-12-20T23:30:43Z",
   "pack": {
     "topic": {
       "title": "튤립 파동",
@@ -952,6 +952,21 @@
     "built_at": "2026-12-07T16:13:16Z"
   },
   "i18n": {
-    "done": {}
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Tulip Bubble Burst, Dutch Economy Unharmed",
+      "summary": "The bubble was limited to speculators, showing that a strong real economy can absorb financial shocks.",
+      "sentences": [
+        "The tulip bubble burst, but the Dutch economy was fine.",
+        "In February 1637, 3000 people defaulted, yet the real economy remained stable.",
+        "The reason lay in the trading structure.",
+        "Futures contracts were made on paper without goods in taverns, and the parliament voided all contracts.",
+        "The Netherlands earned 400% profit per voyage on East India trade and kept No. 1 per capita income.",
+        "Recent studies point to the era's context where price volatility was normal, not just crowd madness.",
+        "The bubble was limited to speculators, showing that a strong real economy can absorb financial shocks."
+      ]
+    }
   }
 }

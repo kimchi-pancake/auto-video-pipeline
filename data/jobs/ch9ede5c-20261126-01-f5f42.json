@@ -669,7 +669,7 @@
     "variable": "length_bucket",
     "arm": "short"
   },
-  "updated_at": "2026-12-20T23:26:41Z",
+  "updated_at": "2026-12-20T23:30:40Z",
   "pack": {
     "topic": {
       "title": "2008년 세계 금융 위기",
@@ -852,6 +852,19 @@
     "built_at": "2026-11-25T16:05:05Z"
   },
   "i18n": {
-    "done": {}
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "UK on the Brink: What Happens When Banks Fail",
+      "summary": "When banks weren't saved, the chain of bankruptcies cost more than the bailout.",
+      "sentences": [
+        "Britain was on the brink of law and order collapse.",
+        "When banks stop, ATMs fail and wages stop.",
+        "After Lehman Brothers failed in September 2008, global central banks injected $2.5 trillion in emergency funds.",
+        "US household assets lost $11 trillion and unemployment surged to 11%.",
+        "When banks weren't saved, the chain of bankruptcies cost more than the bailout."
+      ]
+    }
   }
 }

@@ -691,7 +691,7 @@
     "variable": "hook_pref",
     "arm": "surprising_fact"
   },
-  "updated_at": "2026-12-10T22:49:56Z",
+  "updated_at": "2026-12-20T23:30:48Z",
   "pack": {
     "topic": {
       "title": "기축통화",
@@ -824,5 +824,22 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-12-09T16:09:01Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "The Real Start of the Dollar as Reserve Currency",
+      "summary": "It is interpreted as the result of U.S. economic power filling the gap left by the collapsing pound.",
+      "sentences": [
+        "The U.S. dollar did not become the reserve currency because of gold.",
+        "Before the 1944 Bretton Woods Conference, the global standard was the British pound.",
+        "Under the Bretton Woods system, the dollar became central by promising gold convertibility.",
+        "Even after gold convertibility ended in 1971, the dollar remained central to trade settlement.",
+        "As of 2024, 58 percent of global foreign exchange reserves are still in dollars.",
+        "This is interpreted as U.S. economic power filling the gap as the pound collapsed."
+      ]
+    }
   }
 }

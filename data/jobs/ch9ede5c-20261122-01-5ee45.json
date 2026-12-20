@@ -709,7 +709,7 @@
     "variable": "length_bucket",
     "arm": "short"
   },
-  "updated_at": "2026-12-20T23:26:27Z",
+  "updated_at": "2026-12-20T23:30:38Z",
   "pack": {
     "topic": {
       "title": "대공황",
@@ -820,6 +820,19 @@
     "built_at": "2026-11-21T16:03:33Z"
   },
   "i18n": {
-    "done": {}
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "The Great Depression: 25% Unemployment and 9,000 Bank Failures",
+      "summary": "Countries that stayed on the gold standard suffered longer; those that left early recovered faster.",
+      "sentences": [
+        "One out of four people lost their jobs.",
+        "9,000 banks closed and deposits evaporated.",
+        "One out of three farms lost land and were evicted.",
+        "International trade dropped by half and tariff wars worsened the crisis.",
+        "Countries that stayed on the gold standard suffered longer; those that left early recovered faster."
+      ]
+    }
   }
 }

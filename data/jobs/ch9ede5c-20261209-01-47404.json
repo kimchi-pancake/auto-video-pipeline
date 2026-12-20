@@ -838,7 +838,7 @@
     "variable": "hook_pref",
     "arm": "result_first"
   },
-  "updated_at": "2026-12-10T03:06:36Z",
+  "updated_at": "2026-12-20T23:30:45Z",
   "pack": {
     "topic": {
       "title": "페트로달러",
@@ -898,5 +898,22 @@
     "evidence": 0.988,
     "ok": true,
     "built_at": "2026-12-08T16:04:22Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Birth and Impact of the Petrodollar",
+      "summary": "Recently, some oil-producing countries have allowed settlements in currencies such as the yuan, causing cracks in the dollar monopoly.",
+      "sentences": [
+        "In exchange for Saudi Arabia accepting only dollars, the United States promised to protect its oil fields.",
+        "The United States promised to protect Saudi oil fields and received exclusive dollar settlements.",
+        "This agreement solidified the dollar's status as a global reserve currency.",
+        "Oil-producing countries stored wealth by accumulating dollar assets, but took on the risk of a decline in the dollar's value.",
+        "Exclusive dollar settlements gave the United States an advantage in low-interest borrowing and forced oil-producing countries to rely on the dollar.",
+        "Recently, some oil-producing countries have allowed settlements in other currencies such as the yuan, causing cracks in the dollar monopoly."
+      ]
+    }
   }
 }

@@ -796,7 +796,7 @@
     "variable": "hook_pref",
     "arm": "result_first"
   },
-  "updated_at": "2026-12-11T15:11:11Z",
+  "updated_at": "2026-12-20T23:30:50Z",
   "pack": {
     "topic": {
       "title": "관세",
@@ -977,5 +977,24 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-12-10T16:11:43Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Why Tariffs Hurt Growth and Welfare",
+      "summary": "Tariffs carry a structural paradox that can harm even the industries they aim to protect.",
+      "sentences": [
+        "Almost all economists agree tariffs are self-harm.",
+        "Taxing imports raises domestic prices and increases consumer burden.",
+        "Demand falls as prices rise, domestic production rises, but social welfare suffers net loss.",
+        "Rising import raw material prices weaken the competitiveness of export industries.",
+        "Yet politicians choose tariffs to protect specific industries and win votes.",
+        "If retaliatory tariffs shrink trade, everyone's welfare can decline further.",
+        "Historically, tariff cuts have raised real incomes for the bottom 90 percent.",
+        "Tariffs carry a structural paradox that can harm even the industries they aim to protect."
+      ]
+    }
   }
 }
