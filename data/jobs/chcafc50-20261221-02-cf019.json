@@ -1,0 +1,800 @@
+{
+  "id": "chcafc50-20261221-02-cf019",
+  "channel": "도개",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-20T16:02:54Z",
+  "topic": {
+    "title": "파리바게뜨",
+    "wiki_title": "파리바게뜨",
+    "category": "제조산업",
+    "source": "google_trends_kr",
+    "views": 0,
+    "fit": 0.85,
+    "angle": "프렌치 베이커리 형식이 한국 제과 산업과 소비 문화를 어떻게 재해석했나",
+    "score": 0.6962,
+    "components": {
+      "interest": 0.7,
+      "fit": 0.85,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.62,
+      "stimulus": 0.35,
+      "explore": 0.304
+    },
+    "explain": "관심 0.70 · 적합 0.85 · 신선도 1.00 · 근거 0.60 · 성과prior 0.62(n=1) · 탐색 0.30 · 자극 0.35",
+    "evidence": 0.745,
+    "rescored": {
+      "score": 0.7165,
+      "components": {
+        "interest": 0.7,
+        "fit": 0.85,
+        "novelty": 1.0,
+        "evidence": 0.745,
+        "performance": 0.62,
+        "stimulus": 0.35,
+        "explore": 0.304
+      },
+      "explain": "관심 0.70 · 적합 0.85 · 신선도 1.00 · 근거 0.74 · 성과prior 0.62(n=1) · 탐색 0.30 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-20T16:02:54Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-20T16:02:54Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-20T16:03:09Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-20T16:03:30Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "surprising_fact",
+      "first_line": "파리바게뜨의 첫 매장은 프랑스가 아니라 서울 광화문이었습니다.",
+      "screen_text": "첫 매장은 광화문",
+      "title": "파리바게뜨, 첫 매장은 왜 광화문이었을까?",
+      "promise": "프렌치 베이커리 형식이 한국 제과 산업과 소비 문화를 어떻게 재해석했는지 설명합니다.",
+      "evidence_quote": "1988 파리바게뜨 1호점 광화문점 개점",
+      "eval": {
+        "score": 0.9605,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 0.5,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.9,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "surprising_fact",
+        "first_line": "파리바게뜨의 첫 매장은 프랑스가 아니라 서울 광화문이었습니다.",
+        "screen_text": "첫 매장은 광화문",
+        "title": "파리바게뜨, 첫 매장은 왜 광화문이었을까?",
+        "promise": "프렌치 베이커리 형식이 한국 제과 산업과 소비 문화를 어떻게 재해석했는지 설명합니다.",
+        "evidence_quote": "1988 파리바게뜨 1호점 광화문점 개점",
+        "eval": {
+          "score": 0.9605,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "매장 빵의 균일한 맛은 토종 효모 연구에서 시작되었습니다.",
+        "screen_text": "토종 효모 상용화",
+        "title": "파리바게뜨 균일 맛의 숨은 기술, 토종 효모",
+        "promise": "한국 토종 효모가 프렌치 빵의 품질 기준을 어떻게 지켰는지 설명합니다.",
+        "evidence_quote": "2016 토종효모 발굴 및 상용화",
+        "eval": {
+          "score": 0.9049,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "프렌치 베이커리 브랜드인데, 한국이 해외 진출의 교두보가 되었습니다.",
+        "screen_text": "한국에서 해외로",
+        "title": "파리바게뜨, 한국에서 프랑스로 역수출된 이유",
+        "promise": "한국 제과 산업의 표준화가 글로벌 시장에 어떻게 적용되었는지 알려 드립니다.",
+        "evidence_quote": "2014 파리바게뜨 프랑스 진출",
+        "eval": {
+          "score": 0.8771,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "국내 매장 3천여 개, 해외 매장 4백여 개. 단순한 매장 수 차이가 아닙니다.",
+        "screen_text": "국내 3천 vs 해외 4백",
+        "title": "파리바게뜨 매장 수 격차가 말하는 산업 전략",
+        "promise": "국내 포화와 해외 확장의 수치가 드러내는 사업 구조를 분석합니다.",
+        "evidence_quote": "파리바게뜨는 2020년 기준 전국에 3400여 개의 점포를 운영하는 대한민국 대표 베이커리 프랜차이즈 브랜드이다. 그리고 지난 2004년 9월 중화인민공화국 상하이에 문을 연 파리바게뜨 해외 1호점(구베이·古北)을 시작으로 현재 미국, 프랑스, 베트남, 싱가포르 등 400 여 개 해외 매장을 운영하고 있다.",
+        "eval": {
+          "score": 0.8469,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "소비자는 빵을 사지만, 실제로는 표준화된 제조 시스템을 경험하고 있습니다.",
+        "screen_text": "소비자 vs 시스템",
+        "title": "파리바게뜨 빵 한 조각에 담긴 산업 구조",
+        "promise": "가맹점과 본사, 소비자 각각에게 어떤 가치가 돌아가는지 분석합니다.",
+        "evidence_quote": "1988년에 출범한 파리바게뜨는 2020년 기준 전국에 3400여 개의 점포를 운영하는 대한민국 대표 베이커리 프랜차이즈 브랜드이다.",
+        "eval": {
+          "score": 0.8462,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "베이커리 카페가 해외에서는 디저트 매장, 한국에서는 일상 빵집으로 자리 잡았습니다.",
+        "screen_text": "해외 vs 한국",
+        "title": "미국 파리바게뜨와 한국 매장의 결정적 차이",
+        "promise": "현지 소비 문화에 맞춘 운영 전략의 차이를 비교해 설명합니다.",
+        "evidence_quote": "The U.S. Paris Baguette franchises have concentrated on selling cakes, pastries, and bread, instead of evolving into more general eateries as some other bakery cafés have done.",
+        "eval": {
+          "score": 0.7918,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "파리바게뜨, 프랑스 형식을 한국 제과에 담은 과정",
+    "target_seconds": 35,
+    "category": "제조산업",
+    "bgm_mood": "bright",
+    "scenes": [
+      {
+        "narration": "파리바게뜨의 첫 매장은 프랑스가 아니라 서울 광화문이었습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P3"
+        },
+        "claims": [
+          {
+            "text": "첫 매장은 광화문점",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "1988 파리바게뜨 1호점 광화문점 개점"
+          }
+        ]
+      },
+      {
+        "narration": "1986년 설립된 파리크라상이 1988년 광화문에 첫 매장을 내며 유럽풍 베이커리를 선보였습니다.",
+        "visual": {
+          "type": "text",
+          "headline": "1986년 설립, 1988년 광화문 첫 매장",
+          "sub": ""
+        },
+        "claims": [
+          {
+            "text": "1986년 설립, 1988년 첫 매장",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "1986 (주)파리크라상 설립 | 파리크라상 1호점 반포점 개점 1988 파리바게뜨 1호점 광화문점 개점"
+          }
+        ]
+      },
+      {
+        "narration": "2020년 기준 전국에 3천4백여 개 점포를 운영하는 대표 베이커리 프랜차이즈가 됐습니다.",
+        "visual": {
+          "type": "stat",
+          "big": "3천4백여 개",
+          "small": "2020년 기준 전국 점포 수"
+        },
+        "claims": [
+          {
+            "text": "2020년 전국 3천4백여 개 점포",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "2020년 기준 전국에 3400여 개의 점포를 운영하는 대한민국 대표 베이커리 프랜차이즈 브랜드"
+          }
+        ]
+      },
+      {
+        "narration": "2004년 상하이 해외 1호점을 시작으로 미국, 프랑스, 베트남, 싱가포르 등 4백여 개 해외 매장을 운영합니다.",
+        "visual": {
+          "type": "steps",
+          "title": "해외 진출 경로",
+          "items": [
+            "2004 상하이 1호점",
+            "미국·프랑스 진출",
+            "싱가포르·베트남 등"
+          ]
+        },
+        "claims": [
+          {
+            "text": "2004년 상하이 해외 1호점 시작",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "지난 2004년 9월 중화인민공화국 상하이에 문을 연 파리바게뜨 해외 1호점"
+          },
+          {
+            "text": "4백여 개 해외 매장 운영",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "베트남, 싱가포르 등 400 여 개 해외 매장을 운영하고 있다"
+          }
+        ]
+      },
+      {
+        "narration": "프랑스 원맥을 도입하고 2016년 토종 효모를 발굴해 상용화하며 프랑스 형식을 한국 재료와 기술로 재해석했습니다.",
+        "visual": {
+          "type": "compare",
+          "title": "원료와 발효",
+          "a": {
+            "label": "프랑스 원맥",
+            "value": 2014
+          },
+          "b": {
+            "label": "한국 토종효모 상용화",
+            "value": 2016
+          },
+          "unit": "도입·상용화 연도"
+        },
+        "claims": [
+          {
+            "text": "2014년 프랑스 원맥 도입, 2016년 토종효모 상용화",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "2014 파리바게뜨 프랑스 진출 | 프랑스 원맥 도입 2016 토종효모 발굴 및 상용화"
+          },
+          {
+            "text": "프랑스 형식을 한국 재료와 기술로 재해석",
+            "kind": "interpretation",
+            "source": "S1",
+            "quote": "대한민국에 유럽풍 베이커리 문화를 소개 및 발전시켰다"
+          }
+        ]
+      },
+      {
+        "narration": "이처럼 파리바게뜨는 프랑스 베이커리 형식을 한국 제과 산업과 소비 문화에 맞게 재탄생시킨 사례입니다.",
+        "visual": {
+          "type": "text",
+          "headline": "프랑스 형식을 한국 문화에 담다",
+          "sub": ""
+        },
+        "claims": [
+          {
+            "text": "한국 제과 산업과 소비 문화 재해석",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "대한민국에 유럽풍 베이커리 문화를 소개 및 발전시켰다",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      },
+      {
+        "narration": "프렌치 베이커리 형식이 한국 제과 산업과 소비 문화를 어떻게 재해석했는지 설명드렸습니다.",
+        "visual": {
+          "type": "text",
+          "headline": "결론: 프랑스 형식을 한국에 맞게 재해석",
+          "sub": ""
+        },
+        "claims": [
+          {
+            "text": "한국 제과 산업과 소비 문화 재해석",
+            "kind": "interpretation",
+            "source": "S1",
+            "quote": "대한민국에 유럽풍 베이커리 문화를 소개 및 발전시켰다"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "첫 매장은 광화문점",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 파리크라상",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A6%AC%ED%81%AC%EB%9D%BC%EC%83%81",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-20",
+        "quote": "1988 파리바게뜨 1호점 광화문점 개점",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "1986년 설립, 1988년 첫 매장",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 파리크라상",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A6%AC%ED%81%AC%EB%9D%BC%EC%83%81",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-20",
+        "quote": "1986 (주)파리크라상 설립 | 파리크라상 1호점 반포점 개점 1988 파리바게뜨 1호점 광화문점 개점",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "2020년 전국 3천4백여 개 점포",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 파리크라상",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A6%AC%ED%81%AC%EB%9D%BC%EC%83%81",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-20",
+        "quote": "2020년 기준 전국에 3400여 개의 점포를 운영하는 대한민국 대표 베이커리 프랜차이즈 브랜드",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 3,
+        "text": "2004년 상하이 해외 1호점 시작",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 파리크라상",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A6%AC%ED%81%AC%EB%9D%BC%EC%83%81",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-20",
+        "quote": "지난 2004년 9월 중화인민공화국 상하이에 문을 연 파리바게뜨 해외 1호점",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 3,
+        "text": "4백여 개 해외 매장 운영",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 파리크라상",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A6%AC%ED%81%AC%EB%9D%BC%EC%83%81",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-20",
+        "quote": "베트남, 싱가포르 등 400 여 개 해외 매장을 운영하고 있다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 4,
+        "text": "2014년 프랑스 원맥 도입, 2016년 토종효모 상용화",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 파리크라상",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A6%AC%ED%81%AC%EB%9D%BC%EC%83%81",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-20",
+        "quote": "2014 파리바게뜨 프랑스 진출 | 프랑스 원맥 도입 2016 토종효모 발굴 및 상용화",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C7",
+        "scene": 4,
+        "text": "프랑스 형식을 한국 재료와 기술로 재해석",
+        "kind": "interpretation",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 파리크라상",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A6%AC%ED%81%AC%EB%9D%BC%EC%83%81",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-20",
+        "quote": "대한민국에 유럽풍 베이커리 문화를 소개 및 발전시켰다",
+        "verified": true,
+        "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+      },
+      {
+        "id": "C8",
+        "scene": 5,
+        "text": "한국 제과 산업과 소비 문화 재해석",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 파리크라상",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A6%AC%ED%81%AC%EB%9D%BC%EC%83%81",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-20",
+        "quote": "대한민국에 유럽풍 베이커리 문화를 소개 및 발전시켰다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C9",
+        "scene": 6,
+        "text": "한국 제과 산업과 소비 문화 재해석",
+        "kind": "interpretation",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 파리크라상",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A6%AC%ED%81%AC%EB%9D%BC%EC%83%81",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-20",
+        "quote": "대한민국에 유럽풍 베이커리 문화를 소개 및 발전시켰다",
+        "verified": true,
+        "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+      }
+    ],
+    "eval": {
+      "chars": 369,
+      "est_seconds": 68.3,
+      "scenes": 7,
+      "avg_new_tokens_per_scene": 11.3,
+      "max_scene_similarity": 0.29,
+      "visual_mix": {
+        "compare": 1,
+        "steps": 1,
+        "photo": 1,
+        "text": 3,
+        "stat": 1
+      },
+      "target_seconds_declared": 35
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "첫 매장은 광화문점",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 파리크라상",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A6%AC%ED%81%AC%EB%9D%BC%EC%83%81",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-20",
+      "quote": "1988 파리바게뜨 1호점 광화문점 개점",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "1986년 설립, 1988년 첫 매장",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 파리크라상",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A6%AC%ED%81%AC%EB%9D%BC%EC%83%81",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-20",
+      "quote": "1986 (주)파리크라상 설립 | 파리크라상 1호점 반포점 개점 1988 파리바게뜨 1호점 광화문점 개점",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "2020년 전국 3천4백여 개 점포",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 파리크라상",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A6%AC%ED%81%AC%EB%9D%BC%EC%83%81",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-20",
+      "quote": "2020년 기준 전국에 3400여 개의 점포를 운영하는 대한민국 대표 베이커리 프랜차이즈 브랜드",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 3,
+      "text": "2004년 상하이 해외 1호점 시작",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 파리크라상",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A6%AC%ED%81%AC%EB%9D%BC%EC%83%81",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-20",
+      "quote": "지난 2004년 9월 중화인민공화국 상하이에 문을 연 파리바게뜨 해외 1호점",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 3,
+      "text": "4백여 개 해외 매장 운영",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 파리크라상",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A6%AC%ED%81%AC%EB%9D%BC%EC%83%81",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-20",
+      "quote": "베트남, 싱가포르 등 400 여 개 해외 매장을 운영하고 있다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 4,
+      "text": "2014년 프랑스 원맥 도입, 2016년 토종효모 상용화",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 파리크라상",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A6%AC%ED%81%AC%EB%9D%BC%EC%83%81",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-20",
+      "quote": "2014 파리바게뜨 프랑스 진출 | 프랑스 원맥 도입 2016 토종효모 발굴 및 상용화",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C7",
+      "scene": 4,
+      "text": "프랑스 형식을 한국 재료와 기술로 재해석",
+      "kind": "interpretation",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 파리크라상",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A6%AC%ED%81%AC%EB%9D%BC%EC%83%81",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-20",
+      "quote": "대한민국에 유럽풍 베이커리 문화를 소개 및 발전시켰다",
+      "verified": true,
+      "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+    },
+    {
+      "id": "C8",
+      "scene": 5,
+      "text": "한국 제과 산업과 소비 문화 재해석",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 파리크라상",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A6%AC%ED%81%AC%EB%9D%BC%EC%83%81",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-20",
+      "quote": "대한민국에 유럽풍 베이커리 문화를 소개 및 발전시켰다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C9",
+      "scene": 6,
+      "text": "한국 제과 산업과 소비 문화 재해석",
+      "kind": "interpretation",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 파리크라상",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A6%AC%ED%81%AC%EB%9D%BC%EC%83%81",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-20",
+      "quote": "대한민국에 유럽풍 베이커리 문화를 소개 및 발전시켰다",
+      "verified": true,
+      "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "result_first"
+  },
+  "updated_at": "2026-12-20T16:03:30Z",
+  "pack": {
+    "topic": {
+      "title": "파리바게뜨",
+      "wiki_title": "파리바게뜨",
+      "category": "제조산업",
+      "source": "google_trends_kr",
+      "views": 0,
+      "fit": 0.85,
+      "angle": "프렌치 베이커리 형식이 한국 제과 산업과 소비 문화를 어떻게 재해석했나",
+      "score": 0.6962,
+      "components": {
+        "interest": 0.7,
+        "fit": 0.85,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.62,
+        "stimulus": 0.35,
+        "explore": 0.304
+      },
+      "explain": "관심 0.70 · 적합 0.85 · 신선도 1.00 · 근거 0.60 · 성과prior 0.62(n=1) · 탐색 0.30 · 자극 0.35",
+      "evidence": 0.745,
+      "rescored": {
+        "score": 0.7165,
+        "components": {
+          "interest": 0.7,
+          "fit": 0.85,
+          "novelty": 1.0,
+          "evidence": 0.745,
+          "performance": 0.62,
+          "stimulus": 0.35,
+          "explore": 0.304
+        },
+        "explain": "관심 0.70 · 적합 0.85 · 신선도 1.00 · 근거 0.74 · 성과prior 0.62(n=1) · 탐색 0.30 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 파리크라상",
+        "url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A6%AC%ED%81%AC%EB%9D%BC%EC%83%81",
+        "published": "2026-12-20",
+        "fetched_at": "2026-12-20",
+        "text": "(주)파리크라상(Paris Croissant Food Company)은 베이커리 브랜드 파리바게뜨를 운영하는 대한민국의 제과제빵기업으로 SPC그룹의 계열사이다. 2026년 1월 기업분할 전까지는 SPC그룹의 최상위 지주회사 역할을 했다. 또한 (주)파리크라상은 대한민국에 유럽풍 베이커리 문화를 소개 및 발전시켰다.\n또한 파리크라상은 (주)파리크라상의 본사 직영 베이커리 브랜드로, 1988년에 출범한 파리바게뜨는 2020년 기준 전국에 3400여 개의 점포를 운영하는 대한민국 대표 베이커리 프랜차이즈 브랜드이다. 그리고 지난 2004년 9월 중화인민공화국 상하이에 문을 연 파리바게뜨 해외 1호점(구베이·古北)을 시작으로 현재 미국, 프랑스, 베트남, 싱가포르 등 400 여 개 해외 매장을 운영하고 있다. 2019년에는 캄보디아 진출을 위한 조인트벤처를 설립했다.\n(주)파리크라상은 파리크라상, 파리바게뜨 외에 파스쿠찌, 쉐이크쉑, 잠바주스, 피그인더가든, 리나스, 라그릴리아, 패션5 등의 브랜드를 운영하고 있다.\n2026년 1월, SPC그룹은 대부분 계열사 지분을 보유하며 사실상 지주회사 역할을 해온 파리크라상을 기업분할을 통해 신설 지주회사인 '상미당홀딩스(SMDH)'와 파리크라상이라는 이름을 유지하는 사업회사로 재편했다. 회사 측은 이번 조치가 해외 사업 확대를 앞두고 지배구조의 투명성을 강화하기 위한 것이라고 설명했다.\n\n연혁\n\n1986 (주)파리크라상 설립 | 파리크라상 1호점 반포점 개점\n1988 파리바게뜨 1호점 광화문점 개점\n1997 파리바게뜨 베이커리 업계 1위 도약\n2000 해피포인트카드발매\n2004 SPC 그룹 출범 | 상해 SPC 공장 준공 및 상해 파리바게뜨 1호점 개설 | SPL(주) 설립(평택공장 가동)\n2005 파리바게뜨 USA설립(미국서부) 1호점 개점 | SPC 식품생명공학연구소 설립 | 식품안전센터 설립\n2006 베이징 SPC 북경 파리바게뜨 1~2호점 오픈\n2011 파리바게뜨 중국 가맹 1호 창더루점 오픈 | SPC 식품과학대학 설립\n2012 파리바게뜨 글로벌 100호점 오픈 (베트남) | 파리바게뜨 싱가포르 진출\n2014 파리바게뜨 프랑스 진출 | 프랑스 원맥 도입\n2016 토종효모 발굴 및 상용화 | 쉐이크쉑 국내 도입\n2019 중국 SPC톈진공장 준공 | 캄보디아 진출을 위한 조인트벤처 설립\n\n점포 현황\n(주)파리크라상은 파리크라상, 파리바게뜨 외에 파스쿠찌, 쉐이크쉑, 잠바주스, 피그인더가든, 리나스, 라그릴리아, 패션5 등의 브랜드를 운영하고 있다.\n파리바게뜨는 2020년 6월 기준 전 세계에 3,800여 개 매장을 운영 중이다.\n\n본점 및 지점 현황\n본점: 경기도 성남시 중원구 사기막골로31번길 18 (상대원동)\n서울지점: 서울특별시 서초구 남부순환로 2620 (양재동)\n대구공장: 대구광역시 달서구 성서로 255 (갈산동)\n반포서래점: 서울특별시 서초구 서래로5길 2 (반포동)\n\n같이 보기\n파스쿠찌\n잠바주스\n던킨 도너츠\n배스킨라빈스\n\n각주\n\n외부 링크\n파리크라상 홈페이지\n파리바게뜨 배움터 보관됨 2019-06-28 - 웨이백 머신",
+        "lang": "ko",
+        "wiki_title": "파리크라상",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Paris Baguette",
+        "url": "https://en.wikipedia.org/wiki/Paris_Baguette",
+        "published": "2026-12-15",
+        "fetched_at": "2026-12-20",
+        "text": "Paris Baguette (Korean: 파리바게뜨 ;French pronunciation: [paʁi baɡɛt]) or Paris Croissant (Korean: 파리크라상), is a South Korean multinational chain of bakery-cafés, owned by the SPC Group and headquartered in Seoul. In 1986, it was established as a subsidiary of Shani Co., Ltd., and opened the first Paris Baguette in Gwanghwamun, Seoul, and the first high-end bakery Paris Croissant in Itaewon the following year, and the corporate name changed to the same as the brand name.\nFounded in 1988, the franchise brand, Paris Baguette grew into the No. 1 bakery in South Korea in 2004, branching out to local subsidiaries in the United States, headquartered in Bergen County, New Jersey; as well as expanding to Vietnam, Indonesia, Singapore, Mongolia, and other countries. In the U.S., Paris Baguette is particularly popular within the New York metropolitan area.\n\nOperations\nIn 1988, Paris Croissant launched Paris Baguette, a popular bakery café franchise brand. As of December 2024, the chain had over 3,700 retail stores in South Korea, over 200 stores in the United States, and more than 10 stores in Canada. Paris Baguette also launched retail stores in China, Malaysia, Vietnam, Indonesia, Mongolia, France, United Kingdom, USA and so on.\nThe U.S. Paris Baguette franchises have concentrated on selling cakes, pastries, and bread, instead of evolving into more general eateries as some other bakery cafés have done.\nSince opening its first U.S. store in 2002, Paris Baguette expanded to more than 260 locations across the country by early 2026, up from about 200 stores at the end of 2024.\n\nCaffè Pascucci is an Italian espresso café franchise.\nOther franchises of Paris Croissant include LINA's and Tamati (sandwich), Passion5 (upscale dessert gallery), L'atelier (café restaurant). It also handles the Korean branch of Jamba Juice (smoothie).\n\nControversies\nIn 2022, a boycott of Paris Baguette took off after a worker at a Pyeongtaek factory was fatally crushed by a sauce mixing machine. Shortly before the incident another worker at the factory had sustained an injury to their hand from a production machine but was not sent to the hospital since they were not a full-time worker. Various South Korean trade unions have condemned the company due to a history of safety issues and union busting.\n\nSee also\nTous les Jours\nSungsimdang\n\nReferences\n\nExternal links\nParis Baguette official South Korean website (in Korean)\nParis Baguette official U.S. website\nParis Croissant official South Korean website",
+        "lang": "en",
+        "wiki_title": "Paris Baguette",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:인천 국제공항 - panoramio - 우한길(HK Woo) (3).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/%EC%9D%B8%EC%B2%9C_%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD_-_panoramio_-_%EC%9A%B0%ED%95%9C%EA%B8%B8%28HK_Woo%29_%283%29.jpg/1920px-%EC%9D%B8%EC%B2%9C_%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD_-_panoramio_-_%EC%9A%B0%ED%95%9C%EA%B8%B8%28HK_Woo%29_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/%EC%9D%B8%EC%B2%9C_%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD_-_panoramio_-_%EC%9A%B0%ED%95%9C%EA%B8%B8%28HK_Woo%29_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:%EC%9D%B8%EC%B2%9C_%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD_-_panoramio_-_%EC%9A%B0%ED%95%9C%EA%B8%B8(HK_Woo)_(3).jpg",
+        "width": 2136,
+        "height": 1424,
+        "license": "CC BY 3.0",
+        "artist": "우한길(HK Woo)",
+        "caption": "인천 국제공항",
+        "id": "P1"
+      },
+      {
+        "file": "File:Paris Baguette - November 2025 - Sarah Stierch 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Paris_Baguette_-_November_2025_-_Sarah_Stierch_03.jpg/1920px-Paris_Baguette_-_November_2025_-_Sarah_Stierch_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Paris_Baguette_-_November_2025_-_Sarah_Stierch_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Paris_Baguette_-_November_2025_-_Sarah_Stierch_03.jpg",
+        "width": 5712,
+        "height": 4284,
+        "license": "CC0",
+        "artist": "Missvain",
+        "caption": "Pumpkin-flavored pastries at Paris Baguette, Santa Rosa, California",
+        "id": "P2"
+      },
+      {
+        "file": "File:Paris Baguette - November 2025 - Sarah Stierch 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Paris_Baguette_-_November_2025_-_Sarah_Stierch_02.jpg/1920px-Paris_Baguette_-_November_2025_-_Sarah_Stierch_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Paris_Baguette_-_November_2025_-_Sarah_Stierch_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Paris_Baguette_-_November_2025_-_Sarah_Stierch_02.jpg",
+        "width": 4032,
+        "height": 3024,
+        "license": "CC0",
+        "artist": "Missvain",
+        "caption": "Paris Baguette, Santa Rosa, California",
+        "id": "P3"
+      },
+      {
+        "file": "File:Paris Baguette - November 2025 - Sarah Stierch 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Paris_Baguette_-_November_2025_-_Sarah_Stierch_01.jpg/1920px-Paris_Baguette_-_November_2025_-_Sarah_Stierch_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Paris_Baguette_-_November_2025_-_Sarah_Stierch_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Paris_Baguette_-_November_2025_-_Sarah_Stierch_01.jpg",
+        "width": 5712,
+        "height": 4284,
+        "license": "CC0",
+        "artist": "Missvain",
+        "caption": "Paris Baguette, Santa Rosa, California",
+        "id": "P4"
+      },
+      {
+        "file": "File:Paris Baguette - November 2025 - Sarah Stierch 06.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Paris_Baguette_-_November_2025_-_Sarah_Stierch_06.jpg/1920px-Paris_Baguette_-_November_2025_-_Sarah_Stierch_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Paris_Baguette_-_November_2025_-_Sarah_Stierch_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Paris_Baguette_-_November_2025_-_Sarah_Stierch_06.jpg",
+        "width": 5712,
+        "height": 4284,
+        "license": "CC0",
+        "artist": "Missvain",
+        "caption": "Peppermint mochi donuts at Paris Baguette, Santa Rosa, California",
+        "id": "P5"
+      },
+      {
+        "file": "File:Paris Baguette - November 2025 - Sarah Stierch 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Paris_Baguette_-_November_2025_-_Sarah_Stierch_04.jpg/1920px-Paris_Baguette_-_November_2025_-_Sarah_Stierch_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Paris_Baguette_-_November_2025_-_Sarah_Stierch_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Paris_Baguette_-_November_2025_-_Sarah_Stierch_04.jpg",
+        "width": 5712,
+        "height": 4284,
+        "license": "CC0",
+        "artist": "Missvain",
+        "caption": "Paris Baguette Crookie at Paris Baguette, Santa Rosa, California",
+        "id": "P6"
+      },
+      {
+        "file": "File:Paris Baguette - November 2025 - Sarah Stierch 05.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Paris_Baguette_-_November_2025_-_Sarah_Stierch_05.jpg/1920px-Paris_Baguette_-_November_2025_-_Sarah_Stierch_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Paris_Baguette_-_November_2025_-_Sarah_Stierch_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Paris_Baguette_-_November_2025_-_Sarah_Stierch_05.jpg",
+        "width": 5712,
+        "height": 4284,
+        "license": "CC0",
+        "artist": "Missvain",
+        "caption": "Snowman King Cream Donut at Paris Baguette, Santa Rosa, California",
+        "id": "P7"
+      }
+    ],
+    "evidence": 0.745,
+    "ok": true,
+    "built_at": "2026-12-20T16:02:54Z"
+  }
+}

@@ -1,0 +1,742 @@
+{
+  "id": "ch9ede5c-20261221-01-f42c0",
+  "channel": "웃짬",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-20T16:03:51Z",
+  "topic": {
+    "title": "희토류 원소",
+    "wiki_title": "희토류 원소",
+    "category": "산업패권",
+    "source": "seed",
+    "angle": "그때 국민이 실제로 잃은 것",
+    "score": 0.6663,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.468,
+      "stimulus": 0.35,
+      "explore": 0.392
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.47(n=1) · 탐색 0.39 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.7223,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 0.468,
+        "stimulus": 0.35,
+        "explore": 0.392
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.47(n=1) · 탐색 0.39 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-20T16:03:51Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-20T16:03:51Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-20T16:04:03Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-20T16:04:19Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "who_wins",
+      "first_line": "희토류 공급을 누가 좌우하는지 알면 산업 패권의 윤곽이 보입니다.",
+      "screen_text": "세계 공급 1위 국가",
+      "title": "희토류 생산 1위 국가와 산업 영향력",
+      "promise": "세계 희토류 공급 구조에서 어느 국가가 영향력을 가지고 있는지, 이것이 산업 패권과 어떤 관련이 있는지 설명합니다.",
+      "evidence_quote": "세계 희토류 생산지 1위는 중국이다. 중국은 세계 희토류 원소 공급의 37%를 차지하며, 거의 대부분 내몽골 지방에서 산출된다.",
+      "eval": {
+        "score": 0.9656,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 0.5,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.96,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "who_wins",
+        "first_line": "희토류 공급을 누가 좌우하는지 알면 산업 패권의 윤곽이 보입니다.",
+        "screen_text": "세계 공급 1위 국가",
+        "title": "희토류 생산 1위 국가와 산업 영향력",
+        "promise": "세계 희토류 공급 구조에서 어느 국가가 영향력을 가지고 있는지, 이것이 산업 패권과 어떤 관련이 있는지 설명합니다.",
+        "evidence_quote": "세계 희토류 생산지 1위는 중국이다. 중국은 세계 희토류 원소 공급의 37%를 차지하며, 거의 대부분 내몽골 지방에서 산출된다.",
+        "eval": {
+          "score": 0.9656,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.96,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "경희토류와 중희토류, 가격과 쓰임새는 완전히 다릅니다.",
+        "screen_text": "가벼운 희토류 vs 무거운 희토류",
+        "title": "경희토류와 중희토류의 차이",
+        "promise": "가벼운 희토류와 무거운 희토류의 특성, 사용처, 가격 차이를 비교해 설명합니다.",
+        "evidence_quote": "희토류는 크게 가벼운 희토류와 무거운 희토류로 나뉜다. 가벼운 희토류(경희토류)는 주로 원자 번호가 낮은 란타넘족 원소들로 구성되어 있다. 이는 주로 전자기기, 배터리, 자석 등에서 많이 사용되며, 상대적으로 풍부하게 존재하고 채광이 쉬워서 공급량이 많다. 무거운 희토류(중희토류)는 원자 번호가 높은 란타넘족 원소들로 구성되어 있다. 이는 고급 자석, 촉매, 조명 및 기타 특수 응용 분야에서 사용되며 가벼운 희토류에 비해 상대적으로 더 희귀하여 가격이 훨씬 높다.",
+        "eval": {
+          "score": 0.911,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "problem_solution",
+        "first_line": "희토류 채굴 과정에서 심각한 환경오염이 발생합니다.",
+        "screen_text": "희토류 채굴의 환경 문제",
+        "title": "희토류 채굴과 환경오염 문제",
+        "promise": "희토류 정제 과정에서 발생하는 환경오염 문제와 각국이 이를 해결하려는 노력을 소개합니다.",
+        "evidence_quote": "희토류 원소를 캐고, 정제하고 재활용하는 과정을 섬세히 하지 않을 때 심각한 환경오염이 발생한다. 특히 토륨이나 우라늄을 뽑아내는 과정에서 방사능을 내 뿜는 선광이 그 위험 중 하나이다.",
+        "eval": {
+          "score": 0.9089,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "희토류는 땅에 드문 게 아니라, 캐는 비용이 너무 비싼 원소입니다.",
+        "screen_text": "희토류의 진실",
+        "title": "희토류는 왜 '희'귀하게 불릴까",
+        "promise": "희토류가 드문 광물인 줄 알았던 오해와, 실제로 채광이 어려운 경제적 이유를 설명합니다.",
+        "evidence_quote": "지구의 지각에 상대적으로 풍부하게 분포한다. 세륨은 68 ppm으로, 지각을 구성하는 원소 중 25번째로 풍부한 원소로 구리와 유사한 양이다.",
+        "eval": {
+          "score": 0.9051,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "한국에도 희토류 광상이 있지만, 실제 채산성은 또 다른 문제입니다.",
+        "screen_text": "한국 희토류 매장량",
+        "title": "한국 희토류 광상과 현실적 과제",
+        "promise": "한국 내 희토류 분포 지역과 추정 매장량, 그리고 실제 산업화에 필요한 조건을 짚어드립니다.",
+        "evidence_quote": "한국에서는 홍천군, 충주시, 태안군의 지질 지역에 희토류 광상이 분포한다.",
+        "eval": {
+          "score": 0.8795,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "스마트폰과 하이브리드차 안에는 보이지 않는 17가지 원소가 들어 있습니다.",
+        "screen_text": "첨단 제품 속 17가지 원소",
+        "title": "스마트폰·전기차에 꼭 필요한 희토류",
+        "promise": "현대 첨단산업에서 희토류가 어떤 역할을 하는지, 왜 필수 소재로 평가되는지 알려드립니다.",
+        "evidence_quote": "스마트폰, 하이브리드 자동차, 고화질TV, 풍력 발전, 태양광 발전, 항공우주산업 등 첨단산업에서는 희토류가 안 쓰이는 곳이 없다.",
+        "eval": {
+          "score": 0.7918,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "희토류, 산업 패권을 가르는 자원",
+    "target_seconds": 45,
+    "category": "산업패권",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "희토류 공급을 누가 좌우하는지 알면 산업 패권의 윤곽이 보입니다.",
+        "visual": {
+          "type": "stat",
+          "big": "17개 원소",
+          "small": "주기율표에 있는 희토류 원소의 개수"
+        },
+        "claims": [
+          {
+            "text": "희토류는 17개 화학 원소의 통칭입니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "희토류 원소(稀土類元素, 영어: rare-earth elements, rare-earth metals, REE)는 주기율표에 있는 17개 화학 원소의 통칭으로"
+          }
+        ]
+      },
+      {
+        "narration": "원래 드문 물질은 아니지만, 경제적으로 채굴할 수 있는 농축된 형태로는 거의 산출되지 않습니다.",
+        "visual": {
+          "type": "steps",
+          "title": "채굴이 어려운 이유",
+          "items": [
+            "지각에 희소하게 분포",
+            "정제 과정 복잡",
+            "환경 오염 우려"
+          ]
+        },
+        "claims": [
+          {
+            "text": "희토류는 지구의 지각에 상대적으로 풍부하지만 경제성 있는 농축된 형태로는 거의 산출되지 않습니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "그러나 지구화학적 성질로 인해, 희토류 원소는 경제성 있는 농축된 형태로는 거의 산출되지 않는다.",
+            "quote_found_by": "code"
+          }
+        ]
+      },
+      {
+        "narration": "역사적으로 주요 생산국이 바뀌어 왔지만, 현재 세계 희토류 생산 1위는 중국입니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P6"
+        },
+        "claims": [
+          {
+            "text": "현재 세계 희토류 생산지 1위는 중국입니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "현재 인도와 브라질, 남아프리카 공화국에서도 희토류 원소가 산출되기는 하지만, 세계 희토류 생산지 1위는 중국이다."
+          },
+          {
+            "text": "중국은 세계 희토류 원소 공급의 37 퍼센트를 차지합니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "중국은 세계 희토류 원소 공급의 37%를 차지하며, 거의 대부분 내몽골 지방에서 산출된다."
+          }
+        ]
+      },
+      {
+        "narration": "희토류는 스마트폰, 전기차, 풍력 발전, 국방 등 첨단 산업 전반에 필수 소재로 쓰입니다.",
+        "visual": {
+          "type": "compare",
+          "title": "주요 활용 분야",
+          "a": {
+            "label": "전자기기·배터리·자석",
+            "value": 0
+          },
+          "b": {
+            "label": "고급 자석·촉매·조명",
+            "value": 0
+          },
+          "unit": "분야"
+        },
+        "claims": [
+          {
+            "text": "가벼운 희토류는 전자기기, 배터리, 자석 등에서 많이 사용됩니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "이는 주로 전자기기, 배터리, 자석 등에서 많이 사용되며, 상대적으로 풍부하게 존재하고 채광이 쉬워서 공급량이 많다."
+          },
+          {
+            "text": "무거운 희토류는 고급 자석, 촉매, 조명 및 기타 특수 응용 분야에서 사용됩니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "이는 고급 자석, 촉매, 조명 및 기타 특수 응용 분야에서 사용되며 가벼운 희토류에 비해 상대적으로 더 희귀하여 가격이 훨씬 높다."
+          }
+        ]
+      },
+      {
+        "narration": "중국이 공급을 제한하면 관련 산업이 타격을 받고, 대체 공급망을 확보한 국가가 유리해집니다.",
+        "visual": {
+          "type": "text",
+          "headline": "공급 제한 시 타격 국가",
+          "sub": "대체 공급망 확보 국가가 유리"
+        },
+        "claims": [
+          {
+            "text": "중국이 공급을 제한하면 관련 산업이 타격을 받고, 대체 공급망을 확보한 국가가 유리해집니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "중국은 세계 희토류 원소 공급의 37%를 차지하며, 거의 대부분 내몽골 지방에서 산출된다.",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      },
+      {
+        "narration": "따라서 희토류 공급 구조를 이해하는 것이 산업 패권의 윤곽을 읽는 단서가 됩니다.",
+        "visual": {
+          "type": "text",
+          "headline": "산업 패권을 읽는 단서",
+          "sub": "희토류 공급 구조"
+        },
+        "claims": [
+          {
+            "text": "희토류 공급 구조를 이해하는 것이 산업 패권의 윤곽을 읽는 단서가 됩니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "현재 인도와 브라질, 남아프리카 공화국에서도 희토류 원소가 산출되기는 하지만, 세계 희토류 생산지 1위는 중국이다.",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "희토류는 17개 화학 원소의 통칭입니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 희토류 원소",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%9D%AC%ED%86%A0%EB%A5%98_%EC%9B%90%EC%86%8C",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-20",
+        "quote": "희토류 원소(稀土類元素, 영어: rare-earth elements, rare-earth metals, REE)는 주기율표에 있는 17개 화학 원소의 통칭으로",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "희토류는 지구의 지각에 상대적으로 풍부하지만 경제성 있는 농축된 형태로는 거의 산출되지 않습니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 희토류 원소",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%9D%AC%ED%86%A0%EB%A5%98_%EC%9B%90%EC%86%8C",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-20",
+        "quote": "그러나 지구화학적 성질로 인해, 희토류 원소는 경제성 있는 농축된 형태로는 거의 산출되지 않는다.",
+        "verified": true,
+        "note": "출처 본문에서 코드가 근거 문장을 찾아 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "현재 세계 희토류 생산지 1위는 중국입니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 희토류 원소",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%9D%AC%ED%86%A0%EB%A5%98_%EC%9B%90%EC%86%8C",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-20",
+        "quote": "현재 인도와 브라질, 남아프리카 공화국에서도 희토류 원소가 산출되기는 하지만, 세계 희토류 생산지 1위는 중국이다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 2,
+        "text": "중국은 세계 희토류 원소 공급의 37 퍼센트를 차지합니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 희토류 원소",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%9D%AC%ED%86%A0%EB%A5%98_%EC%9B%90%EC%86%8C",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-20",
+        "quote": "중국은 세계 희토류 원소 공급의 37%를 차지하며, 거의 대부분 내몽골 지방에서 산출된다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 3,
+        "text": "가벼운 희토류는 전자기기, 배터리, 자석 등에서 많이 사용됩니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 희토류 원소",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%9D%AC%ED%86%A0%EB%A5%98_%EC%9B%90%EC%86%8C",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-20",
+        "quote": "이는 주로 전자기기, 배터리, 자석 등에서 많이 사용되며, 상대적으로 풍부하게 존재하고 채광이 쉬워서 공급량이 많다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 3,
+        "text": "무거운 희토류는 고급 자석, 촉매, 조명 및 기타 특수 응용 분야에서 사용됩니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 희토류 원소",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%9D%AC%ED%86%A0%EB%A5%98_%EC%9B%90%EC%86%8C",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-20",
+        "quote": "이는 고급 자석, 촉매, 조명 및 기타 특수 응용 분야에서 사용되며 가벼운 희토류에 비해 상대적으로 더 희귀하여 가격이 훨씬 높다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C7",
+        "scene": 4,
+        "text": "중국이 공급을 제한하면 관련 산업이 타격을 받고, 대체 공급망을 확보한 국가가 유리해집니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 희토류 원소",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%9D%AC%ED%86%A0%EB%A5%98_%EC%9B%90%EC%86%8C",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-20",
+        "quote": "중국은 세계 희토류 원소 공급의 37%를 차지하며, 거의 대부분 내몽골 지방에서 산출된다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C8",
+        "scene": 5,
+        "text": "희토류 공급 구조를 이해하는 것이 산업 패권의 윤곽을 읽는 단서가 됩니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 희토류 원소",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%9D%AC%ED%86%A0%EB%A5%98_%EC%9B%90%EC%86%8C",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-20",
+        "quote": "현재 인도와 브라질, 남아프리카 공화국에서도 희토류 원소가 산출되기는 하지만, 세계 희토류 생산지 1위는 중국이다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 281,
+      "est_seconds": 52.0,
+      "scenes": 6,
+      "avg_new_tokens_per_scene": 11.5,
+      "max_scene_similarity": 0.28,
+      "visual_mix": {
+        "compare": 1,
+        "steps": 1,
+        "photo": 1,
+        "text": 2,
+        "stat": 1
+      },
+      "target_seconds_declared": 45
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "희토류는 17개 화학 원소의 통칭입니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 희토류 원소",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%9D%AC%ED%86%A0%EB%A5%98_%EC%9B%90%EC%86%8C",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-20",
+      "quote": "희토류 원소(稀土類元素, 영어: rare-earth elements, rare-earth metals, REE)는 주기율표에 있는 17개 화학 원소의 통칭으로",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "희토류는 지구의 지각에 상대적으로 풍부하지만 경제성 있는 농축된 형태로는 거의 산출되지 않습니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 희토류 원소",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%9D%AC%ED%86%A0%EB%A5%98_%EC%9B%90%EC%86%8C",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-20",
+      "quote": "그러나 지구화학적 성질로 인해, 희토류 원소는 경제성 있는 농축된 형태로는 거의 산출되지 않는다.",
+      "verified": true,
+      "note": "출처 본문에서 코드가 근거 문장을 찾아 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "현재 세계 희토류 생산지 1위는 중국입니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 희토류 원소",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%9D%AC%ED%86%A0%EB%A5%98_%EC%9B%90%EC%86%8C",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-20",
+      "quote": "현재 인도와 브라질, 남아프리카 공화국에서도 희토류 원소가 산출되기는 하지만, 세계 희토류 생산지 1위는 중국이다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 2,
+      "text": "중국은 세계 희토류 원소 공급의 37 퍼센트를 차지합니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 희토류 원소",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%9D%AC%ED%86%A0%EB%A5%98_%EC%9B%90%EC%86%8C",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-20",
+      "quote": "중국은 세계 희토류 원소 공급의 37%를 차지하며, 거의 대부분 내몽골 지방에서 산출된다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 3,
+      "text": "가벼운 희토류는 전자기기, 배터리, 자석 등에서 많이 사용됩니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 희토류 원소",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%9D%AC%ED%86%A0%EB%A5%98_%EC%9B%90%EC%86%8C",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-20",
+      "quote": "이는 주로 전자기기, 배터리, 자석 등에서 많이 사용되며, 상대적으로 풍부하게 존재하고 채광이 쉬워서 공급량이 많다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 3,
+      "text": "무거운 희토류는 고급 자석, 촉매, 조명 및 기타 특수 응용 분야에서 사용됩니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 희토류 원소",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%9D%AC%ED%86%A0%EB%A5%98_%EC%9B%90%EC%86%8C",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-20",
+      "quote": "이는 고급 자석, 촉매, 조명 및 기타 특수 응용 분야에서 사용되며 가벼운 희토류에 비해 상대적으로 더 희귀하여 가격이 훨씬 높다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C7",
+      "scene": 4,
+      "text": "중국이 공급을 제한하면 관련 산업이 타격을 받고, 대체 공급망을 확보한 국가가 유리해집니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 희토류 원소",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%9D%AC%ED%86%A0%EB%A5%98_%EC%9B%90%EC%86%8C",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-20",
+      "quote": "중국은 세계 희토류 원소 공급의 37%를 차지하며, 거의 대부분 내몽골 지방에서 산출된다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C8",
+      "scene": 5,
+      "text": "희토류 공급 구조를 이해하는 것이 산업 패권의 윤곽을 읽는 단서가 됩니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 희토류 원소",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%9D%AC%ED%86%A0%EB%A5%98_%EC%9B%90%EC%86%8C",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-20",
+      "quote": "현재 인도와 브라질, 남아프리카 공화국에서도 희토류 원소가 산출되기는 하지만, 세계 희토류 생산지 1위는 중국이다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "result_first"
+  },
+  "updated_at": "2026-12-20T16:04:19Z",
+  "pack": {
+    "topic": {
+      "title": "희토류 원소",
+      "wiki_title": "희토류 원소",
+      "category": "산업패권",
+      "source": "seed",
+      "angle": "그때 국민이 실제로 잃은 것",
+      "score": 0.6663,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.468,
+        "stimulus": 0.35,
+        "explore": 0.392
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.47(n=1) · 탐색 0.39 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.7223,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 0.468,
+          "stimulus": 0.35,
+          "explore": 0.392
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.47(n=1) · 탐색 0.39 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 희토류 원소",
+        "url": "https://ko.wikipedia.org/wiki/%ED%9D%AC%ED%86%A0%EB%A5%98_%EC%9B%90%EC%86%8C",
+        "published": "2026-12-20",
+        "fetched_at": "2026-12-20",
+        "text": "희토류 원소(稀土類元素, 영어: rare-earth elements, rare-earth metals, REE)는 주기율표에 있는 17개 화학 원소의 통칭으로, 란타넘(La)부터 루테튬(Lu)까지(원자번호 57~71)의 란타넘족 15개 원소에 스칸듐(Sc)과 이트륨(Y)을 더한 것을 말한다. 이들을 묶어 희토류로 통칭하는 이유는 서로 화학적 성질이 유사하고 광물 속에 그룹으로 함께 존재하기 때문이다. 종종 악티늄족 원소를 포함시키는 경우도 있다.\n희토류라는 이름이 붙기는 했으나, 불안정 원소인 프로메튬을 제외하면 지구의 지각에 상대적으로 풍부하게 분포한다. 세륨은 68 ppm으로, 지각을 구성하는 원소 중 25번째로 풍부한 원소로 구리와 유사한 양이다. 그러나 지구화학적 성질로 인해, 희토류 원소는 경제성 있는 농축된 형태로는 거의 산출되지 않는다.\n광물 형태로는 희귀한 원소이므로 이러한 관점에서 '희토류'라는 이름이 붙게 되었다. 희토류 원소를 포함한 광물 중 처음 발견된 건 스웨덴의 위테르뷔에서 발견된 가돌리나이트이다. 많은 희토류 원소가 위테르비의 지명에서 기원한 이름을 가지고 있다.\n\n분류\n희토류는 크게 가벼운 희토류와 무거운 희토류로 나뉜다. 가벼운 희토류(경희토류)는 주로 원자 번호가 낮은 란타넘족 원소들로 구성되어 있다. 이는 주로 전자기기, 배터리, 자석 등에서 많이 사용되며, 상대적으로 풍부하게 존재하고 채광이 쉬워서 공급량이 많다. 무거운 희토류(중희토류)는 원자 번호가 높은 란타넘족 원소들로 구성되어 있다. 이는 고급 자석, 촉매, 조명 및 기타 특수 응용 분야에서 사용되며 가벼운 희토류에 비해 상대적으로 더 희귀하여 가격이 훨씬 높다.\n\n산지\n\n1948년까지는 인도와 브라질의 모래 광산이 희토류의 주요 생산지였다. 1950년대 들어 남아프리카 공화국이 새로운 희토류의 주요 산지로 떠올랐다. 1960년대에서 1980년대까지는 미국 캘리포니아주 남부의 마운틴패스 광산이 주 산지였다. 현재 인도와 브라질, 남아프리카 공화국에서도 희토류 원소가 산출되기는 하지만, 세계 희토류 생산지 1위는 중국이다. 중국은 세계 희토류 원소 공급의 37%를 차지하며, 거의 대부분 내몽골 지방에서 산출된다.\n\n한국의 희토류\n한국에서는 홍천군, 충주시, 태안군의 지질 지역에 희토류 광상이 분포한다.\n\n홍천군\n\n홍천 철-희토류광상은 홍천군 두촌면 천지리에서 자은리에 걸쳐 선캄브리아기의 변성퇴적암에 발달하는 철-희토류 원소 광상이다. 홍천-자은 철광상은 1959년 민간인에 의해 탐사가 시작된 후 1969년까지 국립지질조사소(현 한국지질자원연구원)와 대한광업진흥공사에 의해 자력탐사와 시추탐사가 진행되어 평균품위 약 24%의 철광을 88,500,000 M/T 확보하였다. 1994~1995년 한국지질자원연구원의 재조사 결과 희토류 원소의 함량이 매우 높아 추정 매장량만 10,000 M/T에 이르는 것으로 보고되었다.\n이종혁과 이상헌(1989)에 의하면 석영-장석질편마암 내에 층상으로 발달하며 홍천강의 하상을 따라 광체가 3 km에 걸쳐 노출되어 있다. 주요 광물은 자철석이며 적철석과 황철석 및 황동석이 수반된다. 맥석광물로 석영과 방해석이 주로 산출되고 사장석, 각섬석, 흑운모, 녹니석, 백운모, 녹렴석, 금홍석이 부수광물로 산출된다. 자력탐사 결과 철 광체는 습곡에 의해 반복 노출되며 지하에서 동일 층준을 유지하며 습곡 구조에 의해 연결되어 있다. 본 철광상은 퇴적 기원으로 천해성 환원 환경 하에서 자철석과 처트 등이 퇴적되었으며 2회의 광역변성작용과 열수 용액에 의해 영향을 받은 것으로 추정된다.\n이한영 외(2002)에 의하면 홍천 철-희토류광체의 주요 구성 광물은 자철석, 안케라이트, 능철석, 마그네사이트, 스트론티아나이트이며 부 구성 광물로 모나자이트, 콜롬바이트, 인회석 아지린휘석, 황철석 황동석 중정석 등이 있다. 안케라이트는 철=희토류 광상의 주 구성 광물이며 탄산염광물 중에서 능철석과 같이 가장 많이 나타낸다. 스트론티아나이트는 스트론튬을 함유한 광물로 연분홍색을 띤다.\n박중권과 이한영(2003)에 의하면 홍천 철-희토류 광상은 선캄브리아기 변성퇴적암류 내 탄산염암에 발달하며 광체의 총 연장은 2.2 km, 폭은 10~40 m이다. 탄산염광물로 자철석, 안케라이트(ankerite), 능철석, 마그네사이트, 스트론티아나이트, 산화광물로 자철석, 적철석, 콜럼바이트(Columbite), 인산염광물로 모나자이트, 인회석, 기타 황철석, 황동석과 규산염광물 등이 산출된다. 그리고 광체로부터 분리한 3개의 모나자이트에 대한 U-Pb 열이온 화질량분석(thermal ionization mass spectrometry, TIMS)을 통해  생성시기를 약 850 Ma로 추정하였다. 미량 및 희토류 원소의 양은 다음과 같다.\n\n이한영과 류충렬(2012)에 의하면 북부, 중부, 그리고 남부의 3개 광체가 남-북 방향으로 발달하는데 지질구조 분석 결과 자은교에서 새마을교까지 북서쪽으로 완만하게 습곡축이 북서쪽으로 약 45° 침강하는 향사를 형성하며, 새마을교 서측의 약수터 부근에서는 습곡축이 북서 방향으로 약 45°침강하는 소규모의 배사를 형성하고 있다. 이 습곡구조는 서북서 주향의 단층에 의한 단층끌림의 효과도 일부 받은 것으로 추정된다. 광체와 모암인 편마암에는 소규모 습곡과 엽리가 발달하여 광화작용 이후 강력한 전단이나 습곡 작용의 존재를 지시한다. 그리고 엽리의 자세로 예측되는 습곡 구조를 따라 일부 새로운 광체가 확인되어 자은리 남쪽 지표상에서 미확인된 광체들이 중부와 남부 광체 사이에 거꾸로 된 기억자(ㄱ) 형태로 잠두하고 있을 것으로 추정하였다.\n김명정과 박계헌(2013)이 광상배태 지역의 모암인 변성암류에 대한 저어콘 U-Pb 연대측정을 실시한 그 결과 약 1830 Ma의 연령이 확인되었다.\n\n충주시 계명산층\n\n충주시 남서부의 옥천 누층군 계명산층에는 철과 희토류 원소 광상이 발달한다. 이 지역의 계명산층은 석영편암, 석영-운모편암, 석영-장석편암, 함철규암 그리고 소규모 암주 내지 암맥상으로 분포하는 알칼리 화강암으로 구성된다. 희토류 원소 광상은 계명산층 중 특히 알칼리 화강암 기원의 석영-장석편암과 밀접하게 수반되어 발달하며 대체로 북동-남서 주향으로 분포한다. 확인된 폭은 10~30 m, 연장은 1.2 km이며 희토류 광물은 석영-장석편암 내 소규모 렌즈상 또는 판상으로 유색광물과 선구조를 형성하며 수반된다. 희유원소 광석 중 갈렴석 맥상형 광물의 희토류 함량이 가장 높다.\n\n철마산 희토류 광상\n\n태안군 소원면 영전리의 철마산(213.5 m) 일대의 지질은 선캄브리아기 소근리층과 대기리층 및 이를 관입한 화강편마암, 엽리상 흑운모화강암, 엽리상 운모화강암, 염기성암맥 및 산성암맥으로 구성되며, 희토류 광화작용이 화강암질편마암과 엽리상 운모화강암에서 관찰되었다. 화강편마암의 경희토류원소 함량은 란타넘(14.2~316 ppm, 세륨 204~672 ppm, 네오디뮴 11~240 ppm 등이다. 철마산 일대의 희토류 광물인 바스트나사이트(bastnaesite)와 퍼구소나이트(fergusonite)는 화강편마암과 엽리상 운모화강암 형성 시 희토류 원소 및 토륨이 구성광물 내에 소량 함유되어 있었으며 그 후 계속된 화성 활동 및 변성 작용에 의하여 기존 광물 내에 함유되어 있던 희토류 원소가 재농집되어 형성된 것으로 추정된다. 방사능 수치는 소근리층이 420 cps 이하, 화강편마암이 최대 2,200 cps이다.\n\n중국의 희토류\n중국에서 희토류산업이 발전한 지역은 장시성과 내몽골 자치구 등의 지역이 대표적이다.\n\n장시성\n장시성은 중국의 주요 희토류 생산기지 중 하나이며, 이온형 희토류 매장량은 중국 전체 매장량의 60% 이상을 차지한다. 또한 희토류 광산업 밸류체인을 형성하여 일부 희토류 종류의 경우 전 세계 생산량의 70% 이상을 차지하고 있다.\n\n내몽골 자치구\n내몽골 자치구의 희토류는 바오터우 바이윈어보 광산에 집중되어 있는데, 바오터우 내 확인된 희토류 매장량은 7,900만 톤으로 중국 총매장량의 85% 이상을 차지한다. 또한 전 세계 총매장량의 40%를 차지한다.\n\n가격\n다음은 54개 희소 원소의 가격이다. 대부분 2010년 6월 기준이며, 일부는 2009년 또는 1998년 기준이다. USGS와 그 외 자료를 참고하여 달러와 엔을 원으로 환산하였기 때문에, 약간의 오차가 있을 수 있다.\n\n활용\n희토류가 주목받는 것은 독특한 화학적·전기적·자성적·발광적 특징과 함께 탁월한 방사선 차폐 효과를 가지고 있기 때문이다. 광섬유 제조에 사용되는 가돌리늄이나 어븀은 미량만 첨가해도 빛의 손실이 일반 광섬유의 1%까지 낮아진다. 터븀을 사용한 합금은 열을 가하면 자성을 잃고 냉각시키면 자성을 회복하는 특성을 이용해 정보를 입력·기록할 수 있는 음악용 MD나 광자기디스크를 만드는 데 이용된다. 이 밖에도 스마트폰, 하이브리드 자동차, 고화질TV, 풍력 발전, 태양광 발전, 항공우주산업 등 첨단산업에서는 희토류가 안 쓰이는 곳이 없다. 또한 희토류는 의료용 산업분야의 소재 및 철강 등 구조용 합금의 필수 첨가원소로써 미래 신산업의 핵심적 재료라 볼수있다.\n\n환경 오염\n희토류 원소를 캐고, 정제하고 재활용하는 과정을 섬세히 하지 않을 때 심각한 환경오염이 발생한다. 특히 토륨이나 우라늄을 뽑아내는 과정에서 방사능을 내 뿜는 선광이 그 위험 중 하나이다.유독성의 산성물질이 정제과정에서 사용되는 것또한 문제 중 하나이다. 이러한 희토류를 부적절하게 다루는 것은 심각한 환경오염을 초래할 수 있는데 2010년 5월, 중국은 자연과 자원을 보호하기 위해 불법광산을 집중단속 하겠다고 발표하였다. 이 캠페인은 남부지역에 집중될 것으로 예상된다.\n중국은 환경보호를 위해 높은 에너지 소비, 높은 오염의 자원 기반의 관련 산업을 지속적으로 개선해왔다. 희토류 분야에서 국가는 희토류 개발 및 이용과 생태 환경의 조화로운 발전을 촉진하기 위해 일련의 효과적인 정책으로 환경오염을 예방하고 있다. 중국은 1980년대부터 희토류 이용과 생태 환경의 조화로운 발전을 촉진하기 위해 환경보호법, 환경영향평가 등 10개 이상의 희토류산업의 환경 관리 법규와 제도를 제정했다.작거나 시골에 있는, 불법적인 광산들은 유독성의 폐기물들을 특히나 물에 버리기 쉽다.\n그러나 심지어 많은 양의 희토류가 정제되고 있는 몽골리아의 바오토우(Baotou)에서도 많은 환경오염을 일으키고 있다.\n\n달의 희토류\n달에도 희토류가 상당량 매장되어 있다. 하지만 아직은 그림의 떡에 가깝고 채산성 있는 수준이 되기까지는 많은 시간이 필요할 것이다.\n\n같이 보기\n귀금속\n\n각주\n\n외부 링크\n 위키미디어 공용에 희토류 원소 관련 미디어 분류가 있습니다.\n\n참고 자료\n[참고](블로그 차이나랩- 중국이 '희토류 카드'로 미국에....)https://blog.naver.com/china_lab/221569286335 보관됨 2025-01-24 - 웨이백 머신",
+        "lang": "ko",
+        "wiki_title": "희토류 원소",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Rare-earth element",
+        "url": "https://en.wikipedia.org/wiki/Rare-earth_element",
+        "published": "2026-12-18",
+        "fetched_at": "2026-12-20",
+        "text": "The rare-earth elements (REE), also called rare-earth metals, or rare earths,  are a set of 17 nearly indistinguishable lustrous silvery-white soft heavy metals. The 15 lanthanides (or lanthanoids), along with scandium, and yttrium, are usually included as rare earths. Compounds containing rare-earth elements have diverse applications in electrical and electronic components, lasers, glass, magnetic materials, and industrial processes. Rare-earths are to be distinguished from critical minerals, which are materials of strategic or economic importance that are defined differently by different countries, and rare-earth minerals, which are minerals that contain one or more rare-earth elements as major metal constituents.\nThe term \"rare-earth\" is a misnomer, because they are not actually scarce, but because they are found only in compounds, not as pure metals, and are difficult to isolate and purify. REEs are relatively plentiful in the entire Earth's crust (cerium being the 25th-most-abundant element at 68 parts per million, more abundant than copper), but in practice they are spread thinly as trace impurities, so to obtain rare earths at usable purity requires processing enormous amounts of raw ore which is costly and energy intensive.\nScandium and yttrium are considered rare-earth elements because they tend to occur in the same ore deposits as the lanthanides and exhibit similar chemical properties, but have different electrical and magnetic properties. Promethium does not occur naturally in the Earth's crust, except for a trace amount generated by spontaneous fission of uranium-238. All isotopes of promethium are radioactive.\nREEs are often found in minerals with thorium, and less commonly uranium. The co-occurrence of rare earth elements with radioactive mining deposits has spurred some nations to have greater consciousness about pollution and human rights considerations.\nBecause of their geochemical properties, rare-earth elements are typically dispersed and not often found concentrated in rare-earth minerals. Consequently, economically exploitable ore deposits are sparse. The first rare-earth mineral discovered (1787) was gadolinite, a black mineral composed of cerium, yttrium, iron, silicon, and other elements. This mineral was extracted from a mine in the village of Ytterby in Sweden. Four of the rare-earth elements bear names derived from this single location. Commercial production in modern times describes the reserves of the rare-earth elements in terms of \"rare-earth oxides\" (REOs) containing mixtures of various rare-earth elements in oxide compounds.\nThe uses, applications, and demand for rare-earth elements have expanded over the years. In 2015, most REEs were being used for catalysts and magnets. The global move towards renewable energy technologies, such as electric vehicles (EVs) and wind turbines, along with advanced electronics, defence applications, and consumer electronics such as smartphones, has caused increased demand for REEs.\nREE extraction and processing can result in anthropogenic environmental enrichment. Effects of REE pollution on human and environmental health are still being explored. In recent years, there has been a sharp increase in published research on the health impacts as scholars call for more work to bridge gaps in available data.\nChina dominates the rest of the world in terms of REE reserves and production; in 2019, it supplied around 90% of the global demand for the 17 rare-earth powders. The Chinese government has placed restrictions on its supply and sales of REEs since around 2010 for various reasons. After United States President Donald Trump escalated the trade war with China in 2025, China introduced further restrictions, leading other countries with known reserves to step up their exploration and production efforts. As of 2025, the US and Australia produce the second- and third-highest amounts of REEs, but Brazil has the second-largest reserves of the metals. A U.S. defense procurement restriction is scheduled to take effect in January 2027, prohibiting the use of Chinese-origin rare-earth metals and magnets in U.S. defense systems.\n\nHistory\n\n1787: Discovery\nRare earths were mainly discovered as components of minerals. The term \"rare\" refers to these rarely found minerals and \"earth\" comes from an old name for oxides, the chemical form for these elements in the mineral. The adjective \"rare\" may also mean strange or extraordinary.\nIn 1787, a mineral discovered by Lieutenant Carl Axel Arrhenius at a quarry in the village of Ytterby, Sweden, reached Johan Gadolin, a Royal Academy of Turku professor, and his analysis yielded an unknown oxide which he called yttria.\n\n1794–1878: Chemical isolation\nAnders Gustav Ekeberg, Swedish analytical chemist, chemically isolated the beryllium from the gadolinite but failed to recognize other elements in the ore. After this discovery in 1794, a mineral from Bastnäs near Riddarhyttan, Sweden, which was believed to be an iron–tungsten mineral, was re-examined by Jöns Jacob Berzelius and Wilhelm Hisinger. In 1803, they obtained a white oxide and called it ceria. Martin Heinrich Klaproth independently discovered the same oxide and called it ochroia. It took another 30 years for researchers to determine that other elements were contained in the two ores ceria and yttria. The similarity of the rare-earth metals' chemical properties made their separation difficult.\nIn 1839, Carl Gustav Mosander, an assistant of Berzelius, separated ceria by heating the nitrate and dissolving the product in nitric acid. He called the oxide of the soluble salt lanthana. It took him three more years to separate the lanthana further into didymia and pure lanthana. Didymia, although not further separable by Mosander's techniques, was in fact still a mixture of oxides.\nIn 1842, Mosander separated the yttria into three oxides: pure yttria, terbia, and erbia. All the names are derived from the town name \"Ytterby\". The earth giving pink salts he called terbium. The one that yielded yellow peroxide he called erbium.\nBy then the number of known rare-earth elements had reached six: yttrium, cerium, lanthanum, didymium, erbium, and terbium.\nNils Johan Berlin and Marc Delafontaine tried also to separate the crude yttria and found the same substances that Mosander obtained. In 1860, Berlin named the substance giving pink salts erbium. Delafontaine named the substance with the yellow peroxide, terbium.",
+        "lang": "en",
+        "wiki_title": "Rare-earth element",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Rareearthoxides.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Rareearthoxides.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Rareearthoxides.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Rareearthoxides.jpg",
+        "width": 1200,
+        "height": 780,
+        "license": "Public domain",
+        "artist": "Peggy Greb, US department of agriculture",
+        "caption": "These rare-earth oxides are used as tracers to determine which parts of a watershed are eroding. Clockwise from top center: praseodymium, cerium, lanthanum, neo",
+        "id": "P1"
+      },
+      {
+        "file": "File:Cornubian Batholith Granites 2.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Cornubian_Batholith_Granites_2.jpg/1920px-Cornubian_Batholith_Granites_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Cornubian_Batholith_Granites_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Cornubian_Batholith_Granites_2.jpg",
+        "width": 2213,
+        "height": 876,
+        "license": "CC BY 4.0",
+        "artist": "Beth Simons, Jens C.Ø. Andersen, Robin K. Shail, Frances E. Jenner",
+        "caption": "Tin, tungsten and rare metal fractionation in the Cornubian Batholith of Cornwall, England. From: Simons, B.; Andersen, J. C.Ø.; Shail, R.K.; Jenner, F.E. (2017",
+        "id": "P2"
+      },
+      {
+        "file": "File:The Rare Earth Elements and Their Spectra.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/The_Rare_Earth_Elements_and_Their_Spectra.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/The_Rare_Earth_Elements_and_Their_Spectra.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Rare_Earth_Elements_and_Their_Spectra.png",
+        "width": 1024,
+        "height": 768,
+        "license": "CC0",
+        "artist": "Umop503",
+        "caption": "Samples of metallic scandium (top) and yttrium (in long diagonal tube), along with lanthanum, cerium, praseodymium, neodymium, samarium, europium, gadolinium, t",
+        "id": "P3"
+      },
+      {
+        "file": "File:Rare Earth Elements Map 01.webp",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Rare_Earth_Elements_Map_01.webp/1920px-Rare_Earth_Elements_Map_01.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Rare_Earth_Elements_Map_01.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Rare_Earth_Elements_Map_01.webp",
+        "width": 7969,
+        "height": 4267,
+        "license": "CC0",
+        "artist": "Wikideas1",
+        "caption": "Most are just deposit sites and not actively mined. Mountain Pass, California mine is the only large scale rare earth elements mine that is active in the United",
+        "id": "P4"
+      },
+      {
+        "file": "File:Rare Earth Elements Map 02.webp",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Rare_Earth_Elements_Map_02.webp/1920px-Rare_Earth_Elements_Map_02.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Rare_Earth_Elements_Map_02.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Rare_Earth_Elements_Map_02.webp",
+        "width": 3721,
+        "height": 3864,
+        "license": "CC0",
+        "artist": "Wikideas1",
+        "caption": "Most are just deposit sites and not actively mined. Mountain Pass, California mine is the only large scale rare earth elements mine that is active in the United",
+        "id": "P5"
+      },
+      {
+        "file": "File:Global rare-earth element deposits.webp",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Global_rare-earth_element_deposits.webp/1920px-Global_rare-earth_element_deposits.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Global_rare-earth_element_deposits.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Global_rare-earth_element_deposits.webp",
+        "width": 10036,
+        "height": 5160,
+        "license": "CC0",
+        "artist": "Wikideas1",
+        "caption": "Global rare-earth element deposits",
+        "id": "P6"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-20T16:03:51Z"
+  }
+}

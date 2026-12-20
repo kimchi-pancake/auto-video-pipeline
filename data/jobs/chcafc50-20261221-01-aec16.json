@@ -1,0 +1,336 @@
+{
+  "id": "chcafc50-20261221-01-aec16",
+  "channel": "도개",
+  "status": "NEEDS_REVIEW",
+  "created_at": "2026-12-20T16:01:44Z",
+  "topic": {
+    "title": "hd현대",
+    "wiki_title": "hd현대",
+    "category": "제조산업",
+    "source": "google_trends_kr",
+    "views": 0,
+    "fit": 0.95,
+    "angle": "중공업 그룹이 조선·에너지·건설기계를 연결하는 공급망을 어떻게 구축했나",
+    "score": 0.6937,
+    "components": {
+      "interest": 0.7,
+      "fit": 0.95,
+      "novelty": 0.875,
+      "evidence": 0.6,
+      "performance": 0.62,
+      "stimulus": 0.35,
+      "explore": 0.304
+    },
+    "explain": "관심 0.70 · 적합 0.95 · 신선도 0.88 · 근거 0.60 · 성과prior 0.62(n=1) · 탐색 0.30 · 자극 0.35",
+    "evidence": 0.642,
+    "rescored": {
+      "score": 0.6996,
+      "components": {
+        "interest": 0.7,
+        "fit": 0.95,
+        "novelty": 0.875,
+        "evidence": 0.642,
+        "performance": 0.62,
+        "stimulus": 0.35,
+        "explore": 0.304
+      },
+      "explain": "관심 0.70 · 적합 0.95 · 신선도 0.88 · 근거 0.64 · 성과prior 0.62(n=1) · 탐색 0.30 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-20T16:01:44Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-20T16:01:44Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-20T16:01:54Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "NEEDS_REVIEW",
+      "at": "2026-12-20T16:02:52Z",
+      "note": "script: LLMValidationError: JSON 응답을 얻지 못했습니다: 장면 7 나레이션에 알파벳이 있음(한글로 풀어 쓸 것): 2025년 2월 신용등급이 A에서 A플러스로 한 단계 올라갔습니다."
+    }
+  ],
+  "attempts": {
+    "script": 1
+  },
+  "error": {
+    "stage": "script",
+    "class": "content_quality",
+    "message": "LLMValidationError: JSON 응답을 얻지 못했습니다: 장면 7 나레이션에 알파벳이 있음(한글로 풀어 쓸 것): 2025년 2월 신용등급이 A에서 A플러스로 한 단계 올라갔습니다.",
+    "at": "2026-12-20T16:02:52Z"
+  },
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "result_first",
+      "first_line": "한 그룹에서 배, 기름, 건설기계를 모두 만들 수 있게 된 데는 이유가 있습니다.",
+      "screen_text": "한 지붕 아래 세 가지 사업",
+      "title": "HD현대가 3대 사업을 연결한 결과",
+      "promise": "조선·에너지·건설기계를 하나의 공급망으로 엮은 HD현대의 사업 구조와 배경을 설명합니다.",
+      "evidence_quote": "HD Hyundai operates three core businesses - shipbuilding, heavy equipment, and energy - through HD Korea Shipbuilding & Offshore Engineering, HD Hyundai XiteSolution, and HD Hyundai Oilbank.",
+      "eval": {
+        "score": 0.9662,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 0.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 0.3,
+          "no_greeting": 1.0,
+          "novel": 0.9,
+          "type_variety": 1.0
+        },
+        "experiment_bonus": 0.12
+      }
+    },
+    "candidates": [
+      {
+        "type": "result_first",
+        "first_line": "한 그룹에서 배, 기름, 건설기계를 모두 만들 수 있게 된 데는 이유가 있습니다.",
+        "screen_text": "한 지붕 아래 세 가지 사업",
+        "title": "HD현대가 3대 사업을 연결한 결과",
+        "promise": "조선·에너지·건설기계를 하나의 공급망으로 엮은 HD현대의 사업 구조와 배경을 설명합니다.",
+        "evidence_quote": "HD Hyundai operates three core businesses - shipbuilding, heavy equipment, and energy - through HD Korea Shipbuilding & Offshore Engineering, HD Hyundai XiteSolution, and HD Hyundai Oilbank.",
+        "eval": {
+          "score": 0.9662,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 1.0
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "배를 건조할 때 연료와 기계를 한 그룹 내에서 조달한다면 누가 이득일까요?",
+        "screen_text": "조선과 에너지, 누가 이득?",
+        "title": "HD현대 계열사 간 공급망 손익 구조",
+        "promise": "조선, 에너지, 건설기계 계열사끼리 주고받는 공급망이 각 회사에 어떤 이익을 주는지 분석합니다.",
+        "evidence_quote": "HD현대는 HD현대중공업을 주축으로 하는 조선, 에너지, 산업기계 관련 기업 집단이다.",
+        "eval": {
+          "score": 0.9358,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.96,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "중공업 그룹이 정유사까지 소유하는 건 흔치 않은 조합입니다.",
+        "screen_text": "정유사까지 가진 조선사",
+        "title": "조선사가 왜 정유사를 품었을까",
+        "promise": "에너지 계열사를 거느린 중공업 그룹이 원가와 공급망을 어떻게 관리하는지 살펴봅니다.",
+        "evidence_quote": "HD현대는 HD현대중공업을 주축으로 하는 조선, 에너지, 산업기계 관련 기업 집단이다.",
+        "eval": {
+          "score": 0.8916,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 0.4,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "중앙에서 조선과 에너지, 건설기계를 총괄하는 지주회사 체계가 있습니다.",
+        "screen_text": "지주회사가 연결하는 공급망",
+        "title": "HD현대 지주회사 체제의 숨은 원리",
+        "promise": "HD현대가 지주회사와 사업별 자회사를 통해 각 산업군을 어떻게 연결하는지 살펴봅니다.",
+        "evidence_quote": "2022년 3월 28일, 현대중공업지주주식회사에서 HD현대주식회사로 지주회사 명칭을 변경하였다.",
+        "eval": {
+          "score": 0.874,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "HD현대는 배 만드는 회사인 동시에 정유사도 운영합니다.",
+        "screen_text": "조선과 정유를 한 곳에서?",
+        "title": "HD현대, 조선과 정유를 함께 하는 이유",
+        "promise": "HD현대가 조선·에너지·건설기계를 한 그룹으로 묶어 공급망 시너지를 낸 구조를 설명합니다.",
+        "evidence_quote": "HD현대는 HD현대중공업을 주축으로 하는 조선, 에너지, 산업기계 관련 기업 집단이다.",
+        "eval": {
+          "score": 0.8232,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "세계 4대 정유사 가운데 한 곳이 중공업 그룹 계열사입니다.",
+        "screen_text": "국내 4대 정유사 중 한 곳",
+        "title": "HD현대오일뱅크와 다른 정유사의 차이",
+        "promise": "HD현대오일뱅크가 국내 정유시장에서 차지하는 위치와 중공업 계열사로서의 특징을 비교합니다.",
+        "evidence_quote": "HD Hyundai Oilbank is one of the four major oil refiners in South Korea, along with SK Energy, GS Caltex, and S-Oil.",
+        "eval": {
+          "score": 0.8189,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": null,
+  "claims": [],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "result_first"
+  },
+  "updated_at": "2026-12-20T16:02:52Z",
+  "pack": {
+    "topic": {
+      "title": "hd현대",
+      "wiki_title": "hd현대",
+      "category": "제조산업",
+      "source": "google_trends_kr",
+      "views": 0,
+      "fit": 0.95,
+      "angle": "중공업 그룹이 조선·에너지·건설기계를 연결하는 공급망을 어떻게 구축했나",
+      "score": 0.6937,
+      "components": {
+        "interest": 0.7,
+        "fit": 0.95,
+        "novelty": 0.875,
+        "evidence": 0.6,
+        "performance": 0.62,
+        "stimulus": 0.35,
+        "explore": 0.304
+      },
+      "explain": "관심 0.70 · 적합 0.95 · 신선도 0.88 · 근거 0.60 · 성과prior 0.62(n=1) · 탐색 0.30 · 자극 0.35",
+      "evidence": 0.642,
+      "rescored": {
+        "score": 0.6996,
+        "components": {
+          "interest": 0.7,
+          "fit": 0.95,
+          "novelty": 0.875,
+          "evidence": 0.642,
+          "performance": 0.62,
+          "stimulus": 0.35,
+          "explore": 0.304
+        },
+        "explain": "관심 0.70 · 적합 0.95 · 신선도 0.88 · 근거 0.64 · 성과prior 0.62(n=1) · 탐색 0.30 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — HD현대",
+        "url": "https://ko.wikipedia.org/wiki/HD%ED%98%84%EB%8C%80",
+        "published": "2026-12-18",
+        "fetched_at": "2026-12-20",
+        "text": "HD현대는 HD현대중공업을 주축으로 하는 조선, 에너지, 산업기계 관련 기업 집단이다. 2022년 3월 28일, 현대중공업지주주식회사에서 HD현대주식회사로 지주회사 명칭을 변경하였다.\n\n주요 계열사\n조선·해양 부문\n\nHD한국조선해양\nHD현대중공업\nHD현대삼호\nHD현대마린솔루션\nHD현대이엔티\nHD현대글로벌기술서비스\nHD현대마린엔진\n아비커스\n기계·로봇 부문\n\nHD현대사이트솔루션 (구 현대제뉴인)\nHD건설기계\nHD현대로보틱스\n에너지 부문\n\nHD현대오일뱅크 (구 현대정유, 현대오일뱅크)\nH&L어드밴스드\nHD현대쉘베이스오일\nHD현대OCI\nHD현대일렉트릭\nHD현대플라스포\nHD현대에너지솔루션\n기타 서비스 부문\n\nHD현대중공업MOS\n\n이전 계열사\nHD현대코스모\n현대힘스\n현대중공업터보기계\n현대중공업파워시스템\n현대오일터미널\n현대종합상사\n현대기업금융\n현대선물 (현 SI증권)\n하이투자증권\n하이자산운용 (현 VI자산운용)\nHD현대미포\n\n스포츠단\n현대중공업스포츠 소속 스포츠단이다.\n\n울산 HD FC - K리그1 소속 프로축구단\n\n이전 스포츠단\n현대중공업 여자 농구단 → 현대산업개발 여자 농구단 → 청주 현대 하이페리온 - WKBL 소속 여자프로농구단\n현대미포돌고래 축구단\n현대삼호코끼리씨름단\n\n학교법인 현대학원\n현대중학교\n현대청운고등학교\n현대청운중학교\n현대공업고등학교\n현대외국인학교\n현대고등학교\n\n학교법인 울산공업학원\n울산대학교\n울산대학교병원\n울산과학대학교\n\n신용등급\n에이치디현대는 2025년 2월 무보증사채 신용등급이 A(긍정적)에서 A+(안정적)으로 상향조정되었다.\nHD현대오일뱅크, HD한국조선해양 등 주요 계열사들의 우수한 사업경쟁력과 임대료수익, 상표권수익을 통한 자체 수익기반 다변화로 안정성을 보이고 있다. HD현대, 신용등급 'A+'로 한 단계 상향\n\n같이 보기\n서울아산병원\n문화일보\n울산 HD FC",
+        "lang": "ko",
+        "wiki_title": "HD현대",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — HD Hyundai",
+        "url": "https://en.wikipedia.org/wiki/HD_Hyundai",
+        "published": "2026-12-15",
+        "fetched_at": "2026-12-20",
+        "text": "HD Hyundai Co., Ltd. (Korean: HD현대) is one of the largest South Korean conglomerates engaged in shipbuilding, heavy equipment, machinery, and the petroleum industry. \nHD Hyundai started its shipbuilding business in a small village in Ulsan, South Korea, in 1972 and grew into a global heavy industries company. It is a major supplier in the heavy industries and energy sector, ranging from shipbuilding and marine engineering to oil refining, petrochemicals, and smart energy management businesses.\nHD Hyundai rebranded its name of Hyundai Heavy Industries Group (HHI Group) to 'HD Hyundai' in 2022 to mark its 50th anniversary.\n\nBusinesses\nHD Hyundai operates three core businesses - shipbuilding, heavy equipment, and energy - through HD Korea Shipbuilding & Offshore Engineering, HD Hyundai XiteSolution, and HD Hyundai Oilbank. \nHD Korea Shipbuilding & Offshore Engineering is a sub-holding company that controls the group's shipbuilding companies, including HD Hyundai Heavy Industries, HD Hyundai Samho, and HD Hyundai Mipo. \nHD Hyundai XiteSolution is another sub-holding company that oversees heavy equipment business, having HD Hyundai Infracore and HD Hyundai Construction Equipment as subsidiaries. \nHD Hyundai Oilbank is one of the four major oil refiners in South Korea, along with SK Energy, GS Caltex, and S-Oil.\n\nMajor Affiliates\nThe subsidiaries of HD Hyundai Group are as follows:\n\nShipbuilding and Marine\nHD Korea Shipbuilding & Offshore Engineering (KSOE) (Shipbuilding sector)\nHD Hyundai Heavy Industries (HHI)\nHD Hyundai Samho (HSHI)\nHD Hyundai Marine Engine\nHD Hyundai Marine Solution\nHD Hyundai ENT\nAvikus\n\nMachinery and Robotics\nHD Hyundai XiteSolution\nHD Construction Equipment\nChinese Hydraulic Equipment Corporation\nHD Hyundai Robotics\nHD Hyundai Infracore (Develon)\n\nEnergy\nHD Korea Shipbuilding & Offshore Engineering (KSOE) (Energy sector)\nHD Hyundai Energy Solutions\nHD Hydrogen\nHD Hyundai Oilbank\nHD Hyundai Chemical\nHD Hyundai & Shell Base Oil\nHD Hyundai OCI\nHD Hyundai E&F\nHD Hyundai Electric\n\nOther sectors\nHD Hyundai Asia Holdings (a subsidiary of HD Korea Shipbuilding & Offshore Engineering)\n\n\"Make American Shipbuilding Great Again\" (MASGA)\nIn 2025, HD Hyundai announced the \"Make American Shipbuilding Great Again\" (MASGA) initiative, proposing $150 billion from South Korea's shipbuilding industry into the United States maritime industry. Implementation of the initiative has been described as contingent on changes to U.S. law, particularly restrictions related to the Jones Act, which restricts foreign participation in domestic shipbuilding and shipping. \nLegislative proposals including the Merchant Marine Allies Partnership Act, Ensuring Naval Readiness Act, and SHIPS for America Act, would permit expanded involvement and construction of U.S. naval vessels in allied countries. However as of August 2025, only the Merchant Marine Allies Partnership Act has progressed. Observers attribute the slow acceptance of  MASGA to opposition from American metalworker unions and security concerns related to weapons systems and naval vessels.\n\nCriticism and controversies\nHD Hyundai has been associated with a number of controversies related to environmental impacts and Indigenous land degradation.\nIn the 1970's, part of the Bikin Forest was sold to Hyundai by the Russian government. Pavel Sulyandziga, one of the primary Indigenous activists opposing the purchase, stated that following the company's arrival, four out of eight Udege groups ceased to exist. Indigenous activists coordinated with the Russian government to establish a protected national park in the area.\nAccording to a 2023 Greenpeace East Asia report, HD Hyundai has been the most widely used brand of heavy machinery in the Brazilian Amazon for illegal gold mining operations, including the territories of the Kayapo, Yanomami, and Munduruku people. The mining has been linked to mercury and sediment pollution. Reporting by Sumaúma with data provided by DataSUS, associated the pollution from mining to severe health impacts and death rates among the Yanomami, which contributed to a declaration of a state of emergency by Brazil.  \nIn 2023, Kayapó leader Doto Takak Ire and international campaigners with Greenpeace East Asia held a press conference on the issue. HD Hyundai subsequently stated that it would take actionable steps to prevent its equipment from being used in illegal mining. In 2024 however, Repórter Brazil reported that HD Hyundai machinery remains the most commonly used in illegal gold mining operations.\nHD Hyundai machinery was documented by Amnesty International Korea, Evidence Lab, and B'Tselem in 2025 as being used by Israeli forces in demolitions of Palestinian homes and businesses in the occupied Palestinian territories. The company denys knowledge despite photo and testimonial evidence. \n\nSport and Education Affiliates\n\nSport\nUlsan HD Football club\n\nEducation\n\nSee also\nUlsan HD Football Club\nHyundai and unions\n\nReferences\n\nExternal links\nOfficial website\nBusiness data for HD Hyundai:",
+        "lang": "en",
+        "wiki_title": "HD Hyundai",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Pohang fans in away end at Ulsan World Cup stadium.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Pohang_fans_in_away_end_at_Ulsan_World_Cup_stadium.jpg/1920px-Pohang_fans_in_away_end_at_Ulsan_World_Cup_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Pohang_fans_in_away_end_at_Ulsan_World_Cup_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Pohang_fans_in_away_end_at_Ulsan_World_Cup_stadium.jpg",
+        "width": 3024,
+        "height": 4032,
+        "license": "CC0",
+        "artist": "Haena96",
+        "caption": "Fans of Pohang Steelers cheer their team following an away defeat to Ulsan HD",
+        "id": "P1"
+      },
+      {
+        "file": "File:2012 Hyundai Porter 2 Hi-Super.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2012_Hyundai_Porter_2_Hi-Super.jpg/1920px-2012_Hyundai_Porter_2_Hi-Super.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/2012_Hyundai_Porter_2_Hi-Super.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:2012_Hyundai_Porter_2_Hi-Super.jpg",
+        "width": 5324,
+        "height": 3124,
+        "license": "CC0",
+        "artist": "Throwawayacc222",
+        "caption": "Front view of a blue Hyundai Porter II Hi-Super",
+        "id": "P2"
+      }
+    ],
+    "evidence": 0.642,
+    "ok": true,
+    "built_at": "2026-12-20T16:01:44Z"
+  }
+}
