@@ -35,8 +35,20 @@ def _ko_values(text: str) -> List[float]:
     return out
 
 
+_WORDS = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "eleven": 11,
+          "twelve": 12, "first": 1, "second": 2, "third": 3, "fourth": 4, "fifth": 5, "sixth": 6, "seventh": 7, "eighth": 8, "ninth": 9,
+          "tenth": 10, "twice": 2, "half": 0.5, "hundred": 100, "thousand": 1e3, "million": 1e6, "billion": 1e9, "trillion": 1e12}
+
+
 def _en_values(text: str) -> List[float]:
     out = []
+    low = text.lower()
+    for w, v in _WORDS.items():
+        if re.search(r"\b" + w + r"\b", low):
+            out.append(float(v))
+    # 'hundred million' 같은 조합
+    for m in re.finditer(r"\b(?:(a|one)\s+)?(hundred|thousand)\s+(thousand|million|billion|trillion)\b", low):
+        out.append(_WORDS[m.group(2)] * _WORDS[m.group(3)])
     for m in re.finditer(r"(\d[\d,]*(?:\.\d+)?)(?:\s*(thousand|million|billion|trillion|k|m|b)\b)?", text, re.I):
         v = float(m.group(1).replace(",", ""))
         out.append(v * _EN_UNIT.get((m.group(2) or "").lower(), 1))
@@ -71,7 +83,7 @@ def _prompt(title: str, summary: str, sentences: List[str]) -> str:
 규칙:
 - 문장 개수는 정확히 {len(sentences)}개. 합치거나 쪼개지 말고 번호 순서대로 1:1 번역.
 - 자막이므로 짧고 자연스러운 현대 영어. 문장당 가능하면 90자 이내.
-- 원문에 없는 사실·숫자·평가를 더하지 마라. 숫자·연도·퍼센트·순위는 원문과 같은 값으로(5080만 달러 = $50.8 million).
+- 원문에 없는 사실·숫자·평가를 더하지 마라. 숫자·연도·퍼센트·순위는 원문과 같은 값으로, 아라비아 숫자로 써라(5080만 달러 = $50.8 million, 1억 = 100 million, 1위 = No. 1 또는 1st; one/first 같은 낱말 금지).
 - 사람·회사·지명은 영어권에서 통용되는 표기(없으면 로마자). 한글 문자를 남기지 마라.
 - 제목은 영어 쇼츠 제목답게 70자 이내, 낚시·과장 금지. 끝에 #Shorts는 붙이지 마라.
 
