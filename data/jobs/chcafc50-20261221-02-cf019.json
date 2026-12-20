@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20261221-02-cf019",
   "channel": "도개",
-  "status": "SCRIPT_READY",
+  "status": "SCHEDULED",
   "created_at": "2026-12-20T16:02:54Z",
   "topic": {
     "title": "파리바게뜨",
@@ -57,6 +57,36 @@
       "status": "SCRIPT_READY",
       "at": "2026-12-20T16:03:30Z",
       "note": "대본·주장 검증 완료"
+    },
+    {
+      "status": "ASSETS_READY",
+      "at": "2026-12-20T16:06:27Z",
+      "note": "장면 자료 7개 확보"
+    },
+    {
+      "status": "RENDERING",
+      "at": "2026-12-20T16:06:27Z",
+      "note": "합성 시작"
+    },
+    {
+      "status": "QUALITY_CHECK",
+      "at": "2026-12-20T16:07:26Z",
+      "note": "합성 완료"
+    },
+    {
+      "status": "READY_TO_UPLOAD",
+      "at": "2026-12-20T16:07:30Z",
+      "note": "품질 검사 통과"
+    },
+    {
+      "status": "UPLOADING",
+      "at": "2026-12-20T16:07:52Z",
+      "note": "업로드 시작"
+    },
+    {
+      "status": "SCHEDULED",
+      "at": "2026-12-20T16:08:29Z",
+      "note": "예약공개 12-21 20:00"
     }
   ],
   "attempts": {},
@@ -636,20 +666,146 @@
       "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
     }
   ],
-  "assets": null,
-  "files": {},
-  "qc": null,
+  "assets": [
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Paris Baguette - November 2025 - Sarah Stierch 02.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Paris_Baguette_-_November_2025_-_Sarah_Stierch_02.jpg",
+          "license": "CC0",
+          "artist": "Missvain",
+          "caption": "Paris Baguette, Santa Rosa, California"
+        }
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "compare"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    }
+  ],
+  "files": {
+    "video": "/tmp/v2_work/chcafc50-20261221-02-cf019/out/video.mp4",
+    "thumbnail": "/tmp/v2_work/chcafc50-20261221-02-cf019/out/thumbnail_shorts.jpg",
+    "ass": "/tmp/v2_work/chcafc50-20261221-02-cf019/out/subtitles.ass",
+    "bgm": "simple.mp3",
+    "voice": "ko-KR-HyunsuMultilingualNeural"
+  },
+  "qc": {
+    "passed": true,
+    "failed": [],
+    "checks": [
+      {
+        "name": "claims_verified",
+        "ok": true,
+        "detail": "9개 중 미검증 0개"
+      },
+      {
+        "name": "photo_licenses",
+        "ok": true,
+        "detail": "사진 1장, 라이선스 기록 누락 0장"
+      },
+      {
+        "name": "not_duplicate",
+        "ok": true,
+        "detail": "최근 제목과 최대 유사도 0.20"
+      },
+      {
+        "name": "visual_fallbacks",
+        "ok": true,
+        "detail": "대체된 장면 0개"
+      },
+      {
+        "name": "playable",
+        "ok": true,
+        "detail": "57.6s"
+      },
+      {
+        "name": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "name": "duration",
+        "ok": true,
+        "detail": "57.6s (허용 8~75초)"
+      },
+      {
+        "name": "audio_stream",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "first_frame",
+        "ok": true,
+        "detail": "밝기 100/편차 55; 밝기 100/편차 55"
+      },
+      {
+        "name": "last_frame",
+        "ok": true,
+        "detail": "밝기 36/편차 25"
+      },
+      {
+        "name": "no_long_silence",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "audible",
+        "ok": true,
+        "detail": "평균 -17.9dB"
+      },
+      {
+        "name": "subtitle_sync",
+        "ok": true,
+        "detail": "자막 27개, 마지막 57.2s / 영상 57.6s"
+      }
+    ]
+  },
   "youtube": {
-    "video_id": null,
-    "scheduled_at": null,
-    "privacy": null
+    "video_id": "CNfZy3jo5xY",
+    "scheduled_at": "2026-12-21T20:00:00+09:00",
+    "privacy": "private"
   },
   "experiment": {
     "id": "도개-hook_pref-20261206",
     "variable": "hook_pref",
     "arm": "result_first"
   },
-  "updated_at": "2026-12-20T16:03:30Z",
+  "updated_at": "2026-12-20T16:08:29Z",
   "pack": {
     "topic": {
       "title": "파리바게뜨",
