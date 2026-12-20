@@ -688,7 +688,7 @@
     "variable": "hook_pref",
     "arm": "result_first"
   },
-  "updated_at": "2026-12-19T12:14:11Z",
+  "updated_at": "2026-12-20T23:33:49Z",
   "pack": {
     "topic": {
       "title": "인플레이션",
@@ -869,5 +869,22 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-12-18T16:14:33Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "The Paradox of Interest Rate Hikes",
+      "summary": "Interest rate hikes are not a universal solution for all price increases; their effectiveness depends on the cause and conditions.",
+      "sentences": [
+        "Raising interest rates does not guarantee lower prices.",
+        "Higher rates can reduce loans and lower demand.",
+        "But central banks struggle to control raw material and energy price hikes through rates.",
+        "Central banks set rates to stabilize prices, but overly sharp hikes can weaken the economy.",
+        "Therefore, the effect of rate hikes depends on whether inflation is driven by demand or supply.",
+        "Rate hikes are not a cure-all for every price increase; effectiveness varies by cause and conditions."
+      ]
+    }
   }
 }

@@ -772,7 +772,7 @@
     "variable": "hook_pref",
     "arm": "surprising_fact"
   },
-  "updated_at": "2026-12-20T12:22:20Z",
+  "updated_at": "2026-12-20T23:33:52Z",
   "pack": {
     "topic": {
       "title": "금호아시아나그룹",
@@ -883,5 +883,24 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-12-19T16:07:57Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Kumho Asiana Leaves Conglomerate List",
+      "summary": "Kumho Asiana exited the conglomerate group after selling assets and downsizing.",
+      "sentences": [
+        "Kumho Asiana left the conglomerate list after selling Asiana Airlines.",
+        "Right after the Asiana Airlines sale ended, the Fair Trade Commission excluded the group from the conglomerate list on February 27, 2025.",
+        "Previously, on December 8, 2020, it dissolved the Strategic Management Office, effectively declaring group dissolution.",
+        "Excessive M&A increased debt, forcing successive asset sales due to a liquidity crisis.",
+        "As Asiana Airlines and subsidiaries went to Korean Air, the group's central axis disappeared.",
+        "The only remaining key affiliates are Kumho Industrial and Kumho Construction.",
+        "Future growth depends on which businesses they develop.",
+        "Kumho Asiana exited the conglomerate group after selling assets and downsizing."
+      ]
+    }
   }
 }

@@ -769,7 +769,7 @@
     "variable": "length_bucket",
     "arm": "short"
   },
-  "updated_at": "2026-12-20T23:30:28Z",
+  "updated_at": "2026-12-20T23:33:16Z",
   "pack": {
     "topic": {
       "title": "제1차 석유 파동",
@@ -952,6 +952,19 @@
     "built_at": "2026-11-19T16:02:38Z"
   },
   "i18n": {
-    "done": {}
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "1973 First Oil Crisis: The 300% Surge",
+      "summary": "The embargo was lifted in March 1974, but high oil prices continued and left a long-term shock to the world economy.",
+      "sentences": [
+        "Oil prices surged 300 percent from 3 dollars to 12 dollars.",
+        "Immediately after the Yom Kippur War broke out in October 1973, Arab oil-producing countries imposed an embargo on countries supporting Israel.",
+        "The posted price rose 70 percent from 3.01 dollars to 5.12 dollars and then increased further to 11.65 dollars.",
+        "After peaking in production in 1970, U.S. import dependence surged to 83 percent, and it faced the shock head-on.",
+        "Although the embargo was lifted in March 1974, the high-price structure continued, leaving a long-term shock to the world economy."
+      ]
+    }
   }
 }

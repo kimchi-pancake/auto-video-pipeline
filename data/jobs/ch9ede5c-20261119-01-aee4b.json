@@ -899,7 +899,7 @@
     "variable": "length_bucket",
     "arm": "medium"
   },
-  "updated_at": "2026-12-20T23:30:17Z",
+  "updated_at": "2026-12-20T23:33:13Z",
   "pack": {
     "topic": {
       "title": "브레턴우즈 체제",
@@ -1008,6 +1008,20 @@
     "built_at": "2026-11-18T16:03:12Z"
   },
   "i18n": {
-    "done": {}
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Bretton Woods System: Growth and US Deficits",
+      "summary": "The system collapsed in 1973 when major countries floated exchange rates, ending the era of growth based on free trade.",
+      "sentences": [
+        "The world grew for 30 years under fixed exchange rates, but only the US ran deficits.",
+        "In 1944, 44 countries agreed to make the dollar the reserve currency and fix gold at $35 per ounce.",
+        "The expansion of free trade was a structural contradiction that increased US balance of payments deficits.",
+        "The dollar crisis surfaced in the late 1950s and intensified in the fall of 1960.",
+        "The dollar's value plummeted due to the Vietnam War and inflation, and on August 15, 1971, Nixon suspended gold convertibility.",
+        "The system collapsed in 1973 when major countries floated exchange rates, ending the era of growth based on free trade."
+      ]
+    }
   }
 }

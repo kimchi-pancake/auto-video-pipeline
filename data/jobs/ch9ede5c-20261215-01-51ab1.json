@@ -752,7 +752,7 @@
     "variable": "hook_pref",
     "arm": "result_first"
   },
-  "updated_at": "2026-12-15T13:58:11Z",
+  "updated_at": "2026-12-20T23:33:28Z",
   "pack": {
     "topic": {
       "title": "닉슨 쇼크",
@@ -812,5 +812,22 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-12-14T16:05:23Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Nixon Shock: The Dollar's Privilege and Collapse",
+      "summary": "The Bretton Woods system effectively collapsed, shifting to floating exchange rates in 1973, making the dollar fiat currency.",
+      "sentences": [
+        "Printing a $100 bill costs a few cents, but foreigners must sell $100 worth of goods to get one.",
+        "France called it America's \"exorbitant privilege,\" criticizing the unfairness of the dollar system.",
+        "In 1966, foreign central banks held $14 billion while U.S. gold reserves were only $13.2 billion.",
+        "Actual redeemable gold was just $3.2 billion; as trust in dollars wavered, France and Switzerland demanded gold withdrawals.",
+        "On August 15, 1971, Nixon announced the suspension of gold convertibility, wage and price freezes, and a 10% import surcharge.",
+        "The Bretton Woods system effectively collapsed, transitioning to floating exchange rates in 1973 and turning the dollar into fiat currency."
+      ]
+    }
   }
 }

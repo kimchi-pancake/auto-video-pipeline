@@ -715,7 +715,7 @@
     "variable": "length_bucket",
     "arm": "medium"
   },
-  "updated_at": "2026-12-20T23:30:36Z",
+  "updated_at": "2026-12-20T23:33:19Z",
   "pack": {
     "topic": {
       "title": "짐바브웨의 초인플레이션",
@@ -862,6 +862,19 @@
     "built_at": "2026-11-20T16:02:50Z"
   },
   "i18n": {
-    "done": {}
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Zimbabwe: From Top War Contributor to Hyperinflation",
+      "summary": "Structural inequality and institutional failure collapsed a resource-rich nation's currency.",
+      "sentences": [
+        "No. 1 per-capita war contributor in colonial times, then hyperinflation after independence.",
+        "The 1930 Land Apportionment Act limited Black land ownership and concentrated most of the country in a white minority.",
+        "After independence, 1990s economic decline, land reform chaos, and money printing to cover deficits combined.",
+        "Eventually it abandoned its own currency and allowed foreign currencies like the dollar, bringing back growth.",
+        "Structural inequality and institutional failure collapsed a resource-rich nation's currency."
+      ]
+    }
   }
 }

@@ -657,7 +657,7 @@
     "variable": "length_bucket",
     "arm": "short"
   },
-  "updated_at": "2026-11-21T19:18:33Z",
+  "updated_at": "2026-12-20T23:33:59Z",
   "pack": {
     "topic": {
       "title": "측우기",
@@ -740,5 +740,22 @@
     "evidence": 0.608,
     "ok": true,
     "built_at": "2026-11-18T16:01:28Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "The Rain Gauge Was Not Invented by Jang Yeong-sil Alone",
+      "summary": "A 46-centimeter-high rain gauge stand prevented splashing, becoming the world's first unified rain gauge 200 years ahead of Europe.",
+      "sentences": [
+        "The rain gauge was not invented by Jang Yeong-sil alone.",
+        "Check records of joint invention in the Annals of King Sejong.",
+        "In 1441, concerned about drought, Munjong placed a copper cylinder in the palace to measure rainwater.",
+        "King Sejong ordered Jang Yeong-sil to produce standardized iron rain gauges at the Gwansanggam.",
+        "In 1442, rain gauges measuring 32 centimeters long and 15 centimeters in diameter were distributed to local offices nationwide and institutionalized.",
+        "The 46-centimeter-high rain gauge stand prevented splashing, becoming the world's first unified rain gauge 200 years ahead of Europe."
+      ]
+    }
   }
 }

@@ -573,7 +573,7 @@
     "variable": "hook_pref",
     "arm": "result_first"
   },
-  "updated_at": "2026-12-17T13:09:41Z",
+  "updated_at": "2026-12-20T23:33:37Z",
   "pack": {
     "topic": {
       "title": "SWIFT",
@@ -633,5 +633,21 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-12-16T16:05:33Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Swift Governance: Activity Is Power",
+      "summary": "Of the 25 board members, non-Western banks including Bank of China and United Overseas Bank are also included.",
+      "sentences": [
+        "The board chairman is JPMorgan and the vice chairman is Lloyds Bank.",
+        "It is not based on membership fees or equity ratios.",
+        "Voting rights are adjusted every three years based on transaction activity.",
+        "The banks that use it the most have the strongest voice.",
+        "Of the 25 board members, non-Western banks including Bank of China and United Overseas Bank are also included."
+      ]
+    }
   }
 }
