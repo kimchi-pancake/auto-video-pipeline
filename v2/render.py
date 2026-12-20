@@ -118,5 +118,14 @@ def render(job: Dict, profile: ChannelProfile, work: Path, assets: List[Dict]) -
     except Exception as e:  # noqa: BLE001
         logger.warning("썸네일 생성 실패(업로드는 가능): %s", e)
     shutil.copy2(ass, out_dir / "subtitles.ass")
+    # 영어 자막용 문장별 타이밍(문장 수가 대본과 다르면 저장하지 않는다 → 영어 자막은 생략)
+    cues = None
+    try:
+        from v2 import i18n
+        entries = i18n.parse_srt(srt)
+        if len(entries) == len(i18n.sentences_of(job)):
+            cues = [[round(a, 3), round(b, 3)] for a, b, _ in entries]
+    except Exception as e:  # noqa: BLE001
+        logger.warning("자막 타이밍 저장 실패(영어 자막 생략): %s", e)
     return {"video": str(video_path), "thumbnail": str(thumb) if thumb else None, "ass": str(out_dir / "subtitles.ass"),
-            "bgm": bgm, "voice": profile.voice}
+            "bgm": bgm, "voice": profile.voice, "cues": cues}

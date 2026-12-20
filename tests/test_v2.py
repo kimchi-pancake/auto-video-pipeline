@@ -223,3 +223,12 @@ def test_attempt_order_strongest_first(monkeypatch):
         ("OR", "google/gemma-4-31b-it:free"),
         ("OR", "google/gemma-4-26b-a4b-it:free"),
     ]
+
+
+def test_i18n_number_check_and_srt():
+    from v2 import i18n
+    assert i18n.check_numbers("세계은행이 5080만 달러를 거부했다", "The World Bank refused $50.8 million") is None
+    assert i18n.check_numbers("세계 7위가 됐다", "It ranked 7th in the world") is None
+    assert i18n.check_numbers("세계 7위가 됐다", "It became number one") is not None
+    srt = i18n.build_srt([[0.0, 2.5], [2.5, 5.0]], ["Hello there.", "Second line."])
+    assert "00:00:02,500 --> 00:00:05,000" in srt

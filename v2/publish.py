@@ -123,6 +123,42 @@ def build_description(job: Dict) -> str:
     return "\n".join(lines)[:4900]
 
 
+def add_english(yt, store: JobStore, job: Dict) -> None:
+    """영어 자막 트랙 + 영어 제목·설명(localizations)을 올린다. 실패해도 영상 업로드는 막지 않는다(job['i18n']['done']로 재시도)."""
+    from googleapiclient.http import MediaInMemoryUpload
+    from v2 import i18n
+    vid = job["youtube"].get("video_id")
+    if not vid:
+        return
+    done = job.setdefault("i18n", {}).setdefault("done", {})
+    if done.get("captions") and done.get("localized"):
+        return
+    en = i18n.ensure_english(job)
+    if not en:
+        store.save(job)
+        return
+    try:
+        if not done.get("localized"):
+            cur = yt.videos().list(part="snippet,localizations", id=vid).execute()["items"][0]
+            sn = cur["snippet"]
+            loc = cur.get("localizations") or {}
+            loc["en"] = {"title": f"{en['title']} #Shorts"[:100], "description": i18n.build_description_en(job, en)}
+            body_sn = {"title": sn["title"], "categoryId": sn["categoryId"], "defaultLanguage": sn.get("defaultLanguage") or "ko",
+                       "description": sn.get("description", ""), "tags": sn.get("tags", [])}
+            yt.videos().update(part="snippet,localizations", body={"id": vid, "snippet": body_sn, "localizations": loc}).execute()
+            done["localized"] = True
+        cues = (job.get("files") or {}).get("cues")
+        if not done.get("captions") and cues and len(cues) == len(en["sentences"]):
+            srt = i18n.build_srt(cues, en["sentences"])
+            media = MediaInMemoryUpload(srt.encode("utf-8"), mimetype="application/octet-stream", resumable=False)
+            yt.captions().insert(part="snippet", body={"snippet": {"videoId": vid, "language": "en", "name": "English", "isDraft": False}},
+                                 media_body=media).execute()
+            done["captions"] = True
+    except HttpError as e:
+        logger.warning("영어 자막/번역 업로드 실패(영상은 정상): %s", str(e)[:300])
+    store.save(job)
+
+
 def upload_job(store: JobStore, job: Dict, profile: ChannelProfile) -> Dict:
     cfg_v2 = load_v2_config()
     if job["status"] not in ("READY_TO_UPLOAD", "UPLOADING", "RETRY_WAIT"):
@@ -152,6 +188,11 @@ def upload_job(store: JobStore, job: Dict, profile: ChannelProfile) -> Dict:
         store.save(job)
         if not wait_processed(yt, vid):
             return store.fail(job, "upload", "service_transient", "처리 완료 대기 시간 초과")
+
+        try:
+            add_english(yt, store, job)
+        except Exception as e:  # noqa: BLE001
+            logger.warning("영어 자막 단계 예외(무시): %s", e)
 
         if cfg_v2["publish_mode"] == "scheduled":
             slot = next_free_slot(store, job["channel"])

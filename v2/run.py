@@ -155,6 +155,29 @@ def stage_publish(store: JobStore, profiles: List[ChannelProfile], only: Optiona
     return out
 
 
+def stage_english(store: JobStore, profiles: List[ChannelProfile], only: Optional[str] = None) -> None:
+    """이미 올라간 영상(예약·공개)에 영어 제목·설명(+타이밍이 있으면 자막)을 붙인다. 영상당 약 450 유닛이라 한 번에 12편까지만."""
+    n = 0
+    for job in store.list():
+        if n >= 12:
+            break
+        if job.get("status") not in ("SCHEDULED", "PUBLISHED") or not job["youtube"].get("video_id"):
+            continue
+        done = (job.get("i18n") or {}).get("done") or {}
+        if done.get("localized") and (done.get("captions") or not (job.get("files") or {}).get("cues")):
+            continue
+        prof = _profile_for(profiles, job)
+        if not prof or (only and prof.name != only):
+            continue
+        try:
+            yt = publish._service(prof.credentials_file)
+            publish.add_english(yt, store, job)
+            n += 1
+            logger.info("영어 처리: %s %s", job["id"], (job.get("i18n") or {}).get("done"))
+        except Exception as e:  # noqa: BLE001
+            logger.warning("영어 처리 실패: %s %s", job["id"], e)
+
+
 def _notify_uploaded(job: Dict) -> None:
     vid = job["youtube"].get("video_id")
     url = f"https://youtu.be/{vid}" if vid else ""
@@ -193,7 +216,7 @@ def status(store: JobStore) -> None:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("stage", choices=["plan", "produce", "publish", "assemble", "measure", "all", "status", "approve"])
+    ap.add_argument("stage", choices=["plan", "produce", "publish", "assemble", "measure", "all", "status", "approve", "english"])
     ap.add_argument("job_id", nargs="?")
     ap.add_argument("--channel")
     ap.add_argument("--store")
@@ -214,6 +237,9 @@ def main(argv=None) -> int:
         prof = _profile_for(profiles, job)
         j = publish.approve(store, a.job_id, prof)
         notify_discord(f"✅ [{j['channel']}] 승인 → 예약공개 {j['youtube']['scheduled_at'][5:16]} — {j['script']['title']}")
+        return 0
+    if a.stage == "english":
+        stage_english(store, profiles, a.channel)
         return 0
     if a.stage in ("plan", "all"):
         stage_plan(store, profiles, a.channel)
