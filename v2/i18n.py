@@ -24,14 +24,33 @@ _KO_UNIT = {"만": 1e4, "억": 1e8, "조": 1e12}
 _EN_UNIT = {"thousand": 1e3, "million": 1e6, "billion": 1e9, "trillion": 1e12, "k": 1e3, "m": 1e6, "b": 1e9}
 
 
-def _ko_values(text: str) -> List[float]:
+_KO_RUN = re.compile(r"\d[\d,]*(?:\.\d+)?\s*[조억만천백]?(?:\s*(?:\d[\d,]*(?:\.\d+)?\s*)?[조억만천백])*")
+_KO_TOK = re.compile(r"(\d[\d,]*(?:\.\d+)?)?\s*([조억만천백])?")
+_UV = {"조": 1e12, "억": 1e8, "만": 1e4, "천": 1e3, "백": 1e2}
+
+
+def ko_numbers(text: str) -> List[float]:
+    """'1억 4천만' → 140000000, '5080만' → 50800000, '300' → 300. 월(10월)은 날짜라 제외."""
     out = []
-    for m in re.finditer(r"(\d[\d,]*(?:\.\d+)?)\s*([만억조])?", text):
-        v = float(m.group(1).replace(",", ""))
-        out.append(v * _KO_UNIT.get(m.group(2) or "", 1))
-        if m.group(2) and m.group(2) in "만억조":
-            # '5080만' → 5080만=50,800,000 이지만 영어는 50.8 million 으로 쓴다(같은 값). 또 '억 5천만' 같은 복합은 값 자체를 비교하지 않는다.
-            out.append(v)
+    for m in _KO_RUN.finditer(text):
+        run = m.group(0)
+        if text[m.end():m.end() + 1] == "월":
+            continue
+        total = block = 0.0
+        for t in _KO_TOK.finditer(run):
+            num, unit = t.group(1), t.group(2)
+            if not num and not unit:
+                continue
+            n = float(num.replace(",", "")) if num else None
+            if unit is None:
+                total += n
+            elif unit in "천백":
+                block += (n if n is not None else 1) * _UV[unit]
+            else:
+                total += ((block + n) if n is not None else (block or 1)) * _UV[unit]
+                block = 0.0
+        total += block
+        out.append(total)
     return out
 
 
@@ -63,11 +82,9 @@ def _has(values: List[float], target: float) -> bool:
 def check_numbers(ko: str, en: str) -> Optional[str]:
     """한국어에 있는 숫자는 영어에도 같은 값으로 있어야 한다(순위·연도·퍼센트·금액)."""
     en_vals = _en_values(en)
-    for m in re.finditer(r"(\d[\d,]*(?:\.\d+)?)\s*([만억조])?", ko):
-        base = float(m.group(1).replace(",", ""))
-        val = base * _KO_UNIT.get(m.group(2) or "", 1)
-        if not (_has(en_vals, val) or _has(en_vals, base)):
-            return f"숫자 {m.group(0).strip()} 가 영어에 없음"
+    for val in ko_numbers(ko):
+        if not _has(en_vals, val):
+            return f"숫자 {val:g} 가 영어에 없음"
     return None
 
 
