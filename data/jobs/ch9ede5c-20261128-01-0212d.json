@@ -624,7 +624,7 @@
     "variable": "length_bucket",
     "arm": "short"
   },
-  "updated_at": "2026-12-02T02:37:36Z",
+  "updated_at": "2026-12-20T23:23:30Z",
   "pack": {
     "topic": {
       "title": "양적 완화",
@@ -684,5 +684,21 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-11-27T16:08:58Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Quantitative Easing and Asset Prices",
+      "summary": "Whether quantitative easing redistributes wealth or reduces its effectiveness may depend on the scale of policy and exit strategies.",
+      "sentences": [
+        "What if stimulus only makes the rich richer?",
+        "When central banks buy government bonds and mortgage-backed securities, financial asset prices rise.",
+        "When asset prices rise, households holding more stocks gain more.",
+        "Households with fewer assets may only bear the burden of inflation.",
+        "Whether quantitative easing redistributes wealth or reduces its effectiveness may depend on the scale of policy and exit strategies."
+      ]
+    }
   }
 }

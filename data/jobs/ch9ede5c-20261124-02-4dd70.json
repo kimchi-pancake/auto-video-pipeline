@@ -669,7 +669,7 @@
     "variable": "length_bucket",
     "arm": "short"
   },
-  "updated_at": "2026-11-27T21:19:59Z",
+  "updated_at": "2026-12-20T23:23:11Z",
   "pack": {
     "topic": {
       "title": "스무트-홀리 관세법",
@@ -802,5 +802,8 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-11-23T16:05:32Z"
+  },
+  "i18n": {
+    "done": {}
   }
 }

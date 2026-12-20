@@ -859,7 +859,7 @@
     "variable": "length_bucket",
     "arm": "medium"
   },
-  "updated_at": "2026-12-03T07:27:19Z",
+  "updated_at": "2026-12-20T23:23:33Z",
   "pack": {
     "topic": {
       "title": "네덜란드병",
@@ -956,5 +956,22 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-11-28T16:04:33Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Dutch Disease: The Paradox of Resource Booms",
+      "summary": "Job shifts and real purchasing power changes hidden behind resource booms, with structural responses determining success or failure.",
+      "sentences": [
+        "Wages rise but only service jobs remain while factory jobs disappear.",
+        "After the Groningen gas field was discovered in the Netherlands in 1959, the country suffered severe recession in the 1960s and 1970s as currency value rose.",
+        "The resource boom works through the resource movement effect, which draws labor into the resource sector, and the spending effect, which increases demand for services and weakens manufacturing as income rises.",
+        "Nigeria's cocoa and peanut farming declined with 1970s oil exports, and living standards fell by half when oil prices dropped in the 1980s.",
+        "The response is to save revenues in a sovereign wealth fund to slow the spending effect and protect manufacturing competitiveness through education and infrastructure.",
+        "Job shifts and real purchasing power changes hidden behind resource booms, with structural responses determining success or failure."
+      ]
+    }
   }
 }

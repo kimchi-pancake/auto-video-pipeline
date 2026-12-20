@@ -902,7 +902,7 @@
     "variable": "length_bucket",
     "arm": "medium"
   },
-  "updated_at": "2026-11-28T20:07:33Z",
+  "updated_at": "2026-12-20T23:23:14Z",
   "pack": {
     "topic": {
       "title": "경제 제재",
@@ -975,5 +975,23 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-11-24T16:09:19Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "The Truth About Sanctions: Only 4% Effective",
+      "summary": "Sanctions are the only tool between words and war, but their real effectiveness is just 4%.",
+      "sentences": [
+        "Sanctions success rate of 34%?",
+        "Reassessment showed it was 4%.",
+        "Professor Robert Pape reviewed 40 successful cases and found only 5 were actually effective.",
+        "Regime change is the goal in 39% of sanctions, but it's hard to prove sanctions alone caused it.",
+        "UN sanctions cut target countries' growth by 2.3-3.5% annually, while US-only sanctions reduce it by only 0.5-0.9%.",
+        "Smart sanctions also achieve goals only 22% of the time, with clear limits.",
+        "Sanctions are the only tool between words and war, but actual effectiveness is just 4%."
+      ]
+    }
   }
 }

@@ -669,7 +669,7 @@
     "variable": "length_bucket",
     "arm": "short"
   },
-  "updated_at": "2026-11-29T20:34:19Z",
+  "updated_at": "2026-12-20T23:23:21Z",
   "pack": {
     "topic": {
       "title": "2008년 세계 금융 위기",
@@ -850,5 +850,8 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-11-25T16:05:05Z"
+  },
+  "i18n": {
+    "done": {}
   }
 }

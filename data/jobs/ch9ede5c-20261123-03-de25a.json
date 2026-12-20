@@ -744,7 +744,7 @@
     "variable": "length_bucket",
     "arm": "medium"
   },
-  "updated_at": "2026-11-26T21:35:39Z",
+  "updated_at": "2026-12-20T23:23:04Z",
   "pack": {
     "topic": {
       "title": "TSMC",
@@ -841,5 +841,22 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-11-22T16:07:53Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "TSMC: A National Project",
+      "summary": "Thanks to this structure, TSMC secured a 60% global foundry market share and an exclusive position with 530 customers.",
+      "sentences": [
+        "TSMC was not a private company from the start.",
+        "It was a national project by the Taiwanese government.",
+        "In 1986, Representative Li Kuo-ting of the Executive Yuan gave Morris Chang a blank check to build the chip industry.",
+        "Texas Instruments and Intel declined, while Philips acquired a 27.5% stake for $58 million.",
+        "The Taiwanese government provided 48% of the startup capital, and wealthy families covered the rest at the government's request.",
+        "This structure allowed TSMC to gain a 60% global foundry market share and an exclusive position with 530 customers."
+      ]
+    }
   }
 }
