@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261222-02-dddc8",
   "channel": "웃짬",
-  "status": "SCRIPT_READY",
+  "status": "SCHEDULED",
   "created_at": "2026-12-21T16:08:10Z",
   "topic": {
     "title": "외환 보유액",
@@ -55,6 +55,36 @@
       "status": "SCRIPT_READY",
       "at": "2026-12-21T16:08:44Z",
       "note": "대본·주장 검증 완료"
+    },
+    {
+      "status": "ASSETS_READY",
+      "at": "2026-12-21T16:10:02Z",
+      "note": "장면 자료 5개 확보"
+    },
+    {
+      "status": "RENDERING",
+      "at": "2026-12-21T16:10:02Z",
+      "note": "합성 시작"
+    },
+    {
+      "status": "QUALITY_CHECK",
+      "at": "2026-12-21T16:10:42Z",
+      "note": "합성 완료"
+    },
+    {
+      "status": "READY_TO_UPLOAD",
+      "at": "2026-12-21T16:10:45Z",
+      "note": "품질 검사 통과"
+    },
+    {
+      "status": "UPLOADING",
+      "at": "2026-12-21T16:11:31Z",
+      "note": "업로드 시작"
+    },
+    {
+      "status": "SCHEDULED",
+      "at": "2026-12-21T16:12:37Z",
+      "note": "예약공개 12-22 20:00"
     }
   ],
   "attempts": {},
@@ -479,20 +509,149 @@
       "note": "출처 본문에서 인용 확인"
     }
   ],
-  "assets": null,
-  "files": {},
-  "qc": null,
+  "assets": [
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "compare"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    }
+  ],
+  "files": {
+    "video": "/tmp/v2_work/ch9ede5c-20261222-02-dddc8/out/video.mp4",
+    "thumbnail": "/tmp/v2_work/ch9ede5c-20261222-02-dddc8/out/thumbnail_shorts.jpg",
+    "ass": "/tmp/v2_work/ch9ede5c-20261222-02-dddc8/out/subtitles.ass",
+    "bgm": "ambient_piano.mp3",
+    "voice": "ko-KR-HyunsuMultilingualNeural",
+    "cues": [
+      [
+        0.0,
+        5.568
+      ],
+      [
+        5.568,
+        15.624
+      ],
+      [
+        15.624,
+        23.184
+      ],
+      [
+        23.184,
+        30.672
+      ],
+      [
+        30.672,
+        39.864
+      ]
+    ]
+  },
+  "qc": {
+    "passed": true,
+    "failed": [],
+    "checks": [
+      {
+        "name": "claims_verified",
+        "ok": true,
+        "detail": "5개 중 미검증 0개"
+      },
+      {
+        "name": "photo_licenses",
+        "ok": true,
+        "detail": "사진 0장, 라이선스 기록 누락 0장"
+      },
+      {
+        "name": "not_duplicate",
+        "ok": true,
+        "detail": "최근 제목과 최대 유사도 0.00"
+      },
+      {
+        "name": "visual_fallbacks",
+        "ok": true,
+        "detail": "대체된 장면 0개"
+      },
+      {
+        "name": "playable",
+        "ok": true,
+        "detail": "40.4s"
+      },
+      {
+        "name": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "name": "duration",
+        "ok": true,
+        "detail": "40.4s (허용 8~75초)"
+      },
+      {
+        "name": "audio_stream",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "first_frame",
+        "ok": true,
+        "detail": "밝기 27/편차 19; 밝기 29/편차 25"
+      },
+      {
+        "name": "last_frame",
+        "ok": true,
+        "detail": "밝기 28/편차 25"
+      },
+      {
+        "name": "no_long_silence",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "audible",
+        "ok": true,
+        "detail": "평균 -18.1dB"
+      },
+      {
+        "name": "subtitle_sync",
+        "ok": true,
+        "detail": "자막 21개, 마지막 39.9s / 영상 40.4s"
+      }
+    ]
+  },
   "youtube": {
-    "video_id": null,
-    "scheduled_at": null,
-    "privacy": null
+    "video_id": "WivIz8iptmw",
+    "scheduled_at": "2026-12-22T20:00:00+09:00",
+    "privacy": "private"
   },
   "experiment": {
     "id": "웃짬-visual_style-20261221",
     "variable": "visual_style",
     "arm": "photo_heavy"
   },
-  "updated_at": "2026-12-21T16:08:44Z",
+  "updated_at": "2026-12-21T16:12:37Z",
   "pack": {
     "topic": {
       "title": "외환 보유액",
@@ -552,5 +711,21 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-12-21T16:08:10Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "The Real Cost of Quasi-Fiscal Reserves",
+      "summary": "While large foreign exchange reserves help in crises, they come with opportunity costs and real losses from holding them.",
+      "sentences": [
+        "Accumulating more foreign exchange reserves can lead to negative real returns.",
+        "Quasi-fiscal cost is the actual loss when inflation-driven loss of purchasing power exceeds interest earned on holding foreign exchange.",
+        "Foreign exchange reserves are held in reserve currencies like the US dollar or euro, often invested in US Treasuries.",
+        "As reserves grow, even small interest income can be outweighed by losses in real value from inflation.",
+        "Ultimately, large foreign exchange reserves help in crises but come at the price of opportunity costs and real losses to maintain them."
+      ]
+    }
   }
 }
