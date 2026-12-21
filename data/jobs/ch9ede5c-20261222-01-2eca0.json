@@ -1,0 +1,426 @@
+{
+  "id": "ch9ede5c-20261222-01-2eca0",
+  "channel": "웃짬",
+  "status": "NEEDS_REVIEW",
+  "created_at": "2026-12-21T16:04:09Z",
+  "topic": {
+    "title": "바이마르 공화국의 초인플레이션",
+    "wiki_title": "바이마르 공화국의 초인플레이션",
+    "category": "물가금리",
+    "source": "seed",
+    "angle": "누가 이득을 보고 누가 손해를 봤나",
+    "score": 0.651,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 0.647,
+      "evidence": 0.6,
+      "performance": 0.643,
+      "stimulus": 0.65,
+      "explore": 0.304
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 0.65 · 근거 0.60 · 성과prior 0.64(n=3) · 탐색 0.30 · 자극 0.65",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.707,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.647,
+        "evidence": 1.0,
+        "performance": 0.643,
+        "stimulus": 0.65,
+        "explore": 0.304
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.65 · 근거 1.00 · 성과prior 0.64(n=3) · 탐색 0.30 · 자극 0.65"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-21T16:04:09Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-21T16:04:09Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-21T16:04:27Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "NEEDS_REVIEW",
+      "at": "2026-12-21T16:08:08Z",
+      "note": "script: LLMValidationError: JSON 응답을 얻지 못했습니다: 장면 4: steps 항목 2~4개, 각 18자 이내"
+    }
+  ],
+  "attempts": {
+    "script": 1
+  },
+  "error": {
+    "stage": "script",
+    "class": "content_quality",
+    "message": "LLMValidationError: JSON 응답을 얻지 못했습니다: 장면 4: steps 항목 2~4개, 각 18자 이내",
+    "at": "2026-12-21T16:08:08Z"
+  },
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "comparison",
+      "first_line": "전후 독일과 프랑스는 돈을 조달하는 방식이 정반대였습니다.",
+      "screen_text": "독일은 빚, 프랑스는 세금",
+      "title": "전쟁 비용 조달, 독일과 프랑스의 다른 선택",
+      "promise": "전후 독일과 프랑스의 재정 선택이 초인플레이션에 미친 영향을 비교 설명합니다.",
+      "evidence_quote": "프랑스와 달리 독일 황제 빌헬름 2세와 독일 의회는 만장일치로 차입금으로 전쟁 자금을 전액 조달하기로 결정했었다.",
+      "eval": {
+        "score": 0.9625,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 0.5,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.93,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "comparison",
+        "first_line": "전후 독일과 프랑스는 돈을 조달하는 방식이 정반대였습니다.",
+        "screen_text": "독일은 빚, 프랑스는 세금",
+        "title": "전쟁 비용 조달, 독일과 프랑스의 다른 선택",
+        "promise": "전후 독일과 프랑스의 재정 선택이 초인플레이션에 미친 영향을 비교 설명합니다.",
+        "evidence_quote": "프랑스와 달리 독일 황제 빌헬름 2세와 독일 의회는 만장일치로 차입금으로 전쟁 자금을 전액 조달하기로 결정했었다.",
+        "eval": {
+          "score": 0.9625,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "생활비 지수가 반년 만에 거의 17배 올랐습니다.",
+        "screen_text": "생활비 17배 상승",
+        "title": "반년 만에 생활비가 17배 올랐던 해",
+        "promise": "물가 지수 변화로 본 초인플레이션의 속도와 배상금 문제를 설명합니다.",
+        "evidence_quote": "생활비 지수는 1922년 6월에 41이었고 12월에 685로 거의 17배 증가했으며",
+        "eval": {
+          "score": 0.9079,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "1달러가 421조 마르크가 되기까지 2년이 걸렸습니다.",
+        "screen_text": "1달러 421조 마르크",
+        "title": "1달러가 421조 마르크가 되기까지",
+        "promise": "환율 붕괴의 전개 과정과 정부 대응, 통화 개혁의 배경을 설명합니다.",
+        "evidence_quote": "1923년 11월까지 1달러는 4,210,500,000,000 파피에르마르크의 가치가 있었다.",
+        "eval": {
+          "score": 0.9038,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.88,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "지폐가 휴지조각이 될 때, 빚진 자는 웃고 빚을 받으려는 자는 울었습니다.",
+        "screen_text": "빚진 자의 승리",
+        "title": "초인플레이션 때 누가 이기고 누가 졌나",
+        "promise": "물가 폭등 과정에서 채무자와 채권자, 생산자와 저축자의 손익 구조를 가려냅니다.",
+        "evidence_quote": "초인플레이션을 빨리 끝내기 위한 재평가법을 선택하거나 거리의 정치 및 폭력적인 소동을 허용하는 방법을 선택할 수 있었다. 독일 정부는 채권자와 채무자의 이익이 공정하고 균형이 맞아야 한다고 구체적으로 주장했다.",
+        "eval": {
+          "score": 0.8751,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "빚을 갚으려 돈을 찍을수록 빚은 더 쉬워졌습니다.",
+        "screen_text": "갚을수록 가벼운 빚",
+        "title": "빚을 갚으려 찍은 돈이 빚을 없앴던 이유",
+        "promise": "초인플레이션이 채무자와 채권자에게 각각 어떤 결과를 가져왔는지 분석합니다.",
+        "evidence_quote": "부채 문제는 그것을 뒷받침할 경제적 자원 없이 화폐를 찍어내기만 하며 악화되었다.",
+        "eval": {
+          "score": 0.85,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "빵 한 덩어리 가격이 1년 만에 2000억 배 올랐습니다.",
+        "screen_text": "빵값 2000억 배",
+        "title": "빵 한 덩이가 2000억 배 올랐던 독일 이야기",
+        "promise": "바이마르 공화국 초인플레이션의 원인과 승자·패자를 설명합니다.",
+        "evidence_quote": "1922년 말에 약 160마르크에 달하는 베를린 빵 한 덩이는 1923년 말까지 200,000,000,000마르크였다.",
+        "eval": {
+          "score": 0.8215,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": null,
+  "claims": [],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-visual_style-20261221",
+    "variable": "visual_style",
+    "arm": "photo_heavy"
+  },
+  "updated_at": "2026-12-21T16:08:08Z",
+  "pack": {
+    "topic": {
+      "title": "바이마르 공화국의 초인플레이션",
+      "wiki_title": "바이마르 공화국의 초인플레이션",
+      "category": "물가금리",
+      "source": "seed",
+      "angle": "누가 이득을 보고 누가 손해를 봤나",
+      "score": 0.651,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.647,
+        "evidence": 0.6,
+        "performance": 0.643,
+        "stimulus": 0.65,
+        "explore": 0.304
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.65 · 근거 0.60 · 성과prior 0.64(n=3) · 탐색 0.30 · 자극 0.65",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.707,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 0.647,
+          "evidence": 1.0,
+          "performance": 0.643,
+          "stimulus": 0.65,
+          "explore": 0.304
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 0.65 · 근거 1.00 · 성과prior 0.64(n=3) · 탐색 0.30 · 자극 0.65"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 바이마르 공화국의 초인플레이션",
+        "url": "https://ko.wikipedia.org/wiki/%EB%B0%94%EC%9D%B4%EB%A7%88%EB%A5%B4_%EA%B3%B5%ED%99%94%EA%B5%AD%EC%9D%98_%EC%B4%88%EC%9D%B8%ED%94%8C%EB%A0%88%EC%9D%B4%EC%85%98",
+        "published": "2026-12-18",
+        "fetched_at": "2026-12-21",
+        "text": "바이마르 공화국의 초인플레이션(영어: Hyperinflation in the Weimar Republic)은 1921년과 1923년 사이에 있던 초인플레이션이다.\n\n배경\n진행 중이었던 1차 세계 대전의 막대한 비용을 지불하기 위해 독일은 전쟁이 발발했을 때 금본위제(화폐를 금으로 바꾸는 것)를 중단했었다. 전쟁 비용을 지불하기 위해 최초의 소득세를 부과한 프랑스와 달리 독일 황제 빌헬름 2세와 독일 의회는 만장일치로 차입금으로 전쟁 자금을 전액 조달하기로 결정했었다.\n정부는 전쟁에서 승리하고 패배한 협상국 국가들에게 전쟁 배상금을 부과함으로써 빚을 갚을 수 있을 것이라고 믿었다. 이는 1870년 프로이센-프랑스 전쟁 후 독일이 프랑스에 승리한 후 프랑스에게 요청한 배상금과 유사한 서부와 동부의 자원이 풍부한 산업 영역을 병합하고 독일에 현금 지불을 부과함으로써 이루어졌었다.\n따라서 미국 달러에 대한 마르크의 환율은 달러당 4.2에서 7.9로 꾸준히 평가절하되어 극심한 전후 인플레이션에 대한 조짐이었다.\n이 생각은 독일이 전쟁에서 패전하며 무산되었고, 이로 인해 새로 들어선 바이마르 공화국 정부는 감당할 수 없는 막대한 전쟁 배상금에 안장되어 총 1320억 금 마르크(미화 330억 달러)가 되었지만 나중에 계획에 따라 1120억 마르크(미화 263억 달러)로 수정되었다. 부채 문제는 그것을 뒷받침할 경제적 자원 없이 화폐를 찍어내기만 하며 악화되었다.\n1919년 말까지 미국 달러를 사는 데 48 마르크가 필요하여 배상에 대한 베르사유 조약의 요구가 마르크화의 가치 하락을 더욱 가속화했다.\n그 후 마르크화는 1921년 전반기에 1달러당 약 90마르크로 그나마 비교적으로 안정적이었다. 전쟁 주요 전투는 대부분 서부전선에 있던 프랑스와 벨기에에서 이루어졌기 때문에 독일은 대부분의 산업 기반 시설이 손상되지 않은 채 전쟁에서 빠져나와 유럽 대륙에서 지배적인 경제 세력이 될 수 있는 더 나은 위치에 있게 되었었다. 독일이 배상금을 지불하도록 강요하는 경제 제재를 부과하기 위한 협상국의 최후 통첩 이후 첫 번째 배상금 지불은 1921년 6월에 이루어졌다. 그리고 달러당 약 330마르크까지 가치가 하락한 마르크화는 점점 더 급속하게 평가 절하되는 시대의 시작을 알렸다.\n총 배상금이 1,320억 마르크였으나 독일은 당시 500억 마르크만 지불해야 했었다. 금 마르크의 폐지 이후 배상금이 급격히 하락하는 파피에르마르크가 아니라 경화로 갚아야 했기 때문이었다.\n1921년 8월부터 독일은 어떤 가격에도 파피에르마르크로 외화를 사기 시작했지만, 이는 마르크 가치의 붕괴 속도를 증가시켰을 뿐 이는 배상위원회가 요구한 외화를 사기 위해 점점 더 많은 마르크가 필요하다는 것을 의미했었다.\n1922년 전반기에 마크는 달러당 약 320마르크에서 안정되었고, 국제보상회의가 열리고 있었다. 하나는 1922년 6월에 미국 투자 은행가인 J. P. 모건 주니어가 조직했다. 허나 보상 회의는 실행 가능한 해결책을 제시하지 못했고 인플레이션은 초인플레이션으로 발전했으며 1922년 12월에는 미국 달러당 7,400마르크까지 떨어졌다. 생활비 지수는 1922년 6월에 41이었고 12월에 685로 거의 17배 증가했으며 1922년 가을, 바이마르 공화국은 배상금을 지불할 수 없음을 깨닫게되었다.\n독일은 전쟁 배상금을 지불하기 위해 사용했던 전략은 외화를 사기 위해 지폐를 대량 인쇄하여 배상금을 지불하는 데 사용했지만이 전략은 파피에르마크의 인플레이션을 크게 악화 시키기만 했다. 마르크화는 1922년 가을까지 사실상 가치가 없었기 때문에 독일이 파피에르마크를 사용하여 외환이나 금을 사는 것은 불가능했다. 1922년 말 독일이 프랑스에 배상금을 제때 지불하지 못하자 프랑스군과 벨기에군은 1923년 1월 독일의 주요 산업 지역인 루르를 점령했다.\n독일 정부의 대응은 루르에 소극적인 저항 정책을 명령하는 것이었다. 노동자들은 침략자들에게 어떤 식으로든 도움이 되지 않는 행동을 하지 말라는 지시를 받으며 이것은 사실상 점령에 항의하기 위한 총파업에 해당했지만, 파업 노동자들은 여전히 재정적 지원을 받아야 했고, 정부는 더 많은 지폐를 인쇄하여 이 노동자들에게 급여를 지급할 수 밖에 없었으며 독일은 곧 초인플레이션을 더욱 악화시켰다.\n\n초인플레이션\n1922년 말에 약 160마르크에 달하는 베를린 빵 한 덩이는 1923년 말까지 200,000,000,000마르크였다.\n\n1923년 11월까지 1달러는 4,210,500,000,000 파피에르마르크의 가치가 있었다.\n\n안정화\n\n초인플레이션 위기는 저명한 경제학자와 정치가로 하여금 독일 통화를 안정시킬 수단을 찾게 만들었다. 1923년 8월, 경제학자 카를 헬퍼리히(Karl Helfferich)는 호밀 곡물의 시장 가격에 연동된 모기지 채권으로 뒷받침되는 새로운 통화 렌텐마르크를 발행을 제안했으나 이 계획은 종이 표식으로 표시되는 호밀 가격이 크게 변동하기 때문에 거부되었다.\n한스 루터(Hans Luther) 재무 장관은 호밀을 금으로 대체하는 계획을 제안했고 금 시장 가격에 연동된 채권으로 뒷받침되는 렌텐마르크 발행으로 이어졌다. 금 채권은 금 1kg당 2,790금 마르크의 비율로 인덱싱되었으며, 이는 전쟁 전 금 마르크와 동일했다. 렌텐마르크는 금으로 상환할 수 없었지만 금 채권에만 연동되었다. 이 계획은 1923년 10월 13일부터 15일까지의 통화 개혁 법령으로 채택되었었다. 새로운 은행인 Rentenbank가 새로 설립된 독일 재무장관 한스 루터에 의해 설립되고 관리되었다.\n1923년 11월 12일 얄마르 샤흐트가 재무 장관이 되었을 때 독일 중앙 은행(Reichsbank)은 더 이상 정부 재무부 지폐를 할인할 수 없었다.\n상거래어음의 할인이 허용되고 렌텐마르크의 금액이 확대되었지만 현 상거래 및 정부 거래에 맞게 문제를 엄격하게 통제했다. Rentenbank는 정부와 렌텐마르크를 빌릴 수 없는 투기자들에 대한 신용을 거부했었다. Rentenmarks는 법정화폐가 아니었기 때문이다.\n1923년 11월 16일, 제국 은행에서 발행한 무가치한 종이 상표를 대체하기 위해 새로운 렌텐마르크가 도입되었다. 가격에서 12개의 0이 삭제되었으며 새 통화로 인용된 가격은 안정적으로 유지되었다.\n1923년 11월 20일 제국 은행 총재인 루돌프 하벤슈타인이 사망하자 샤흐트가 그를 대신해 임명되었다. 1923년 11월 30일까지 500,000,000개의 렌텐마르크가 유통되었고, 1924년 1월 1일에는 1,000,000,000개, 1924년 7월에는 1,800,000,000 렌텐마르크로 증가했다. 한편, 오래된 파피에르마르크는 계속 유통되었다. 총 파피에르마크는 1924년 7월에 1.26조(1,200,000,000,000,000,000,000)로 증가했으며 Rentenmarks에서 전환 가치의 3분의 1로 가치가 계속 하락했다.\n1924년 8월 30일, 화폐법은 1조 마르크 지폐를 렌텐마르크와 동일한 가치를 지닌 새로운 라이히스마르크로 교환하는 것을 허용했다. 1924년까지 1달러는 4.2 렌텐마르크에 교환되었다.\n\n재평가\n\n결국 일부 부채는 초인플레이션 이전에 종이 표시로 표시된 부채 가치의 치명적인 감소에 대해 부분적으로 채권자에게 보상하기 위해 복원되었다. 1925년의 법령은 일부 모기지를 새로운 통화로 액면가의 25%로 복원했으며, 최소 5년 동안 보유된 경우 기존 지폐 가치의 25,000,000,000배였다. 마찬가지로 일부 국채는 액면가의 2.5%로 복원되어 배상금이 지급된 후 지급되었다.\n모기지 부채는 국채보다 훨씬 높은 비율로 회복되었다. 여전히 황폐한 경제에서 일부 부채의 회복과 효과적인 과세 재개는 기업의 파산의 물결을 촉발했다.\n초인플레이션 안정화의 중요한 이슈 중 하나는 재평가이다. 이 용어는 일반적으로 다른 통화에 대한 한 국가 통화의 환율 인상을 나타낸다. 또한 인플레이션으로 인해 평가절하된 통화 가치의 회복, 재평가를 의미할 수도 있다. 독일 정부는 초인플레이션을 빨리 끝내기 위한 재평가법을 선택하거나 거리의 정치 및 폭력적인 소동을 허용하는 방법을 선택할 수 있었다. 정부는 채권자와 채무자의 이익이 공정하고 균형이 맞아야 한다고 구체적으로 주장했다. 생활기준 물가지수와 주가지수 모두 관련성이 있다고 판단되지 않았다.\n환산관계의 계산은 도매물가지수 뿐만 아니라 달러지수로도 상당히 판단되었다. 독일 정부는 원칙적으로 달러지수와 도매물가지수가 인플레이션과 초인플레이션 기간에 걸쳐 대략적인 실질물가수준을 나타낼 것이라는 시장지향적 논리를 따랐다. 또한 금 마르크의 가치를 얻기 위해 환율과 미국 달러에 대한 재평가가 이루어졌다.\n마지막으로, 1925년 7월 16일자 모기지 및 기타 청구권의 재평가에 관한 법률(Gesetz über die Aufwertung von Hypotheken und anderen Ansprüchen 또는 Aufwertungsgesetze)에는 1918년 1월 1일부터 기간 동안 파피에르마르크와 금 마르크의 비율만 포함되었다. ~ 1923년 11월 30일 및 다음 날 따라서 급팽창하는 인플레이션은 명목 가치 원칙으로 인식되었던 \"한 표는 한 표의 가치가 있다\"는 원칙의 종말을 초래했다.\n이 법은 독일 대법원(Reichsgericht)에서 이의를 제기했지만, 1925년 11월 4일 제5상원은 독일인의 권리와 의무 장전(109조, 134조)에 따라 이 법이 합헌이라고 판결했다. , 헌법 152조 및 153조\n\n분석\n1920년대 초 바이마르 공화국의 초인플레이션은 역사상 최초의 또는 가장 심각한 인플레이션 사례가 아니었다. 그러나 이 사건은 가장 학구적인 경제학 분석과 논쟁의 대상이 되어왔다. 초인플레이션과 관련된 많은 극적이고 특이한 경제적 행동이 처음 체계적으로 문서화됨에 따라 상당한 관심을 끌었다. 물가와 이자율의 기하급수적 증가, 통화의 재지정, 현금에서 고정 자산으로의 소비자 이동, 산업의 급속한 확장 등이 일어났다.\n당시 독일의 화폐 경제학은 초인플레이션이 분석되는 방식을 규정한 차탈리즘과 독일 역사학파의 영향을 크게 받았다.\n존 메이너드 케인스는 경제적 결과(Economic Consequences of the Peace)에서 상황을 다음과 같이 설명했다. \"유럽 통화 시스템의 인플레이션은 엄청난 수준으로 진행되었다. 다양한 호전적인 정부는 대출이나 세금을 담보할 수 없거나 너무 소심하거나 근시안적이다. 그들이 필요로 하는 자원에는 저울에 대한 메모가 인쇄되어 있다.\"\n배상금은 1920년부터 1923년까지 독일 적자의 약 3분의 1을 차지했었다. 독일 정부는 초인플레이션의 주요 원인 중 하나로 언급했다. 인용된 다른 원인으로는 은행가와 투기꾼(특히 외국인)이 있다. 초인플레이션은 1923년 11월에 정점에 이르렀다. 그러나 새로운 통화 렌텐마르크가 도입되면서 종료되었고 새로운 통화를 만들기 위해 은행은 마르크를 정크 딜러에게 톤 단위로 넘겼다.\n기업은 지속적인 운영에 필수적이라고 식별한 정보 시스템의 요소에 집중함으로써 위기에 대응했다. 처음에 초점은 판매 및 조달 계약 조정, 재무 보고 수정, 내부 보고에서 더 많은 비금전적 정보 사용에 있었다. 인플레이션의 지속적인 가속화와 함께 인적 자원은 가장 중요한 기업 기능, 특히 노동 보수와 관련된 기능에 재배치되었고 기업 회계 시스템의 일부가 파손되었다는 증거가 있지만 혁신도 있었다.\n\n여파와 유산\n초인플레이션 이후 독일 통화 정책은 유럽 국가 부채 위기에 영향을 미친 건전한 통화 유지에 대한 핵심 관심사를 유지해 왔다. 한 연구에 따르면 많은 독일인들은 바이마르 공화국의 초인플레이션을 대공황과 연결하여 두 개의 개별 사건을 급격한 물가 상승과 대량 실업을 모두 포함하는 하나의 큰 경제 위기로 보고 있다.\n과도하게 부풀려진 무가치한 지폐는 해외에서 널리 수집되었다. Los Angeles Times는 1924년에 폐기된 화폐 중 독일에 존재하는 것보다 미국에 더 많이 퍼졌다고 추정했다.\n\n원인\n\n엄청난 물가 상승의 원인은 그것을 살아온 사람들에게는 불명확하고 예측할 수 없는 것처럼 보였지만 돌이켜보면 비교적 단순했다. 베르사유 조약은 독일에 금이나 외화로만 지불할 수 있는 막대한 부채를 부과했고 금이 고갈되자 독일 정부는 독일 화폐로 외화를 사려고 했다. 외화로 지불하는 대가로 독일 통화를 판매하는 것과 동일하지만 시장에서 마르크의 공급이 증가하면 마르크의 가치가 급격히 하락하여 더 많은 외화를 구매하는 데 필요한 마크 수가 크게 증가했다.\n그로 인해 독일 상품 가격이 급격히 상승하여 독일 정부 운영 비용이 증가했다. 독일 정부는 계속 하락하는 독일 통화로 세금을 납부해야 하기 때문에 세금 인상으로 자금을 조달할 수 없었고, 적자는 채권 발행과 단순히 더 많은 돈을 창출하는 방법을 조합하여 충당했으며, 시장에서 독일 마르크 표시 금융 자산의 공급을 늘리고 통화 가격을 더욱 낮췄다. 독일 사람들은 자신의 화폐 가치가 급격히 떨어지고 있음을 깨달았을 때 빠르게 사용하려고 했다. 그 증가된 통화 속도는 그 어느 때보다 빠른 가격 인상을 초래하여 악순환을 만들었었다.\n정부와 은행에는 두 가지 수용할 수 없는 대안이 있었다. 인플레이션을 멈추면 즉각적인 파산, 실업, 파업, 굶주림, 폭력, 시민 질서 붕괴, 봉기, 심지어 혁명까지 일어날 것이\n",
+        "lang": "ko",
+        "wiki_title": "바이마르 공화국의 초인플레이션",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Hyperinflation in the Weimar Republic",
+        "url": "https://en.wikipedia.org/wiki/Hyperinflation_in_the_Weimar_Republic",
+        "published": "2026-12-21",
+        "fetched_at": "2026-12-21",
+        "text": "Hyperinflation affected the German Papiermark, the currency of the Weimar Republic, between 1921 and 1923, primarily in 1923. The German currency had seen significant inflation during the First World War due to the way in which the German government funded its war effort through borrowing, with debts of 156 billion marks by 1918. This national debt was substantially increased by 50 billion marks of reparations payable in cash and in-kind (e.g., with coal and timber) under the May 1921 London Schedule of Payments agreed after the Treaty of Versailles.\nThis inflation continued into the post-war period, particularly when in August 1921 the German central bank began buying hard cash with paper currency at any price, which they claimed was to pay reparations in hard cash, though little in the way of cash reparations payments were made until 1924. The currency stabilised in early 1922, but then hyperinflation took off: the exchange value of the mark fell from 320 marks per dollar in mid-1922 to 7,400 marks per US dollar by December 1922. This hyperinflation continued into 1923, and by November 1923, one US dollar was worth 4,210,500,000,000 marks. Various measures were introduced by German authorities to address this, including a new currency called the Rentenmark, backed by mortgage bonds, later itself replaced by the Reichsmark, and the blocking of the national bank from printing further paper currency.\nBy 1924 the currency had stabilised and German reparations payments began again under the Dawes Plan. As the catastrophic fall in the value of the mark had effectively wiped out debts owed, some debts (e.g. mortgages) were revalued so that the lenders could recoup some of their money.\nHyperinflation caused considerable internal political instability in the country. Historians and economists are divided on the causes of this hyperinflation, particularly the extent to which it was caused by reparations payments.\n\nBackground\n\nInflation during the First World War\nTo pay for the large costs of the First World War, Germany suspended the gold standard (the convertibility of its currency to gold) when the war broke out in 1914. Unlike France, which imposed its first income tax to pay for the war, German Emperor Wilhelm II and the Reichstag decided unanimously to fund the war entirely by borrowing rather than risk angering the public with new taxes.\nThis decision was based on the assumption that Germany would easily win the war, allowing it to impose war reparations on the defeated Allies. This was to be done by annexing resource-rich industrial territory in the west and east and imposing cash payments to Germany, similar to the French indemnity that followed German victory over France in 1870. However, the exchange rate of the mark against the US dollar steadily devalued from 4.2 to 7.9 marks per dollar between 1914 and 1918, a preliminary warning of the extreme postwar inflation.\nThis strategy failed as Germany lost the war, which left the new Weimar Republic saddled with massive war debts that it could not afford: the national debt stood at 156 billion marks in 1918. The debt problem was exacerbated by the new government being forced to print money without any economic resources to back it.\nJohn Maynard Keynes characterised the inflationary policies of various wartime governments in his 1919 book The Economic Consequences of the Peace as follows:\n\nThe inflationism of the currency systems of Europe has proceeded to extraordinary lengths. The various belligerent Governments, unable, or too timid or too short-sighted to secure from loans or taxes the resources they required, have printed notes for the balance.\n\nInflation immediately after the First World War\nThe value of the German currency continued to fall in the immediate aftermath of the war. By late 1919, the German government had signed the Treaty of Versailles, which included an agreement to pay substantial reparations to the Allied powers both in hard cash and in in-kind shipments of goods such as coal and timber. By then, 48 paper marks were required to buy a US dollar. In May 1921 the amount to be paid by Germany was fixed at 132 billion gold marks under the London Schedule of Payments of payments which set quarterly deadlines for payments. Of this, 50 billion gold marks was listed in A and B bonds payable under the quarterly deadlines in the schedule; the remaining sum, about 82 billion gold marks, was listed as C bonds that were somewhat hypothetical and not payable under the schedule but instead left to an undefined future date, with the Germans being informed that they realistically would not have to pay them.\nThe German currency was relatively stable at about 90 marks per dollar during the first half of 1921. Because the Western Front of the war had been mostly fought in France and Belgium, Germany came out of the war with most of its industrial infrastructure intact, leaving it in a better place economically than neighbouring France and Belgium.\nThe first payment of one billion gold marks was made when it came due in June 1921. At this point, customs posts in the west of Germany were occupied by Allied officials, so that the schedule of payments could be enforced. However, following the first payment the Allied officials were withdrawn from everywhere but Düsseldorf, and whilst some payments in kind continued, only small cash payments were subsequently made for the remainder of 1921–22.\n\nFrom August 1921, the president of the Reichsbank, Rudolf Havenstein, began a strategy of buying foreign currency with marks at any price, without any regard for inflation, and it only increased the speed of the collapse in value of the mark. German officials claimed this was in order to make cash payments owed to the Allies using foreign currency. British and French experts stated that this was in an effort to ruin the German currency and, as well as escaping the need for budgetary reform, avoid paying reparations altogether, a claim supported by Reich Chancellery records showing that delaying the currency and budgetary reform that could have addressed hyperinflation was seen as advantageous. Whilst ruinous to the economy and politically destabilising, hyperinflation had advantageous aspects for the German government as, although the war reparations were not listed in paper currency, domestic debts owed from the war were listed, meaning that inflation greatly reduced this debt relative to revenues.\n",
+        "lang": "en",
+        "wiki_title": "Hyperinflation in the Weimar Republic",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Germaninflation.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Germaninflation.jpg/1920px-Germaninflation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Germaninflation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Germaninflation.jpg",
+        "width": 3304,
+        "height": 2824,
+        "license": "Public domain",
+        "artist": "scanned by User:Nickpo",
+        "caption": "Postage stamps of Weimar Germany, hyperinflation of early 1920s",
+        "id": "P1"
+      },
+      {
+        "file": "File:DAN-28a-Danzig-500MIL Mark (1923).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/DAN-28a-Danzig-500MIL_Mark_%281923%29.jpg/1920px-DAN-28a-Danzig-500MIL_Mark_%281923%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/DAN-28a-Danzig-500MIL_Mark_%281923%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:DAN-28a-Danzig-500MIL_Mark_(1923).jpg",
+        "width": 4962,
+        "height": 5693,
+        "license": "Public domain",
+        "artist": "National Museum of American History",
+        "caption": "DAN-28a-Danzig-500MIL Mark (1923)",
+        "id": "P2"
+      },
+      {
+        "file": "File:Notgeld fritz quant 10 millionen mark.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Notgeld_fritz_quant_10_millionen_mark.jpg/1920px-Notgeld_fritz_quant_10_millionen_mark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Notgeld_fritz_quant_10_millionen_mark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Notgeld_fritz_quant_10_millionen_mark.jpg",
+        "width": 4665,
+        "height": 4561,
+        "license": "Public domain",
+        "artist": "Issued by the City of Trier, designed by Fritz Quant, reproduced from an original banknote by Palauenc05",
+        "caption": "\"Notgeld\" banknote (emergency money): Ten Million Mark from Trier, Germany (1923), designed by Fritz Quant (signed: F/Q), view of Trier after a copperplate prin",
+        "id": "P3"
+      },
+      {
+        "file": "File:GER-110-Reichsbanknote-500 Million Mark (1923).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/GER-110-Reichsbanknote-500_Million_Mark_%281923%29.jpg/1920px-GER-110-Reichsbanknote-500_Million_Mark_%281923%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/GER-110-Reichsbanknote-500_Million_Mark_%281923%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:GER-110-Reichsbanknote-500_Million_Mark_(1923).jpg",
+        "width": 5244,
+        "height": 3024,
+        "license": "Public domain",
+        "artist": "Reichsbankdirektorium Berlin",
+        "caption": "German Papiermark of the Weimar Republic, post World War I hyperinflation era (1921–24).",
+        "id": "P4"
+      },
+      {
+        "file": "File:GER-137-Reichsbanknote-10 Trillion Mark (1924).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/GER-137-Reichsbanknote-10_Trillion_Mark_%281924%29.jpg/1920px-GER-137-Reichsbanknote-10_Trillion_Mark_%281924%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/GER-137-Reichsbanknote-10_Trillion_Mark_%281924%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:GER-137-Reichsbanknote-10_Trillion_Mark_(1924).jpg",
+        "width": 4682,
+        "height": 4921,
+        "license": "Public domain",
+        "artist": "Reichsbankdirektorium Berlin",
+        "caption": "German Papiermark of the Weimar Republic, post World War I hyperinflation era (1921–24).",
+        "id": "P5"
+      },
+      {
+        "file": "File:In a Berlin Bank LCCN2014716642.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/In_a_Berlin_Bank_LCCN2014716642.jpg/1920px-In_a_Berlin_Bank_LCCN2014716642.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/In_a_Berlin_Bank_LCCN2014716642.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:In_a_Berlin_Bank_LCCN2014716642.jpg",
+        "width": 5085,
+        "height": 3647,
+        "license": "Public domain",
+        "artist": "Bain News Service, publisher",
+        "caption": "Title: In a Berlin Bank Abstract/medium: 1 negative : glass ; 5 x 7 in. or smaller.",
+        "id": "P6"
+      },
+      {
+        "file": "File:Essen hundert millionen 1923.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Essen_hundert_millionen_1923.jpg/1920px-Essen_hundert_millionen_1923.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Essen_hundert_millionen_1923.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Essen_hundert_millionen_1923.jpg",
+        "width": 3831,
+        "height": 4607,
+        "license": "Public domain",
+        "artist": "Issued by the City of Essen, reproduced by Palauenc05 from an original banknote.",
+        "caption": "\"Notgeld\" banknote: 100 million Mark (100 000 000), Essen (1923), size: 95 mm x 160 mm.",
+        "id": "P7"
+      },
+      {
+        "file": "File:1923 Events Collage V 1.0.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/1923_Events_Collage_V_1.0.jpg/1920px-1923_Events_Collage_V_1.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/1923_Events_Collage_V_1.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:1923_Events_Collage_V_1.0.jpg",
+        "width": 4096,
+        "height": 3701,
+        "license": "CC0",
+        "artist": "From a variety of images credited above.",
+        "caption": "Clockwise: 1923 Great Kantō earthquake Second Italo-Senussi War Population exchange between Greece and Turkey Beer Hall Putsch Occupation of the Ruhr 1938 Yello",
+        "id": "P8"
+      },
+      {
+        "file": "File:Duitse bankbiljetten uit 1923, toen er een enorme inflatie was in Duitsland, SFA001013613.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Duitse_bankbiljetten_uit_1923%2C_toen_er_een_enorme_inflatie_was_in_Duitsland%2C_SFA001013613.jpg/1920px-Duitse_bankbiljetten_uit_1923%2C_toen_er_een_enorme_inflatie_was_in_Duitsland%2C_SFA001013613.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Duitse_bankbiljetten_uit_1923%2C_toen_er_een_enorme_inflatie_was_in_Duitsland%2C_SFA001013613.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Duitse_bankbiljetten_uit_1923,_toen_er_een_enorme_inflatie_was_in_Duitsland,_SFA001013613.jpg",
+        "width": 2918,
+        "height": 2088,
+        "license": "Public domain",
+        "artist": "Unknown authorUnknown author",
+        "caption": "Omschrijving: Duitse bankbiljetten uit 1923, toen er een enorme inflatie was in Duitsland.",
+        "id": "P9"
+      },
+      {
+        "file": "File:IMGHyperinflation Arbeitslosigkeit.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/IMGHyperinflation_Arbeitslosigkeit.jpg/1920px-IMGHyperinflation_Arbeitslosigkeit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/IMGHyperinflation_Arbeitslosigkeit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:IMGHyperinflation_Arbeitslosigkeit.jpg",
+        "width": 3000,
+        "height": 4000,
+        "license": "CC0",
+        "artist": "Mitumial",
+        "caption": "Privates Denkmal zur Erinnerung der Massenarbeitslosigkeit infolge der Hyperinflation 1923",
+        "id": "P10"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-21T16:04:09Z"
+  }
+}

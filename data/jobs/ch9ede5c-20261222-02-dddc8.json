@@ -1,0 +1,556 @@
+{
+  "id": "ch9ede5c-20261222-02-dddc8",
+  "channel": "웃짬",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-21T16:08:10Z",
+  "topic": {
+    "title": "외환 보유액",
+    "wiki_title": "외환 보유액",
+    "category": "환율달러",
+    "source": "seed",
+    "angle": "왜 같은 실수가 반복되나",
+    "score": 0.9974,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 3.86,
+      "stimulus": 0.35,
+      "explore": 0.257
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 3.86(n=5) · 탐색 0.26 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 1.0534,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 3.86,
+        "stimulus": 0.35,
+        "explore": 0.257
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 3.86(n=5) · 탐색 0.26 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-21T16:08:10Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-21T16:08:10Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-21T16:08:30Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-21T16:08:44Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "contrary_result",
+      "first_line": "외환 보유액을 많이 쌓을수록 실질 수익률이 마이너스가 될 수 있습니다.",
+      "screen_text": "준재정적 비용의 실체",
+      "title": "외환 보유액, 쌓으면 쌓일수록 손해인가?",
+      "promise": "외환 보유액 유지에 따른 기회비용과 인플레이션으로 인한 실질 손실 원리를 설명합니다.",
+      "evidence_quote": "실질적으로는 '준재정적 비용'으로 알려진 마이너스 수익률을 초래할 수 있다.",
+      "eval": {
+        "score": 0.9335,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 0.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.93,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "contrary_result",
+        "first_line": "외환 보유액을 많이 쌓을수록 실질 수익률이 마이너스가 될 수 있습니다.",
+        "screen_text": "준재정적 비용의 실체",
+        "title": "외환 보유액, 쌓으면 쌓일수록 손해인가?",
+        "promise": "외환 보유액 유지에 따른 기회비용과 인플레이션으로 인한 실질 손실 원리를 설명합니다.",
+        "evidence_quote": "실질적으로는 '준재정적 비용'으로 알려진 마이너스 수익률을 초래할 수 있다.",
+        "eval": {
+          "score": 0.9335,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "1970년대 이후 외환 보유액은 줄어들어야 하는데 오히려 급증했습니다.",
+        "screen_text": "보유액 증가의 역설",
+        "title": "변동환율제에도 외환 보유액이 계속 늘어난 이유",
+        "promise": "브레튼우즈 체제 종료 후 외환 보유액이 증가한 배경과 이유를 설명합니다.",
+        "evidence_quote": "1970년대 초 브레튼우즈 체제가 종식된 후 많은 국가들이 변동환율제를 채택했다. 이론적으로 이러한 환율 제도 하에서는 외환보유액이 필요하지 않으므로 외환보유액은 감소할 것으로 예상되었다. 그러나 실제로는 정반대의 현상이 나타나 외환보유액은 강한 증가 추세를 보였다.",
+        "eval": {
+          "score": 0.9296,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "외환 보유액이 많은 나라일수록 오히려 손실을 입을 수 있습니다.",
+        "screen_text": "보유액 손실의 역설",
+        "title": "외환 보유액이 많으면 항상 좋은 걸까?",
+        "promise": "외환 보유액이 가치가 떨어질 때 발생하는 손실과 그 구조를 설명합니다.",
+        "evidence_quote": "The central bank may, however, profit from a depreciation of the foreign currency or incur a loss on its appreciation.",
+        "eval": {
+          "score": 0.9024,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.88,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "외환 보유액을 운용할 때 기준 통화국과 보유 국가 중 누가 더 유리할까요?",
+        "screen_text": "기준 통화국의 이득",
+        "title": "외환 보유액, 누가 이익을 보고 누가 손해를 보나?",
+        "promise": "외환 보유액 운용 시 기준 통화국과 보유 국가의 손익 구조를 비교 설명합니다.",
+        "evidence_quote": "Under perfect capital mobility, the change in reserves is a temporary measure, since the fixed exchange rate attaches the domestic monetary policy to that of the country of the base currency.",
+        "eval": {
+          "score": 0.8818,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.98,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "변동환율제에서는 외환 보유액이 필요 없지만, 고정환율제에서는 필수적입니다.",
+        "screen_text": "환율 제도에 따른 차이",
+        "title": "고정환율제와 변동환율제, 외환 보유액 차이가 있는 이유",
+        "promise": "환율 제도에 따라 외환 보유액이 왜 필요하거나 불필요한지 설명합니다.",
+        "evidence_quote": "In a pure flexible exchange rate regime or floating exchange rate regime, the central bank does not intervene in the exchange rate dynamics; hence the exchange rate is determined by the market. Theoretically, in this case reserves are not necessary.",
+        "eval": {
+          "score": 0.7622,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "외환 보유액에는 단순히 달러만 있는 것이 아닙니다.",
+        "screen_text": "숨은 준비 자산들",
+        "title": "외환 보유액에 숨겨진 금과 SDR의 정체",
+        "promise": "외환 보유액에 포함되는 금, 특별인출권(SDR) 등 구성 자산을 설명합니다.",
+        "evidence_quote": "외환보유액은 외화, 해외 은행 예금, 해외 국채, 단기 및 장기 해외 정부 증권, 금 보유고, 특별인출권(SDR), 국제통화기금(IMF) 준비금 등을 포함한다.",
+        "eval": {
+          "score": 0.3649,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "준재정적 비용의 실체",
+    "target_seconds": 30,
+    "category": "환율달러",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "외환 보유액을 많이 쌓을수록 실질 수익률이 마이너스가 될 수 있습니다.",
+        "visual": {
+          "type": "stat",
+          "big": "마이너스 수익률",
+          "small": "실질 수익률이 마이너스일 수 있는 구조를 설명합니다."
+        },
+        "claims": [
+          {
+            "text": "외환 보유액을 많이 쌓을수록 실질 수익률이 마이너스가 될 수 있습니다.",
+            "kind": "interpretation",
+            "source": "S1",
+            "quote": "실질적으로는 '준재정적 비용'으로 알려진 마이너스 수익률을 초래할 수 있습니다."
+          }
+        ]
+      },
+      {
+        "narration": "준재정적 비용이란 외환을 들고 있을 때 얻는 이자보다 물가 상승으로 줄어드는 구매력이 더 클 때 생기는 실제 손실입니다.",
+        "visual": {
+          "type": "steps",
+          "title": "준재정적 비용 구조",
+          "items": [
+            "이자 수익 발생",
+            "인플레이션으로 구매력 하락",
+            "실질 수익률 마이너스"
+          ]
+        },
+        "claims": [
+          {
+            "text": "준재정적 비용은 이자 수익보다 인플레이션으로 인한 구매력 하락이 더 클 때 생기는 손실입니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "명목화폐의 구매력은 인플레이션으로 인한 평가절하 때문에 지속적으로 감소합니다.",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      },
+      {
+        "narration": "외환 보유액은 달러나 유로 같은 준비 통화로 갖고 있으며, 미국 국채 등에 투자되는 경우가 많습니다.",
+        "visual": {
+          "type": "text",
+          "headline": "준비 통화로 보유",
+          "small": "달러, 유로, 엔화 등이 준비 통화로 사용됩니다."
+        },
+        "claims": [
+          {
+            "text": "외환 보유액은 달러, 유로, 엔화 같은 준비 통화로 갖고 있으며 미국 국채로 보유된 적이 많습니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "정부의 자산으로 달러, 유로, 엔화 등이 준비 통화로서 사용된다. 특히 미국 국채로 보유된 적이 많다."
+          }
+        ]
+      },
+      {
+        "narration": "보유액이 많아지면 이자 수익이 작더라도 물가 상승으로 실질 가치가 더 많이 줄어들 수 있습니다.",
+        "visual": {
+          "type": "compare",
+          "title": "이자 수익과 물가 상승",
+          "a": {
+            "label": "이자 수익",
+            "value": 0
+          },
+          "b": {
+            "label": "물가 상승 영향",
+            "value": 1
+          },
+          "unit": "상대 크기"
+        },
+        "claims": [
+          {
+            "text": "이자 수익보다 인플레이션으로 인한 구매력 감소가 더 클 수 있습니다.",
+            "kind": "interpretation",
+            "source": "S1",
+            "quote": "이는 같은 기간 동안 인플레이션으로 인해 해당 통화의 구매력이 감소하는 것보다 적을 수 있어, 실질적으로는 '준재정적 비용'으로 알려진 마이너스 수익률을 초래할 수 있습니다."
+          }
+        ]
+      },
+      {
+        "narration": "결국 많은 외환 보유액은 위기 대응에 도움이 되지만, 유지하는 데 드는 기회비용과 실질 손실이라는 대가를 치르게 됩니다.",
+        "visual": {
+          "type": "text",
+          "headline": "위기 대비와 비용의 교환",
+          "small": "많은 외환 보유액은 위기 대응에 도움이 되지만 유지 비용도 따릅니다."
+        },
+        "claims": [
+          {
+            "text": "많은 외환 보유액은 위기 대응에 도움이 되지만 유지 비용도 따릅니다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "대규모 외환보유고를 유지하는 데에는 비용이 수반된다.",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "외환 보유액을 많이 쌓을수록 실질 수익률이 마이너스가 될 수 있습니다.",
+        "kind": "interpretation",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 외환보유고",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%99%B8%ED%99%98%EB%B3%B4%EC%9C%A0%EA%B3%A0",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-21",
+        "quote": "실질적으로는 '준재정적 비용'으로 알려진 마이너스 수익률을 초래할 수 있습니다.",
+        "verified": true,
+        "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "준재정적 비용은 이자 수익보다 인플레이션으로 인한 구매력 하락이 더 클 때 생기는 손실입니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 외환보유고",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%99%B8%ED%99%98%EB%B3%B4%EC%9C%A0%EA%B3%A0",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-21",
+        "quote": "명목화폐의 구매력은 인플레이션으로 인한 평가절하 때문에 지속적으로 감소합니다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "외환 보유액은 달러, 유로, 엔화 같은 준비 통화로 갖고 있으며 미국 국채로 보유된 적이 많습니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 외환보유고",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%99%B8%ED%99%98%EB%B3%B4%EC%9C%A0%EA%B3%A0",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-21",
+        "quote": "정부의 자산으로 달러, 유로, 엔화 등이 준비 통화로서 사용된다. 특히 미국 국채로 보유된 적이 많다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 3,
+        "text": "이자 수익보다 인플레이션으로 인한 구매력 감소가 더 클 수 있습니다.",
+        "kind": "interpretation",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 외환보유고",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%99%B8%ED%99%98%EB%B3%B4%EC%9C%A0%EA%B3%A0",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-21",
+        "quote": "이는 같은 기간 동안 인플레이션으로 인해 해당 통화의 구매력이 감소하는 것보다 적을 수 있어, 실질적으로는 '준재정적 비용'으로 알려진 마이너스 수익률을 초래할 수 있습니다.",
+        "verified": true,
+        "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+      },
+      {
+        "id": "C5",
+        "scene": 4,
+        "text": "많은 외환 보유액은 위기 대응에 도움이 되지만 유지 비용도 따릅니다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 외환보유고",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%99%B8%ED%99%98%EB%B3%B4%EC%9C%A0%EA%B3%A0",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-21",
+        "quote": "대규모 외환보유고를 유지하는 데에는 비용이 수반된다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 282,
+      "est_seconds": 52.2,
+      "scenes": 5,
+      "avg_new_tokens_per_scene": 13.0,
+      "max_scene_similarity": 0.17,
+      "visual_mix": {
+        "steps": 1,
+        "stat": 1,
+        "text": 2,
+        "compare": 1
+      },
+      "target_seconds_declared": 30
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "외환 보유액을 많이 쌓을수록 실질 수익률이 마이너스가 될 수 있습니다.",
+      "kind": "interpretation",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 외환보유고",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%99%B8%ED%99%98%EB%B3%B4%EC%9C%A0%EA%B3%A0",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-21",
+      "quote": "실질적으로는 '준재정적 비용'으로 알려진 마이너스 수익률을 초래할 수 있습니다.",
+      "verified": true,
+      "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "준재정적 비용은 이자 수익보다 인플레이션으로 인한 구매력 하락이 더 클 때 생기는 손실입니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 외환보유고",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%99%B8%ED%99%98%EB%B3%B4%EC%9C%A0%EA%B3%A0",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-21",
+      "quote": "명목화폐의 구매력은 인플레이션으로 인한 평가절하 때문에 지속적으로 감소합니다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "외환 보유액은 달러, 유로, 엔화 같은 준비 통화로 갖고 있으며 미국 국채로 보유된 적이 많습니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 외환보유고",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%99%B8%ED%99%98%EB%B3%B4%EC%9C%A0%EA%B3%A0",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-21",
+      "quote": "정부의 자산으로 달러, 유로, 엔화 등이 준비 통화로서 사용된다. 특히 미국 국채로 보유된 적이 많다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 3,
+      "text": "이자 수익보다 인플레이션으로 인한 구매력 감소가 더 클 수 있습니다.",
+      "kind": "interpretation",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 외환보유고",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%99%B8%ED%99%98%EB%B3%B4%EC%9C%A0%EA%B3%A0",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-21",
+      "quote": "이는 같은 기간 동안 인플레이션으로 인해 해당 통화의 구매력이 감소하는 것보다 적을 수 있어, 실질적으로는 '준재정적 비용'으로 알려진 마이너스 수익률을 초래할 수 있습니다.",
+      "verified": true,
+      "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+    },
+    {
+      "id": "C5",
+      "scene": 4,
+      "text": "많은 외환 보유액은 위기 대응에 도움이 되지만 유지 비용도 따릅니다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 외환보유고",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%99%B8%ED%99%98%EB%B3%B4%EC%9C%A0%EA%B3%A0",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-21",
+      "quote": "대규모 외환보유고를 유지하는 데에는 비용이 수반된다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-visual_style-20261221",
+    "variable": "visual_style",
+    "arm": "photo_heavy"
+  },
+  "updated_at": "2026-12-21T16:08:44Z",
+  "pack": {
+    "topic": {
+      "title": "외환 보유액",
+      "wiki_title": "외환 보유액",
+      "category": "환율달러",
+      "source": "seed",
+      "angle": "왜 같은 실수가 반복되나",
+      "score": 0.9974,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 3.86,
+        "stimulus": 0.35,
+        "explore": 0.257
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 3.86(n=5) · 탐색 0.26 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 1.0534,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 3.86,
+          "stimulus": 0.35,
+          "explore": 0.257
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 3.86(n=5) · 탐색 0.26 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 외환보유고",
+        "url": "https://ko.wikipedia.org/wiki/%EC%99%B8%ED%99%98%EB%B3%B4%EC%9C%A0%EA%B3%A0",
+        "published": "2026-12-18",
+        "fetched_at": "2026-12-21",
+        "text": "외환보유고(外換保有庫)는 중앙은행 및 외국 국립 은행 등에 예치된 외국 통화 예금이다. 정부의 자산으로 달러, 유로, 엔화 등이 준비 통화로서 사용된다. 특히 미국 국채로 보유된 적이 많다.\n\n정의\n외환보유액은 준비자산이라고도 하며, 외화, 해외 은행 예금, 해외 국채, 단기 및 장기 해외 정부 증권, 금 보유고, 특별인출권(SDR), 국제통화기금(IMF) 준비금 등을 포함한다.\n중앙은행 회계에서 외환보유액은 국제수지 자본계정의 준비자산으로 분류되며, 기능별 자산 분류에서도 준비자산으로 표시될 수 있다. 금융자산 분류 측면에서 준비자산은 금괴, 미배정 금 계좌, 특별인출권(SDR), 외화, IMF 준비금 포지션, 은행간 포지션, 기타 양도성 예금, 기타 예금, 채무증권, 대출, 상장 및 비상장 회사주, 투자펀드 주식, 기타 금융계약 등으로 분류된다. 국제투자포지션의 부채 항목에는 준비자산에 상응하는 항목이 없다. 일반적으로 한 국가의 통화 당국이 부채를 보유하는 경우, 이는 \"기타 투자\"와 같은 다른 범주에 포함됩니다. 중앙은행의 대차대조표에서 외환보유액은 국내 신용과 함께 자산으로 기록된다.\n\n목적\n\n일반적으로 한 국가 중앙은행의 핵심 기능 중 하나는 외환보유액 관리이다. 이는 중앙은행이 국가 목표를 달성하기 위해 충분한 외환자산을 확보하는 것을 목표로 한다. 이러한 목표에는 다음이 포함될 수 있다.\n\n국가 통화 및 환율 관리 정책에 대한 신뢰를 유지하고 지원하고,\n위기 상황이나 차입이 제한될 때 외부 충격에 대한 취약성을 제한함으로써,\n시장에 대한 신뢰 수준 제공,\n국내 통화에 대한 지원 입증,\n정부의 외환 수요 충족 및 대외 채무 이행을 지원하고,\n잠재적인 국가적 재난이나 비상사태에 대비하여 비축량을 유지하는 것.\n외환보유액은 중앙은행이 자국 통화를 매입할 수 있도록 해주는 자산인데, 이는 중앙은행의 부채로 간주됩니다(중앙은행이 화폐 또는 명목화폐를 발행하여 차용하기 때문입니다). 따라서 외환보유액의 규모는 중앙은행의 통화정책 시행에 따라 변동될 수 있지만, 이러한 변동은 자본 이동성 수준, 환율 제도 및 기타 요인들과 함께 분석되어야 합니다. 이를 삼중고 또는 불가능한 삼위일체라고 합니다. 즉, 자본 이동성이 완전한 세상에서는 고정환율제를 채택한 국가는 독립적인 통화정책을 시행할 수 없을 것이다.\n고정환율제를 시행하는 중앙은행은 수요와 공급의 균형에 따라 통화 가치가 하락하거나 상승하는 상황에 직면할 수 있다. (수요가 증가하면 통화 가치가 상승하고, 감소하면 하락하는 경향이 있다.) 따라서 중앙은행은 고정환율제를 유지하기 위해 외환보유고를 사용해야 한다. 자본 이동성이 완전한 상황에서는 고정환율제가 자국의 통화정책을 기준 ​​통화국의 통화정책에 연동시키기 때문에 외환보유고의 변동은 일시적인 조치에 불과하다. 그러나 장기적으로는 기준 통화국의 통화정책과 조화를 이루도록 통화정책을 조정해야 한다. 그렇지 않으면 자본 유출입이 발생할 것입니다. 고정환율제는 일반적으로 자국 통화를 인플레이션 수준이 낮은 국가의 통화에 연동시킴으로써 물가 수렴을 보장할 수 있다는 점에서 통화정책의 한 형태로 사용되어 왔다.\n순수 변동환율제도 또는 변동환율제도에서는 중앙은행이 환율 변동에 개입하지 않으므로 환율은 시장에 의해 결정된다. 이론적으로 이 경우 외환보유액은 필요하지 않다. 일반적으로 물가상승률 목표제도 하에서 금리 조정과 같은 다른 통화정책 수단이 사용된다. 밀턴 프리드먼은 변동환율제도를 강력하게 옹호했는데, 그는 독립적인 통화정책(그리고 경우에 따라 재정정책)과 자본계정의 개방이 고정환율제도보다 더 가치 있다고 여겼기 때문입니다. 또한 그는 환율을 가격의 한 요소로 중요하게 생각했다. 실제로 그는 경제의 모든 상품 가격과 임금을 조정하는 것보다 환율이라는 하나의 가격만 조정하는 것이 더 고통이 적고 바람직할 수 있다고 믿었다.\n혼합환율제도('더티 플로트', 목표환율밴드 또는 이와 유사한 변형)에서는 고정환율제도와 마찬가지로 목표환율을 정해진 범위 내로 유지하기 위해 외환거래를 활용해야 할 수 있다. 위에서 살펴본 바와 같이 환율 정책(따라서 외환보유액 축적)과 통화 정책은 밀접한 관련이 있다. 외환거래는 통화 공급에 미치는 영향을 다른 금융거래를 통해 상쇄하는 '스테릴레이징' 방식과 그렇지 않은 '비스테릴레이징' 방식을 모두 사용할 수 있다.\n통화량 조절(소비재생산)을 하지 않으면 국내 통화 유통량이 증가하거나 감소하게 되며, 이는 인플레이션과 통화 정책에 직접적인 영향을 미친다. 예를 들어, 수요가 증가했을 때 환율을 유지하기 위해 중앙은행은 국내 통화를 더 많이 발행하고 외화를 매입하여 외환보유액을 늘릴 수 있다. (통화량 조절이 없다면) 국내 통화 공급량이 증가하게 되므로(통화가 '발행'되는 것) 이는 국내 인플레이션을 유발할 수 있다. 또한 일부 중앙은행은 인플레이션을 억제하기 위해 환율을 절상시키기도 하는데, 이는 일반적으로 교역재 가격 인하를 통해 이루어진다.\n수요가 낮은 통화(약세 통화)를 방어하는 데 사용할 수 있는 외환보유액은 제한적이기 때문에 통화 위기나 평가절하가 발생할 수 있다. 수요가 매우 높고 계속 증가하는 통화의 경우, 이론적으로는 공개시장 조작을 통해 인플레이션 상승을 억제하는 방식으로 외환보유액을 지속적으로 축적할 수 있다. 그러나 이는 비용이 많이 드는데, 일반적으로 공개시장 조작을 통해 인플레이션을 억제하기 때문이다(일부 국가에서는 중앙은행이 자체적으로 부채를 발행할 수 없다). 실제로 이처럼 단순한 방식으로 운영되는 중앙은행이나 통화 체제는 거의 없으며, 국내 수요, 생산 및 생산성, 수출입, 재화와 서비스의 상대가격 등 수많은 다른 요인들이 최종 결과에 영향을 미친다. 게다가 세계 경제가 완전한 자본 이동성을 전제로 운영된다는 가설은 명백히 결함이 있다.\n결과적으로 외환시장 개입을 엄격하게 제한하는 중앙은행조차도 통화 시장의 변동성을 인지하고 단기적인 변동(투기적 공격 포함)에 대응하기 위해 개입할 수 있음을 알고 있다. 따라서 개입이 특정 환율 수준을 방어하는 것을 의미하는 것은 아니다. 즉, 외환보유액이 많을수록 중앙은행은 국제수지 변동성을 완화하고 장기적으로 소비를 안정시킬 수 있는 능력이 커진다.\n\n준비금 적립\n1970년대 초 브레튼우즈 체제가 종식된 후 많은 국가들이 변동환율제를 채택했다. 이론적으로 이러한 환율 제도 하에서는 외환보유액이 필요하지 않으므로 외환보유액은 감소할 것으로 예상되었다. 그러나 실제로는 정반대의 현상이 나타나 외환보유액은 강한 증가 추세를 보였다. 많은 국가에서 외환보유액은 국내총생산(GDP)과 수입 증가율을 모두 앞질렀다. 상대적으로 안정적인 비율을 보이는 유일한 지표는 외환보유액 대비 총통화량(M2) 비율이다. 이러한 추세를 설명할 수 있는 몇 가지 이론을 아래에서 살펴보겠다.\n\n이론\n\n신호 또는 취약성 지표\n신용평가기관과 국제기구는 외환보유액과 기타 대외 부문 변수의 비율을 이용하여 국가의 대외 취약성을 평가한다. 예를 들어, 2013년 제정된 제4조는 총 외채 대비 총 외환보유액 비율, 예상 재화 및 비요소 서비스 수입 개월 수 기준 총 외환보유액 대비 광의통화 비율, 광의통화 대비 단기 외채 비율, 그리고 잔존만기 기준 단기 외채 대비 경상수지 적자 비율 등을 사용한다. 따라서 유사한 특성을 가진 국가들은 특히 동종 그룹 국가들과 비교했을 때 금융 시장의 부정적인 평가를 피하기 위해 외환보유액을 축적한다.\n\n예방적 측면\n외환보유액은 특히 국제수지 위기와 같은 잠재적인 위기에 대비한 저축으로 사용된다. 초기에는 경상수지 위기에 대한 우려가 컸지만, 점차 금융수지 위기에 대한 우려까지 포함하게 되었다. 국제통화기금(IMF)의 설립은 각국이 외환보유액을 축적해야 할 필요성에 대한 대응으로 여겨졌다. 특정 국가가 국제수지 위기를 겪을 경우 IMF로부터 자금을 차입할 수 있다. 그러나 IMF로부터 자금을 조달하는 과정은 자동적으로 이루어지지 않아 특히 시장이 불안정할 때 지연 문제가 발생할 수 있다. 따라서 IMF는 장기적인 구조조정을 위한 자금 제공자 역할만 수행한다. 또한 위기가 전 세계적으로 확산될 경우 IMF의 자금력이 부족해질 수 있다. 2008년 금융위기 이후 IMF 회원국들은 자금 부족으로 인해 자본 증액을 승인해야 했다. 더욱이 1997년 아시아 금융 위기 이후 IMF 외환보유액에 대한 불확실성 때문에 아시아 국가들의 외환보유액이 증가하기도 했다. 또한, 2008년 금융 위기 당시 연방준비제도는 여러 국가와 통화 스왑 라인을 도입하여 달러 유동성 압력을 완화하고 외환보유고 사용 필요성을 줄였다.\n\n대외무역\n국제 무역에 종사하는 국가는 중단이 없도록 준비금을 유지한다. 중앙은행들이 일반적으로 따르는 원칙은 최소 3개월치 수입액에 해당하는 금액을 외환보유고로 보유하는 것이다. 또한, 무역 개방이 확대됨에 따라(세계화 과정의 일부) 외환보유고도 증가했다. 외환보유고 축적 속도는 무역 증가만으로는 설명할 수 없을 정도로 빨랐는데, 이는 외환보유고 비율이 수개월치 수입액에 해당하는 수준으로 증가했기 때문이다. 더욱이, 외환보유고 대비 무역액 비율은 신용평가기관에서 면밀히 관찰하는 지표 중 하나이다.\n\n금융 개방성\n지난 10년간 국제수지 금융계정 개설은 중요한 의미를 지녔다. 그 결과 직접투자나 포트폴리오투자와 같은 금융 유입이 더욱 중요해졌다. 일반적으로 금융 유입은 변동성이 크기 때문에 외환보유액 증대의 필요성이 대두된다. 더욱이 금융 유입 증가에 따른 외환보유액 확보의 필요성은 '구이도티-그린스펀 법칙'으로 알려져 있는데, 이는 국가가 1년 이내 만기가 도래하는 외채 규모에 상응하는 유동성 외환보유액을 보유해야 한다는 원칙이다. 예를 들어, 2008년 금융위기 이후 원화 가치가 급락했을 당시 한국 은행들의 단기 외채 대비 외환보유액 비율이 100%에 육박하면서 취약성 인식이 심화되었고, 이에 따라 국제 도매 금융은 한국 은행들에 대한 의존도를 높였다.\n\n환율정책\n외환보유액 축적은 환율에 영향을 미치는 수단이 될 수 있다. 1948년 제1차 관세 및 무역에 관한 일반 협정(GATT)부터 1995년 세계무역기구(WTO) 창설에 이르기까지, 무역 규제는 전 세계 대부분 국가의 주요 관심사였다. 따라서 보조금이나 세금 부과와 같은 상업적 왜곡 행위는 강력하게 억제되어 왔다. 그러나 금융 흐름을 규제하는 국제적인 틀은 아직 존재하지 않는다. 지역적 틀의 예로, 유럽연합(EU) 회원국들은 예외적인 상황을 제외하고는 자본 통제를 도입하는 것이 금지되어 있다. 2000년대 초반 중국의 무역수지와 외환보유액 축적 추이는 이 주제에 대한 관심이 높아진 주요 원인 중 하나이다. 일부 경제학자들은 이러한 현상을 설명하려고 노력하고 있으며, 일반적으로는 무역 부문의 성장을 보호하기 위해 실질 환율 상승을 억제하는 정교한 변형된 중상주의 정책으로 설명한다. 한 가지 시도는 개방 경제의 시계열 소비에 대한 표준 모형을 사용하여 자본 계정을 폐쇄하고 외환보유고를 축적함으로써 수입 관세나 수출 보조금의 효과를 재현할 수 있음을 보여준다. 또 다른 시도는 경제 성장 문헌과 더 관련이 있다. 이 주장은 경제의 교역 가능 부문이 비교역 가능 부문보다 자본 집약도가 높다는 것이다. 민간 ​​부문은 외부 효과(인적 자본 향상, 경쟁 심화, 기술 파급 효과, 규모의 경제 성장 등)로 인한 자본 비율 증가의 사회적 이점을 제대로 이해하지 못하기 때문에 자본 투자를 너무 적게 한다. 정부는 보조금과 관세를 부과함으로써 균형을 개선할 수 있지만, 정부가 좋은 투자 기회와 지대추구 행위를 구분하지 못한다는 가설이 있다. 따라서 외환보유고 축적은 외국인에게 경제에서 교역 가능 재화를 구매하도록 대출하는 것과 같은 효과를 낸다. 이 경우 실질 환율은 하락하고 성장률은 증가할 것이다. 어떤 경우에는 이러한 방식이 복지를 향상시킬 수 있는데, 높은 성장률이 소비나 투자에 활용될 수 있는 교역재의 손실을 상쇄할 수 있기 때문이다. 이러한 맥락에서 외국인 투자자는 유용한 교역재 부문만을 선택하는 역할을 맡게 된다.\n\n세대간 저축\n외환보유액 축적은 일종의 \"강제저축\"으로 볼 수 있다. 정부가 금융 계좌를 폐쇄함으로써 민간 부문은 마땅한 대안이 없기 때문에 국내 채권을 매입할 수밖에 없게 된다. 이렇게 축적된 자원을 바탕으로 정부는 해외 자산을 매입한다. 이처럼 정부는 외환보유액 형태로 저축 축적을 조정하는 역할을 한다. 국부펀드는 수출 호황으로 발생한 예상치 못한 수익을 장기 자산으로 축적하여 수익의 원천이 고갈될 때를 대비하는 정부의 대표적인 사례이다.\n\n비용\n대규모 외환보유고를 유지하는 데에는 비용이 수반된다. 환율 변동은 외환보유고 가치의 증감으로 이어진다. 또한, 명목화폐의 구매력은 인플레이션으로 인한 평가절하 때문에 지속적으로 감소한다. 따라서 중앙은행은 환율을 관리할 수 있는 능력을 유지하기 위해 외환보유고를 끊임없이 늘려야 한다. 외환보유고는 소액의 이자 수익을 제공할 수 있지만, 이는 같은 기간 동안 인플레이션으로 인해 해당 통화의 구매력이 감소하는 것보다 적을 수 있어, 실질적으로는 '준재정적 비용'으로 알려진 마이너스 수익률을 초래할 수 있다. 게다가, 대규모 외환보유고는 더 높은 수익률을 제공하는 자산에 투자될 수도 있었다.\n",
+        "lang": "ko",
+        "wiki_title": "외환보유고",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Foreign exchange reserves",
+        "url": "https://en.wikipedia.org/wiki/Foreign_exchange_reserves",
+        "published": "2026-12-18",
+        "fetched_at": "2026-12-21",
+        "text": "Foreign exchange reserves (also called forex reserves or FX reserves) are cash and other reserve assets such as gold and silver held by a central bank or other monetary authority that are primarily available to balance payments of the country, influence the foreign exchange rate of its currency, and to maintain confidence in financial markets. Reserves are held in one or more reserve currencies, mostly the United States dollar and to a lesser extent the euro.\nForeign exchange reserves assets can comprise banknotes, bank deposits, and government securities of the reserve currency, such as bonds and treasury bills. Some countries hold a part of their reserves in gold, and special drawing rights are also considered reserve assets. Often, for convenience, the cash or securities are retained by the central bank of the reserve or other currency and the \"holdings\" of the foreign country are tagged or otherwise identified as belonging to the other country without them actually leaving the vault of that central bank. From time to time they may be physically moved to the home or another country.\nNormally, interest is not paid on foreign cash reserves, nor on gold holdings, but the central bank usually earns interest on government securities. The central bank may, however, profit from a depreciation of the foreign currency or incur a loss on its appreciation. The central bank also incurs opportunity costs from holding the reserve assets (especially cash holdings) and from their storage, security costs, etc.\n\nDefinition\n\n \nForeign exchange reserves are also known as reserve assets and include foreign banknotes, foreign bank deposits, foreign treasury bills, and short and long-term foreign government securities, as well as gold reserves, special drawing rights (SDRs), and International Monetary Fund (IMF) reserve positions.\nIn a central bank's accounts, foreign exchange reserves are called reserve assets in the capital account of the balance of payments, and may be labeled as reserve assets under assets by functional category. In terms of financial assets classifications, reserve assets can be classified as gold bullion, unallocated gold accounts, special drawing rights, currency, reserve position in the IMF, interbank position, other transferable deposits, other deposits, debt securities, loans, company shares (listed and unlisted), investment fund shares and other financial contracts. There is no counterpart for reserve assets in liabilities of the international investment position. Usually, when the monetary authority of a country has some kind of liability, this will be included in other categories, such as \"other investments\". On a central bank's balance sheet, foreign exchange reserves are assets, along with domestic credit.\n\nPurpose\n\n \nTypically, one of the critical functions of a country's central bank is reserve management, to ensure that the central bank has control over adequate foreign assets to meet national objectives. These objectives may include:\n\nsupporting and maintaining confidence in the national monetary and exchange rate management policies,\nlimiting external vulnerability to shocks during times of crisis or when access to borrowing is curtailed, and in doing so -\nproviding a level of confidence to markets,\ndemonstrating backing for the domestic currency,\nassisting the government to meet its foreign exchange needs and external debt obligations, and\nmaintaining a reserve for potential national disasters or emergencies.\nReserves assets allow a central bank to purchase the domestic currency, which is considered a liability for the central bank (since it prints the money or fiat currency as IOUs). Thus, the quantity of foreign exchange reserves can change as a central bank implements monetary policy, but this dynamic should be analyzed generally in the context of the level of capital mobility, the exchange rate regime and other factors. This is known as trilemma or impossible trinity. Hence, in a world of perfect capital mobility, a country with fixed exchange rate would not be able to execute an independent monetary policy.\nA central bank which chooses to implement a fixed exchange rate policy may face a situation where supply and demand would tend to push the value of the currency lower or higher (an increase in demand for the currency would tend to push its value higher, and a decrease lower) and thus the central bank would have to use reserves to maintain its fixed exchange rate. Under perfect capital mobility, the change in reserves is a temporary measure, since the fixed exchange rate attaches the domestic monetary policy to that of the country of the base currency. Hence, in the long term, the monetary policy has to be adjusted in order to be compatible with that of the country of the base currency. Without that, the country will experience outflows or inflows of capital. \nFixed pegs were usually used as a form of monetary policy, since attaching the domestic currency to a currency of a country with lower levels of inflation should usually assure convergence of prices.\nIn a pure flexible exchange rate regime or floating exchange rate regime, the central bank does not intervene in the exchange rate dynamics; hence the exchange rate is determined by the market. Theoretically, in this case reserves are not necessary. Other instruments of monetary policy are generally used, such as interest rates in the context of an inflation targeting regime. Milton Friedman was a strong advocate of flexible exchange rates, since he considered that independent monetary (and in some cases fiscal) policy and openness of the capital account are more valuable than a fixed exchange rate. Also, he valued the role of exchange rate as a price. As a matter of fact, he believed that sometimes it could be less painful and thus desirable to adjust only one price (the exchange rate) than the whole set of prices of goods and wages of the economy, that are less flexible.\nMixed exchange rate regimes ('dirty floats', target bands or similar variations) may require the use of foreign exchange operations to maintain the targeted exchange rate within the prescribed limits, such as fixed exchange rate regimes. \nAs seen above, there is an intimate relation between exchange rate policy (and hence reserves accumulation) and monetary policy. Foreign exchange operations can be sterilized (have their effect on the money supply negated via other financial transactions) or unsterilized.\n",
+        "lang": "en",
+        "wiki_title": "Foreign exchange reserves",
+        "id": "S2"
+      }
+    ],
+    "photos": [],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-21T16:08:10Z"
+  }
+}

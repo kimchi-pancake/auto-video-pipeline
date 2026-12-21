@@ -1,0 +1,690 @@
+{
+  "id": "chcafc50-20261222-01-0e0b6",
+  "channel": "도개",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-21T16:02:28Z",
+  "topic": {
+    "title": "비빔밥",
+    "wiki_title": "비빔밥",
+    "category": "음식문화",
+    "source": "seed",
+    "angle": "돈으로 환산하면 얼마나 큰 일인가",
+    "score": 0.6697,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.532,
+      "stimulus": 0.35,
+      "explore": 0.341
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.53(n=1) · 탐색 0.34 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.7257,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 0.532,
+        "stimulus": 0.35,
+        "explore": 0.341
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.53(n=1) · 탐색 0.34 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-21T16:02:28Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-21T16:02:28Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-21T16:02:47Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-21T16:03:55Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "surprising_fact",
+      "first_line": "비빔밥이라는 이름은 원래 '혼돈'이었습니다.",
+      "screen_text": "비빔밥 = 혼돈?",
+      "title": "비빔밥의 원래 이름은 '혼돈밥'이었다",
+      "promise": "비빔밥이 조선 시대 문헌에서 어떤 이름으로 불렸고, 어떻게 이름이 바뀌었는지 알려드립니다.",
+      "evidence_quote": "비빔밥은 조선 중기의 문신 박동량이 지은 《기재잡기》에 \"혼돈반(混沌飯)\"이라는 명칭으로 언급된다.",
+      "eval": {
+        "score": 0.9588,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 0.3,
+          "no_greeting": 1.0,
+          "novel": 0.79,
+          "type_variety": 0.3
+        },
+        "experiment_bonus": 0.12
+      }
+    },
+    "candidates": [
+      {
+        "type": "surprising_fact",
+        "first_line": "비빔밥이라는 이름은 원래 '혼돈'이었습니다.",
+        "screen_text": "비빔밥 = 혼돈?",
+        "title": "비빔밥의 원래 이름은 '혼돈밥'이었다",
+        "promise": "비빔밥이 조선 시대 문헌에서 어떤 이름으로 불렸고, 어떻게 이름이 바뀌었는지 알려드립니다.",
+        "evidence_quote": "비빔밥은 조선 중기의 문신 박동량이 지은 《기재잡기》에 \"혼돈반(混沌飯)\"이라는 명칭으로 언급된다.",
+        "eval": {
+          "score": 0.9588,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.79,
+            "type_variety": 0.3
+          },
+          "experiment_bonus": 0.12
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "비빔밥에는 100가지가 넘는 이름과 조리법이 기록되어 있습니다.",
+        "screen_text": "비빔밥 종류 100가지?",
+        "title": "조선 시대 기록에 남은 비빔밥 100가지",
+        "promise": "《오주연문장전산고》에 기록된 다양한 비빔밥 종류들을 예시로 들며 지역과 재료에 따른 다양성을 보여드립니다.",
+        "evidence_quote": "이규경이 지은 《오주연문장전산고》에는 채소비빔밥, 잡비빔밥, 회비빔밥, 전어비빔밥, 대하비빔밥, 새우젓갈비빔밥, 새우알비빔밥, 게장비빔밥, 달래비빔밥, 생오이비빔밥, 김가루비빔밥, 고추장비빔밥, 황두비빔밥 등 다양한 비빔밥이 소개되어 있다.",
+        "eval": {
+          "score": 0.8769,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "비빔밥은 궁중 요리가 아니라 남은 반찬 처리에서 시작되었습니다.",
+        "screen_text": "비빔밥 = 남은 반찬?",
+        "title": "비빔밥, 궁중 요리가 아니라 남은 반찬 요리였다",
+        "promise": "비빔밥이 궁중 요리로 오해받는 이유와 실제 시작된 배경, 음복 풍속과의 연결고리를 설명합니다.",
+        "evidence_quote": "섣달 그믐날에는 부엌에 남은 반찬이 새해까지 남는 것을 꺼려하여, 남은 밥에 여러 가지 반찬을 넣고 비벼 밤참으로 나누어 먹기도 하였다.",
+        "eval": {
+          "score": 0.8711,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.85,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "비빔밥을 세계에 알린 건 드라마가 아니라 대한항공이었습니다.",
+        "screen_text": "비빔밥 글로벌화 주인공",
+        "title": "비빔밥을 세계에 알린 unexpected 주인공",
+        "promise": "대한항공이 언제부터 기내식으로 비빔밥을 제공했고,それが 해외 한식 확산에 어떤 영향을 미쳤는지 알려드립니다.",
+        "evidence_quote": "1990년 대한항공이 비빔밥을 기내식으로 제공하기 시작하면서 해외에서도 비빔밥이 알려지는 계기가 되었다.",
+        "eval": {
+          "score": 0.8682,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.82,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "돌솥비빔밥의 눌은밥은 요리 실수가 아니라 계산된 식감입니다.",
+        "screen_text": "돌솥비빔밥 눌은밥 비밀",
+        "title": "돌솥비빔밥 눌은밥, 의도된 조리 기술이었다",
+        "promise": "돌솥비빔밥 바닥의 눌은밥이 어떻게 만들어지는지, 그리고 왜 의도적으로 제공되는지 조리 원리를 설명합니다.",
+        "evidence_quote": "뜨겁게 달군 돌솥에 밥과 여러 가지 재료를 담아 제공하며, 바닥에 눌어붙어 누룽지처럼 된 밥을 함께 먹는 것이 특징이다.",
+        "eval": {
+          "score": 0.8196,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "전주비빔밥과 진주비빔밥, 결정적인 차이는 밥을 짓는 물입니다.",
+        "screen_text": "전주 vs 진주 차이",
+        "title": "전주비빔밥과 진주비빔밥의 결정적 차이점",
+        "promise": "전주비빔밥과 진주비빔밥의 주요 재료와 육수 사용 방식의 차이를 비교해 설명합니다.",
+        "evidence_quote": "진주비빔밥: ... 사골국물로 지은 밥에 ... 엿꼬장을 넣어 비벼 먹는 음식이다.",
+        "eval": {
+          "score": 0.3101,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "비빔밥 이름은 왜 바뀌었을까",
+    "target_seconds": 30,
+    "category": "음식문화",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "비빔밥이라는 이름은 원래 '혼돈'이었습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P2"
+        },
+        "claims": [
+          {
+            "text": "비빔밥은 조선 중기 문헌에서 혼돈반으로 불렸다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "비빔밥은 조선 중기의 문신 박동량이 지은 《기재잡기》에 \"혼돈반(混沌飯)\"이라는 명칭으로 언급된다."
+          }
+        ]
+      },
+      {
+        "narration": "한자로는 골동반, 궁중에서는 비빔이라고 불렀습니다.",
+        "visual": {
+          "type": "text",
+          "headline": "혼돈에서 골동반, 비빔밥으로",
+          "sub": "이름이 바뀌어온 과정"
+        },
+        "claims": [
+          {
+            "text": "조선 후기 문헌에는 골동반이라는 한자명칭이 기록되어 있다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "조선 후기의 문신 권상일이 쓴 일기인 《청대일기》에는 \"골동반(骨董飯)\"이라는 명칭이 등장한다."
+          },
+          {
+            "text": "조선시대 궁중에서는 비빔이라고 불렸다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "조선시대 궁중에서는 비빔이라고 불렀다."
+          }
+        ]
+      },
+      {
+        "narration": "1810년에는 '브뷔음', 1870년에는 '부빔밥'이라는 한글 표기가 나옵니다.",
+        "visual": {
+          "type": "steps",
+          "title": "비빔밥 한글 표기의 변천",
+          "items": [
+            "1810년 브뷔음",
+            "1870년 부빔밥",
+            "1948년 비빔밥"
+          ]
+        },
+        "claims": [
+          {
+            "text": "1810년 학습용 백과서에 한글 표현 브뷔음이 등장한다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "1810년 장혼이 지은 학습용 백과서 《몽유편》에는 비빔밥을 가리키는 한글 표현인 \"브뷔음\"이 등장한다."
+          },
+          {
+            "text": "1870년 백과서에는 속칭 부빔밥이라고 기록되어 있다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "1870년에 편찬된 《명물기략》에는 비빔밥을 한자로 \"골동반(骨董飯)\"이라고 쓰고, 속칭 \"부빔밥(捊排飯)\"이라고 한다는 기록이 있다."
+          }
+        ]
+      },
+      {
+        "narration": "이렇게 이름은 바뀌었지만, 여러 재료를 한 그릇에 섞어 먹는 원리는 지금도 똑같습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P3"
+        },
+        "claims": [
+          {
+            "text": "비빔밥은 밥에 고기와 나물, 여러 가지 반찬과 양념을 넣어 비벼 먹는 음식이다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "비빔밥은 한국의 밥 요리이다. 쌀밥 등 곡물로 지은 밥에 고기와 나물, 여러 가지 반찬과 양념을 넣어 비벼 먹는 음식이다."
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "비빔밥은 조선 중기 문헌에서 혼돈반으로 불렸다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 비빔밥",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%B9%84%EB%B9%94%EB%B0%A5",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-21",
+        "quote": "비빔밥은 조선 중기의 문신 박동량이 지은 《기재잡기》에 \"혼돈반(混沌飯)\"이라는 명칭으로 언급된다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "조선 후기 문헌에는 골동반이라는 한자명칭이 기록되어 있다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 비빔밥",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%B9%84%EB%B9%94%EB%B0%A5",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-21",
+        "quote": "조선 후기의 문신 권상일이 쓴 일기인 《청대일기》에는 \"골동반(骨董飯)\"이라는 명칭이 등장한다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 1,
+        "text": "조선시대 궁중에서는 비빔이라고 불렸다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 비빔밥",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%B9%84%EB%B9%94%EB%B0%A5",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-21",
+        "quote": "조선시대 궁중에서는 비빔이라고 불렀다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 2,
+        "text": "1810년 학습용 백과서에 한글 표현 브뷔음이 등장한다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 비빔밥",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%B9%84%EB%B9%94%EB%B0%A5",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-21",
+        "quote": "1810년 장혼이 지은 학습용 백과서 《몽유편》에는 비빔밥을 가리키는 한글 표현인 \"브뷔음\"이 등장한다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 2,
+        "text": "1870년 백과서에는 속칭 부빔밥이라고 기록되어 있다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 비빔밥",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%B9%84%EB%B9%94%EB%B0%A5",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-21",
+        "quote": "1870년에 편찬된 《명물기략》에는 비빔밥을 한자로 \"골동반(骨董飯)\"이라고 쓰고, 속칭 \"부빔밥(捊排飯)\"이라고 한다는 기록이 있다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 3,
+        "text": "비빔밥은 밥에 고기와 나물, 여러 가지 반찬과 양념을 넣어 비벼 먹는 음식이다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 비빔밥",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%B9%84%EB%B9%94%EB%B0%A5",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-21",
+        "quote": "비빔밥은 한국의 밥 요리이다. 쌀밥 등 곡물로 지은 밥에 고기와 나물, 여러 가지 반찬과 양념을 넣어 비벼 먹는 음식이다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 144,
+      "est_seconds": 26.7,
+      "scenes": 4,
+      "avg_new_tokens_per_scene": 7.5,
+      "max_scene_similarity": 0.13,
+      "visual_mix": {
+        "steps": 1,
+        "photo": 2,
+        "text": 1
+      },
+      "target_seconds_declared": 30
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "비빔밥은 조선 중기 문헌에서 혼돈반으로 불렸다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 비빔밥",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%B9%84%EB%B9%94%EB%B0%A5",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-21",
+      "quote": "비빔밥은 조선 중기의 문신 박동량이 지은 《기재잡기》에 \"혼돈반(混沌飯)\"이라는 명칭으로 언급된다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "조선 후기 문헌에는 골동반이라는 한자명칭이 기록되어 있다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 비빔밥",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%B9%84%EB%B9%94%EB%B0%A5",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-21",
+      "quote": "조선 후기의 문신 권상일이 쓴 일기인 《청대일기》에는 \"골동반(骨董飯)\"이라는 명칭이 등장한다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 1,
+      "text": "조선시대 궁중에서는 비빔이라고 불렸다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 비빔밥",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%B9%84%EB%B9%94%EB%B0%A5",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-21",
+      "quote": "조선시대 궁중에서는 비빔이라고 불렀다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 2,
+      "text": "1810년 학습용 백과서에 한글 표현 브뷔음이 등장한다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 비빔밥",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%B9%84%EB%B9%94%EB%B0%A5",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-21",
+      "quote": "1810년 장혼이 지은 학습용 백과서 《몽유편》에는 비빔밥을 가리키는 한글 표현인 \"브뷔음\"이 등장한다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 2,
+      "text": "1870년 백과서에는 속칭 부빔밥이라고 기록되어 있다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 비빔밥",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%B9%84%EB%B9%94%EB%B0%A5",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-21",
+      "quote": "1870년에 편찬된 《명물기략》에는 비빔밥을 한자로 \"골동반(骨董飯)\"이라고 쓰고, 속칭 \"부빔밥(捊排飯)\"이라고 한다는 기록이 있다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 3,
+      "text": "비빔밥은 밥에 고기와 나물, 여러 가지 반찬과 양념을 넣어 비벼 먹는 음식이다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 비빔밥",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%B9%84%EB%B9%94%EB%B0%A5",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-21",
+      "quote": "비빔밥은 한국의 밥 요리이다. 쌀밥 등 곡물로 지은 밥에 고기와 나물, 여러 가지 반찬과 양념을 넣어 비벼 먹는 음식이다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "surprising_fact"
+  },
+  "updated_at": "2026-12-21T16:03:55Z",
+  "pack": {
+    "topic": {
+      "title": "비빔밥",
+      "wiki_title": "비빔밥",
+      "category": "음식문화",
+      "source": "seed",
+      "angle": "돈으로 환산하면 얼마나 큰 일인가",
+      "score": 0.6697,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.532,
+        "stimulus": 0.35,
+        "explore": 0.341
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.53(n=1) · 탐색 0.34 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.7257,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 0.532,
+          "stimulus": 0.35,
+          "explore": 0.341
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.53(n=1) · 탐색 0.34 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 비빔밥",
+        "url": "https://ko.wikipedia.org/wiki/%EB%B9%84%EB%B9%94%EB%B0%A5",
+        "published": "2026-12-20",
+        "fetched_at": "2026-12-21",
+        "text": "비빔밥은 한국의 밥 요리이다. 쌀밥 등 곡물로 지은 밥에 고기와 나물, 여러 가지 반찬과 양념을 넣어 비벼 먹는 음식이다. 골동반(骨董飯), 교반(攪飯) 등으로도 불렸으며, 조선시대 궁중에서는 비빔이라고 불렀다. 대한민국의 대표적인 국민 음식 가운데 하나로 여겨진다.\n\n역사\n비빔밥의 기원은 정확하게 밝혀져 있지 않다. 한반도에서 곡물로 지은 밥을 주식으로 먹으면서 여러 가지 반찬을 밥에 넣어 비벼 먹는 식문화에서 비롯되었을 것으로 추정된다. 그릇이 충분하지 않은 집 밖에서 산신제나 동신제를 지낼 때 신인공식(神人共食)의 관념에 따라 하나의 그릇에 여러 제물을 받아 섞어 먹던 풍습에서 비롯되었다는 설이 있다. 또한 조상을 위한 제사를 지낸 뒤 제물을 빠짐없이 음복하기 위해 밥에 여러 가지 제찬을 섞어 비벼 먹던 것에서 발달했다는 설도 있다. 농사철에 여러 사람이 들에서 함께 식사하면서 밥과 나물을 한데 섞어 먹던 방식에서 비롯되었다는 설명도 가능하다.\n비빔밥은 조선 중기의 문신 박동량이 지은 《기재잡기》에 \"혼돈반(混沌飯)\"이라는 명칭으로 언급된다. 조선 후기의 문신 권상일이 쓴 일기인 《청대일기》에는 \"골동반(骨董飯)\"이라는 명칭이 등장한다. 그 밖에도 실학자 이익의 《성호전집》에는 \"골동(骨董)\"으로, 이덕무의 《청장관전서》에는 \"골동반(汨董飯)\"으로, 이학규의 《낙하생집》에는 \"골동반(骨董飯)\"과 \"골동(骨董)\"으로 언급된다.\n\n\"전임(?∼1509)이 대답하기를, '오직 공께서 명하시는 대로 먹겠습니다' 하니, 곧 밥 한 대접에다가 생선과 채소를 섞어 세상에서 말하는 비빔밥과 같이(如俗所謂混沌飯/여속소위혼돈반) 만들고 술 세 병들이나 되는 한 잔을 대접하니, 전임이 두어 숟갈에 그 밥을 다 먹어 치우고 단숨에 그 술을 들이켰다.\"\n\n1810년 장혼이 지은 학습용 백과서 《몽유편》에는 비빔밥을 가리키는 한글 표현인 \"브뷔음\"이 등장한다. 1870년에 편찬된 《명물기략》에는 비빔밥을 한자로 \"골동반(骨董飯)\"이라고 쓰고, 속칭 \"부빔밥(捊排飯)\"이라고 한다는 기록이 있다.\n이규경이 지은 《오주연문장전산고》에는 채소비빔밥, 잡비빔밥, 회비빔밥, 전어비빔밥, 대하비빔밥, 새우젓갈비빔밥, 새우알비빔밥, 게장비빔밥, 달래비빔밥, 생오이비빔밥, 김가루비빔밥, 고추장비빔밥, 황두비빔밥 등 다양한 비빔밥이 소개되어 있다. 또한 지역 특산물을 설명하면서 평양의 음식으로 감홍로와 냉면, 비빔밥을 언급하였다.\n19세기 후반에 편찬된 조리서 《시의전서》에는 비빔밥의 조리법이 구체적으로 기록되어 있다. 이 책에서는 비빔밥을 한자로 \"골동반(骨董飯)\", 한글로 \"부븸밥\"이라고 표기하였다.\n\n\"밥을 정히 짓고 고기는 재워 볶고 간납은 부쳐 썬다. 각색 남새를 볶아 놓고 좋은 다시마로 튀각을 튀겨서 부숴 놓는다. 밥에 모든 재료를 다 섞고 깨소금·기름을 많이 넣어 비벼서 그릇에 담는다. 위에는 잡탕거리처럼 계란을 부쳐서 골패짝만큼씩 썰어 얹는다. 완자는 고기를 곱게 다져 잘 재워 구슬만큼씩 빚은 다음 밀가루를 약간 묻혀 계란을 씌워 부쳐 얹는다. 비빔밥 상에 장국은 잡탕국으로 해서 쓴다.\"\n\n20세기 이후 간행된 조리서에도 비빔밥의 조리법이 기록되었다. 1921년에 간행된 《조선요리제법》에서는 비빔밥을 \"부빔밥\"이라고 표기하였다. 이 책에서는 무나물, 콩나물, 숙주나물, 도라지나물, 미나리나물, 고사리나물 등을 준비하고, 밥에 여러 가지 나물과 누르미·산적·전유어 등을 넣어 비비도록 하였다. 여기에 참기름과 깨소금을 넣고, 완성한 비빔밥 위에 튀각과 달걀, 잣, 고춧가루 등을 고명으로 얹었다. 계절에 따라 조리법에도 차이가 있어 겨울과 봄에는 여러 가지 나물을 사용하고, 여름에는 호박과 오이를 볶아 올리도록 하였다.\n1948년에 출판된 《우리음식》에서는 비빔밥을 한글로 \"비빔밥\", 한자로 \"골동반(骨董飯)\"이라고 표기하였다. 쇠고기와 콩나물, 숙주, 고사리, 오이 또는 미나리 등을 주요 재료로 사용하고, 쇠고기는 양념하여 볶으며 채소는 각각 데치거나 볶아 양념하도록 하였다. 밥은 고슬고슬하게 지어 밥알이 뭉개지지 않도록 담고 그 위에 고기와 채소를 보기 좋게 얹은 다음 달걀지단을 고명으로 올렸다. 다시마튀각을 추가하기도 하였다.\n음식점에서 판매하는 비빔밥의 형태는 1920년대의 문헌에서도 확인된다. 1929년 12월 1일 발행된 잡지 《별건곤》 제24호에 실린 〈경상도명물 진주 비빔밥〉에는 흰밥 위에 여러 가지 나물과 잘게 썰어 구운 고기, 청포, 쇠고기 육회 등을 올리고 고추장을 곁들인 진주비빔밥의 조리법이 소개되어 있다.\n시간이 흐르며 비빔밥 양념에도 변화가 있었는데, 특히 고추장의 사용이 확대되었다. 전통적인 가정식 비빔밥에서는 간장으로 간을 맞추는 방식이 사용되었으며, 1929년 진주비빔밥에 관한 기록에서는 고추장을 별도로 곁들이는 형태가 확인된다. 이후 고추장이 비빔밥의 일반적인 양념으로 널리 활용되면서 간장과 고추장을 선택하거나 함께 사용하는 등 조리법이 다양해졌다. 1977년에 출판된 《한국요리》에도 양념한 고추장을 나물과 함께 얹거나 별도로 제공하여 식성에 따라 먹도록 하는 조리법이 소개되어 있다.\n20세기 후반에는 지역별 비빔밥이 음식점의 주요 메뉴로 자리 잡으면서 지역 음식의 특색을 살린 형태가 널리 알려졌다. 특히 전주비빔밥과 진주비빔밥 등이 대표적인 지역 음식으로 소개되었다. 전주에서는 1930년대 남문시장 일대의 간이식당에서 비빔밥을 판매한 것으로 알려져 있으며, 광복 이후에는 지역의 비빔밥 전문 음식점들이 알려지면서 전주비빔밥의 명성이 높아졌다. 1960년대에는 놋그릇에 담아 뜨겁게 제공하는 방식이 등장하였고, 1969년에는 전주에서 곱돌을 이용한 비빔밥이 판매되었다. 이후 1980년대에 서울에서도 관련 음식점이 운영되면서 전주비빔밥과 돌솥비빔밥의 인지도가 확대되었다.\n1990년 대한항공이 비빔밥을 기내식으로 제공하기 시작하면서 해외에서도 비빔밥이 알려지는 계기가 되었다. 이후 한국 음식에 대한 관심과 해외 한식당의 확산에 따라 비빔밥은 한국을 대표하는 음식 가운데 하나로 소개되었다.\n\n종류\n비빔밥은 지역과 사용하는 재료, 조리 방식에 따라 여러 종류로 나뉜다. 지역별 비빔밥은 각 지역에서 생산되는 농수산물과 식재료를 활용하는 것이 특징이며, 재료에 따라 산채비빔밥과 육회비빔밥, 해산물비빔밥 등으로 구분하기도 한다. 또한 돌솥에 담아 제공하는 돌솥비빔밥이나 계절 채소를 활용한 열무비빔밥처럼 조리 용기와 제공 방식, 계절에 따라 다양한 형태로 만들어진다. 지역별 비빔밥 가운데 전주비빔밥과 진주비빔밥, 해주비빔밥이 특히 널리 알려져 있다. 최근에는 식생활의 변화와 외식 산업의 발달에 따라 다양한 재료를 활용한 퓨전 비빔밥도 등장하고 있다.\n\n곤드레비빔밥: 강원도 지역의 식재료인 곤드레를 활용한 비빔밥이다. 곤드레나물을 밥에 넣거나 밥 위에 얹어 만들며, 양념간장이나 된장 등을 곁들여 비벼 먹는다.\n꼬막비빔밥: 전라남도 지역에서 먹는 비빔밥으로, 벌교 꼬막과 무순 등을 주요 재료로 사용한다.\n꽃비빔밥: 식용 꽃을 밥과 여러 가지 채소 위에 얹어 만든 비빔밥이다. 다양한 색의 꽃을 장식과 식재료로 활용하는 것이 특징이다.\n낙지볶음비빔밥: 양념하여 볶은 낙지를 밥과 채소에 얹어 비벼 먹는 음식이다. 고추장이나 고춧가루를 활용한 매운 양념을 사용하는 경우가 많다.\n닭비빔밥: 삶거나 양념하여 조리한 닭고기를 밥과 여러 가지 채소에 넣어 비벼 먹는 음식이다. 평안도 지방의 닭비빔밥은 삶은 닭고기를 사용하며, 고추장 대신 참기름에 고춧가루를 개어 양념하기도 한다. 닭고기와 콩나물이 들어간 닭국을 곁들여 먹기도 한다.\n돌솥비빔밥: 돌솥에 담아 내는 비빔밥이다. 뜨겁게 달군 돌솥에 밥과 여러 가지 재료를 담아 제공하며, 바닥에 눌어붙어 누룽지처럼 된 밥을 함께 먹는 것이 특징이다. 뜨거운 상태로 제공되어 일반적인 비빔밥과는 다른 식감을 낸다.\n마산비빔밥: 경상남도 마산 지역의 비빔밥이다. 마산의 특산물인 장에 미더덕과 조개의 육즙으로 무친 나물을 넣어 만든다.\n멍게비빔밥: 경상남도 거제 지역의 향토 음식이다. 숙성한 멍게젓에 밥과 김가루, 참기름, 채소 등을 넣어 비벼 먹는 음식이다. 고추장을 넣지 않는 것이 특징이다.\n봄동비빔밥: 봄동 겉절이를 넣은 비빔밥이다.\n산채비빔밥: 여러 가지 산나물과 채소를 넣어 만드는 비빔밥이다. 취나물, 곤드레, 고사리, 도라지 등의 나물을 활용하며, 참기름과 고추장 또는 양념간장을 곁들여 비벼 먹는다. 산나물의 종류는 지역과 계절에 따라 달라진다.\n성게비빔밥: 신선한 성게알에 밥, 김가루, 참기름 등을 넣어 비벼 먹는 향토 음식으로, 제주도와 남해안 지역에서 즐겨 먹는다. 부산에서는 말똥성게를 넣은 비빔밥을 \"앙장구밥\"이라고 부른다.\n알밥: 생선의 알을 밥과 함께 비벼 먹는 음식이다. 날치알이나 명란 등 다양한 생선알을 사용하며, 김과 채소 등을 곁들이기도 한다.\n열무비빔밥: 열무김치나 어린 열무를 주요 재료로 사용하는 비빔밥이다. 밥에 열무김치를 얹고 고추장과 참기름 등을 곁들여 비벼 먹는다. 보리밥을 사용하거나 달걀프라이를 곁들이기도 하며, 주로 여름철에 즐겨 먹는다.\n육회비빔밥: 여러 가지 채소와 나물을 밥에 얹고 양념한 생쇠고기인 육회를 올려 만든 비빔밥이다. 배와 달걀노른자 등을 함께 사용하기도 하며, 지역에 따라 고추장이나 간장 등을 양념으로 활용한다. 진주비빔밥과 황등비빔밥이 유명하며, 함평군의 향토음식으로도 알려져 있다.\n전주비빔밥: 전라북도 전주 지역의 대표적인 향토 음식이다. 밥 위에 콩나물, 시금치, 고사리, 당근 등 다양한 나물과 쇠고기 육회, 황포묵, 달걀 등을 올리고 고추장과 참기름을 넣어 비벼 먹는 음식이다. 보통 콩나물국을 곁들여 먹으며, 여러 재료의 색과 맛이 조화를 이루는 것이 특징이다.\n진주비빔밥: 경상남도 진주 지역의 대표적인 향토 음식으로, \"화반\" 또는 \"칠보화반\"이라고도 불린다. 사골국물로 지은 밥에 숙주나물, 고사리, 무나물, 청포묵 등 여러 나물과 쇠고기 육회를 올리고, 바지락으로 끓인 보탕국과 특제 고추장인 엿꼬장을 넣어 비벼 먹는 음식이다. 건더기가 푸짐한 선짓국을 곁들여 먹는다.\n통영비빔밥: 경상남도 통영 지역의 비빔밥이다. 명절의 차례와 기제사, 잔치 등에 먹는 음식으로 알려져 있다. 미륵도 인근 섬에서 자생하는 방풍초를 무친 나물과 여러 가지 계절 나물을 넣는다. 볶은 조개를 두부와 섞어 만든 음식이나 바지락 볶음 등을 곁들이기도 한다.\n평양비빔밥: 평양 지역의 비빔밥이다. 전주비빔밥과 비슷하지만 육회 대신 볶은 쇠고기를 사용하고, 콩나물 대신 숙주나물을 사용하는 것이 특징으로 알려져 있다.\n해물비빔밥: 해산물을 주요 재료로 사용하는 비빔밥이다. 새우와 오징어, 조개류 등 여러 가지 해산물을 채소와 함께 사용하며, 재료와 양념은 지역과 음식점에 따라 달라진다.\n해주비빔밥: 황해도 해주 지역의 향토 음식으로, \"교반\" 또는 \"해주교반\"이라고도 불린다. 고슬고슬하게 지은 흰쌀밥을 돼지기름에 볶은 뒤 고기와 두부 및 미나리, 고사리, 도라지, 버섯 등의 나물과 김가루를 얹어 낸다. 고명으로 달걀지단을 올리고 양념간장에 비벼 먹는다. 수양산 고사리와 옹진 김을 쓰는 것이 특징이다.\n해초비빔밥: 여러 가지 해초를 밥과 채소에 넣어 비벼 먹는 음식이다. 지역과 계절에 따라 사용하는 해초의 종류가 달라지며, 해초 특유의 식감과 바다의 풍미가 특징이다.\n헛제삿밥: 실제 제사를 지내지 않고도 제사상에 올리는 밥과 나물, 산적, 전, 탕 등의 음식을 차려 비벼 먹는 전통 음식이다. 안동의 헛제삿밥이 특히 알려져 있으며, 대구와 진주 등에서도 관련 음식 문화가 전해진다. 고추장 대신 간장으로 간을 맞추며, 전이나 구운 생선, 산적 등을 곁들이기도 한다.\n황등비빔밥: 전라북도 익산시 황등면에서 유래한 향토 음식으로, 육수에 토렴해 양념으로 미리 비빈 밥 위에 푸짐한 소고기 육회를 얹어 선짓국과 함께 내는 음식이다. 흔히 \"육회비빔밥\"으로 부른다.\n회덮밥: 생선회를 밥과 채소에 얹어 비벼 먹는 음식이다. 광어, 참치, 연어 등 다양한 생선과 해산물을 재료로 사용하며, 초고추장이나 간장 양념 등을 곁들인다.\n\n풍속\n비빔밥은 제사와 관련된 식문화 및 공동체의 식사 풍속과도 관련이 있다. 제사를 지낸 뒤 음복할 때 젯메와 제상에 올린 적, 숙채, 간납 등을 밥에 넣고 비벼 나누어 먹는 풍속이 전해진다. 또한 밤참을 파는 집을 \"헛제삿집\"이라고 부르기도 하였다. 이는 밤참을 먹는 모습이 제례 후 음복하고 종가에서 비벼 주는 밥을 먹는 것과 비슷하다는 데서 유래한 표현이다.\n섣달 그믐날에는 부엌에 남은 반찬이 새해까지 남는 것을 꺼려하여, 남은 밥에 여러 가지 반찬을 넣고 비벼 밤참으로 나누어 먹기도 하였다.\n농촌에서는 농사철에 들밥을 준비할 때 밥과 나물을 들로 가져가 여러 사람이 나누어 먹었다. 밥은 큰 그릇에 담고 나물은 바가지에 담아 갔으며, 작은 바가지를 여러 개 준비하여 일꾼들이 각자 먹을 만큼 밥과 나물, 고추장을 덜어 비벼 먹었다.\n\n사진\n\n같이 보기\n껌 엄푸\n볶음밥\n비빔국수\n\n각주",
+        "lang": "ko",
+        "wiki_title": "비빔밥",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Bibimbap",
+        "url": "https://en.wikipedia.org/wiki/Bibimbap",
+        "published": "2026-12-18",
+        "fetched_at": "2026-12-21",
+        "text": "Bibimbap (  BEE-bim-bap; Korean: 비빔밥; lit. ''mixed rice''), sometimes romanised as bi bim bap or bi bim bop, is a Korean rice dish. It is served as a bowl of warm white rice topped with namul (sautéed or blanched seasoned vegetables) and gochujang (chili pepper paste). Egg and sliced meat (usually beef) are common additions, stirred together thoroughly just before eating. The term bibim means \"mixing\" and bap is cooked rice. \nSouth Korean cities such as Jeonju, Jinju, and Tongyeong are known for their versions of bibimbap.\n\nEtymologies\nThe earliest names for bibimbap appear in Korean hanja texts. Its first name was hondon-ban (混沌飯). This name appeared in the Yeokjogumun (역조구문; 歷朝舊聞) portion of the book Historical Notes of Gijae (기재잡기; 寄齋雜記), which was written by Bak Dongnyang (박동량; 朴東亮) around 1590. In the Diary of Cheongdae by another Joseon scholar Gwon Sang-il (1679–1760), it was recorded as goldong-ban (骨董飯). The dish was also recorded in Complete Works of Seongho by Yi Ik (1681–1764) as goldong (骨董), in Complete Works of Cheongjanggwan by Yi Deok-mu (1741–1793) as goldong-ban (汩董飯), and in Works of Nakhasaeng by Yi Hak-gyu (1770–1835) as both goldong-ban (骨董飯) and goldong (骨董).\n\nThe hangul transcription beubwieum (브뷔음) first appears in the 1810 encyclopedia Mongyupyeon by Jang Hon. The 1870 encyclopedia Myeongmul giryak states that the dish name is written as goldong-ban (骨董飯) in hanja but is read as bubaeban (捊排飯), a probable transcription of the native Korean bubim-bap (부빔밥). Another name is beubwieumbap (브뷔음밥). The hanja dictionary (한대자전; 漢大字展) indeed contained \"bubwida (부뷔다)\" or \"bubwium (부뷔움), Dong \" (董) in hanja, which meant \"mix\" or \"bibida\" in Korean.\nBy the late 19th century, it went by a number of names in hangul: bubwiumbap (부뷔움밥), bubieumbap (부비음밥), bubwimbap (부뷤밥), bubuimbap (부븸밥), bubwinbap (부뷘밥), and bubimbap (부빔밥)bubaeban (捊排飯) and goldongban (骨董飯). Other names in hanja include goldongban (骨董飯, 汩董飯), hondonban (混沌飯), and bubaeban (捊排飯) and also banyuban (盤遊飯).\n\nHistory\nThe origin of bibimbap is unknown. Some scholars assert that bibimbap originates from the traditional practice of mixing all the food offerings made at a jesa (ancestral rite) in a bowl before partaking of it. People could have started mixing bap (rice) with banchan (side dishes) after the outdoor jesa (rites), such as sansinje (rite for mountain gods) or dongsinje (rite for village gods), where they needed to \"eat with the god\" but did not have as many cooking pots and items of crockery on hand as they would normally have at home.\nThere are two separate ancient writings that suggest the original reasoning behind the creation and use of bibimbap. The first one, \"People's Unofficial Story of Jeonju\" (全州野史), describes Jeonju bibimbap, an old-fashioned dish, as being used on occasions such as parties that included government officials of provincial offices. The second text, \"Lannokgi\" (蘭綠記), described bibimbap being made by the wives of farmers, who had no time to prepare meals the traditional way with many side dishes. They instead combined the ingredients in one bowl, sometimes adding whatever they happened to be cultivating.  Although bibimbap was originally rarely mentioned and mostly only in hanja records, it began to be more frequently referenced and in Hangul (Korean alphabets) records as well upon the creation of Hangul by the King Sejong the Great to improve the state's literacy.\nBibimbap was served to the king, usually as a lunch or a between-meal snack. There were more than vegetables in this bibimbap.\nOrdinary people ate bibimbap on the eve of the lunar new year. The people at that time felt that they had to get rid of all the leftover side dishes before the new year. The solution to this problem was to put all the leftovers in a bowl of rice and mix them together. Farmers ate bibimbap during farming season as it was the easiest way to make food for a large number of people. Bibimbap came from early rural Koreans taking leftover vegetables, sometimes having meat, with rice and mixing them in a bowl. This was cheap and did not require all of the time and space of a traditional meal.\nThe Collected Works of Oju written by Yi Gyu-gyeong (1788–1856), recorded numerous varieties of bibimbap including such ingredients as hoe, shad, prawn, salted shrimp, shrimp roe, gejang, wild chive, fresh cucumber, gim flakes, gochujang, soybean sprout, and various vegetables. It was also stated here that bibimbap was a local specialty of Pyongyang, along with naengmyeon and gamhongno.\nThe first known recipe for bibimbap is found in the Siuijeonseo, an anonymous cookbook from the late 19th century.\nThe division of Korea in the 20th century caused a cultural divide in the creation of bibimbap, with two types related to both North and South Korea. The most famous regions for traditional bibimbap happen to be Pyongyang for its vegetable bibimbap in the North and Jeonju for its Jeonju bibimbap.\nThe late 20th century brought about the globalisation of Korean culture, traditions, and food to many areas of the world, with many restaurant chains being opened up in various international airports that encourage the sale of bibimbap. Bibimbap started to become widespread in many countries in the West due to its simplicity, cheap cost, and delicious taste. Many airlines connecting to South Korea via Seoul and Busan began to serve it, and it was accepted more globally as a popular Korean dish. Bibimbap has also been described as a symbol of the Korean culture to non-Koreans due to Korea becoming more accessible to foreigners and multicultural traditions.\n\nPreparation\n\nBibimbap uses various ingredients. Common vegetables include julienned oi (cucumber), aehobak (courgette/zucchini), mu (radish), mushrooms, doraji (bellflower root), gim (seaweed), spinach, soybean sprouts, and gosari (bracken fern stems). Dubu (tofu), either plain or sautéed, or a leaf of lettuce may be added, or chicken or seafood may be substituted for beef. For visual appeal, the vegetables are often placed so adjacent colors complement each other. In the South Korean version, sesame oil, red pepper paste (gochujang), and sesame seeds are added.\n\nVariations\n\nJeonju\nJeonju bibimbap (Korean: 전주비빔밥) along with kongnamul-gukbap (bean sprout and rice soup) are signature dishes of Jeonju. Jeonju bibimbap is usually topped with soy bean sprouts, hwangpo-muk, gochujang, jeopjang, and seasoned raw beef and served with kongnamul-gukbap.",
+        "lang": "en",
+        "wiki_title": "Bibimbap",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Dolsot-bibimbap.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Dolsot-bibimbap.jpg/1920px-Dolsot-bibimbap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Dolsot-bibimbap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Dolsot-bibimbap.jpg",
+        "width": 6748,
+        "height": 4503,
+        "license": "CC BY 2.0",
+        "artist": "Sous Chef",
+        "caption": "Dolsot-bibimbap",
+        "id": "P1"
+      },
+      {
+        "file": "File:Bibimbap 7.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Bibimbap_7.jpg/1920px-Bibimbap_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Bibimbap_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Bibimbap_7.jpg",
+        "width": 5141,
+        "height": 3427,
+        "license": "CC BY 2.0",
+        "artist": "Chloe Lim",
+        "caption": "Bibimbap (mixed rice)",
+        "id": "P2"
+      },
+      {
+        "file": "File:Bibimbap 6.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Bibimbap_6.jpg/1920px-Bibimbap_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Bibimbap_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Bibimbap_6.jpg",
+        "width": 5141,
+        "height": 3427,
+        "license": "CC BY 2.0",
+        "artist": "Chloe Lim",
+        "caption": "Bibimbap (mixed rice)",
+        "id": "P3"
+      },
+      {
+        "file": "File:Tofu Bi Bim Bap - Korpan.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Tofu_Bi_Bim_Bap_-_Korpan.jpg/1920px-Tofu_Bi_Bim_Bap_-_Korpan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Tofu_Bi_Bim_Bap_-_Korpan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Tofu_Bi_Bim_Bap_-_Korpan.jpg",
+        "width": 3024,
+        "height": 4032,
+        "license": "CC0",
+        "artist": "Andy Li",
+        "caption": "Tofu Bi Bim Bap by Korpan",
+        "id": "P4"
+      },
+      {
+        "file": "File:Bokkeum Bibimbap and Little Piggy Bao Bun by Bao Bun Brighton.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Bokkeum_Bibimbap_and_Little_Piggy_Bao_Bun_by_Bao_Bun_Brighton.jpg/1920px-Bokkeum_Bibimbap_and_Little_Piggy_Bao_Bun_by_Bao_Bun_Brighton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Bokkeum_Bibimbap_and_Little_Piggy_Bao_Bun_by_Bao_Bun_Brighton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Bokkeum_Bibimbap_and_Little_Piggy_Bao_Bun_by_Bao_Bun_Brighton.jpg",
+        "width": 3024,
+        "height": 4032,
+        "license": "CC0",
+        "artist": "Andy Li",
+        "caption": "\"Bokkeum Bibimbap\" and \"Little Piggy Bao Bun\" by Bao Bun Brighton",
+        "id": "P5"
+      },
+      {
+        "file": "File:Seoul Bibimbap (beef) - Time For Kimchi.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Seoul_Bibimbap_%28beef%29_-_Time_For_Kimchi.jpg/1920px-Seoul_Bibimbap_%28beef%29_-_Time_For_Kimchi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Seoul_Bibimbap_%28beef%29_-_Time_For_Kimchi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Seoul_Bibimbap_(beef)_-_Time_For_Kimchi.jpg",
+        "width": 4032,
+        "height": 3024,
+        "license": "CC0",
+        "artist": "Andy Li",
+        "caption": "Seoul Bibimbap (beef) - Time For Kimchi",
+        "id": "P6"
+      },
+      {
+        "file": "File:Dinner at YORI, Brighton 2023-08-28.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Dinner_at_YORI%2C_Brighton_2023-08-28.jpg/1920px-Dinner_at_YORI%2C_Brighton_2023-08-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Dinner_at_YORI%2C_Brighton_2023-08-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Dinner_at_YORI,_Brighton_2023-08-28.jpg",
+        "width": 4032,
+        "height": 3024,
+        "license": "CC0",
+        "artist": "Andy Li",
+        "caption": "Items: left: Beef Bulgogi Bibimbab - \"Rice topped with mixed vegetables and fried egg served in a hot stone pot with spicy bibimbab sauce on the side\" right: So",
+        "id": "P7"
+      },
+      {
+        "file": "File:Brighton Bibimbap (mushroom) - Time For Kimchi 2023-12-15.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Brighton_Bibimbap_%28mushroom%29_-_Time_For_Kimchi_2023-12-15.jpg/1920px-Brighton_Bibimbap_%28mushroom%29_-_Time_For_Kimchi_2023-12-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Brighton_Bibimbap_%28mushroom%29_-_Time_For_Kimchi_2023-12-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Brighton_Bibimbap_(mushroom)_-_Time_For_Kimchi_2023-12-15.jpg",
+        "width": 4032,
+        "height": 3024,
+        "license": "CC0",
+        "artist": "Andy Li",
+        "caption": "Description on menu: \"Choice of mushroom or tofu with organic fried egg\"",
+        "id": "P8"
+      },
+      {
+        "file": "File:16-DEC-2022 - KE938 VIE-ICN (B777-300ER - HL8210) (02).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/16-DEC-2022_-_KE938_VIE-ICN_%28B777-300ER_-_HL8210%29_%2802%29.jpg/1920px-16-DEC-2022_-_KE938_VIE-ICN_%28B777-300ER_-_HL8210%29_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/16-DEC-2022_-_KE938_VIE-ICN_%28B777-300ER_-_HL8210%29_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:16-DEC-2022_-_KE938_VIE-ICN_(B777-300ER_-_HL8210)_(02).jpg",
+        "width": 2048,
+        "height": 1536,
+        "license": "CC BY 4.0",
+        "artist": "Simply Aviation",
+        "caption": "Simply Aviation flight 16-DEC-2022: KE938 VIE-ICN (B777-300ER - HL8210) - economy class in-flight meal",
+        "id": "P9"
+      },
+      {
+        "file": "File:Bimbap and Calpico.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Bimbap_and_Calpico.jpg/1920px-Bimbap_and_Calpico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Bimbap_and_Calpico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Bimbap_and_Calpico.jpg",
+        "width": 5179,
+        "height": 3149,
+        "license": "CC BY 4.0",
+        "artist": "Slamforeman",
+        "caption": "A bimbap and a partly drunk calpico from a Japanese barbecue restaurant.",
+        "id": "P10"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-21T16:02:28Z"
+  }
+}

@@ -10,6 +10,17 @@
    "desc": "훅 유형 선호",
    "min_n": 6,
    "started_at": "2026-12-06"
+  },
+  "웃짬": {
+   "id": "웃짬-visual_style-20261221",
+   "variable": "visual_style",
+   "arms": [
+    "photo_heavy",
+    "graphic_heavy"
+   ],
+   "desc": "실제 사진 중심 vs 그래픽·카드 중심",
+   "min_n": 6,
+   "started_at": "2026-12-21"
   }
  },
  "assignments": {
@@ -272,6 +283,14 @@
   "ch9ede5c-20261221-01-f42c0": {
    "exp_id": "웃짬-hook_pref-20261206",
    "arm": "result_first"
+  },
+  "chcafc50-20261222-01-0e0b6": {
+   "exp_id": "도개-hook_pref-20261206",
+   "arm": "surprising_fact"
+  },
+  "ch9ede5c-20261222-02-dddc8": {
+   "exp_id": "웃짬-visual_style-20261221",
+   "arm": "photo_heavy"
   }
  },
  "history": [
