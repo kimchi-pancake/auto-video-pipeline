@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261221-01-f42c0",
   "channel": "웃짬",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-20T16:03:51Z",
   "topic": {
     "title": "희토류 원소",
@@ -85,6 +85,11 @@
       "status": "SCHEDULED",
       "at": "2026-12-20T16:07:51Z",
       "note": "예약공개 12-21 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-21T15:28:44Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -755,7 +760,7 @@
     "variable": "hook_pref",
     "arm": "result_first"
   },
-  "updated_at": "2026-12-20T23:33:55Z",
+  "updated_at": "2026-12-21T15:28:44Z",
   "pack": {
     "topic": {
       "title": "희토류 원소",

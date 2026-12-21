@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20261221-02-cf019",
   "channel": "도개",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-20T16:02:54Z",
   "topic": {
     "title": "파리바게뜨",
@@ -87,6 +87,11 @@
       "status": "SCHEDULED",
       "at": "2026-12-20T16:08:29Z",
       "note": "예약공개 12-21 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-21T15:28:43Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -805,7 +810,7 @@
     "variable": "hook_pref",
     "arm": "result_first"
   },
-  "updated_at": "2026-12-21T01:56:18Z",
+  "updated_at": "2026-12-21T15:28:43Z",
   "pack": {
     "topic": {
       "title": "파리바게뜨",
