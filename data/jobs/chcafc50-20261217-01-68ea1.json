@@ -694,7 +694,7 @@
     "variable": "hook_pref",
     "arm": "result_first"
   },
-  "updated_at": "2026-12-17T13:09:40Z",
+  "updated_at": "2026-12-21T00:40:52Z",
   "pack": {
     "topic": {
       "title": "거북선",
@@ -803,5 +803,22 @@
     "evidence": 0.867,
     "ok": true,
     "built_at": "2026-12-16T16:01:08Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Turtle Ship's 16-Win Streak Ends at Chilcheonryang",
+      "summary": "The myth of 16 straight victories collapsed due to a single command failure. The lesson left by Chilcheonryang.",
+      "sentences": [
+        "16 battles, 16 wins. The turtle ships were wiped out in one battle.",
+        "At dawn on July 16, 1597, the Joseon navy fought at Chilcheonryang without Admiral Yi Sun-sin and all ships were sunk by the Japanese forces.",
+        "After Admiral Yi Sun-sin was dismissed, Won Gyun took over as Commander of the Three Provinces Naval Forces, changing the command system.",
+        "The turtle ship was operated by about 125 crew members, fewer than the panokseon, and designed as a fleet vanguard assault ship.",
+        "Without a commander to coordinate the assault ship role, the turtle ship's strengths led directly to annihilation.",
+        "The myth of 16 straight victories collapsed due to one command system. The lesson left by Chilcheonryang."
+      ]
+    }
   }
 }

@@ -676,7 +676,7 @@
     "variable": "hook_pref",
     "arm": "result_first"
   },
-  "updated_at": "2026-12-11T15:11:10Z",
+  "updated_at": "2026-12-21T00:40:27Z",
   "pack": {
     "topic": {
       "title": "한국방송공사",
@@ -763,5 +763,22 @@
     "evidence": 0.733,
     "ok": true,
     "built_at": "2026-12-10T16:08:59Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "KBS No. 1 and Last Place: Survey Secrets",
+      "summary": "Understanding survey differences explains why KBS is both No. 1 and last place.",
+      "sentences": [
+        "KBS is No. 1 in most trusted media, but trails MBC in the CIS I&N survey.",
+        "In the 2023 Korea Press Foundation survey, KBS was No. 1; MBC dominated in CIS I&N.",
+        "The survey methods differed.",
+        "The foundation used phone interviews; CIS I&N used online panels.",
+        "It survives on the 49.8% license fee but has run deficits since 2022, with trust gaps tied to financial crisis.",
+        "Knowing the survey differences reveals why KBS is both No. 1 and last place."
+      ]
+    }
   }
 }

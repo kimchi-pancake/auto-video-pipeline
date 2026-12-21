@@ -776,7 +776,7 @@
     "variable": "hook_pref",
     "arm": "surprising_fact"
   },
-  "updated_at": "2026-12-14T14:11:30Z",
+  "updated_at": "2026-12-21T00:40:37Z",
   "pack": {
     "topic": {
       "title": "훈민정음",
@@ -885,5 +885,24 @@
     "evidence": 0.867,
     "ok": true,
     "built_at": "2026-12-13T16:01:41Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Discovery of the Hunminjeongeum Haerye: 500 Years in the Making",
+      "summary": "Designated National Treasure No. 70 in 1962 and a UNESCO Memory of the World in 1997. A sleeping script awakens as a world heritage.",
+      "sentences": [
+        "A missing book reappeared in Andong after 500 years.",
+        "The moment National Treasure No. 70, known only from records, was found.",
+        "In December 1443, King Sejong created 28 letters of Hunminjeongeum in the 25th year of his reign, and it was promulgated in 1446.",
+        "Haerye consists of 33 chapters: Yeuipyeon, Haelye Pyeon, and Jeong Inji's preface.",
+        "It was revealed that the principle of letter creation is based on the shape of speech organs.",
+        "Gansong Jeon Hyeong-pil bought it for 10,000 won, equal to ten tiled-roof houses, and protected it in a wooden box while fleeing during the Korean War.",
+        "National Treasure No. 70 in 1962, UNESCO Memory of the World in 1997.",
+        "A sleeping script for 500 years became a world heritage."
+      ]
+    }
   }
 }

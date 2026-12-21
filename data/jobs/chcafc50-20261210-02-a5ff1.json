@@ -756,7 +756,7 @@
     "variable": "hook_pref",
     "arm": "surprising_fact"
   },
-  "updated_at": "2026-12-10T22:49:54Z",
+  "updated_at": "2026-12-21T00:40:18Z",
   "pack": {
     "topic": {
       "title": "기소",
@@ -903,5 +903,22 @@
     "evidence": 0.858,
     "ok": true,
     "built_at": "2026-12-09T16:05:55Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Police Prosecutors in South Korea",
+      "summary": "The police chief’s summary trial referral is an exceptional prosecutorial power and a unique feature of South Korea’s criminal justice system.",
+      "sentences": [
+        "Did you know police station chiefs also have prosecutorial power?",
+        "A police station chief exercises actual prosecutorial power through summary trial referral.",
+        "Prosecution means a prosecutor requests a court trial to begin legal proceedings.",
+        "Prosecutorial discretion allows a prosecutor to decline charges even when suspicion exists.",
+        "Japan established the Prosecutorial Review Commission in 1948 to check prosecutorial monopoly.",
+        "The police summary trial referral is an exceptional prosecutorial power and a unique feature of South Korea’s criminal justice system."
+      ]
+    }
   }
 }

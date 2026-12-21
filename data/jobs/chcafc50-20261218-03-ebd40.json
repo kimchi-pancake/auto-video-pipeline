@@ -645,7 +645,7 @@
     "variable": "hook_pref",
     "arm": "surprising_fact"
   },
-  "updated_at": "2026-12-18T12:50:18Z",
+  "updated_at": "2026-12-21T00:40:54Z",
   "pack": {
     "topic": {
       "title": "쇼트트랙 스피드스케이팅",
@@ -742,5 +742,22 @@
     "evidence": 0.8,
     "ok": true,
     "built_at": "2026-12-17T16:12:36Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "The Secret of the 111.12-Meter Short Track Rink",
+      "summary": "The rink is short because multiple skaters start at once, creating thrilling competition for the lead.",
+      "sentences": [
+        "One lap of a short track rink is only 111.12 meters.",
+        "The rink measures 60 meters wide and 30 meters long, the same as an ice hockey rink.",
+        "Skaters race counterclockwise, and overtaking is allowed at any time.",
+        "The overtaking skater takes responsibility for any collision.",
+        "In the 500-meter race, skaters complete 4.5 laps; 9 laps for 1000 meters; and 13.5 laps for 1500 meters.",
+        "The rink is short because multiple skaters start at once to compete for rankings."
+      ]
+    }
   }
 }
