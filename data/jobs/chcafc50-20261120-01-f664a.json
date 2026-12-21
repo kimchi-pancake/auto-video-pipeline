@@ -784,7 +784,7 @@
     "variable": "length_bucket",
     "arm": "medium"
   },
-  "updated_at": "2026-12-21T00:16:08Z",
+  "updated_at": "2026-12-21T00:37:33Z",
   "pack": {
     "topic": {
       "title": "포항제철소",
@@ -895,6 +895,20 @@
     "built_at": "2026-11-19T16:01:23Z"
   },
   "i18n": {
-    "done": {}
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "POSCO Overturned World Bank's 'No' with $50.8 Million",
+      "summary": "POSCO overturned the World Bank's \"no\" and became the foundation of Korea's heavy and chemical industries.",
+      "sentences": [
+        "The World Bank deemed Pohang Iron and Steel uneconomical.",
+        "After KfW stopped funding in 1969, Park Tae-joon went to the U.S.",
+        "Japan agreed to use the remaining $50.8 million in claims funds for the steel mill.",
+        "Japan provided equipment and personnel in 10-year installments, and operations began in 1973.",
+        "Production grew 8-fold from 1.03 million tons annually to 8.5 million tons in 1981.",
+        "Pohang Steel overturned the World Bank's \"no\" and became the foundation of Korea's heavy and chemical industries."
+      ]
+    }
   }
 }

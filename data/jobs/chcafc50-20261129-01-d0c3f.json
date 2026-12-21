@@ -687,7 +687,7 @@
     "variable": "length_bucket",
     "arm": "short"
   },
-  "updated_at": "2026-12-02T02:37:34Z",
+  "updated_at": "2026-12-21T00:37:36Z",
   "pack": {
     "topic": {
       "title": "직지심체요절",
@@ -772,5 +772,22 @@
     "evidence": 0.733,
     "ok": true,
     "built_at": "2026-11-28T16:01:14Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Why Woodblocks After Metal Type?",
+      "summary": "Metal type limitations led to woodblock reprinting, spreading it more widely.",
+      "sentences": [
+        "Why print with woodblocks again after using metal type?",
+        "In July 1377, two volumes were printed with metal type at Heungdeok Temple in Cheongju.",
+        "Because metal type technology at the local temple was unskilled, increasing copies was difficult.",
+        "The following year, 1378, monks of Chwiam Temple in Yeoju copied the metal type edition and completed a woodblock edition.",
+        "The woodblock edition survives complete in both volumes and is designated Treasure No. 1132.",
+        "The limitations of metal type technology led to woodblock reprinting and wider dissemination."
+      ]
+    }
   }
 }

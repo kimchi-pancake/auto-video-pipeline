@@ -642,7 +642,7 @@
     "variable": "hook_pref",
     "arm": "surprising_fact"
   },
-  "updated_at": "2026-12-08T18:31:35Z",
+  "updated_at": "2026-12-21T00:38:33Z",
   "pack": {
     "topic": {
       "title": "온돌",
@@ -775,5 +775,21 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-12-07T16:11:57Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Wright's Ondol-Inspired Heating",
+      "summary": "In 2018, ondol culture was designated as National Intangible Cultural Heritage No. 135, continuing Wright's climate-like heating.",
+      "sentences": [
+        "Exploring why Wright praised ondol as 'climate, not heating'.",
+        "Wright applied ondol to the 1923 Imperial Hotel bathroom and 1937 Jacobs House after seeing the Korean room at Okura mansion in Japan in the 1910s.",
+        "Heat from the fireplace travels 30 centimeters under the ondol floor through flues, warming the room with indirect radiant heat.",
+        "In 1962, ondol-type hot water boilers were introduced to solve briquette poisoning and became the main residential heating.",
+        "Designated as National Intangible Cultural Heritage No. 135 in 2018, Wright's climate-like heating continues."
+      ]
+    }
   }
 }

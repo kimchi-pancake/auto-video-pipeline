@@ -739,7 +739,7 @@
     "variable": "hook_pref",
     "arm": "result_first"
   },
-  "updated_at": "2026-12-08T02:03:37Z",
+  "updated_at": "2026-12-21T00:38:30Z",
   "pack": {
     "topic": {
       "title": "인스타그램",
@@ -814,5 +814,21 @@
     "evidence": 0.667,
     "ok": true,
     "built_at": "2026-12-06T16:02:16Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "How Reels Caught Up With YouTube Shorts",
+      "summary": "Despite being a late entrant, it surpassed 1 billion daily views in under a year using existing infrastructure.",
+      "sentences": [
+        "Reels reached parity with YouTube Shorts three years after launch.",
+        "Although it looked similar to TikTok, its recommendation method differed.",
+        "It first checked posts published within the last 48 hours, then recommended based on interests.",
+        "The Facebook social graph and ad data improved recommendation precision.",
+        "Despite being a late entrant, it surpassed 1 billion daily views in under a year using existing infrastructure."
+      ]
+    }
   }
 }

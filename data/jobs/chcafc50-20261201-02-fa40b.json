@@ -798,7 +798,7 @@
     "variable": "length_bucket",
     "arm": "short"
   },
-  "updated_at": "2026-12-04T07:57:51Z",
+  "updated_at": "2026-12-21T00:37:52Z",
   "pack": {
     "topic": {
       "title": "한글",
@@ -895,5 +895,22 @@
     "evidence": 0.8,
     "ok": true,
     "built_at": "2026-11-30T16:04:43Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Why Hangul Was Ignored for 450 Years",
+      "summary": "For 450 years, the ruling class deemed the phonetic script 'vulgar,' but the people's writing survived outside power.",
+      "sentences": [
+        "Despite imprisoning seven opponents, Hangul was ignored for 450 years.",
+        "On February 20, 1444, Choi Man-ri and seven others submitted a memorial opposing the promulgation of Hangul.",
+        "King Sejong confined them to the Uigeumbu and dismissed Jeong Chang-son, but opposition continued.",
+        "Yangban rejected Hangul as a 'fake script' and 'eonmun' in opposition to 'jinsu,' Chinese characters.",
+        "Even after its promulgation in 1446, Joseon's official script was Hanja until the Gabo Reform of 1894 made it the first official language.",
+        "For 450 years, while the ruling class branded the phonetic script 'vulgar,' the people's writing survived beyond power."
+      ]
+    }
   }
 }

@@ -630,7 +630,7 @@
     "variable": "length_bucket",
     "arm": "medium"
   },
-  "updated_at": "2026-12-05T20:32:27Z",
+  "updated_at": "2026-12-21T00:37:55Z",
   "pack": {
     "topic": {
       "title": "기생충 (영화)",
@@ -703,5 +703,21 @@
     "evidence": 0.667,
     "ok": true,
     "built_at": "2026-12-05T03:23:25Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Winning Cannes on Shot 77",
+      "summary": "The intensive 77th-shoot filming laid the groundwork for the first non-English-language film to win Best Picture.",
+      "sentences": [
+        "A Cannes Palme d'Or masterpiece completed on the 77th shoot.",
+        "It was shot with limited shots, without traditional coverage.",
+        "Different takes of the same shot were stitched together to expand editing options.",
+        "This approach supported the set direction that even surprised the Cannes jury president.",
+        "The intensive filming at the 77th shoot became the foundation for the world's first non-English-language Best Picture winner."
+      ]
+    }
   }
 }

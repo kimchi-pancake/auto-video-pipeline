@@ -746,7 +746,7 @@
     "variable": "hook_pref",
     "arm": "result_first"
   },
-  "updated_at": "2026-12-10T03:06:35Z",
+  "updated_at": "2026-12-21T00:38:36Z",
   "pack": {
     "topic": {
       "title": "커피빈",
@@ -929,5 +929,21 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-12-08T16:02:03Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Arabica vs Robusta: Caffeine Comparison",
+      "summary": "Thanks to this, Arabica is smooth and aromatic for specialty coffee, while Robusta is rich and bitter, mainly used in instant coffee and espresso blends.",
+      "sentences": [
+        "Is it true that Arabica and Robusta differ in caffeine by up to 4 times?",
+        "Arabica accounts for 75 to 80 percent of global coffee production, while Robusta accounts for 20 percent.",
+        "Arabica contains 0.8 to 1.4 percent caffeine, while Robusta contains 1.7 to 4.0 percent, a difference of up to 4 times.",
+        "Caffeine is a natural defense against pests, so Robusta grown in hot lowlands produces more than Arabica grown in cool highlands.",
+        "This is why Arabica is smooth and aromatic for specialty coffee, while Robusta is rich and bitter, mainly used in instant coffee and espresso blends."
+      ]
+    }
   }
 }

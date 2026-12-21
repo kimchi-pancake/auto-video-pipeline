@@ -581,7 +581,7 @@
     "variable": "length_bucket",
     "arm": "short"
   },
-  "updated_at": "2026-12-06T20:34:27Z",
+  "updated_at": "2026-12-21T00:38:28Z",
   "pack": {
     "topic": {
       "title": "K2 전차",
@@ -738,5 +738,20 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-12-05T16:01:54Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "K2 Tank's Secret to Crossing 4.1-Meter Rivers",
+      "summary": "It secures routes without bridges, expanding the operational range of 3.5-generation tanks.",
+      "sentences": [
+        "The secret to tanks crossing rivers without waiting for bridges.",
+        "The snorkel device blocks engine air intakes and exhausts to create an underwater seal.",
+        "Since the average depth of major rivers in Korea is 2 to 3 meters, most are crossed without equipment.",
+        "It secures routes without bridges, expanding the operational range of 3.5-generation tanks."
+      ]
+    }
   }
 }
