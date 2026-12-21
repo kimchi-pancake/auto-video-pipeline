@@ -620,7 +620,7 @@
     "variable": "length_bucket",
     "arm": "short"
   },
-  "updated_at": "2026-11-23T23:56:01Z",
+  "updated_at": "2026-12-21T00:16:15Z",
   "pack": {
     "topic": {
       "title": "방탄소년단",
@@ -801,5 +801,20 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-11-20T16:01:45Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "1 Year 6 Months Hiatus, No. 1 Comeback",
+      "summary": "Archived content and fandom unity bridged the hiatus and drove the mechanism to success.",
+      "sentences": [
+        "All 7 members enlisted, causing a 1 year 6 months hiatus, yet their comeback song hit No. 1 immediately.",
+        "In June 2022, they announced a pause in activities; Jin enlisted first, and all members were discharged by June 2025.",
+        "Even during the hiatus, \"Spring Day\" remained on major music charts through 2026 as its longest-running entry.",
+        "Archived content and fandom solidarity bridged the hiatus, activating the mechanism for success."
+      ]
+    }
   }
 }

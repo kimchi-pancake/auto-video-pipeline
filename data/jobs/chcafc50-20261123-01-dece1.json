@@ -614,7 +614,7 @@
     "variable": "length_bucket",
     "arm": "short"
   },
-  "updated_at": "2026-11-25T21:44:50Z",
+  "updated_at": "2026-12-21T00:16:22Z",
   "pack": {
     "topic": {
       "title": "청계천",
@@ -711,5 +711,20 @@
     "evidence": 0.8,
     "ok": true,
     "built_at": "2026-11-22T16:02:50Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "120,000 tons of Han River water daily: Reconnecting Baekundong valley by 2050",
+      "summary": "Reconnecting Baekundong and Samcheongdong valley waters by 2050",
+      "sentences": [
+        "120,000 tons of Han River water daily: Dried-up natural springs",
+        "2.5 km covered Baekundong valley blocks natural inflow",
+        "Han River water drawn from Jamsil Janyang Intake released at Cheonggye Plaza",
+        "Reconnect Baekundong and Samcheongdong valley waters by 2050"
+      ]
+    }
   }
 }

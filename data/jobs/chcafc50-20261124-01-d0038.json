@@ -695,7 +695,7 @@
     "variable": "length_bucket",
     "arm": "medium"
   },
-  "updated_at": "2026-11-26T21:35:37Z",
+  "updated_at": "2026-12-21T00:16:25Z",
   "pack": {
     "topic": {
       "title": "김장",
@@ -828,5 +828,22 @@
     "evidence": 0.667,
     "ok": true,
     "built_at": "2026-11-23T16:01:22Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Kimjang: 20 Cabbages for Winter",
+      "summary": "In 2013, Kimjang was inscribed as UNESCO Intangible Cultural Heritage of Humanity; in 2015, North Korea was also inscribed, leaving it as a common heritage of the Korean people.",
+      "sentences": [
+        "During Kimjang season, households make 20 cabbages each.",
+        "Split the cabbages in half, brine for 9 hours, rinse, and drain.",
+        "Mix radish strips with red pepper powder, then add garlic, ginger, and other seasonings to make the filling.",
+        "Stuff the filling between the salted cabbage leaves, wrap with outer leaves, and press tightly into the jar.",
+        "Jars buried underground kept temperature stable below freezing, controlling fermentation without freezing.",
+        "In 2013, Kimjang was inscribed as UNESCO Intangible Cultural Heritage of Humanity; in 2015, North Korea was also inscribed, leaving it as a common heritage of the Korean people."
+      ]
+    }
   }
 }

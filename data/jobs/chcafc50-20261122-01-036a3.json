@@ -573,7 +573,7 @@
     "variable": "length_bucket",
     "arm": "medium"
   },
-  "updated_at": "2026-11-24T22:28:59Z",
+  "updated_at": "2026-12-21T00:16:17Z",
   "pack": {
     "topic": {
       "title": "SK하이닉스",
@@ -670,5 +670,20 @@
     "evidence": 0.8,
     "ok": true,
     "built_at": "2026-11-21T16:01:37Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "First Chip Failure and Yield Wall",
+      "summary": "This failure later became a turning point leading to OEM outsourcing and the acquisition of LG Semiconductor.",
+      "sentences": [
+        "The first in-house chip development failed due to low yield.",
+        "We focused on developing in-house SRAM, but the technical difficulty was too high.",
+        "We urgently switched to DRAM and imported bit-line design, but it was scrapped before mass production due to yield defects.",
+        "This failure later became a turning point leading to OEM outsourcing and the acquisition of LG Semiconductor."
+      ]
+    }
   }
 }

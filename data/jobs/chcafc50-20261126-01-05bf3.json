@@ -640,7 +640,7 @@
     "variable": "length_bucket",
     "arm": "medium"
   },
-  "updated_at": "2026-11-28T20:07:32Z",
+  "updated_at": "2026-12-21T00:16:32Z",
   "pack": {
     "topic": {
       "title": "고려청자",
@@ -785,5 +785,21 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-11-25T16:01:59Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "The Secret of Goryeo Celadon: Brick Kiln to Earth Kiln",
+      "summary": "The 11th-century shift from brick kilns to earth kilns was the key to the quality leap in 300 years of Goryeo celadon history.",
+      "sentences": [
+        "Why switch from early brick kilns to earth kilns during their peak?",
+        "Until the late 10th century, celadon was fired in brick kilns, called jeonchuk-yo, in places like Siheung in Gyeonggi-do and Baechon in Hwanghae-do.",
+        "With growing national power in the 11th century, kilns concentrated in Gangjin and Buan and switched to earth kilns, or tochuk-yo.",
+        "Earth kilns excelled at heat retention and temperature control, laying the foundation for 12th-century biseong celadon and sanggam celadon.",
+        "The 11th-century shift from brick kilns to earth kilns was the decisive key to the quality leap in 300 years of Goryeo celadon history."
+      ]
+    }
   }
 }
