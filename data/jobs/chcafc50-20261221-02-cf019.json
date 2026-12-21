@@ -805,7 +805,7 @@
     "variable": "hook_pref",
     "arm": "result_first"
   },
-  "updated_at": "2026-12-20T16:08:29Z",
+  "updated_at": "2026-12-21T01:56:18Z",
   "pack": {
     "topic": {
       "title": "파리바게뜨",
@@ -952,5 +952,23 @@
     "evidence": 0.745,
     "ok": true,
     "built_at": "2026-12-20T16:02:54Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Paris Baguette: French Bakery Style in Korea",
+      "summary": "This explains how French bakery style reinterpreted the Korean baking industry and consumer culture.",
+      "sentences": [
+        "The first Paris Baguette store was not in France but in Gwanghwamun, Seoul.",
+        "Paris Croissant, founded in 1986, opened its first store in Gwanghwamun in 1988 and introduced European-style bakeries.",
+        "As of 2020, it became a leading bakery franchise operating over 3,400 stores nationwide.",
+        "Starting with its first overseas store in Shanghai in 2004, it operates over 400 overseas stores in countries such as the U.S., France, Vietnam, and Singapore.",
+        "It introduced French wheat flour, discovered native yeast in 2016 and commercialized it, reinterpreting French style with Korean ingredients and technology.",
+        "Thus, Paris Baguette is a case of French bakery style reborn to fit the Korean baking industry and consumer culture.",
+        "This explained how French bakery style reinterpreted the Korean baking industry and consumer culture."
+      ]
+    }
   }
 }

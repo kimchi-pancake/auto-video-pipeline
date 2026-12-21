@@ -680,7 +680,7 @@
     "variable": "hook_pref",
     "arm": "surprising_fact"
   },
-  "updated_at": "2026-12-20T12:22:19Z",
+  "updated_at": "2026-12-21T01:56:13Z",
   "pack": {
     "topic": {
       "title": "초코파이",
@@ -765,5 +765,22 @@
     "evidence": 0.681,
     "ok": true,
     "built_at": "2026-12-19T16:07:15Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "3 Days to Turn Choco Pie into Bread",
+      "summary": "Marshmallow moisture seeps into the biscuit, turning a hard cookie into a soft snack.",
+      "sentences": [
+        "After chocolate coating, age 2~3 days to make biscuit like bread.",
+        "Glue two round biscuits together with marshmallow.",
+        "In 1973, Team Leader Kim Yong-chan of Dongyang Confectionery got a hint from a hotel in Georgia, USA.",
+        "After about a year of experiments, Choco Pie first came out in April 1974.",
+        "Marshmallow moisture seeps into the biscuit, making the texture soft.",
+        "Marshmallow moisture seeps into the biscuit, turning hard cookie into soft snack."
+      ]
+    }
   }
 }
