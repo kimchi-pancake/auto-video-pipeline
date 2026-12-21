@@ -1,36 +1,30 @@
 {
   "웃짬": {
-    "computed_at": "2026-12-14T09:55:08+00:00",
+    "computed_at": "2026-12-21T01:01:47+00:00",
     "long": [],
     "shorts": [
       {
-        "category": "물가금리",
-        "count": 1,
-        "avg_views": 13.0,
-        "avg_retention": 97.98
-      },
-      {
         "category": "산업패권",
         "count": 1,
-        "avg_views": 354.0,
-        "avg_retention": 66.64
-      },
-      {
-        "category": "국가부채",
-        "count": 1,
-        "avg_views": 15.0,
-        "avg_retention": 47.94
+        "avg_views": 2.0,
+        "avg_retention": 11.71
       },
       {
         "category": "국제기구",
         "count": 1,
-        "avg_views": 2.0,
+        "avg_views": 1.0,
+        "avg_retention": 0.0
+      },
+      {
+        "category": "물가금리",
+        "count": 1,
+        "avg_views": 1.0,
         "avg_retention": 0.0
       }
     ]
   },
   "도개": {
-    "computed_at": "2026-12-14T09:55:09+00:00",
+    "computed_at": "2026-12-21T01:01:47+00:00",
     "long": [
       {
         "category": "부부갈등",
@@ -77,34 +71,10 @@
         "avg_retention": 97.88
       },
       {
-        "category": "제조산업",
-        "count": 1,
-        "avg_views": 302.0,
-        "avg_retention": 82.15
-      },
-      {
         "category": "부부갈등",
         "count": 1,
         "avg_views": 1.0,
         "avg_retention": 71.39
-      },
-      {
-        "category": "우주과학",
-        "count": 1,
-        "avg_views": 35.0,
-        "avg_retention": 51.42
-      },
-      {
-        "category": "역사유산",
-        "count": 2,
-        "avg_views": 9.0,
-        "avg_retention": 40.995
-      },
-      {
-        "category": "이웃분쟁",
-        "count": 1,
-        "avg_views": 1.0,
-        "avg_retention": 23.67
       },
       {
         "category": "부모자식갈등",
@@ -119,33 +89,9 @@
         "avg_retention": 0.0
       },
       {
-        "category": "층간소음",
-        "count": 1,
-        "avg_views": 1.0,
-        "avg_retention": 0.0
-      },
-      {
-        "category": "음식문화",
-        "count": 1,
-        "avg_views": 1.0,
-        "avg_retention": 0.0
-      },
-      {
-        "category": "첨단기술",
-        "count": 1,
-        "avg_views": 1.0,
-        "avg_retention": 0.0
-      },
-      {
         "category": "생활편의",
         "count": 1,
         "avg_views": 0.0,
-        "avg_retention": 0.0
-      },
-      {
-        "category": "스포츠",
-        "count": 1,
-        "avg_views": 1.0,
         "avg_retention": 0.0
       }
     ]
