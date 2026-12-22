@@ -1,57 +1,57 @@
 {
  "도개": {
-  "n_videos": 26,
+  "n_videos": 27,
   "base_age_h": 72,
-  "generated_at": "2026-12-22T00:39:23Z",
+  "generated_at": "2026-12-22T14:05:35Z",
   "confidence": "비교적 충분",
-  "median_views": 47.5,
+  "median_views": 50,
   "categories": {
    "역사유산": {
     "n": 10,
     "median_views": 33.5,
-    "relative": 0.71,
+    "relative": 0.67,
     "median_avg_view_pct": 33.6,
     "confidence": "비교적 충분"
    },
    "제조산업": {
     "n": 1,
     "median_views": 61,
-    "relative": 1.28,
+    "relative": 1.22,
     "median_avg_view_pct": 127.5,
     "confidence": "표본 부족"
    },
    "대중문화": {
-    "n": 4,
-    "median_views": 160.5,
-    "relative": 3.38,
-    "median_avg_view_pct": 34.3,
+    "n": 5,
+    "median_views": 52,
+    "relative": 1.04,
+    "median_avg_view_pct": 30.3,
     "confidence": "참고 수준"
    },
    "첨단기술": {
     "n": 3,
     "median_views": 74,
-    "relative": 1.56,
+    "relative": 1.48,
     "median_avg_view_pct": 46.1,
     "confidence": "표본 부족"
    },
    "생활편의": {
     "n": 5,
     "median_views": 190,
-    "relative": 4.0,
+    "relative": 3.8,
     "median_avg_view_pct": 68.2,
     "confidence": "참고 수준"
    },
    "음식문화": {
     "n": 1,
     "median_views": 33,
-    "relative": 0.69,
+    "relative": 0.66,
     "median_avg_view_pct": 106,
     "confidence": "표본 부족"
    },
    "스포츠": {
     "n": 2,
     "median_views": 37.0,
-    "relative": 0.78,
+    "relative": 0.74,
     "median_avg_view_pct": 39.3,
     "confidence": "표본 부족"
    }
@@ -60,82 +60,82 @@
    "surprising_fact": {
     "n": 7,
     "median_views": 29,
-    "relative": 0.61,
+    "relative": 0.58,
     "median_avg_view_pct": 36.9,
     "confidence": "참고 수준"
    },
    "number_gap": {
     "n": 4,
     "median_views": 122.0,
-    "relative": 2.57,
+    "relative": 2.44,
     "median_avg_view_pct": 87.7,
     "confidence": "참고 수준"
    },
    "problem_solution": {
     "n": 3,
     "median_views": 50,
-    "relative": 1.05,
+    "relative": 1.0,
     "median_avg_view_pct": 65.8,
     "confidence": "표본 부족"
    },
    "contrary_result": {
     "n": 6,
     "median_views": 96.5,
-    "relative": 2.03,
+    "relative": 1.93,
     "median_avg_view_pct": 45.4,
     "confidence": "참고 수준"
    },
    "comparison": {
-    "n": 3,
-    "median_views": 23,
-    "relative": 0.48,
-    "median_avg_view_pct": 66.9,
-    "confidence": "표본 부족"
+    "n": 4,
+    "median_views": 37.5,
+    "relative": 0.75,
+    "median_avg_view_pct": 46.6,
+    "confidence": "참고 수준"
    },
    "result_first": {
     "n": 2,
     "median_views": 37.0,
-    "relative": 0.78,
+    "relative": 0.74,
     "median_avg_view_pct": 35,
     "confidence": "표본 부족"
    },
    "hidden_tech": {
     "n": 1,
     "median_views": 30,
-    "relative": 0.63,
+    "relative": 0.6,
     "median_avg_view_pct": 23.1,
     "confidence": "표본 부족"
    }
   },
   "lengths": {
    "26~40초": {
-    "n": 14,
-    "median_views": 47.5,
+    "n": 15,
+    "median_views": 50,
     "relative": 1.0,
-    "median_avg_view_pct": 37.6,
+    "median_avg_view_pct": 36.9,
     "confidence": "비교적 충분"
    },
    ">40초": {
     "n": 9,
     "median_views": 37,
-    "relative": 0.78,
+    "relative": 0.74,
     "median_avg_view_pct": 33.6,
     "confidence": "비교적 충분"
    },
    "≤25초": {
     "n": 3,
     "median_views": 56,
-    "relative": 1.18,
+    "relative": 1.12,
     "median_avg_view_pct": 66.9,
     "confidence": "표본 부족"
    }
   },
   "publish_hours": {
    "20": {
-    "n": 26,
-    "median_views": 47.5,
+    "n": 27,
+    "median_views": 50,
     "relative": 1.0,
-    "median_avg_view_pct": 39.3,
+    "median_avg_view_pct": 38.2,
     "confidence": "비교적 충분"
    }
   },
@@ -143,29 +143,29 @@
    "seed": {
     "n": 21,
     "median_views": 50,
-    "relative": 1.05,
+    "relative": 1.0,
     "median_avg_view_pct": 40.4,
     "confidence": "비교적 충분"
    },
    "wikipedia_top": {
-    "n": 3,
-    "median_views": 23,
-    "relative": 0.48,
-    "median_avg_view_pct": 17.5,
-    "confidence": "표본 부족"
+    "n": 4,
+    "median_views": 37.5,
+    "relative": 0.75,
+    "median_avg_view_pct": 26.2,
+    "confidence": "참고 수준"
    },
    "google_trends_kr": {
     "n": 2,
     "median_views": 91.5,
-    "relative": 1.93,
+    "relative": 1.83,
     "median_avg_view_pct": 69.5,
     "confidence": "표본 부족"
    }
   },
   "chart_share_corr": {
-   "high_chart_share_median": 53.0,
+   "high_chart_share_median": 52,
    "low_chart_share_median": 43.5,
-   "n_high": 16,
+   "n_high": 17,
    "n_low": 10
   },
   "winners": [
@@ -190,72 +190,72 @@
   ]
  },
  "웃짬": {
-  "n_videos": 26,
+  "n_videos": 27,
   "base_age_h": 72,
-  "generated_at": "2026-12-22T00:39:23Z",
+  "generated_at": "2026-12-22T14:05:35Z",
   "confidence": "비교적 충분",
-  "median_views": 128.0,
+  "median_views": 113,
   "categories": {
    "금융위기": {
     "n": 3,
     "median_views": 25,
-    "relative": 0.2,
+    "relative": 0.22,
     "median_avg_view_pct": 71.1,
     "confidence": "표본 부족"
    },
    "환율달러": {
     "n": 5,
     "median_views": 924,
-    "relative": 7.22,
+    "relative": 8.18,
     "median_avg_view_pct": 89.0,
     "confidence": "참고 수준"
    },
    "에너지자원": {
     "n": 2,
     "median_views": 554.0,
-    "relative": 4.33,
+    "relative": 4.9,
     "median_avg_view_pct": 58.1,
     "confidence": "표본 부족"
    },
    "물가금리": {
-    "n": 3,
-    "median_views": 113,
-    "relative": 0.88,
-    "median_avg_view_pct": 52.5,
-    "confidence": "표본 부족"
+    "n": 4,
+    "median_views": 84.5,
+    "relative": 0.75,
+    "median_avg_view_pct": 49.6,
+    "confidence": "참고 수준"
    },
    "산업패권": {
     "n": 1,
     "median_views": 45,
-    "relative": 0.35,
+    "relative": 0.4,
     "median_avg_view_pct": 49.3,
     "confidence": "표본 부족"
    },
    "무역제재": {
     "n": 3,
     "median_views": 72,
-    "relative": 0.56,
+    "relative": 0.64,
     "median_avg_view_pct": 54.6,
     "confidence": "표본 부족"
    },
    "경제사": {
     "n": 5,
     "median_views": 431,
-    "relative": 3.37,
+    "relative": 3.81,
     "median_avg_view_pct": 46.5,
     "confidence": "참고 수준"
    },
    "국제정세": {
     "n": 3,
     "median_views": 82,
-    "relative": 0.64,
+    "relative": 0.73,
     "median_avg_view_pct": 40.5,
     "confidence": "표본 부족"
    },
    "국가부채": {
     "n": 1,
     "median_views": 860,
-    "relative": 6.72,
+    "relative": 7.61,
     "median_avg_view_pct": 99.3,
     "confidence": "표본 부족"
    }
@@ -264,49 +264,49 @@
    "result_first": {
     "n": 3,
     "median_views": 431,
-    "relative": 3.37,
+    "relative": 3.81,
     "median_avg_view_pct": 54.6,
     "confidence": "표본 부족"
    },
    "contrary_result": {
-    "n": 4,
-    "median_views": 327.5,
-    "relative": 2.56,
-    "median_avg_view_pct": 50.2,
+    "n": 5,
+    "median_views": 113,
+    "relative": 1.0,
+    "median_avg_view_pct": 46.7,
     "confidence": "참고 수준"
    },
    "number_gap": {
     "n": 1,
     "median_views": 106,
-    "relative": 0.83,
+    "relative": 0.94,
     "median_avg_view_pct": 37.9,
     "confidence": "표본 부족"
    },
    "surprising_fact": {
     "n": 9,
     "median_views": 143,
-    "relative": 1.12,
+    "relative": 1.27,
     "median_avg_view_pct": 73.9,
     "confidence": "비교적 충분"
    },
    "who_wins": {
     "n": 7,
     "median_views": 96,
-    "relative": 0.75,
+    "relative": 0.85,
     "median_avg_view_pct": 54.1,
     "confidence": "참고 수준"
    },
    "problem_solution": {
     "n": 1,
     "median_views": 4,
-    "relative": 0.03,
+    "relative": 0.04,
     "median_avg_view_pct": 14.2,
     "confidence": "표본 부족"
    },
    "comparison": {
     "n": 1,
     "median_views": 1002,
-    "relative": 7.83,
+    "relative": 8.87,
     "median_avg_view_pct": 78.4,
     "confidence": "표본 부족"
    }
@@ -315,55 +315,55 @@
    "≤25초": {
     "n": 3,
     "median_views": 25,
-    "relative": 0.2,
+    "relative": 0.22,
     "median_avg_view_pct": 71.1,
     "confidence": "표본 부족"
    },
    "26~40초": {
     "n": 11,
     "median_views": 113,
-    "relative": 0.88,
+    "relative": 1.0,
     "median_avg_view_pct": 53.9,
     "confidence": "비교적 충분"
    },
    ">40초": {
-    "n": 12,
-    "median_views": 164.5,
-    "relative": 1.29,
-    "median_avg_view_pct": 53.4,
+    "n": 13,
+    "median_views": 143,
+    "relative": 1.27,
+    "median_avg_view_pct": 52.7,
     "confidence": "비교적 충분"
    }
   },
   "publish_hours": {
    "20": {
-    "n": 26,
-    "median_views": 128.0,
+    "n": 27,
+    "median_views": 113,
     "relative": 1.0,
-    "median_avg_view_pct": 54.0,
+    "median_avg_view_pct": 53.9,
     "confidence": "비교적 충분"
    }
   },
   "topic_sources": {
    "seed": {
-    "n": 24,
-    "median_views": 128.0,
+    "n": 25,
+    "median_views": 113,
     "relative": 1.0,
-    "median_avg_view_pct": 54.0,
+    "median_avg_view_pct": 53.9,
     "confidence": "비교적 충분"
    },
    "wikipedia_top": {
     "n": 2,
     "median_views": 256.5,
-    "relative": 2.0,
+    "relative": 2.27,
     "median_avg_view_pct": 59.3,
     "confidence": "표본 부족"
    }
   },
   "chart_share_corr": {
    "high_chart_share_median": 94.0,
-   "low_chart_share_median": 892.0,
+   "low_chart_share_median": 860,
    "n_high": 20,
-   "n_low": 6
+   "n_low": 7
   },
   "winners": [
    {

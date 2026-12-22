@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20261222-01-0e0b6",
   "channel": "도개",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-21T16:02:28Z",
   "topic": {
     "title": "비빔밥",
@@ -85,6 +85,11 @@
       "status": "SCHEDULED",
       "at": "2026-12-21T16:13:18Z",
       "note": "예약공개 12-22 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-22T14:05:32Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -668,7 +673,7 @@
     "variable": "hook_pref",
     "arm": "surprising_fact"
   },
-  "updated_at": "2026-12-21T16:13:18Z",
+  "updated_at": "2026-12-22T14:05:32Z",
   "pack": {
     "topic": {
       "title": "비빔밥",
