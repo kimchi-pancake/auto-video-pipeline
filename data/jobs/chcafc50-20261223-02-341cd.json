@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20261223-02-341cd",
   "channel": "도개",
-  "status": "SCRIPT_READY",
+  "status": "SCHEDULED",
   "created_at": "2026-12-22T16:09:04Z",
   "topic": {
     "title": "이차 전지",
@@ -57,6 +57,36 @@
       "status": "SCRIPT_READY",
       "at": "2026-12-22T16:10:48Z",
       "note": "대본·주장 검증 완료"
+    },
+    {
+      "status": "ASSETS_READY",
+      "at": "2026-12-22T16:20:53Z",
+      "note": "장면 자료 5개 확보"
+    },
+    {
+      "status": "RENDERING",
+      "at": "2026-12-22T16:20:53Z",
+      "note": "합성 시작"
+    },
+    {
+      "status": "QUALITY_CHECK",
+      "at": "2026-12-22T16:22:42Z",
+      "note": "합성 완료"
+    },
+    {
+      "status": "READY_TO_UPLOAD",
+      "at": "2026-12-22T16:22:47Z",
+      "note": "품질 검사 통과"
+    },
+    {
+      "status": "UPLOADING",
+      "at": "2026-12-22T16:23:30Z",
+      "note": "업로드 시작"
+    },
+    {
+      "status": "SCHEDULED",
+      "at": "2026-12-22T16:24:13Z",
+      "note": "예약공개 12-23 20:00"
     }
   ],
   "attempts": {},
@@ -501,20 +531,190 @@
       "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
     }
   ],
-  "assets": null,
-  "files": {},
-  "qc": null,
+  "assets": [
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:LiitoKala Lii-600 battery charger.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:LiitoKala_Lii-600_battery_charger.jpg",
+          "license": "CC0",
+          "artist": "RAIL P (RAIL.PHOTOGRAPHY)",
+          "caption": "LiitoKala Lii-600 battery charger"
+        }
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Magasin AC Battery Estrablin 01.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Magasin_AC_Battery_Estrablin_01.jpg",
+          "license": "CC BY 4.0",
+          "artist": "Jlgay38",
+          "caption": "AC Battery Store for Vehicles"
+        }
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:IKEA LADDA rechargeable AA-batteries.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:IKEA_LADDA_rechargeable_AA-batteries.jpg",
+          "license": "CC0",
+          "artist": "RAIL P (RAIL.PHOTOGRAPHY)",
+          "caption": "A stack of 4 IKEA LADDA (23076) rechargeable Ni-Mh AA batteries"
+        }
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    }
+  ],
+  "files": {
+    "video": "/tmp/v2_work/chcafc50-20261223-02-341cd/out/video.mp4",
+    "thumbnail": "/tmp/v2_work/chcafc50-20261223-02-341cd/out/thumbnail_shorts.jpg",
+    "ass": "/tmp/v2_work/chcafc50-20261223-02-341cd/out/subtitles.ass",
+    "bgm": "ambient_piano.mp3",
+    "voice": "ko-KR-HyunsuMultilingualNeural",
+    "cues": [
+      [
+        0.0,
+        4.008
+      ],
+      [
+        4.008,
+        7.824
+      ],
+      [
+        7.824,
+        14.712
+      ],
+      [
+        14.712,
+        20.088
+      ],
+      [
+        20.088,
+        25.968
+      ],
+      [
+        25.968,
+        31.224
+      ],
+      [
+        31.224,
+        39.912
+      ],
+      [
+        39.912,
+        43.92
+      ],
+      [
+        43.92,
+        50.304
+      ],
+      [
+        50.304,
+        53.76
+      ]
+    ]
+  },
+  "qc": {
+    "passed": true,
+    "failed": [],
+    "checks": [
+      {
+        "name": "claims_verified",
+        "ok": true,
+        "detail": "6개 중 미검증 0개"
+      },
+      {
+        "name": "photo_licenses",
+        "ok": true,
+        "detail": "사진 3장, 라이선스 기록 누락 0장"
+      },
+      {
+        "name": "not_duplicate",
+        "ok": true,
+        "detail": "최근 제목과 최대 유사도 0.00"
+      },
+      {
+        "name": "visual_fallbacks",
+        "ok": true,
+        "detail": "대체된 장면 0개"
+      },
+      {
+        "name": "playable",
+        "ok": true,
+        "detail": "54.2s"
+      },
+      {
+        "name": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "name": "duration",
+        "ok": true,
+        "detail": "54.2s (허용 8~75초)"
+      },
+      {
+        "name": "audio_stream",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "first_frame",
+        "ok": true,
+        "detail": "밝기 100/편차 59; 밝기 100/편차 60"
+      },
+      {
+        "name": "last_frame",
+        "ok": true,
+        "detail": "밝기 35/편차 23"
+      },
+      {
+        "name": "no_long_silence",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "audible",
+        "ok": true,
+        "detail": "평균 -18.0dB"
+      },
+      {
+        "name": "subtitle_sync",
+        "ok": true,
+        "detail": "자막 27개, 마지막 53.8s / 영상 54.2s"
+      }
+    ]
+  },
   "youtube": {
-    "video_id": null,
-    "scheduled_at": null,
-    "privacy": null
+    "video_id": "eEEiCMr5BZ0",
+    "scheduled_at": "2026-12-23T20:00:00+09:00",
+    "privacy": "private"
   },
   "experiment": {
     "id": "도개-hook_pref-20261206",
     "variable": "hook_pref",
     "arm": "result_first"
   },
-  "updated_at": "2026-12-22T16:10:48Z",
+  "updated_at": "2026-12-22T16:24:13Z",
   "pack": {
     "topic": {
       "title": "이차 전지",
@@ -673,5 +873,26 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-12-22T16:09:04Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Battery Charging Principles and Explosion Risks by Type",
+      "summary": "So you must use a dedicated charger suited to the chemistry and follow the specified voltage and current. If you understand the principle, you can avoid danger.",
+      "sentences": [
+        "Improper charging can cause batteries to explode.",
+        "Each type has different charging principles.",
+        "Car lead-acid batteries use a 12-volt power source, and the electrolyte directly participates in the reaction.",
+        "When overcharged, water decomposes to produce hydrogen and oxygen, increasing pressure.",
+        "Lithium-ion batteries store energy as lithium ions move back and forth between graphite and oxide.",
+        "If voltage exceeds the specified level, lithium metal accumulates at the anode and ignites.",
+        "Nickel-metal hydride batteries use a standard voltage of 1.2 volts, and during overcharging, the anode absorbs oxygen to prevent pressure buildup.",
+        "Unlike nickel-cadmium, they have less memory effect.",
+        "So you must use a dedicated charger suited to the chemistry and follow the specified voltage and current.",
+        "If you understand the principle, you can avoid danger."
+      ]
+    }
   }
 }

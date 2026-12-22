@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261223-01-50ad9",
   "channel": "웃짬",
-  "status": "SCRIPT_READY",
+  "status": "SCHEDULED",
   "created_at": "2026-12-22T16:11:48Z",
   "topic": {
     "title": "반도체",
@@ -55,6 +55,36 @@
       "status": "SCRIPT_READY",
       "at": "2026-12-22T16:16:59Z",
       "note": "대본·주장 검증 완료"
+    },
+    {
+      "status": "ASSETS_READY",
+      "at": "2026-12-22T16:18:30Z",
+      "note": "장면 자료 5개 확보"
+    },
+    {
+      "status": "RENDERING",
+      "at": "2026-12-22T16:18:30Z",
+      "note": "합성 시작"
+    },
+    {
+      "status": "QUALITY_CHECK",
+      "at": "2026-12-22T16:20:42Z",
+      "note": "합성 완료"
+    },
+    {
+      "status": "READY_TO_UPLOAD",
+      "at": "2026-12-22T16:20:46Z",
+      "note": "품질 검사 통과"
+    },
+    {
+      "status": "UPLOADING",
+      "at": "2026-12-22T16:22:47Z",
+      "note": "업로드 시작"
+    },
+    {
+      "status": "SCHEDULED",
+      "at": "2026-12-22T16:23:30Z",
+      "note": "예약공개 12-23 20:00"
     }
   ],
   "attempts": {},
@@ -467,20 +497,163 @@
       "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
     }
   ],
-  "assets": null,
-  "files": {},
-  "qc": null,
+  "assets": [
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Clean room.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Clean_room.jpg",
+          "license": "Public domain",
+          "artist": "Uploaded by Duk 08:45, 16 Feb 2005 (UTC)",
+          "caption": "Clean room of a semiconductor manufacturing"
+        }
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:AMD Phenom die.png",
+          "page": "https://commons.wikimedia.org/wiki/File:AMD_Phenom_die.png",
+          "license": "Attribution",
+          "artist": "AMD",
+          "caption": "AMD Phenom™ Quad-Core Processor Die"
+        }
+      }
+    }
+  ],
+  "files": {
+    "video": "/tmp/v2_work/ch9ede5c-20261223-01-50ad9/out/video.mp4",
+    "thumbnail": "/tmp/v2_work/ch9ede5c-20261223-01-50ad9/out/thumbnail_shorts.jpg",
+    "ass": "/tmp/v2_work/ch9ede5c-20261223-01-50ad9/out/subtitles.ass",
+    "bgm": "ambient_piano.mp3",
+    "voice": "ko-KR-HyunsuMultilingualNeural",
+    "cues": [
+      [
+        0.0,
+        4.92
+      ],
+      [
+        4.92,
+        10.632
+      ],
+      [
+        10.632,
+        16.464
+      ],
+      [
+        16.464,
+        21.84
+      ],
+      [
+        21.84,
+        28.272
+      ]
+    ]
+  },
+  "qc": {
+    "passed": true,
+    "failed": [],
+    "checks": [
+      {
+        "name": "claims_verified",
+        "ok": true,
+        "detail": "5개 중 미검증 0개"
+      },
+      {
+        "name": "photo_licenses",
+        "ok": true,
+        "detail": "사진 2장, 라이선스 기록 누락 0장"
+      },
+      {
+        "name": "not_duplicate",
+        "ok": true,
+        "detail": "최근 제목과 최대 유사도 0.25"
+      },
+      {
+        "name": "visual_fallbacks",
+        "ok": true,
+        "detail": "대체된 장면 0개"
+      },
+      {
+        "name": "playable",
+        "ok": true,
+        "detail": "28.8s"
+      },
+      {
+        "name": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "name": "duration",
+        "ok": true,
+        "detail": "28.8s (허용 8~75초)"
+      },
+      {
+        "name": "audio_stream",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "first_frame",
+        "ok": true,
+        "detail": "밝기 102/편차 50; 밝기 102/편차 50"
+      },
+      {
+        "name": "last_frame",
+        "ok": true,
+        "detail": "밝기 110/편차 56"
+      },
+      {
+        "name": "no_long_silence",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "audible",
+        "ok": true,
+        "detail": "평균 -18.1dB"
+      },
+      {
+        "name": "subtitle_sync",
+        "ok": true,
+        "detail": "자막 13개, 마지막 28.3s / 영상 28.8s"
+      }
+    ]
+  },
   "youtube": {
-    "video_id": null,
-    "scheduled_at": null,
-    "privacy": null
+    "video_id": "VOTyw7RjmoU",
+    "scheduled_at": "2026-12-23T20:00:00+09:00",
+    "privacy": "private"
   },
   "experiment": {
     "id": "웃짬-visual_style-20261221",
     "variable": "visual_style",
     "arm": "graphic_heavy"
   },
-  "updated_at": "2026-12-22T16:16:59Z",
+  "updated_at": "2026-12-22T16:23:30Z",
   "pack": {
     "topic": {
       "title": "반도체",
@@ -625,5 +798,21 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-12-22T16:11:48Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Temperature Characteristics of Semiconductors",
+      "summary": "This characteristic is interpreted to enable stable operation even in thermal environments.",
+      "sentences": [
+        "Semiconductors conduct electricity better as they heat up.",
+        "Metals lose conductivity as temperature rises, but semiconductors do the opposite.",
+        "With a narrow band gap, electrons move to the conduction band using thermal energy.",
+        "Doping with impurities at one part in 108 precisely controls conductivity.",
+        "This characteristic enables stable operation even in thermal environments."
+      ]
+    }
   }
 }
