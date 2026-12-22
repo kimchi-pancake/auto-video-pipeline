@@ -1,0 +1,426 @@
+{
+  "id": "chcafc50-20261223-01-3321b",
+  "channel": "도개",
+  "status": "NEEDS_REVIEW",
+  "created_at": "2026-12-22T16:03:54Z",
+  "topic": {
+    "title": "석굴암",
+    "wiki_title": "석굴암",
+    "category": "역사유산",
+    "source": "seed",
+    "angle": "돈으로 환산하면 얼마나 큰 일인가",
+    "score": 0.6687,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.613,
+      "stimulus": 0.35,
+      "explore": 0.19
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.61(n=10) · 탐색 0.19 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.7247,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 0.613,
+        "stimulus": 0.35,
+        "explore": 0.19
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.61(n=10) · 탐색 0.19 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-22T16:03:54Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-22T16:03:54Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-22T16:04:55Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "NEEDS_REVIEW",
+      "at": "2026-12-22T16:08:56Z",
+      "note": "script: LLMValidationError: JSON 응답을 얻지 못했습니다: 근거 자료에 없는 숫자 ['0.1'] (나레이션: 석굴암 천장 아래 1초에 0.1리터 샘물이 흐르고 있었습니다 자연 환기 ) — 자료에 있는 사실"
+    }
+  ],
+  "attempts": {
+    "script": 1
+  },
+  "error": {
+    "stage": "script",
+    "class": "content_quality",
+    "message": "LLMValidationError: JSON 응답을 얻지 못했습니다: 근거 자료에 없는 숫자 ['0.1'] (나레이션: 석굴암 천장 아래 1초에 0.1리터 샘물이 흐르고 있었습니다 자연 환기 ) — 자료에 있는 사실로 바꿔라",
+    "at": "2026-12-22T16:08:56Z"
+  },
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "hidden_tech",
+      "first_line": "석굴암 천장 아래 1초에 0.1리터 샘물이 흐르고 있었습니다",
+      "screen_text": "자연 환기 시스템",
+      "title": "콘크리트가 망친 석굴암, 원래는 숨쉬는 돌이었습니다",
+      "promise": "일제가 콘크리트 바르기 전, 1200년 버틴 자연 제습 원리를 공개합니다",
+      "evidence_quote": "샘은 물을 석굴 밑으로 10초에 1리터씩 일년내내 흘려보내며 습기를 조절하고 있었다",
+      "eval": {
+        "score": 0.9627,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 0.5,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.93,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "hidden_tech",
+        "first_line": "석굴암 천장 아래 1초에 0.1리터 샘물이 흐르고 있었습니다",
+        "screen_text": "자연 환기 시스템",
+        "title": "콘크리트가 망친 석굴암, 원래는 숨쉬는 돌이었습니다",
+        "promise": "일제가 콘크리트 바르기 전, 1200년 버틴 자연 제습 원리를 공개합니다",
+        "evidence_quote": "샘은 물을 석굴 밑으로 10초에 1리터씩 일년내내 흘려보내며 습기를 조절하고 있었다",
+        "eval": {
+          "score": 0.9627,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "석굴암 하나 짓는 데 화강암 360장이 들었습니다",
+        "screen_text": "화강암 360장",
+        "title": "석굴암, 화강암 360장으로 쌓은 23년",
+        "promise": "돌 하나하나 돈으로 환산하면 얼마나 큰 공사였는지 알 수 있습니다",
+        "evidence_quote": "more than 360 stone slabs",
+        "eval": {
+          "score": 0.9077,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "재상이 지었다는데 왕실이 23년 뒤 완성했습니다",
+        "screen_text": "재상 vs 왕실",
+        "title": "김대성이 시작한 석굴암, 왕실이 마무리한 이유",
+        "promise": "개인 재력으론 불가능했던 석굴암의 진짜 규모를 비교해 드립니다",
+        "evidence_quote": "불국사와 석굴암의 규모를 보면 재상이 만들었다고 보기에는 무리가 있다",
+        "eval": {
+          "score": 0.9065,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "만 원권에 부처님이 들어갔다가 두 종교가 함께 막았습니다",
+        "screen_text": "만원권 부처님",
+        "title": "10000원권 석굴암 도안, 기독교·불교가 함께 반대한 이유",
+        "promise": "화폐에 남은 숨은 보현보살 은화가 말해주는 손익을 확인하세요",
+        "evidence_quote": "기독교계에서는 한국은행이 특정 종교를 두둔하고 있다고 항의했으며",
+        "eval": {
+          "score": 0.9047,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 0.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "problem_solution",
+        "first_line": "일제가 바른 시멘트 30cm가 100년 습기 전쟁의 시작이었습니다",
+        "screen_text": "시멘트 30cm",
+        "title": "석굴암 습기와의 전쟁, 시멘트 30cm가 부른 나비효과",
+        "promise": "원래 샘물로 해결하던 습기를 콘크리트가 어떻게 망가뜨렸는지 추적합니다",
+        "evidence_quote": "석벽 뒤에 시멘트를 석 자(약 30.3cm)나 발랐다",
+        "eval": {
+          "score": 0.8467,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "우체부가 발견했다는데 마을 사람들은 계속 절하고 있었습니다",
+        "screen_text": "발견 vs 신앙",
+        "title": "석굴암 '발견' 신화 뒤집힌 1907년 현지 증언",
+        "promise": "일제가 만든 '발견자' 서사와 실제 신앙 현장의 차이를 확인하세요",
+        "evidence_quote": "1962년 지역 노인들의 증언에 따르면, 이때 석굴암은 조가절이라고 불리며 일반인들이 향을 올리고 공양을 계속하고 있었다",
+        "eval": {
+          "score": 0.3513,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": null,
+  "claims": [],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "result_first"
+  },
+  "updated_at": "2026-12-22T16:08:56Z",
+  "pack": {
+    "topic": {
+      "title": "석굴암",
+      "wiki_title": "석굴암",
+      "category": "역사유산",
+      "source": "seed",
+      "angle": "돈으로 환산하면 얼마나 큰 일인가",
+      "score": 0.6687,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.613,
+        "stimulus": 0.35,
+        "explore": 0.19
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.61(n=10) · 탐색 0.19 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.7247,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 0.613,
+          "stimulus": 0.35,
+          "explore": 0.19
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.61(n=10) · 탐색 0.19 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 석굴암",
+        "url": "https://ko.wikipedia.org/wiki/%EC%84%9D%EA%B5%B4%EC%95%94",
+        "published": "2026-12-20",
+        "fetched_at": "2026-12-22",
+        "text": "석굴암(石窟庵)은 대한민국 경상북도 경주시의 토함산 중턱(진현동 891)에 있는 불국사 소속 호국암자이다.\n국보 24호인 경주 석굴암 석굴이 있는 암자이다. 석굴암 석굴은 세계에서 유일한 인위적으로 만들어진 화강암 석굴이다. 내부에서는 보존을 위해 사진 촬영은 금지되어 있다.\n2023년 5월 4일부터 무료입장이 가능해졌다.\n\n개요\n보통 석굴암의 \"암(庵)\"자를 \"바위 암(岩)\"자로 알고, 석굴암 석굴을 동일한 용어로 쓴다. 하지만 석굴암의 \"암(庵)\"자는 \"암자 암(庵)\"자로, 석굴이 있는 암자(작은 절)를 뜻한다. 석굴암 석굴은 불상과 부속 화강암 조각이 있는 굴을 뜻한다.\n남북국시대 751년(통일신라 경덕왕 10년)에 김대성이 만들기 시작했을 때는 석불사(石佛寺)라고 하였다. 큰 규모의 절을 한 글자로 \"사\", 작은 규모의 절은 한 글자로 \"암\"이라고 부르므로, 창건 당시에 석굴암은 규모가 현재보다 컸던 걸로 생각된다.\n\n창건 및 연혁\n『불국사고금창기(佛國寺古今創記)』를 따른다.\n\n남북국 시대\n751년(통일신라 경덕왕 10년) : 재상 김대성이 석불사(石佛寺)로 창건을 시작하였다.\n774년(통일신라 혜공왕 10년) : 김대성이 석굴암(석불사)을 완공하였다.\n\n조선 시대\n1703년(숙종 29년) : 종열(從悅)이 중수하였다.\n1758년(영조 34년) : 대겸(大謙)이 중수하였다.\n조선 말기 : 울산병사 조예상(趙禮相)이 중수하였다.\n\n구한말 및 일제강점기\n1907년 : 1962년 지역 노인들의 증언에 따르면, 이때 석굴암은 조가절(趙家寺)이라고 불리며 일반인들이 향을 올리고 공양을 계속하고 있었다. 그러나 우체부가 석굴을 새로 발견한듯이 우체국장에게 보고 하였다. 일제도 이에 동조하여, 일본인들이 석굴을 훼손하고 문화재를 반출해가는 계기로 만들어 버렸다.\n\n창건 이유\n\n전통적으로 알려진 사실\n『삼국유사(三國遺事)』에 따르면, 김대성은 재상 김문량의 아들이다. 현생의 부모를 위해서 불국사를 창건 하였고 전생의 부모를 위해 석굴암을 창건하였다고 한다.\n하지만 『삼국 사기(三國史記)』에는 김대성이라는 이름이 없다. 김문량의 아들로 김대정이라는 인물이 있는데, 이를 김대성과 같은 인물로 보는것 같다.\n한자음은 시대에 따라 달라질 수도 있기 때문이다.\n\n음모론\n경덕왕은 아버지 성덕왕을 추모하기 위해 불국사를 크게 중창하고, 석굴암을 만들라고 재상 김대성에게 지시하였다고 한다. 석굴암은 아들 혜공왕 때 완공이 되었다.\n하지만 혜공왕이 시해를 당하고, 후에 원성왕이 왕위에 올랐다. 혜공왕은 경덕왕의 아들이자 성덕왕의 손자이다. 원성왕은 성덕왕과 경덕왕의 사당까지 허물고, 자신의 할아버지와 아버지의 사당을 대신 세웠다. 순수 진골 혈통과 단절을 한 것이다.\n원성왕의 입장에서는 경주의 대표적인 사찰인 불국사와 석굴암이 자신과 혈통이 다른 왕을 위해 만들어졌다고 남아있으면, 왕의 권위가 서지 않는다. 그래서 경덕왕의 재상인 김대성이 만들었다고 소문을 냈다고 한다.\n사실, 불국사와 석굴암의 규모를 보면 재상이 만들었다고 보기에는 무리가 있다. 재상이 왕보다 더 화려한 사찰을 지어 자신의 부모를 추모한다면, 왕의 입장에서는 새로운 왕조 개창을 위한 사전 작업으로 볼 수 있기 때문이다.\n\n경주 석굴암 석굴\n\n조각상\n\n본존불\n석굴암 본존불은 석가여래좌상(釋迦如來坐像)으로, 화강암에 조각하였다. 높이 약 3.4미터이다.\n\n모습 : 석가모니가 모든 악마의 방해와 유혹을 물리친 승리의 순간을 나타낸 것이라고 한다. 깨달음을 얻은 모습이므로 성도상이라고도 한다.\n수인 : 오른손은 항마촉지인(降摩觸地印)이고, 왼손은 선정인(禪定印)이다.\n백호 : 본존불의 눈썹과 눈썹사이에 있는 수정을 백호(白毫)라고 한다. 조각 당시의 백호는 유실되었고, 현재 백호는 1966년 국내산 수정을 깎아 뒷면에 순금판을 대어 복원한 것이다.\n광배 : 석굴암은 모두 대칭이지만, 광배만 비대칭이다. 아래에서 바라볼 때, 정확한 원으로 보이게 하기 위해서이다. 160cm 높이에서 바라보면 정확한 원으로 보이므로, 당시 신라 남성의 평균신장이 160cm 내외라고 보고 있다.\n방향 : 동짓날 태양이 뜨는 방향을 바라보고 있다고 한다.\n\n십일면 관음보살상\n본존불 바로 뒤, 한가운데에 십일면관음보살상(十一面觀音菩薩像)이 있다. 다른 조각상 보다 입체감이 강조되어 있다\n\n보살상\n천부상 옆에는 문수보살(文殊菩薩)과 보현보살(普賢菩薩)이 있다.\n\n십대제자상\n석굴 벽면에 석가모니 부처의 10대 제자의 모습이 조작되어 있다. 석가모니의 제자는 존자 또는 나한(十羅漢)이라고도 부른다.\n\n감실상\n십대제자 조각상 위에 10개의 조그만 방이 있다. 이를 감실이라고 하는데, 속에 작은 조각상이 하나씩 안치되어 있다.\n조각상의 종류는 유마거사상이 1개이고, 다른 보살상이 8개이다. 원래 10개였으나, 대한제국 때 일본인이 제1감실과 제10감실에 있던 조각상 2개를 반출해서 사라졌다. 지금은 그 자리에 조명이 설치되어 있다.\n\n천부상\n통로 입구에는 범천(梵天)과 제석천(帝釋天)이 있다.\n\n사천왕상\n입구 통로, 즉 비도(扉道)의 좌우에는 사천왕상(四天王像)이 각 2개씩 반육각되어있다.\n\n금강역사상\n통로 입구 양 옆에서 한 쌍의 금강역사가 석굴 입구를 지키고 있다. 금강으로 만든 방망이를 들고 있다. 인왕상이라고도 한다.\n\n팔부신장\n전실을 들어서면 양쪽 벽에 팔부신장(八部神將)이 있다. 내부의 조각상에 비하자면 정교함이 덜하다.\n\n석실\n\n구조\n앞쪽에 있는 방에서 통로를 지나면 원형 석굴방인 석실이 나온다. 천장은 돔으로 되어 있고, 바깥에 흙으로 덮었다.\n너비는 좌우 약 6.7미터, 전후 약 6.6미터, 입구의 넓이 3.35미터이다.\n\n천장 덮개 돌\n『삼국유사』에 김대성이 천장 덮개 돌을 만들 때, 3조각이 나버렸다고 한다. 김대성이 분을 못 이기다가 잠이 들어버렸다. 그날 밤 천신(天神)이 내려와 조각 난 덮개 돌로 천장을 만들어 놓고 갔다고 한다.\n사진을 보면 덮개 돌이 실제로 3조각이 나 있다.\n\n석굴암 옆 굴\n석굴암 옆에 보면 굴이 있고 문무왕릉과 연결되는 길이 있다고 한다.\n\n평가\n인도와 중국에 산을 파낸 석굴은 있으나, 석굴암처럼 화강암을 조각하여 인위적으로 건축물처럼 만든 석굴은 없다.\n석굴암 본존불은 헬레니즘 문화의 영향을 받은 인도 간다라 미술 양식으로 만들어진 것으로 알려져 있다.\n\n논란\n문화재로서의 원형을 파악하지 않은 상태에서 훼손되었기 때문에, 그 본래의 모습에 대한 논란이 있다.\n\n바미얀 석굴의 영향을 받았나?\n서울대학교 이주형 교수는 석굴암이 아프가니스탄의 바미얀 석굴에서 영향을 받았다고 주장했다.\n바미얀 석굴과 석굴암은 공통적으로 원형평면 위에 배치가 되어있고 돔형 천장을 가지고 있다고 한다. 네모반듯한 전실, 안쪽 벽에 부조로 새겨진 조각상, 위쪽에는 감실이 있고 그 안에 보살상이 있는 점 등이 똑같다고 주장한다.\n그리고 이 교수는 바미얀 석불의 원류가 돔 형태의 로마 판테온이라고 주장했다.\n\n빛구멍은 존재했었나?\n석굴암 본존불 앞쪽 천장에 조명을 위한 빛구멍(광창)이 원래 있었다는 주장이 있다.\n\n비어있는 감실 2개에도 원래 불상이 있었나?\n감실 2개가 원래 비어져 있었는지, 아니면 감실 2개에도 불상이 있었는데 반출되었는지 정확히 알 수 없는 문제가 있다.\n\n석굴암 석굴 앞에 건물이 있었나?\n현재는 석굴 앞에 나무로 된 전각이 있다. 그런데 원래 석굴암 건축 당시에 석굴 앞에 나무로 된 전각이 있었느냐, 없었느냐는 논란이다.\n조선 영조 때, 지도에는 석굴암 앞에 나무로 된 목조전실이 없었다. 하지만 이것도 창건 당시에는 다를 수 있기 때문에 정확히 알 수 없다.\n\n석굴암 본존불은 색깔을 입혔었나?\n\n석굴암 본존불은 원래 채색이 되어 있었다는 주장이다. 보통 예전 석불은 채색을 했다고는 하는데, 현재는 정확히 알 수 없다. 다만, 일제강점기에 본존불 입술을 채색했었다고 하고, 1954년 흑백사진에도 입술이 주변보다 더 진해 검은색으로 보인다.\n\n석굴암 본존불은 정말 석가모니불인가?\n본존불 종류에 대한 논의들이 있다.\n여러 주장에서 언급된 부처는 석가모니불, 아미타불, 약사여래불, 비로자나불, 노사나불, 연등불, 미륵불이다.\n\"삼국유사\"에 따르면 재상 김대성이 전생부모를 위해 창건한 것이 석굴암이므로, 이렇게 보면 아미타불일 수도 있다. 하지만 석굴에 석가모니부처의 십대제자상이 있으므로, 명백히 석가모니불이다.\n\n석굴 보수 공사\n\n일제강점기\n\n1907년 : 석굴암 석굴은 한참동안 잊혀졌다가 토함산을 지나던 한 일본인 우편배달부의 의해 발견되었다는 이야기가 있다. 하지만 1962년 지역 노인들의 증언에 따르면, 이때 석굴암은 조가절(趙家寺)이라고 불리며 일반인들이 향을 올리고 공양을 계속하고 있었다. 그러나 일제는 우체부가 석굴을 새로 발견한듯이 일본인들이 석굴을 훼손하고 문화재를 반출해가는 계기로 만들어 버렸다.\n이후 일제가 석굴암 보수에 동원된 인력들은 기차철로를 부설하는 토목기술 인력이었다. 이들은 기차 철로의 터널처럼 석굴을 수리하기 시작했다.\n\n1910년 : 석굴 주변에서 샘을 발견하였다. 샘은 물을 석굴 밑으로 10초에 1리터씩 일년내내 흘려보내며 습기를 조절하고 있었다. 석굴보다 아래로 흐르는 샘물이 더 차가우면 아래에만 습기가 맺혀 자연스럽게 습기가 조절이 된다. 하지만 일제는 이를 나중에 무시해버린다.\n1913년 10월 : 석굴 천장 부분에 목제 가구(假構)를 설치하여 해체공사의 기초를 마련하기 시작했다.\n1914년에 : 본공사에 들어가 석굴을 완전히 해체했다.\n1915년 9월 : 본공사를 끝마쳤다. 이때 석벽을 보강하기 위해 석벽 뒤에 시멘트를 석 자(약 30.3cm)나 발랐다.\n1917년 : 누수 현상과 습기 등으로 바닥과 천장 위로 물이 스며들기 시작했다.\n1920년~1923년 : 천장의 방수를 위해 대대적으로 재보수공사를 실시한다.\n1927년 : 습기로 생긴 푸른 이끼를 없애기 위해 증기 세척을 했다.\n\n대한민국\n\n1947년, 1953년, 1957년 : 고온 증기를 사용하여 불상을 세척했다. 석굴에서 돌가루가 떨어지며 훼손되었다.\n\n1961년~1963년 : 대대적인 보수공사에 착수하였다. 일제가 만든 콘크리트벽에서 1미터를 띄우고 다시 콘크리트로 돔을 만들어 씌었다. 그 위에 흙을 덮어버렸다. 석굴 앞에 나무로 된 전각을 만들고, 빛구멍(광창)과 천장 감실 쪽을 막아버렸다. 그래서 지하수 배수시설을 설치했음에도 습기문제가 해결되지 않았다.\n1966년 : 서울대학교 공과대학 기계공학과 김효경 교수는 석굴암 우측에 환풍기를 설치했다. 기계적인 방법으로 습기와 온도를 조절하기 시작한 것이다.\n1970년 : 다시 앞지붕을 짓고 입구에 유리로 설치했다. 제습기로 실내의 습도를 항상 일정하고 유지하기 시작했다.\n현재 : 일반인은 출입을 금지하고 있다. 매년 석가탄신일에만 석굴암 내부까지 공개된다.\n\n석굴암 삼층석탑\n\n석굴암 삼층석탑은 8세기 말 통일신라시대에 만들어진 것으로 짐작하고 있다. 대한민국 보물이다.\n\n기타\n\n한국은행은 1972년 4월 10일에 앞면에 석굴암 본존불을, 뒷면에 불국사 전경을 그려넣은 10000원 지폐를 1972년 6월 1일을 기해 발행하는 안건을 승인하고 발행 공고 절차를 마쳤다. 그러나 한국은행의 이러한 계획에 대해 기독교계에서는 한국은행이 특정 종교를 두둔하고 있다고 항의했으며, 불교계에서는 사람들 사이에서 널리 쓰이는 화폐에 신성한 부처를 소재로 한 불상을 새겨넣는 것이 화폐의 품위를 떨어뜨리는 행동이라고 지적했다. 이 여파로 인하여 한국은행은 원래 1972년 6월 1일로 예정되어 있던 10000원 지폐의 발행 시기를 1973년 3월로 연기하고 도안 소재를 바꾸기로 결정했는데, 앞면에는 세종대왕의 초상화를, 뒷면에는 경복궁 근정전을 그려넣기로 결정했다. 이에 따라 1972년 7월 1일에 5000원 지폐가 10000원 지폐보다 먼저 나오게 되었다. 하지만 1973년 6월 12일에 발행된 10000원 지폐를 밝은 빛에 비추면 지폐에 숨겨져 있던 석굴암 보현보살상 은화(워터마크)가 나타나는데, 이것은 한국은행이 원래 1972년에 석굴암과 불국사를 도안 소재로 한 10000원 지폐를 발행할 계획을 세웠다는 증거로 해석되고 있다. 그 뒤로 한국은행에서는 앞면에 세종대왕의 초상화를 그려넣은 10000원 지폐를 발행하고 있다.\n\n같이 보기\n경주역사유적지구\n불국사\n막고굴\n\n각주\n\n참고 문헌\n\n《조선보물고적도록》, 조선총독부, 1938년\n배경수, 《吐含山 石窟庵에 對한 小考》, 동아대학교, 1977년\n\n외부 링크\n 위키미디어 공용에 석굴암 관련 미디어 분류가 있습니다.\n석굴암 - 국가유산청 국가유산포털}\n〈석굴암〉, 유네스코 세계유산 보관됨 2007-12-11 - 웨이백 머신\n〈석굴암〉, 한국민족대백과, 한국학중앙연구원\n석굴암석굴, 국가문화유산 종합정보서비스\n석굴암 불상에도 색을 칠했다?, 역사스페셜, KBS, 1999.10.16. 방영\n발견, 100년전의 사진 석굴암 원형을 찾았다, 역사스페셜, KBS, 2002.2.2. 방영",
+        "lang": "ko",
+        "wiki_title": "석굴암",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Seokguram",
+        "url": "https://en.wikipedia.org/wiki/Seokguram",
+        "published": "2026-12-20",
+        "fetched_at": "2026-12-22",
+        "text": "Seokguram (Korean: 석굴암; Hanja: 石窟庵) is a hermitage and part of the Bulguksa temple complex in Gyeongju, South Korea. It and Bulguksa are both on the mountain Tohamsan, although the two are separated by distance of around 3 kilometres (1.9 mi). The grotto overlooks the East Sea and rests 750 meters above sea level. In 1962, it was designated as a National Treasure of South Korea. In 1995, Seokguram was added to the UNESCO World Heritage List together with the Bulguksa Temple. It exemplifies some of the best Buddhist sculptures in the world.\nThe Seokguram Grotto is said to have been built by Kim Daeseong and originally called Seokbulsa (석불사; lit. 'Stone Buddha Temple'). Construction began in 751, during the cultural peak of the kingdom Unified Silla. The grotto was completed by the Silla court in 774, shortly after Kim's death.\nThe grotto is currently one of the best known cultural destinations in South Korea. A viewing of the sunrise over the sea, which is visible from near the seated Buddha's perch, is especially popular.\nThe grotto is an artificial structure composed of an antechamber, a corridor, and a main rotunda. The domed ceiling and entrance corridor were built using more than 360 stone slabs.\n\nArchitecture\nThe tradition of carving the image of Buddha in stone, holy images, and stupas into cliff walls and natural caves began in India, for the drawing of their own gods into rock to make statues. This practice was transferred to China and then Korea. The geology of the Korean Peninsula, which contains an abundance of hard granite, is not conducive to carving stone images into cliff walls.\nThe basic layout of the grotto includes an arched entrance which leads into a rectangular antechamber and then a narrow corridor, which is lined with bas-reliefs, and then finally leads into the main rotunda. The centerpiece of the granite sanctuary is a Buddha statue seated in the main chamber. The identity of the Buddha is still debated. The Buddha is seated on a lotus throne with legs crossed. The Buddha is surrounded by fifteen panels of bodhisattvas, arhats and ancient Indian gods in the rotunda and is accompanied by ten statues in niches along the rotunda wall. Forty different figures representing Buddhist principles and teachings are in the grotto, although only 38 remain today. The grotto was built around these statues to protect them from weathering. The ceiling of the Seokguram Grotto is decorated with half moons; the top is decorated with a lotus flower. Silla architects used symmetry and apparently employed the concept of the golden rectangle.\nThe grotto is shaped by hundreds of different granite stones. No mortar was used in its construction; the structure is held together by stone rivets. The construction of the grotto also utilized natural ventilation. The rotunda has a circular floor plan beneath a hemispherical ceiling; because the circle is slightly irregular, its diameter measures up to 6.8 meters at the widest and as little as 6.58 meters depending on the point of measurement.\nThe Seokguram Grotto is symbolic of a spiritual journey into Nirvana. Pilgrims were to start at Bulguksa or at the foot of Tohamsan, a holy mountain to the Silla.\n\nSculpture within the grotto\n\nThe main Buddha of the grotto is a highly regarded piece of Buddhist art. It is 3.5 meters in height and sits on a 1.34-meter tall lotus pedestal. The Buddha is realistic in form and probably represents the Seokgamoni (Shakyamuni) Buddha; the position of the Buddha's hands symbolizes enlightenment. The Buddha has an usnisa, a symbol of the wisdom. The drapery on the Buddha, such as the fan-shaped folds at the crossed-legs of the Buddha, exemplifies Korean interpretations of Indian prototypes. Unlike other Buddhas that have a halo attached to the back of the head, the Buddha at Seokguram creates the illusion of a halo by placing a granite roundel carved with lotus petals on the back wall of the rotunda. The pedestal is made of three parts; the top and bottom are carved with lotus petals while the central shaft consists of eight pillars.\nAccompanying the main Buddha, in relief, are three bodhisattvas, ten disciples, and two Hindu gods along the wall of the rotunda. Ten statues of bodhisattvas, saints, and the faithful are located in niches above the bas-reliefs. The ten disciples were disciples of Seokgamoni and are lined five on each side of the Avalokitesvara. Their features suggest a Greek influence. The two bodhisattvas are of Manjusri and Samantabhadra. The two Hindu gods are Brahma and Indra.\nThe Four Heavenly Kings guard the corridor. There are also images of Vajrapanis, which are guardian figures and they are on the walls of the entrance to the corridor, in the antechamber. Eight Guardian Deities adorn the antechamber.\nAnother notable figure is the Eleven-faced Avalokitesvara, the Bodhisattva of Compassion. It is on the back wall of the rotunda and stands 2.18 meters in height. This figure is the only one of the bas-reliefs facing forward; the others face the side. The Avalokitesvara wears a crown, is dressed in robes and jewelry and holds a vase containing a lotus blossom.\n\nReconstruction\n\nBecause of the long periods of abandonment and numerous renovations, many details are disputed amongst scholars, such as the exact layout of the original grotto, the buildings in Bulguksa or the shape of the watercourse, which no longer exists, in front of the temple.\nRepair and improvements were undertaken in 1703 and 1758, during the Joseon period. However, Confucian-oriented rulers suppressed Buddhism, and the remote mountain grotto was seriously damaged by the turn of the 20th century. The Government-General of Chosen conducted restoration works three times, but faced humidity and other problems.\nJapan did the first round of repairs from 1913 to 1915. These repairs were conducted without sufficient study of the structure of the grotto. During Japanese cleaning efforts, the structure of the grotto was almost completely dismantled and reassembled. A major mistake committed by the Japanese was their attempt to stabilize the structure by encasement in concrete, which was yet, the most advanced technology at the time. This resulted in humidity buildup and in water leaks, and caused erosion of the sculptures because the grotto could no longer \"breathe\". In 1917, drainage pipes were buried above the dome to channel rainwater away from the grotto.",
+        "lang": "en",
+        "wiki_title": "Seokguram",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Korea-Gyeongju-Seokguram-13.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Korea-Gyeongju-Seokguram-13.jpg/1920px-Korea-Gyeongju-Seokguram-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Korea-Gyeongju-Seokguram-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Korea-Gyeongju-Seokguram-13.jpg",
+        "width": 2272,
+        "height": 1704,
+        "license": "CC BY 2.0",
+        "artist": "by eimoberg",
+        "caption": "Seokguram Grotto in Gyeongju, South Korea",
+        "id": "P1"
+      },
+      {
+        "file": "File:Front view of Buddha at Seokguram.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Front_view_of_Buddha_at_Seokguram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Front_view_of_Buddha_at_Seokguram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Front_view_of_Buddha_at_Seokguram.jpg",
+        "width": 1816,
+        "height": 1187,
+        "license": "KOGL Type 1",
+        "artist": "Cultural Heritage Administration",
+        "caption": "Front view of Buddha at Seokguram",
+        "id": "P2"
+      },
+      {
+        "file": "File:석굴암 본존불과 궁륭천장.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/%EC%84%9D%EA%B5%B4%EC%95%94_%EB%B3%B8%EC%A1%B4%EB%B6%88%EA%B3%BC_%EA%B6%81%EB%A5%AD%EC%B2%9C%EC%9E%A5.jpg/1920px-%EC%84%9D%EA%B5%B4%EC%95%94_%EB%B3%B8%EC%A1%B4%EB%B6%88%EA%B3%BC_%EA%B6%81%EB%A5%AD%EC%B2%9C%EC%9E%A5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/%EC%84%9D%EA%B5%B4%EC%95%94_%EB%B3%B8%EC%A1%B4%EB%B6%88%EA%B3%BC_%EA%B6%81%EB%A5%AD%EC%B2%9C%EC%9E%A5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:%EC%84%9D%EA%B5%B4%EC%95%94_%EB%B3%B8%EC%A1%B4%EB%B6%88%EA%B3%BC_%EA%B6%81%EB%A5%AD%EC%B2%9C%EC%9E%A5.jpg",
+        "width": 3738,
+        "height": 3743,
+        "license": "KOGL Type 1",
+        "artist": "한석홍",
+        "caption": "故한석홍 기증 사진자료(석굴암)(본존불과 궁륭천장)",
+        "id": "P3"
+      },
+      {
+        "file": "File:석굴암 궁륭천장과 연화천개석.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/%EC%84%9D%EA%B5%B4%EC%95%94_%EA%B6%81%EB%A5%AD%EC%B2%9C%EC%9E%A5%EA%B3%BC_%EC%97%B0%ED%99%94%EC%B2%9C%EA%B0%9C%EC%84%9D.jpg/1920px-%EC%84%9D%EA%B5%B4%EC%95%94_%EA%B6%81%EB%A5%AD%EC%B2%9C%EC%9E%A5%EA%B3%BC_%EC%97%B0%ED%99%94%EC%B2%9C%EA%B0%9C%EC%84%9D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/%EC%84%9D%EA%B5%B4%EC%95%94_%EA%B6%81%EB%A5%AD%EC%B2%9C%EC%9E%A5%EA%B3%BC_%EC%97%B0%ED%99%94%EC%B2%9C%EA%B0%9C%EC%84%9D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:%EC%84%9D%EA%B5%B4%EC%95%94_%EA%B6%81%EB%A5%AD%EC%B2%9C%EC%9E%A5%EA%B3%BC_%EC%97%B0%ED%99%94%EC%B2%9C%EA%B0%9C%EC%84%9D.jpg",
+        "width": 3313,
+        "height": 3313,
+        "license": "KOGL Type 1",
+        "artist": "한석홍",
+        "caption": "故한석홍 기증 사진자료(석굴암)(궁륭천장과 연화천개석)",
+        "id": "P4"
+      },
+      {
+        "file": "File:Front view of Seokguram from front chamber.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Front_view_of_Seokguram_from_front_chamber.jpg/1920px-Front_view_of_Seokguram_from_front_chamber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Front_view_of_Seokguram_from_front_chamber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Front_view_of_Seokguram_from_front_chamber.jpg",
+        "width": 3804,
+        "height": 2781,
+        "license": "KOGL Type 1",
+        "artist": "Seok-Hong, Han",
+        "caption": "Front view of Seokguram from front chamber",
+        "id": "P5"
+      },
+      {
+        "file": "File:석굴암 본존불3.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/%EC%84%9D%EA%B5%B4%EC%95%94_%EB%B3%B8%EC%A1%B4%EB%B6%883.jpg/1920px-%EC%84%9D%EA%B5%B4%EC%95%94_%EB%B3%B8%EC%A1%B4%EB%B6%883.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%EC%84%9D%EA%B5%B4%EC%95%94_%EB%B3%B8%EC%A1%B4%EB%B6%883.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:%EC%84%9D%EA%B5%B4%EC%95%94_%EB%B3%B8%EC%A1%B4%EB%B6%883.jpg",
+        "width": 4078,
+        "height": 4081,
+        "license": "KOGL Type 1",
+        "artist": "한석홍",
+        "caption": "故한석홍 기증 사진자료(석굴암)(본존불3)",
+        "id": "P6"
+      },
+      {
+        "file": "File:석굴암 본존불1.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/%EC%84%9D%EA%B5%B4%EC%95%94_%EB%B3%B8%EC%A1%B4%EB%B6%881.jpg/1920px-%EC%84%9D%EA%B5%B4%EC%95%94_%EB%B3%B8%EC%A1%B4%EB%B6%881.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/%EC%84%9D%EA%B5%B4%EC%95%94_%EB%B3%B8%EC%A1%B4%EB%B6%881.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:%EC%84%9D%EA%B5%B4%EC%95%94_%EB%B3%B8%EC%A1%B4%EB%B6%881.jpg",
+        "width": 3738,
+        "height": 3743,
+        "license": "KOGL Type 1",
+        "artist": "한석홍",
+        "caption": "석굴암 본존불1",
+        "id": "P7"
+      },
+      {
+        "file": "File:석굴암 제석천상.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/%EC%84%9D%EA%B5%B4%EC%95%94_%EC%A0%9C%EC%84%9D%EC%B2%9C%EC%83%81.jpg/1920px-%EC%84%9D%EA%B5%B4%EC%95%94_%EC%A0%9C%EC%84%9D%EC%B2%9C%EC%83%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/%EC%84%9D%EA%B5%B4%EC%95%94_%EC%A0%9C%EC%84%9D%EC%B2%9C%EC%83%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:%EC%84%9D%EA%B5%B4%EC%95%94_%EC%A0%9C%EC%84%9D%EC%B2%9C%EC%83%81.jpg",
+        "width": 2885,
+        "height": 3676,
+        "license": "KOGL Type 1",
+        "artist": "한석홍",
+        "caption": "故한석홍 기증 사진자료(석굴암)(제석천상)",
+        "id": "P8"
+      },
+      {
+        "file": "File:석굴암 범천상.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/%EC%84%9D%EA%B5%B4%EC%95%94_%EB%B2%94%EC%B2%9C%EC%83%81.jpg/1920px-%EC%84%9D%EA%B5%B4%EC%95%94_%EB%B2%94%EC%B2%9C%EC%83%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/%EC%84%9D%EA%B5%B4%EC%95%94_%EB%B2%94%EC%B2%9C%EC%83%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:%EC%84%9D%EA%B5%B4%EC%95%94_%EB%B2%94%EC%B2%9C%EC%83%81.jpg",
+        "width": 2885,
+        "height": 3676,
+        "license": "KOGL Type 1",
+        "artist": "한석홍",
+        "caption": "故한석홍 기증 사진자료(석굴암)(범천상)",
+        "id": "P9"
+      },
+      {
+        "file": "File:석굴암 십일면관음보살상의 얼굴.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/%EC%84%9D%EA%B5%B4%EC%95%94_%EC%8B%AD%EC%9D%BC%EB%A9%B4%EA%B4%80%EC%9D%8C%EB%B3%B4%EC%82%B4%EC%83%81%EC%9D%98_%EC%96%BC%EA%B5%B4.jpg/1920px-%EC%84%9D%EA%B5%B4%EC%95%94_%EC%8B%AD%EC%9D%BC%EB%A9%B4%EA%B4%80%EC%9D%8C%EB%B3%B4%EC%82%B4%EC%83%81%EC%9D%98_%EC%96%BC%EA%B5%B4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/%EC%84%9D%EA%B5%B4%EC%95%94_%EC%8B%AD%EC%9D%BC%EB%A9%B4%EA%B4%80%EC%9D%8C%EB%B3%B4%EC%82%B4%EC%83%81%EC%9D%98_%EC%96%BC%EA%B5%B4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:%EC%84%9D%EA%B5%B4%EC%95%94_%EC%8B%AD%EC%9D%BC%EB%A9%B4%EA%B4%80%EC%9D%8C%EB%B3%B4%EC%82%B4%EC%83%81%EC%9D%98_%EC%96%BC%EA%B5%B4.jpg",
+        "width": 3398,
+        "height": 3403,
+        "license": "KOGL Type 1",
+        "artist": "한석홍",
+        "caption": "故한석홍 기증 사진자료(석굴암)(십일면관음보살상의 얼굴)",
+        "id": "P10"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-22T16:03:54Z"
+  }
+}

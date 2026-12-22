@@ -1,0 +1,677 @@
+{
+  "id": "chcafc50-20261223-02-341cd",
+  "channel": "도개",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-22T16:09:04Z",
+  "topic": {
+    "title": "이차 전지",
+    "wiki_title": "이차 전지",
+    "category": "첨단기술",
+    "source": "google_trends_kr",
+    "views": 0,
+    "fit": 0.95,
+    "angle": "한국 기업이 세계 전기차 배터리 30%를 점유한 비결, 'NCM 811' 양산 수율의 비밀은?",
+    "score": 0.7373,
+    "components": {
+      "interest": 0.7,
+      "fit": 0.95,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.867,
+      "stimulus": 0.35,
+      "explore": 0.242
+    },
+    "explain": "관심 0.70 · 적합 0.95 · 신선도 1.00 · 근거 0.60 · 성과prior 0.87(n=3) · 탐색 0.24 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.7933,
+      "components": {
+        "interest": 0.7,
+        "fit": 0.95,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 0.867,
+        "stimulus": 0.35,
+        "explore": 0.242
+      },
+      "explain": "관심 0.70 · 적합 0.95 · 신선도 1.00 · 근거 1.00 · 성과prior 0.87(n=3) · 탐색 0.24 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-22T16:09:04Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-22T16:09:04Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-22T16:09:52Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-22T16:10:48Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "problem_solution",
+      "first_line": "잘못 충전하면 배터리가 폭발할 수 있습니다",
+      "screen_text": "충전 방식 주의",
+      "title": "전지 화학마다 충전 알고리즘이 다른 이유",
+      "promise": "납축전지·리튬이온·니켈수소 각각 다른 충전 방식의 원리와 위험성을 정리합니다.",
+      "evidence_quote": "Different battery chemistries require different charging schemes... Charging a battery incorrectly can damage a battery; in extreme cases, batteries can overheat, catch fire, or explosively vent their contents.",
+      "eval": {
+        "score": 0.9911,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.91,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "problem_solution",
+        "first_line": "잘못 충전하면 배터리가 폭발할 수 있습니다",
+        "screen_text": "충전 방식 주의",
+        "title": "전지 화학마다 충전 알고리즘이 다른 이유",
+        "promise": "납축전지·리튬이온·니켈수소 각각 다른 충전 방식의 원리와 위험성을 정리합니다.",
+        "evidence_quote": "Different battery chemistries require different charging schemes... Charging a battery incorrectly can damage a battery; in extreme cases, batteries can overheat, catch fire, or explosively vent their contents.",
+        "eval": {
+          "score": 0.9911,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "500기가와드시, 한국 배터리 공장의 빈틈없는 숫자",
+        "screen_text": "500GWh 돌파",
+        "title": "생산능력 500GWh가 만든 공급 과잉의 의미",
+        "promise": "단순 생산량 수치가 아닌, 시장 구조를 바꾼 임계점의 의미를 읽어드립니다.",
+        "evidence_quote": "한국 배터리 3사의 자동차용 배터리 생산능력은 500GWh를 넘어 수요보다 공급이 많은 구조가 고착화되고 있다.",
+        "eval": {
+          "score": 0.9111,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "리튬이온전지에서 리튬은 산화되지 않습니다",
+        "screen_text": "코발트가 일함",
+        "title": "리튬은 이동만 하고 코발트가 전자를 뺏깁니다",
+        "promise": "배터리 용량을 결정하는 진짜 주역이 리튬이 아닌 이유를 알게 됩니다.",
+        "evidence_quote": "유의해야 할 점은 리튬-이온 전지의 충전-방전시 리튬 이온 자체는 (+)극과 (-)극을 오갈 뿐 산화되지 않는다는 것이다. 산화 환원에 참여하는 것은 코발트이다.",
+        "eval": {
+          "score": 0.9074,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "한국 3사 배터리 공장, 수요보다 공급이 넘칩니다",
+        "screen_text": "공급 과잉 구조",
+        "title": "한국 배터리 3사 500GWh, 수요 초과한 비결",
+        "promise": "한국 기업이 세계 시장을 주도하게 된 생산 능력의 실체를 확인합니다.",
+        "evidence_quote": "한국 배터리 3사의 자동차용 배터리 생산능력은 500GWh를 넘어 수요보다 공급이 많은 구조가 고착화되고 있다.",
+        "eval": {
+          "score": 0.855,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "니켈수소전지는 과충전해도 압력이 안 오릅니다",
+        "screen_text": "산소 재결합",
+        "title": "니켈카드뮴과 니켈수소, 과충전 대처의 차이",
+        "promise": "같은 니켈 양극인데 한쪽만 메모리 효과 없이 안전한 이유를 비교해 드립니다.",
+        "evidence_quote": "발생된 산소가 음극표면으로 확산되어 산소재결합반응이 일어나게 된다... 전체적으로는 변화가 없다.",
+        "eval": {
+          "score": 0.3264,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.97,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "폴리머 배터리는 젤 분리막만 다를 뿐입니다",
+        "screen_text": "원리는 동일",
+        "title": "리튬이온 폴리머, 이름만 다르고 속은 같습니다",
+        "promise": "폴리머라는 이름이 붙은 진짜 이유와 작동 원리의 정체를 밝혀드립니다.",
+        "evidence_quote": "리튬 이온 폴리머 전지는 리튬 이온 전지인데 젤타입의 고분자 (Polymer)가 양극과 음극 사이의 분리막을 구성하며... 작동원리는 같다.",
+        "eval": {
+          "score": 0.2964,
+          "components": {
+            "grounded": 0.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "배터리 종류별 충전 원리와 폭발 위험",
+    "target_seconds": 45,
+    "category": "첨단기술",
+    "bgm_mood": "tense",
+    "scenes": [
+      {
+        "narration": "잘못 충전하면 배터리가 폭발할 수 있습니다. 종류마다 충전 원리가 다르기 때문입니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P3"
+        },
+        "claims": [
+          {
+            "text": "잘못된 충전 시 폭발 위험이 있다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "일회용 전지에 충전을 시도하면 전지 폭발의 가능성이 있으니 주의해야 한다"
+          }
+        ]
+      },
+      {
+        "narration": "자동차용 납축전지는 12볼트 전원으로 쓰이며, 전해액이 반응에 직접 참여합니다. 과충전 시 물이 분해돼 수소 산소가 생기고 압력이 오릅니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P4"
+        },
+        "claims": [
+          {
+            "text": "납축전지는 전해액이 반응에 참여해 과충전 시 가스 발생",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "it may be an active participant in the electrochemical reaction, as in lead–acid cells"
+          }
+        ]
+      },
+      {
+        "narration": "리튬이온 전지는 리튬 이온이 흑연과 산화물 사이를 오가며 저장됩니다. 정해진 전압을 넘으면 음극에 리튬 금속이 쌓여 발화합니다.",
+        "visual": {
+          "type": "steps",
+          "title": "리튬이온 충방전",
+          "items": [
+            "양극서 이온 이동",
+            "음극 흑연에 저장",
+            "과전압시 금속 석출"
+          ]
+        },
+        "claims": [
+          {
+            "text": "리튬이온은 양극 음극 간 이동하며 저장되고 과전압시 금속 리튬 석출 위험",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "리튬-이온은 리튬-금속산화물 격자(＋전극)로부터 격리판을 거쳐 흑연격자(－전극)로 이동하여"
+          }
+        ]
+      },
+      {
+        "narration": "니켈수소 전지는 1.2볼트 표준 전압을 쓰며, 과충전 시 산소를 음극이 흡수해 압력 상승을 막습니다. 니켈카드뮴과 달리 기억 효과가 적습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P2"
+        },
+        "claims": [
+          {
+            "text": "니켈수소는 과충전 시 산소 재결합으로 내압 상승 억제",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "Ni-MH전지는 원리적으로는 과충전과 방전시 전지내압이 증가하지 않고"
+          },
+          {
+            "text": "니켈카드뮴은 기억 효과가 있어 완전 방전 필요",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "니켈-카드뮴 전지는 기억 효과가 있어서 완전 충전과 완전 방전을 하지 않으면"
+          }
+        ]
+      },
+      {
+        "narration": "그래서 화학 방식에 맞는 전용 충전기로 정해진 전압과 전류를 지켜야 합니다. 원리를 알면 위험을 피할 수 있습니다.",
+        "visual": {
+          "type": "text",
+          "headline": "전용 충전기 사용 필수",
+          "sub": "화학별 충전 알고리즘 다름"
+        },
+        "claims": [
+          {
+            "text": "배터리 화학마다 다른 충전 방식 필요",
+            "kind": "interpretation",
+            "source": "S2",
+            "quote": "Different battery chemistries require different charging schemes"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "잘못된 충전 시 폭발 위험이 있다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 이차 전지",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%B0%A8_%EC%A0%84%EC%A7%80",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-22",
+        "quote": "일회용 전지에 충전을 시도하면 전지 폭발의 가능성이 있으니 주의해야 한다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "납축전지는 전해액이 반응에 참여해 과충전 시 가스 발생",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Rechargeable battery",
+        "source_url": "https://en.wikipedia.org/wiki/Rechargeable_battery",
+        "published": "2026-12-21",
+        "checked_at": "2026-12-22",
+        "quote": "it may be an active participant in the electrochemical reaction, as in lead–acid cells",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "리튬이온은 양극 음극 간 이동하며 저장되고 과전압시 금속 리튬 석출 위험",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 이차 전지",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%B0%A8_%EC%A0%84%EC%A7%80",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-22",
+        "quote": "리튬-이온은 리튬-금속산화물 격자(＋전극)로부터 격리판을 거쳐 흑연격자(－전극)로 이동하여",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 3,
+        "text": "니켈수소는 과충전 시 산소 재결합으로 내압 상승 억제",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 이차 전지",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%B0%A8_%EC%A0%84%EC%A7%80",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-22",
+        "quote": "Ni-MH전지는 원리적으로는 과충전과 방전시 전지내압이 증가하지 않고",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 3,
+        "text": "니켈카드뮴은 기억 효과가 있어 완전 방전 필요",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 이차 전지",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%B0%A8_%EC%A0%84%EC%A7%80",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-22",
+        "quote": "니켈-카드뮴 전지는 기억 효과가 있어서 완전 충전과 완전 방전을 하지 않으면",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 4,
+        "text": "배터리 화학마다 다른 충전 방식 필요",
+        "kind": "interpretation",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Rechargeable battery",
+        "source_url": "https://en.wikipedia.org/wiki/Rechargeable_battery",
+        "published": "2026-12-21",
+        "checked_at": "2026-12-22",
+        "quote": "Different battery chemistries require different charging schemes",
+        "verified": true,
+        "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+      }
+    ],
+    "eval": {
+      "chars": 339,
+      "est_seconds": 62.8,
+      "scenes": 5,
+      "avg_new_tokens_per_scene": 16.0,
+      "max_scene_similarity": 0.14,
+      "visual_mix": {
+        "photo": 3,
+        "steps": 1,
+        "text": 1
+      },
+      "target_seconds_declared": 45
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "잘못된 충전 시 폭발 위험이 있다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 이차 전지",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%B0%A8_%EC%A0%84%EC%A7%80",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-22",
+      "quote": "일회용 전지에 충전을 시도하면 전지 폭발의 가능성이 있으니 주의해야 한다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "납축전지는 전해액이 반응에 참여해 과충전 시 가스 발생",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Rechargeable battery",
+      "source_url": "https://en.wikipedia.org/wiki/Rechargeable_battery",
+      "published": "2026-12-21",
+      "checked_at": "2026-12-22",
+      "quote": "it may be an active participant in the electrochemical reaction, as in lead–acid cells",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "리튬이온은 양극 음극 간 이동하며 저장되고 과전압시 금속 리튬 석출 위험",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 이차 전지",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%B0%A8_%EC%A0%84%EC%A7%80",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-22",
+      "quote": "리튬-이온은 리튬-금속산화물 격자(＋전극)로부터 격리판을 거쳐 흑연격자(－전극)로 이동하여",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 3,
+      "text": "니켈수소는 과충전 시 산소 재결합으로 내압 상승 억제",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 이차 전지",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%B0%A8_%EC%A0%84%EC%A7%80",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-22",
+      "quote": "Ni-MH전지는 원리적으로는 과충전과 방전시 전지내압이 증가하지 않고",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 3,
+      "text": "니켈카드뮴은 기억 효과가 있어 완전 방전 필요",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 이차 전지",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%B0%A8_%EC%A0%84%EC%A7%80",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-22",
+      "quote": "니켈-카드뮴 전지는 기억 효과가 있어서 완전 충전과 완전 방전을 하지 않으면",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 4,
+      "text": "배터리 화학마다 다른 충전 방식 필요",
+      "kind": "interpretation",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Rechargeable battery",
+      "source_url": "https://en.wikipedia.org/wiki/Rechargeable_battery",
+      "published": "2026-12-21",
+      "checked_at": "2026-12-22",
+      "quote": "Different battery chemistries require different charging schemes",
+      "verified": true,
+      "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-hook_pref-20261206",
+    "variable": "hook_pref",
+    "arm": "result_first"
+  },
+  "updated_at": "2026-12-22T16:10:48Z",
+  "pack": {
+    "topic": {
+      "title": "이차 전지",
+      "wiki_title": "이차 전지",
+      "category": "첨단기술",
+      "source": "google_trends_kr",
+      "views": 0,
+      "fit": 0.95,
+      "angle": "한국 기업이 세계 전기차 배터리 30%를 점유한 비결, 'NCM 811' 양산 수율의 비밀은?",
+      "score": 0.7373,
+      "components": {
+        "interest": 0.7,
+        "fit": 0.95,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.867,
+        "stimulus": 0.35,
+        "explore": 0.242
+      },
+      "explain": "관심 0.70 · 적합 0.95 · 신선도 1.00 · 근거 0.60 · 성과prior 0.87(n=3) · 탐색 0.24 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.7933,
+        "components": {
+          "interest": 0.7,
+          "fit": 0.95,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 0.867,
+          "stimulus": 0.35,
+          "explore": 0.242
+        },
+        "explain": "관심 0.70 · 적합 0.95 · 신선도 1.00 · 근거 1.00 · 성과prior 0.87(n=3) · 탐색 0.24 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 이차 전지",
+        "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%B0%A8_%EC%A0%84%EC%A7%80",
+        "published": "2026-12-20",
+        "fetched_at": "2026-12-22",
+        "text": "2차 전지(二次電池, 영어: rechargeable battery, storage battery, secondary cell), 이전 명칭 축전지(蓄電池, 영어: accumulator)는 외부의 전기 에너지를 화학 에너지의 형태로 바꾸어 저장해 두었다가 필요할 때에 전기를 만들어 내는 장치를 말한다. 여러 번 충전할 수 있다는 뜻으로 \"충전식 전지\"라는 명칭도 쓰인다. 흔히 쓰이는 이차 전지로는 납 축전지, 니켈-카드뮴 전지(NiCd), 니켈-메탈 수소 전지(Ni-MH), 리튬 이온 전지(Li-ion), 리튬 이온 폴리머 전지(Li-ion polymer)가 있다.\n이차 전지는 한 번 쓰고 버리는 일차 전지(primary cell)에 비해 경제적인 이점과 환경적인 이점을 모두 제공한다. 이차 전지는 표준 AA, AAA, C, sub_C, D, 9볼트 등의 규격으로 생산 · 판매되고 있으며, 이러한 종류의 전지를 구매하는 소비자들 또한 이에 친숙해 있다. 여러 번 충전할 수 있다는 것이 장점이지만 일차 전지에 비해 더 비싸고 이러한 전지에 쓰이는 화학부나 금속의 독성이 더 강한 편이다. 반면 일차 전지는 환경에 영향을 주는 독성 물질을 땅에 축적시키지 않는다. 니켈 수소 축전지를 생산하는 일부 업체들은 이 전지를 최대 3,000번까지 다시 충전해 사용할 수 있다고 주장하고 있다.\n\n이용\n2차 전지는 충전후에 자가방전(self discharge)에 의해서 에너지를 잃는 속도가 일차 전지에 비해서 매우 높기 때문에 사용하기 전에 충전해야 한다.\n일회용 전지에 충전을 시도하면 전지 폭발의 가능성이 있으니 주의해야 한다.\n어떠한 종류의 2차 전지(예: 리튬이온전지)는 완전히 충전되었을 경우 역충전이라는 위험에 노출된다.\n또다른 종류의 2차 전지(예: 니켈-카드뮴 전지)는 용량을 유지하기 위해 주기적으로 충분히 방전해 주어야 한다.\n2차 전지는 현재 높은 전력을 사용하는 곳에 쓰인다. 이를테면 자동차의 시동을 돕는 기기, 휴대용 장치, 도구, 무정전 전원 장치를 들 수 있다. 여기에 더 응용하여 하이브리드 자동차, 전기 자동차가 이러한 전지를 사용하여 값과 무게를 줄이고 수명을 늘리는 기술을 채용하고 있다.\n니켈-카드뮴 전지는 기억 효과가 있어서 완전 충전과 완전 방전을 하지 않으면 전지 축전 용량이 줄어든다.\n\n종류별 특징\n\n자연방전 : 사용하지 않아도 시간이 지나면 방전되는 현상\n메모리 효과 : 완전 방전되지 않은 상태에서 충전을 반복하면 최대 충전 용량이 줄어드는 현상\n\n2차 전지 원리\n\n니켈 카드뮴 전지\n니켈 카드뮴 전지는 니켈과 카드뮴을 전극으로 사용하는 2차 전지의 한 종류이다.\n1899년에 스웨덴의 융너(Jungner)가 처음으로 개발하였는데, 방전 과정에서 산화전극 및 환원 전극에서 일어나는 반응은 다음과 같다.\n산화전극 (-극) Cd(s) + 2 OH-(aq) → Cd(OH)2(s) + 2 e-\n환원전극 (+극) 2 NiO(OH)(s) + 2 H2O(l) + 2 e- → 2 Ni(OH)2(s) + 2 OH-(aq) 전체 반응은 아래와 같고 전압은 1.2 V에 해당한다.\n충전 과정에서는 위에서 제시한 반응의 역반응이 일어난다.\nCd(s) + 2 NiO(OH)(s) + 2 H2O(l) → Cd(OH)2(s) + 2 Ni(OH)2(s)\n\n니켈 금속 수소 전지\nNi-MH전지는 기존의 Ni-Cd전지에서 Cd극을 수소저장합금으로 대체한 것으로서 음극에 수소저장합금(M), 양극에 수산화니켈(Ni(OH)2/NiOOH)이 사용되며, 분리막으로는 Ni-Cd전지와 같은 내알칼리성의 나일론 부직포, 폴리프로필렌 부직포 및 폴리아미드 부직포 등이 사용되고 있다. 또한 전해액은 이온전도성이 최대로 되는 5∼8 M KOH 수용액이 사용되고 있다.\n충전시 음극에서는 물이 전기분해되어 생기는 수소이온이 수소저장합금에 저장되는 환원반응이, 양극에서는 Ni(OH)2가 NiOOH로 산화되는 반응이 일어난다.\n방전시에는 역으로 음극에서는 수소화합물의 수소원자가 산화되어 물로 되고, 양극에서는 NiOOH가 Ni(OH)2로 환원되는 반응이 일어난다.\n니켈양극이 완전히 충전된 후에도 전류가 계속 흐르면, 즉 과충전이 되면, 양극에서는 산소가 발생된다.\n그러나 음극의 용량이 양극보다 크면, 발생된 산소가 음극표면으로 확산되어 산소재결합반응이 일어나게 된다.\n음극에서는 산소를 소비시키기 위하여 수소가 감소하게 되어 동일한 전기량이 충전되므로 전체적으로는 변화가 없다.\n역으로 과방전이 되면, 양극에서는 수소가 생성되고 이 수소는 음극에서 산화되므로 전체적으로 전지내압은 상승하지 않는다.\n이와 같이 Ni-MH전지는 원리적으로는 과충전과 방전시 전지내압이 증가하지 않고, 전해액의 농도가 변하지 않는 신뢰성 높은 전지이다.\n\n리튬이온전지\n(＋)전극은 리튬-망간 산화물(Li-Mn-Oxide), (－)전극은 탄소(예를 들면 흑연)가 사용된다.\n두 전극 사이에는 리튬염이 용해되어 리튬-이온의 이동을 용이하게 하는 유기질 전해액(액체)이 채워져 있다. 두 전극은 각각의 원자의 격자구조에 리튬-이온을 저장할 수 있다.\n리튬-이온전지는 (+)극으로 LiCoO2를, (-)극으로 탄소를 사용하며 충전-방전 때의 반응은 다음과 같다.\n충전은 전기분해 하는 것이다. 리튬이온 전지에 공급되는 전기에너지는 (+) 전극에서 리튬이온이 튕겨져 나오고,\n(–) 전극에서 금속 리튬으로 석출되는데 사용된다. 별도의 전원 장치를 연결해 배터리를 `충전`하는 것은 양극에서 음극으로 전자를 이동시키는 과정으로 보면 된다. 리튬-이온은 리튬-금속산화물 격자(＋전극)로부터 격리판을 거쳐 흑연격자(－전극)로 이동하여, 흑연격자에서 전자와 결합한다.\n(+ 전극) LiCoO2 → Li1-xCoO2 + x Li+ + x e\n(- 전극) x Li+ + x e + 6C → LixC6\n방전할 때, 리튬-이온은 전자를 흑연전극(－)에 남겨두고 다시 (＋)전극인 산화물전극으로 이동한다. 리튬이온과 분리된 전자는 도선을 따라 이동하면서 전기를 발생하게 된다. 방전하는 동안에 반쪽 전지 반응은 다음과 같다.\n(- 전극)산화전극(산화반응) : Li (s)→Lⅈ^++ⅇ^-\n(+ 전극)환원전극(환원반응): Lⅈ^++CoO_2+ⅇ^-→LⅈCoO_2 (s)\n여기서 유의해야 할 점은 리튬-이온 전지의 충전-방전시 리튬 이온 자체는 (+)극과 (-)극을 오갈 뿐 산화되지 않는다는 것이다. 산화 환원에 참여하는 것은 코발트이다. 충전 때에는 Co3+가 산화되어 Co4+로 되고, 방전 때에는 Co4+가 환원되어 Co3+로 된다.\n\n리튬 이온 폴리머 전지\n리튬 이온 폴리머 전지는 리튬 이온 전지인데 젤타입의 고분자 (Polymer)가 양극과 음극 사이의 분리막을 구성하며, 전해질의 역할까지 하는 것을 말한다.\n리튬이온과 차별화를 두기 위해서 폴리머라는 이름을 추가한 것뿐이고, 작동원리는 같다.\n\n대한민국의 배터리 산업\n한국 배터리 3사의 자동차용 배터리 생산능력은 500GWh를 넘어 수요보다 공급이 많은 구조가 고착화되고 있다.\n\n같이 보기\n전지\n기억 효과\n비축전지\n\n각주\n\n외부 링크\n\n네이버 캐스트 - 전지와 배터리\n전지의 역사 보관됨 2008-06-21 - 웨이백 머신",
+        "lang": "ko",
+        "wiki_title": "이차 전지",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Rechargeable battery",
+        "url": "https://en.wikipedia.org/wiki/Rechargeable_battery",
+        "published": "2026-12-21",
+        "fetched_at": "2026-12-22",
+        "text": "A rechargeable battery, storage battery, or secondary cell (formally a type of energy accumulator) is a type of electric battery which can be charged, discharged into a load, and recharged many times, as opposed to a disposable or primary battery, which is supplied fully charged and discarded after use. It is composed of one or more electrochemical cells. The term \"accumulator\" is used as it accumulates and stores energy through a reversible electrochemical reaction. Rechargeable batteries are produced in many different shapes and sizes, ranging from button cells to megawatt systems connected to stabilize an electrical distribution network. Several different combinations of electrode materials and electrolytes are used, including lead–acid, zinc–air, nickel–cadmium (NiCd), nickel–metal hydride (NiMH), lithium-ion (Li-ion), lithium iron phosphate (LiFePO4), and lithium-ion polymer (Li-ion polymer).\nRechargeable batteries typically initially cost more than disposable batteries but have a much lower total cost of ownership and environmental impact, as they can be recharged inexpensively many times before they need replacing. Some rechargeable battery types are available in the same sizes and voltages as disposable types, and can be used interchangeably with them. Billions of dollars in research are being invested around the world for improving batteries as industry focuses on building better batteries.\n\nApplications\n\nDevices which use rechargeable batteries include automobile starters, portable consumer devices, light vehicles (such as motorized wheelchairs, golf carts, electric bicycles, and electric forklifts), road vehicles (cars, vans, trucks, motorbikes), trains, small airplanes, tools, uninterruptible power supplies, and battery storage power stations. Emerging applications in hybrid internal combustion-battery and electric vehicles drive the technology to reduce cost, weight, and size, and increase lifetime.\nOlder rechargeable batteries self-discharge relatively rapidly and require charging before first use; some newer low self-discharge NiMH batteries hold their charge for many months, and are typically sold factory-charged to about 70% of their rated capacity.\nBattery storage power stations use rechargeable batteries for load-leveling (storing electric energy at times of low demand for use during peak periods) and for renewable energy uses (such as storing power generated from photovoltaic arrays during the day to be used at night). Load-leveling reduces the maximum power which a plant must be able to generate, reducing capital cost and the need for peaking power plants.\nAccording to a report from Research and Markets, the analysts forecast the global rechargeable battery market to grow at a CAGR of 8.32% during the period 2018–2022.\nSmall rechargeable batteries can power portable electronic devices, power tools, appliances, and so on. Heavy-duty batteries power electric vehicles, ranging from scooters to locomotives and ships. They are used in distributed electricity generation and in stand-alone power systems.\n\nCharging and discharging\n\nDuring charging, the positive active material is oxidized, releasing electrons, and the negative material is reduced, absorbing electrons. These electrons constitute the current flow in the external circuit. The electrolyte may serve as a simple buffer for internal ion flow between the electrodes, as in lithium-ion and nickel-cadmium cells, or it may be an active participant in the electrochemical reaction, as in lead–acid cells.\nThe energy used to charge rechargeable batteries usually comes from a battery charger using AC mains electricity, although some are equipped to use a vehicle's 12-volt DC power outlet. The voltage of the source must be higher than that of the battery to force current to flow into it, but not too much higher or the battery may be damaged.\nChargers take from a few minutes to several hours to charge a battery. Slow \"dumb\" chargers without voltage or temperature-sensing capabilities will charge at a low rate, typically taking 14 hours or more to reach a full charge. Rapid chargers can typically charge cells in two to five hours, depending on the model, with the fastest taking as little as fifteen minutes. Fast chargers must have multiple ways of detecting when a cell reaches full charge (change in terminal voltage, temperature, etc.) to stop charging before harmful overcharging or overheating occurs. The fastest chargers often incorporate cooling fans to keep the cells from overheating. Battery packs intended for rapid charging may include a temperature sensor that the charger uses to protect the pack; the sensor will have one or more additional electrical contacts.\nDifferent battery chemistries require different charging schemes. For example, some battery types can be safely recharged from a constant voltage source. Other types need to be charged with a regulated current source that tapers as the battery reaches fully charged voltage. Charging a battery incorrectly can damage a battery; in extreme cases, batteries can overheat, catch fire, or explosively vent their contents.\n\nRate of discharge\n\nBattery charging and discharging rates are often discussed by referencing a \"C\" rate of current. The C rate is that which would theoretically fully charge or discharge the battery in one hour. For example, trickle charging might be performed at C/20 (or a \"20-hour\" rate), while typical charging and discharging may occur at C/2 (two hours for full capacity). The available capacity of electrochemical cells varies depending on the discharge rate. Some energy is lost in the internal resistance of cell components (plates, electrolyte, interconnections), and the rate of discharge is limited by the speed at which chemicals in the cell can move about. For lead-acid cells, the relationship between time and discharge rate is described by Peukert's law; a lead-acid cell that can no longer sustain a usable terminal voltage at a high current may still have usable capacity, if discharged at a much lower rate. Data sheets for rechargeable cells often list the discharge capacity on 8-hour or 20-hour or other stated time; cells for uninterruptible power supply systems may be rated at 15-minute discharge.\nThe terminal voltage of the battery is not constant during charging and discharging. Some types have relatively constant voltage during discharge over much of their capacity.",
+        "lang": "en",
+        "wiki_title": "Rechargeable battery",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Minute Book of the Royal White Hart Lodge No. 403 (No. 2) (1765-1818) - DPLA - d2f07dbed09958b423f39f9aff3f052d (page 79).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Minute_Book_of_the_Royal_White_Hart_Lodge_No._403_%28No._2%29_%281765-1818%29_-_DPLA_-_d2f07dbed09958b423f39f9aff3f052d_%28page_79%29.jpg/1920px-Minute_Book_of_the_Royal_White_Hart_Lodge_No._403_%28No._2%29_%281765-1818%29_-_DPLA_-_d2f07dbed09958b423f39f9aff3f052d_%28page_79%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Minute_Book_of_the_Royal_White_Hart_Lodge_No._403_%28No._2%29_%281765-1818%29_-_DPLA_-_d2f07dbed09958b423f39f9aff3f052d_%28page_79%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Minute_Book_of_the_Royal_White_Hart_Lodge_No._403_(No._2)_(1765-1818)_-_DPLA_-_d2f07dbed09958b423f39f9aff3f052d_(page_79).jpg",
+        "width": 3200,
+        "height": 4519,
+        "license": "Public domain",
+        "artist": "This file was contributed to Wikimedia Commons by Grand Lodge of North Carolina as part of a cooperation project. The do",
+        "caption": "Minute Book of the Royal White Hart Lodge No. 403 (No. 2) [1765-1818]",
+        "id": "P1"
+      },
+      {
+        "file": "File:IKEA LADDA rechargeable AA-batteries.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/IKEA_LADDA_rechargeable_AA-batteries.jpg/1920px-IKEA_LADDA_rechargeable_AA-batteries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/IKEA_LADDA_rechargeable_AA-batteries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:IKEA_LADDA_rechargeable_AA-batteries.jpg",
+        "width": 5051,
+        "height": 3788,
+        "license": "CC0",
+        "artist": "RAIL P (RAIL.PHOTOGRAPHY)",
+        "caption": "A stack of 4 IKEA LADDA (23076) rechargeable Ni-Mh AA batteries",
+        "id": "P2"
+      },
+      {
+        "file": "File:LiitoKala Lii-600 battery charger.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/LiitoKala_Lii-600_battery_charger.jpg/1920px-LiitoKala_Lii-600_battery_charger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/LiitoKala_Lii-600_battery_charger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:LiitoKala_Lii-600_battery_charger.jpg",
+        "width": 3072,
+        "height": 4080,
+        "license": "CC0",
+        "artist": "RAIL P (RAIL.PHOTOGRAPHY)",
+        "caption": "LiitoKala Lii-600 battery charger",
+        "id": "P3"
+      },
+      {
+        "file": "File:Magasin AC Battery Estrablin 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Magasin_AC_Battery_Estrablin_01.jpg/1920px-Magasin_AC_Battery_Estrablin_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Magasin_AC_Battery_Estrablin_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Magasin_AC_Battery_Estrablin_01.jpg",
+        "width": 3976,
+        "height": 2982,
+        "license": "CC BY 4.0",
+        "artist": "Jlgay38",
+        "caption": "AC Battery Store for Vehicles",
+        "id": "P4"
+      },
+      {
+        "file": "File:Magasin AC Battery Estrablin 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Magasin_AC_Battery_Estrablin_04.jpg/1920px-Magasin_AC_Battery_Estrablin_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Magasin_AC_Battery_Estrablin_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Magasin_AC_Battery_Estrablin_04.jpg",
+        "width": 5712,
+        "height": 4284,
+        "license": "CC BY 4.0",
+        "artist": "Jlgay38",
+        "caption": "AC Battery Store for Vehicles",
+        "id": "P5"
+      },
+      {
+        "file": "File:Magasin AC Battery Estrablin 05.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Magasin_AC_Battery_Estrablin_05.jpg/1920px-Magasin_AC_Battery_Estrablin_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Magasin_AC_Battery_Estrablin_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Magasin_AC_Battery_Estrablin_05.jpg",
+        "width": 3941,
+        "height": 2956,
+        "license": "CC BY 4.0",
+        "artist": "Jlgay38",
+        "caption": "AC Battery Store for Vehicles",
+        "id": "P6"
+      },
+      {
+        "file": "File:Raylab-branded LP-E12 battery pack for Canon 06.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Raylab-branded_LP-E12_battery_pack_for_Canon_06.jpg/1920px-Raylab-branded_LP-E12_battery_pack_for_Canon_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Raylab-branded_LP-E12_battery_pack_for_Canon_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Raylab-branded_LP-E12_battery_pack_for_Canon_06.jpg",
+        "width": 2400,
+        "height": 1600,
+        "license": "CC0",
+        "artist": "Retired electrician",
+        "caption": "Raylab-branded LP-E12 battery pack for Canon (made in China for the Russian market)",
+        "id": "P7"
+      },
+      {
+        "file": "File:PlayStation 2 CR2032 Clock Battery.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/PlayStation_2_CR2032_Clock_Battery.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/PlayStation_2_CR2032_Clock_Battery.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:PlayStation_2_CR2032_Clock_Battery.png",
+        "width": 1848,
+        "height": 1848,
+        "license": "CC BY 4.0",
+        "artist": "ViscousFlow",
+        "caption": "CR2032 rechargeable lithium cell used in Sony's PlayStation 2 to retain system settings and time. It is uniquely branded with the PlayStation logo.",
+        "id": "P8"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-22T16:09:04Z"
+  }
+}
