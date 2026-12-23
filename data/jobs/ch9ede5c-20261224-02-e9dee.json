@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261224-02-e9dee",
   "channel": "웃짬",
-  "status": "SCRIPT_READY",
+  "status": "SCHEDULED",
   "created_at": "2026-12-23T16:09:42Z",
   "topic": {
     "title": "닉슨 쇼크",
@@ -55,6 +55,36 @@
       "status": "SCRIPT_READY",
       "at": "2026-12-23T16:10:55Z",
       "note": "대본·주장 검증 완료"
+    },
+    {
+      "status": "ASSETS_READY",
+      "at": "2026-12-23T16:12:42Z",
+      "note": "장면 자료 6개 확보"
+    },
+    {
+      "status": "RENDERING",
+      "at": "2026-12-23T16:12:42Z",
+      "note": "합성 시작"
+    },
+    {
+      "status": "QUALITY_CHECK",
+      "at": "2026-12-23T16:13:43Z",
+      "note": "합성 완료"
+    },
+    {
+      "status": "READY_TO_UPLOAD",
+      "at": "2026-12-23T16:13:49Z",
+      "note": "품질 검사 통과"
+    },
+    {
+      "status": "UPLOADING",
+      "at": "2026-12-23T16:13:49Z",
+      "note": "업로드 시작"
+    },
+    {
+      "status": "SCHEDULED",
+      "at": "2026-12-23T16:14:46Z",
+      "note": "예약공개 12-24 20:00"
     }
   ],
   "attempts": {},
@@ -523,20 +553,173 @@
       "note": "출처 본문에서 인용 확인"
     }
   ],
-  "assets": null,
-  "files": {},
-  "qc": null,
+  "assets": [
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Nixon 30-0316a.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Nixon_30-0316a.jpg",
+          "license": "Public domain",
+          "artist": "Oliver F. Atkins",
+          "caption": "Richard Nixon, Official Presidential Photograph"
+        }
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "compare"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Richard Nixon.07-08-1971.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Richard_Nixon.07-08-1971.jpg",
+          "license": "Public domain",
+          "artist": "Unknown authorUnknown authorDerivative work: TharonXX",
+          "caption": "Prezydent USA Richard Nixon, 1971"
+        }
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    }
+  ],
+  "files": {
+    "video": "/tmp/v2_work/ch9ede5c-20261224-02-e9dee/out/video.mp4",
+    "thumbnail": "/tmp/v2_work/ch9ede5c-20261224-02-e9dee/out/thumbnail_shorts.jpg",
+    "ass": "/tmp/v2_work/ch9ede5c-20261224-02-e9dee/out/subtitles.ass",
+    "bgm": "ambient_piano.mp3",
+    "voice": "ko-KR-HyunsuMultilingualNeural",
+    "cues": [
+      [
+        0.0,
+        6.912
+      ],
+      [
+        6.912,
+        16.392
+      ],
+      [
+        16.392,
+        23.976
+      ],
+      [
+        23.976,
+        31.344
+      ],
+      [
+        31.344,
+        38.688
+      ],
+      [
+        38.688,
+        46.944
+      ]
+    ]
+  },
+  "qc": {
+    "passed": true,
+    "failed": [],
+    "checks": [
+      {
+        "name": "claims_verified",
+        "ok": true,
+        "detail": "6개 중 미검증 0개"
+      },
+      {
+        "name": "photo_licenses",
+        "ok": true,
+        "detail": "사진 2장, 라이선스 기록 누락 0장"
+      },
+      {
+        "name": "not_duplicate",
+        "ok": true,
+        "detail": "최근 제목과 최대 유사도 0.27"
+      },
+      {
+        "name": "visual_fallbacks",
+        "ok": true,
+        "detail": "대체된 장면 0개"
+      },
+      {
+        "name": "playable",
+        "ok": true,
+        "detail": "47.5s"
+      },
+      {
+        "name": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "name": "duration",
+        "ok": true,
+        "detail": "47.5s (허용 8~75초)"
+      },
+      {
+        "name": "audio_stream",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "first_frame",
+        "ok": true,
+        "detail": "밝기 48/편차 41; 밝기 49/편차 41"
+      },
+      {
+        "name": "last_frame",
+        "ok": true,
+        "detail": "밝기 29/편차 25"
+      },
+      {
+        "name": "no_long_silence",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "audible",
+        "ok": true,
+        "detail": "평균 -18.1dB"
+      },
+      {
+        "name": "subtitle_sync",
+        "ok": true,
+        "detail": "자막 22개, 마지막 47.0s / 영상 47.5s"
+      }
+    ]
+  },
   "youtube": {
-    "video_id": null,
-    "scheduled_at": null,
-    "privacy": null
+    "video_id": "-Q5579aMhIw",
+    "scheduled_at": "2026-12-24T20:00:00+09:00",
+    "privacy": "private"
   },
   "experiment": {
     "id": "웃짬-visual_style-20261221",
     "variable": "visual_style",
     "arm": "photo_heavy"
   },
-  "updated_at": "2026-12-23T16:10:55Z",
+  "updated_at": "2026-12-23T16:14:46Z",
   "pack": {
     "topic": {
       "title": "닉슨 쇼크",
@@ -621,5 +804,22 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-12-23T16:09:42Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Nixon Shock and End of Dollar-Gold Convertibility",
+      "summary": "After the suspension of gold convertibility, the U.S. benefited from exports, while foreigners holding dollars bore exchange rate fluctuation risks.",
+      "sentences": [
+        "When dollar-gold exchange stopped, some gained and some lost.",
+        "In 1944, world representatives created the Bretton Woods system for exchange rate stability, fixing gold at 35 dollars per ounce.",
+        "In August 1971, when Switzerland and France converted dollars into gold, the U.S. suspended convertibility.",
+        "The U.S. gained export competitiveness, but foreigners saw asset values fall as the dollar declined.",
+        "With the end of gold convertibility, the dollar became a currency whose value is based on government trust, not gold.",
+        "After suspending gold convertibility, the U.S. benefited from exports, while dollar holders abroad bore exchange rate fluctuation risks."
+      ]
+    }
   }
 }
