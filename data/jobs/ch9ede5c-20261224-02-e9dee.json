@@ -1,0 +1,625 @@
+{
+  "id": "ch9ede5c-20261224-02-e9dee",
+  "channel": "웃짬",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-23T16:09:42Z",
+  "topic": {
+    "title": "닉슨 쇼크",
+    "wiki_title": "닉슨 쇼크",
+    "category": "환율달러",
+    "source": "seed",
+    "angle": "어떤 조건이면 다시 벌어질 수 있나(조건부로)",
+    "score": 0.2558,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 0.0,
+      "evidence": 0.6,
+      "performance": 3.86,
+      "stimulus": 0.65,
+      "explore": 0.243
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 0.00 · 근거 0.60 · 성과prior 3.86(n=5) · 탐색 0.24 · 자극 0.65",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.2726,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.0,
+        "evidence": 1.0,
+        "performance": 3.86,
+        "stimulus": 0.65,
+        "explore": 0.243
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.00 · 근거 1.00 · 성과prior 3.86(n=5) · 탐색 0.24 · 자극 0.65"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-23T16:09:42Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-23T16:09:42Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-23T16:10:00Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-23T16:10:55Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "who_wins",
+      "first_line": "달러와 금의 교환이 중단되자, 누군가는 이익을 보고 누군가는 손해를 보았습니다.",
+      "screen_text": "누가 얻고 누가 잃었나",
+      "title": "닉슨 쇼크 이후 손익 구조는 어떻게 달라졌나",
+      "promise": "금태환 정지 조치 이후 미국과 주요 국가들 사이에서 누가 이익을 얻고 누가 손해를 보았는지 분석합니다.",
+      "evidence_quote": "The Nixon shock has been widely considered to be a political success but an economic failure for bringing on the 1973–1975 recession, the stagflation of the 1970s, and the instability of floating currencies.",
+      "eval": {
+        "score": 0.9318,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 0.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.92,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "who_wins",
+        "first_line": "달러와 금의 교환이 중단되자, 누군가는 이익을 보고 누군가는 손해를 보았습니다.",
+        "screen_text": "누가 얻고 누가 잃었나",
+        "title": "닉슨 쇼크 이후 손익 구조는 어떻게 달라졌나",
+        "promise": "금태환 정지 조치 이후 미국과 주요 국가들 사이에서 누가 이익을 얻고 누가 손해를 보았는지 분석합니다.",
+        "evidence_quote": "The Nixon shock has been widely considered to be a political success but an economic failure for bringing on the 1973–1975 recession, the stagflation of the 1970s, and the instability of floating currencies.",
+        "eval": {
+          "score": 0.9318,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "비미국 중앙은행들이 보유한 달러는 140억 달러였지만, 미국이 해외에 지급할 수 있는 금은 32억 달러에 불과했습니다.",
+        "screen_text": "달러 140억 vs 금 32억",
+        "title": "달러와 금의 격차가 닉슨 쇼크를 불러온 이유",
+        "promise": "미국 달러와 금 준비금의 수치적 격차가 어떻게 위기로 이어졌는지 설명합니다.",
+        "evidence_quote": "1966년에는 미국 이외의 나라들은 각국의 중앙은행에 140억 달러 만큼의 금을 보유하고 있었으나, 미국은 단지 132억 달러 정도 보유하고 있었다. 미국은 이 금 보유량 가운데 국내 보유 자산을 보장하는 양을 빼면 단지 32억 달러 만큼만의 해외 자산을 지지할 수 있었다.",
+        "eval": {
+          "score": 0.8481,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "고정 환율제가 변동 환율제로 바뀌면서, 환율은 더 이상 정부의 주요 통화 정책 수단이 아니게 됐습니다.",
+        "screen_text": "고정 환율에서 변동 환율로",
+        "title": "닉슨 쇼크가 세계 환율 시스템을 바꾼 경로",
+        "promise": "브레튼 우즈 체제가 어떻게 변동 환율 체제로 대체되었는지 그 과정과 배경을 설명합니다.",
+        "evidence_quote": "1973년 3월에는 고정 환율제가 변동 환율제가 됐다. 환율은 더 이상 정부가 통화 정책을 집행하는 주요 수단이 아니게 됐다.",
+        "eval": {
+          "score": 0.8451,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "미국은 전 세계 금의 70%를 보유하다가, 해외 달러를 담보할 금이 32억 달러만 남았습니다.",
+        "screen_text": "금 보유량 70%에서 32억 달러로",
+        "title": "미국 금 보유량 변화가 달러 위기를 부른 이유",
+        "promise": "미국의 금 보유량 변화 추이를 통해 왜 달러-금 태환 제도가 지속 불가능해졌는지 설명합니다.",
+        "evidence_quote": "1947년을 기준으로 미국 정부는 전 세계의 금보유고 가운데 70%을 가지고 있었고,, 브레튼 우즈 체제는 견고한 것처럼 보였다.",
+        "eval": {
+          "score": 0.8449,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "미국은 달러를 찍어내고, 다른 나라들은 그 달러를 얻기 위해 물건을 팔아야 했습니다.",
+        "screen_text": "달러의 과도한 특권",
+        "title": "미국이 세계 경제를 구조적으로 유리하게 만들었던 방법",
+        "promise": "브레튼 우즈 체제에서 미국이 누린 '과도한 특권'의 구조와 그것이 무너진 이유를 설명합니다.",
+        "evidence_quote": "It costs only a few cents for the Bureau of Engraving and Printing to produce a $100 bill, but other countries had to pony up $100 of actual goods in order to obtain one.",
+        "eval": {
+          "score": 0.8112,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.85,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "서로 다른 통화를 달러에 고정시키고, 달러만 금과 교환하는 국제 통화 시스템이 있었습니다.",
+        "screen_text": "브레튼 우즈 체제의 구조",
+        "title": "브레튼 우즈 체제가 작동하던 원리와 붕괴 과정",
+        "promise": "브레튼 우즈 체제의 설계 원리와 닉슨 쇼크가 이를 어떻게 무너뜨렸는지 설명합니다.",
+        "evidence_quote": "Under the system, countries settled their international accounts in United States dollars, which could be converted to gold at a fixed exchange rate of $35 per ounce, which was redeemable by the U.S. government.",
+        "eval": {
+          "score": 0.7885,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.88,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "닉슨 쇼크와 달러 금 태환 중단",
+    "target_seconds": 38,
+    "category": "환율달러",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "달러와 금의 교환이 중단되자, 누군가는 이익을 보고 누군가는 손해를 보았습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P1"
+        },
+        "claims": [
+          {
+            "text": "1971년 미국이 달러와 금 사이의 태환 제도를 일방적으로 폐지했다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "가장 주요한 조치는 미국 달러와 금 사이의 태환 제도를 일방적으로 폐지한 것이다."
+          }
+        ]
+      },
+      {
+        "narration": "1944년 세계 대표들은 환율 안정을 위해 브레튼 우즈 체제를 만들었고, 금 1온스는 35달러로 고정했습니다.",
+        "visual": {
+          "type": "stat",
+          "big": "35달러",
+          "small": "금 1온스와 달러의 고정 교환 비율"
+        },
+        "claims": [
+          {
+            "text": "브레튼 우즈 체제에서 금 1온스는 35달러로 고정돼 있었다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "금 1온스는 35달러의 고정 환율로 바꿀 수 있었다."
+          }
+        ]
+      },
+      {
+        "narration": "1971년 8월, 스위스와 프랑스가 달러를 금으로 바꾸자 미국이 태환을 정지했습니다.",
+        "visual": {
+          "type": "compare",
+          "title": "금 보유 대비 해외 달러 커버 가능액",
+          "a": {
+            "label": "미국 해외 커버 가능액",
+            "value": 32
+          },
+          "b": {
+            "label": "비미국 중앙은행 달러 보유",
+            "value": 140
+          },
+          "unit": "억 달러"
+        },
+        "claims": [
+          {
+            "text": "1966년 미국은 해외 달러를 커버할 금이 32억 달러에 불과했지만, 비미국 중앙은행은 140억 달러를 보유했다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "1966년에는 미국 이외의 나라들은 각국의 중앙은행에 140억 달러 만큼의 금을 보유하고 있었으나, 미국은 단지 132억 달러 정도 보유하고 있었다."
+          }
+        ]
+      },
+      {
+        "narration": "미국은 수출 경쟁력을 얻었지만, 외국은 달러 가치 하락으로 보유 자산 가치가 줄었습니다.",
+        "visual": {
+          "type": "steps",
+          "title": "닉슨 쇼크의 파급 구조",
+          "items": [
+            "금 태환 정지",
+            "달러 가치 하락",
+            "수출 가격 경쟁력 상승",
+            "외국 자산 가치 하락"
+          ]
+        },
+        "claims": [
+          {
+            "text": "태환 정지 후 달러 가치가 하락해 미국 수출에는 유리하고 외국 보유 자산에는 불리하게 작용했다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "달러의 가치는 마르크 대비 7.5% 하락했다.",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      },
+      {
+        "narration": "금 태환이 끝나자 달러는 정부 약속이 아닌 신뢰에 따라 가치가 정해지는 통화가 됐습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P2"
+        },
+        "claims": [
+          {
+            "text": "브레튼 우즈 체제는 1973년에 변동 환율 불환 제도로 사실상 대체됐다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "1973년에 이르러 브레튼 우즈 체제는 사실상 변동 환율 불환 제도로 대체됐다."
+          }
+        ]
+      },
+      {
+        "narration": "금 태환 정지 뒤 미국은 수출에서 이익을 보고, 달러를 보유한 외국은 환율 변동 위험을 떠안게 됐습니다.",
+        "visual": {
+          "type": "text",
+          "headline": "이익은 미국 수출, 손실은 달러 보유국",
+          "sub": ""
+        },
+        "claims": [
+          {
+            "text": "금 태환 중단 이후 미국은 수출 경쟁력을 얻었고, 외국은 달러 가치 변동 위험을 부담하게 됐다.",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "닉슨 충격의 영향으로 1970년대에 스태그플레이션과 변동 환율제의 불안정한 모습이 나타났다.",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      }
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "1971년 미국이 달러와 금 사이의 태환 제도를 일방적으로 폐지했다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 닉슨 충격",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%8B%89%EC%8A%A8_%EC%B6%A9%EA%B2%A9",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-23",
+        "quote": "가장 주요한 조치는 미국 달러와 금 사이의 태환 제도를 일방적으로 폐지한 것이다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "브레튼 우즈 체제에서 금 1온스는 35달러로 고정돼 있었다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 닉슨 충격",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%8B%89%EC%8A%A8_%EC%B6%A9%EA%B2%A9",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-23",
+        "quote": "금 1온스는 35달러의 고정 환율로 바꿀 수 있었다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "1966년 미국은 해외 달러를 커버할 금이 32억 달러에 불과했지만, 비미국 중앙은행은 140억 달러를 보유했다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 닉슨 충격",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%8B%89%EC%8A%A8_%EC%B6%A9%EA%B2%A9",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-23",
+        "quote": "1966년에는 미국 이외의 나라들은 각국의 중앙은행에 140억 달러 만큼의 금을 보유하고 있었으나, 미국은 단지 132억 달러 정도 보유하고 있었다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 3,
+        "text": "태환 정지 후 달러 가치가 하락해 미국 수출에는 유리하고 외국 보유 자산에는 불리하게 작용했다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 닉슨 충격",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%8B%89%EC%8A%A8_%EC%B6%A9%EA%B2%A9",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-23",
+        "quote": "달러의 가치는 마르크 대비 7.5% 하락했다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 4,
+        "text": "브레튼 우즈 체제는 1973년에 변동 환율 불환 제도로 사실상 대체됐다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 닉슨 충격",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%8B%89%EC%8A%A8_%EC%B6%A9%EA%B2%A9",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-23",
+        "quote": "1973년에 이르러 브레튼 우즈 체제는 사실상 변동 환율 불환 제도로 대체됐다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 5,
+        "text": "금 태환 중단 이후 미국은 수출 경쟁력을 얻었고, 외국은 달러 가치 변동 위험을 부담하게 됐다.",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 닉슨 충격",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%8B%89%EC%8A%A8_%EC%B6%A9%EA%B2%A9",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-23",
+        "quote": "닉슨 충격의 영향으로 1970년대에 스태그플레이션과 변동 환율제의 불안정한 모습이 나타났다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 308,
+      "est_seconds": 57.0,
+      "scenes": 6,
+      "avg_new_tokens_per_scene": 12.0,
+      "max_scene_similarity": 0.15,
+      "visual_mix": {
+        "stat": 1,
+        "photo": 2,
+        "steps": 1,
+        "compare": 1,
+        "text": 1
+      },
+      "target_seconds_declared": 38
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "1971년 미국이 달러와 금 사이의 태환 제도를 일방적으로 폐지했다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 닉슨 충격",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%8B%89%EC%8A%A8_%EC%B6%A9%EA%B2%A9",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-23",
+      "quote": "가장 주요한 조치는 미국 달러와 금 사이의 태환 제도를 일방적으로 폐지한 것이다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "브레튼 우즈 체제에서 금 1온스는 35달러로 고정돼 있었다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 닉슨 충격",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%8B%89%EC%8A%A8_%EC%B6%A9%EA%B2%A9",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-23",
+      "quote": "금 1온스는 35달러의 고정 환율로 바꿀 수 있었다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "1966년 미국은 해외 달러를 커버할 금이 32억 달러에 불과했지만, 비미국 중앙은행은 140억 달러를 보유했다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 닉슨 충격",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%8B%89%EC%8A%A8_%EC%B6%A9%EA%B2%A9",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-23",
+      "quote": "1966년에는 미국 이외의 나라들은 각국의 중앙은행에 140억 달러 만큼의 금을 보유하고 있었으나, 미국은 단지 132억 달러 정도 보유하고 있었다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 3,
+      "text": "태환 정지 후 달러 가치가 하락해 미국 수출에는 유리하고 외국 보유 자산에는 불리하게 작용했다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 닉슨 충격",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%8B%89%EC%8A%A8_%EC%B6%A9%EA%B2%A9",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-23",
+      "quote": "달러의 가치는 마르크 대비 7.5% 하락했다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 4,
+      "text": "브레튼 우즈 체제는 1973년에 변동 환율 불환 제도로 사실상 대체됐다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 닉슨 충격",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%8B%89%EC%8A%A8_%EC%B6%A9%EA%B2%A9",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-23",
+      "quote": "1973년에 이르러 브레튼 우즈 체제는 사실상 변동 환율 불환 제도로 대체됐다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 5,
+      "text": "금 태환 중단 이후 미국은 수출 경쟁력을 얻었고, 외국은 달러 가치 변동 위험을 부담하게 됐다.",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 닉슨 충격",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%8B%89%EC%8A%A8_%EC%B6%A9%EA%B2%A9",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-23",
+      "quote": "닉슨 충격의 영향으로 1970년대에 스태그플레이션과 변동 환율제의 불안정한 모습이 나타났다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-visual_style-20261221",
+    "variable": "visual_style",
+    "arm": "photo_heavy"
+  },
+  "updated_at": "2026-12-23T16:10:55Z",
+  "pack": {
+    "topic": {
+      "title": "닉슨 쇼크",
+      "wiki_title": "닉슨 쇼크",
+      "category": "환율달러",
+      "source": "seed",
+      "angle": "어떤 조건이면 다시 벌어질 수 있나(조건부로)",
+      "score": 0.2558,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.0,
+        "evidence": 0.6,
+        "performance": 3.86,
+        "stimulus": 0.65,
+        "explore": 0.243
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.00 · 근거 0.60 · 성과prior 3.86(n=5) · 탐색 0.24 · 자극 0.65",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.2726,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 0.0,
+          "evidence": 1.0,
+          "performance": 3.86,
+          "stimulus": 0.65,
+          "explore": 0.243
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 0.00 · 근거 1.00 · 성과prior 3.86(n=5) · 탐색 0.24 · 자극 0.65"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 닉슨 충격",
+        "url": "https://ko.wikipedia.org/wiki/%EB%8B%89%EC%8A%A8_%EC%B6%A9%EA%B2%A9",
+        "published": "2026-12-18",
+        "fetched_at": "2026-12-23",
+        "text": "닉슨 충격(닉슨衝擊, 영어: Nixon shock 닉슨 쇼크[*])은 1971년 미국의 대통령이었던 리처드 닉슨이 취한 일련의 경제 조치를 말하며, 가장 주요한 조치는 미국 달러와 금 사이의 태환 제도를 일방적으로 폐지한 것이다.\n닉슨의 조치는 공식적으로 브레튼 우즈 체제를 폐지한 것은 아니었으나, 브레튼 우즈 체제의 가장 중요한 요소 가운데 하나를 중지시키면서 체제를 사실상 무너뜨렸다. 닉슨은 브레튼 우즈 체제의 개혁이 이루어지면 달러의 금태환 제도를 다시 시작할 것이라고 공개적으로 밝혔으나, 체제를 개혁하기 위한 모든 시도는 실패로 돌아갔다. 1973년에 이르러 브레튼 우즈 체제는 사실상 변동 환율 불환 제도로 대체됐다.\n\n배경\n1944년 미국 뉴햄프셔주의 브레튼 우즈에 44개 나라에서 온 대표들이 모여 새로운 통화 질서를 구축하기 위해 논의했고 이에 따라 브레튼 우즈 체제가 생겨났다. 회의에 참석한 대표들은 브레튼 우즈 체제가 환율의 안정을 보장하고, 경쟁적인 평가 절하를 막으며 경제 성장을 촉진하기를 바랐다. 1958년부터 브레튼 우즈 체제가 전적으로 가동되기 시작했으며, 각 나라들의 돈은 달러에 고정됐고 금 1온스는 35달러의 고정 환율로 바꿀 수 있었다. 따라서 미국은 자국의 밖에 있는 달러를 금으로 지지해야 했다.\n제2차 세계 대전이 끝난 뒤 브레튼 우즈 체제는 초반에는 잘 이루어졌다. 마셜 플랜의 도움으로 일본과 유럽의 나라들은 전쟁의 피해를 복구하고 있었으며, 미국을 제외한 나라들은 미국산 제품을 소비하기 위해 달러를 원하고 있었다. 1947년을 기준으로 미국 정부는 전 세계의 금보유고 가운데 70%을 가지고 있었고,, 브레튼 우즈 체제는 견고한 것처럼 보였다. 그러나 1950년부터 1969년 사이에 서독과 일본이 성장하며 미국이 세계의 경제 생산에서 차지하는 비율은 35%에서 27%까지 떨어졌다. 또한 국제수지의 적자와 베트남 전쟁으로 늘어난 국가채무, 통화 팽창 등으로 달러의 가치는 1960년대 들어서 심각하게 떨어지기 시작했다.\n프랑스에서는 브레튼 우즈 체제를 두고 미국 시민이 아닌 시민들이 미국의 생활 수준을 지지하고 미국의 다국적 기업들을 보조하게 되는 불균형적인 재정 제도를 낳는 '미국의 과다한 특권'이라고 했다. 미국의 경제학자 배리 아이켄그린은 미국 조폐국이 100 달러 지폐를 만드는 데에는 겨우 몇 센트밖에 들지 않지만 다른 나라들이 100 달러 지폐를 얻으려면 100 달러만큼의 물건을 팔아야 한다고 지적했다. 1965년 2월 프랑스의 대통령 샤를 드 골은 프랑스가 보유하고 있는 달러를 금과 공식적인 환율로 바꿀 의향을 밝히기도 했다. 1966년에는 미국 이외의 나라들은 각국의 중앙은행에 140억 달러 만큼의 금을 보유하고 있었으나, 미국은 단지 132억 달러 정도 보유하고 있었다. 미국은 이 금 보유량 가운데 국내 보유 자산을 보장하는 양을 빼면 단지 32억 달러 만큼만의 해외 자산을 지지할 수 있었다.\n1971년 들어서 달러 통화량은 10% 늘었다. 1971년 5월에 서독이 마르크를 절상하지 않으며 브레튼 우즈 체제를 떠났으며, 이어 달러의 가치는 마르크 대비 7.5% 하락했다. 다른 나라들은 각국이 가지고 있는 달러를 금으로 바꾸기를 원했으며, 스위스는 7월에 5천만 달러 만큼을 바꾸었고, 프랑스는 1억 9100만 달러를 금으로 바꾸었다. 8월 5일에 미국 의회는 달러를 방어하기 위해 평가절하를 할 것을 권고하는 보고서를 내놓았다. 8월 9일에 달러의 가치가 유럽의 통화들에 비해 가치가 떨어지자 스위스도 브레튼 우즈 체제를 떠났다. 이러한 압박으로 인해 미국이 브레튼 우즈 체제를 떠나야 한다는 압박이 거세지기 시작했다.\n\n닉슨 쇼크\n1971년 미국의 물가상승률은 5.84%였으며 8월 기준으로 실업율은 6.1%였다. 이러한 문제들에 맞서기 위해 닉슨은 연방준비제도 이사회 의장 아서 F. 번스와 재무부 장관 존 코널리, 재무부의 국제담당재무국장 폴 볼커와 논의를 했다. 1971년 8월 13일 오후에 닉슨과 백악관 및 재무부의 고위 자문역들은 캠프데이비드에서 비밀리에 회동을 가졌다. 닉슨이 어떤 조치를 취해야 하는가에 관한 큰 논의가 있었고, 존 코널리의 조언에 크게 의지하던 닉슨은 달러와 금 사이의 태환 제도를 중지함으로써 브레튼 우즈 체제를 포기하기로 결정했다. 또한 잠재적인 물가 상승 영향을 억제하기 위해 임금과 가격을 90일동안 동결하고, 달러의 부족을 막고 미국 경제를 안정시키며 실업률과 물가상승률을 떨어뜨리기 위해 수입품에 10%의 수입 과징금을 부과했다. 제2차 세계 대전 이후 처음으로 미국 정부가 임금과 가격을 통제했다. 닉슨은 8월 15일 일요일에 텔레비전 연설을 통해 이같은 사실을 발표했다.\n닉슨이 취한 조치들은 정치적으로 큰 효과를 가져왔다. 연설 하루 뒤인 월요일에 다우 존스 산업평균지수는 일일 사상 최대 상승폭인 33포인트가 올랐고, 《뉴욕 타임스》에는 닉슨이 취한 대담함에 망설임 없이 갈채를 보낸다는 사설이 실렸다. 12월에는 스미소니언 협정에 따라 G10 통화들의 절상으로 수입 과징금이 철폐됐다. 1973년 3월에는 고정 환율제가 변동 환율제가 됐다. 환율은 더 이상 정부가 통화 정책을 집행하는 주요 수단이 아니게 됐다.\n\n영향\n닉슨 충격의 영향으로 1970년대에 스태그플레이션과 변동 환율제의 불안정한 모습이 나타났다. 1970년대에 달러의 가치는 ⅓가량 떨어졌으며 마르크는 1971년 5월에 변동 환율이 된 뒤로 가치가 상당히 올랐다. 또한 일본은행은 엔화의 가치가 오르는 것을 막기 위해 외환 시장에 크게 개입해야 했다. 1971년 8월 16일과 8월 17일 사이에 일본은행은 달러의 가치 하락을 막고 엔화와의 환율을 유지하기 위해 13억 달러를 써야 했다. 그러나 일본은행의 대형 개입에도 불구하고 달러는 엔화 대비 약세를 보였다.\n2011년에 폴 볼커는 브레튼 우즈 체제를 포기한 것을 후회한다고 밝혔다. 볼커는 아무도 책임을 지지 않고 있으며, 유럽은 불확실성과 함께 살 수 없었고 자신들만의 통화를 만들었지만 현재 위험에 처해 있다고 말했다. 1996년에 경제학자 폴 크루그먼은 닉슨 충격 이후의 시대를 다음과 같이 요약했다.\n\n닉슨 충격에 관한 논쟁은 오늘날까지 이어지고 있으며 다양한 정파의 경제학자들과 정치인들은 2007년-2008년 세계 금융 위기를 고려해 닉슨 충격과 그 통화 정책의 영향을 이해하려 노력한다.\n\n같이 보기\n금본위제\n브레튼 우즈 체제\n불환지폐\n트리핀 딜레마\n닉슨 독트린\n\n각주\n\n외부 링크\n 위키미디어 공용에 닉슨 충격 관련 미디어 분류가 있습니다.",
+        "lang": "ko",
+        "wiki_title": "닉슨 충격",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Nixon shock",
+        "url": "https://en.wikipedia.org/wiki/Nixon_shock",
+        "published": "2026-12-22",
+        "fetched_at": "2026-12-23",
+        "text": "The Nixon shock was the effect of a series of economic measures, including wage and price freezes, surcharges on imports, and the unilateral cancellation of the direct international convertibility of the United States dollar to gold, taken by United States president Richard Nixon on August 15, 1971, in response to increasing inflation and threats of a currency crisis.\nAlthough Nixon's actions did not formally abolish the existing Bretton Woods system of international financial exchange, the suspension of one of its key components effectively rendered the Bretton Woods system inoperative. While Nixon publicly stated his intention to resume direct convertibility of the dollar after reforms to the Bretton Woods system had been implemented, all attempts at reform proved unsuccessful, effectively converting the U.S. dollar into a fiat currency. By 1973, the floating exchange rate regime de facto replaced the Bretton Woods system for other global currencies.\n\nBackground\n\nBretton Woods system\n\nIn 1944, representatives from 44 nations met in Bretton Woods, New Hampshire, to develop a new international monetary system that came to be known as the Bretton Woods system. Conference attendees had hoped that this new system would \"ensure exchange rate stability, prevent competitive devaluations, and promote economic growth\". The Bretton Woods system became fully operational by 1958. Under the system, countries settled their international accounts in United States dollars, which could be converted to gold at a fixed exchange rate of $35 per ounce, which was redeemable by the U.S. government. Thus, the United States was committed to backing every U.S. dollar overseas with gold, and other currencies were pegged to the dollar.\nFor the first years after World War II, the Bretton Woods system worked well. Under the Marshall Plan, Japan and Europe were rebuilding from the war, and demand for American goods and dollars were high, and because the U.S. owned over half the world's official gold reserves—574 million ounces at the end of World War II—the system appeared secure. \nHowever, as Germany and Japan recovered from 1950 to 1969, the U.S. share of global economic output dropped from 35% to 27%. Furthermore, a negative balance of payments, growing public debt incurred to fund U.S. involvement in the Vietnam War, and monetary inflation by the Federal Reserve caused the dollar to become increasingly overvalued in the 1960s.\n\nCriticism and decline\nIn France, Minister of Finance Valéry Giscard d'Estaing criticized the Bretton Woods system as \"America's exorbitant privilege\", as it permitted the United States to avoid a currency crisis and resulted, in the words of American economist Barry Eichengreen, in an \"asymmetric financial system\" where non-U.S. citizens \"see themselves supporting American living standards and subsidizing American multinationals.\"\n\n\"It costs only a few cents for the Bureau of Engraving and Printing to produce a $100 bill, but other countries had to pony up $100 of actual goods in order to obtain one.\"\nIn February 1965, French president Charles de Gaulle announced his intention to redeem U.S. dollar reserves for gold at the official exchange rate. By 1966, non-U.S. central banks held $14 billion in U.S. dollars, while the United States had only $13.2 billion in gold reserves, of which only $3.2 billion was available to cover foreign holdings.\nIn March 1968, the London Gold Pool collapsed.\nIn May 1971, West Germany left the Bretton Woods system, unwilling to sell further Deutschmarks for U.S. dollars. In the following three months, the U.S. dollar dropped 7.5% against the Deutschmark, and other nations began to demand redemption of their U.S. dollars for gold. On August 5, 1971, the United States Congress released a report recommending devaluation of the dollar in an effort to protect their currency against \"foreign price-gougers\". Also in August, French president Georges Pompidou sent a ship to New York City to retrieve French gold deposits. \nOn August 9, 1971, as the dollar dropped in value against European currencies, Switzerland left the Bretton Woods system. Pressure intensified on the United States to leave the Bretton Woods system. On August 11, Britain requested $3 billion in gold be moved from Fort Knox to the Federal Reserve in New York. As Paul Volcker, then Undersecretary of the United States Department of the Treasury for Monetary Affairs, later put it:\n\n\"If the British, who had founded the system with us, and who had fought so hard to defend their own currency, were going to take gold for their dollars, it was clear the game was indeed over.\"\nBy August 15, there were only 10,000 metric tonnes (= 352740000 ounces) of gold remaining in the U.S. reserves, less than half of their peak amount. At the time, the U.S. also had a monthly unemployment rate of 6.1%, as well as an annual inflation rate of 5.84%.\n\nAmerican policy response\n\nTo combat these problems, Nixon consulted Federal Reserve chairman Arthur F. Burns, Treasury Secretary John Connally, and Paul Volcker. On the afternoon of Friday, August 13, 1971, Nixon, Burns, Connally, Volcker, and twelve other high-ranking White House and Treasury advisors met secretly at Camp David to discuss policy solutions to the growing crisis. Nixon, relying heavily on the advice of Connally, ultimately decided to abandon the Bretton Woods system by announcing the following actions on August 15:\n\nNixon directed Connally to suspend the convertibility of the dollar into gold or other reserve assets (with certain exceptions), such that foreign governments could no longer exchange their dollars for gold, thereby ending the Bretton Woods system.\nNixon issued Executive Order 11615 (pursuant to the Economic Stabilization Act of 1970), imposing a 90-day freeze on wages and prices.\nNixon instituted a 10 percent import surcharge in anticipation of the expected fluctuation in exchange rates.\nOn Sunday, August 15, when American financial markets were closed, Nixon explained the policy agenda in a national address:\n\nThis was the first time the U.S. government had enacted wage and price controls since the Korean War.\n\nImpact and aftermath\n\nThe Nixon shock has been widely considered to be a political success but an economic failure for bringing on the 1973–1975 recession, the stagflation of the 1970s, and the instability of floating currencies.\n\nDomestic political effect in the United States\nPolitically, Nixon's actions were a great success.",
+        "lang": "en",
+        "wiki_title": "Nixon shock",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Nixon 30-0316a.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Nixon_30-0316a.jpg/1920px-Nixon_30-0316a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Nixon_30-0316a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Nixon_30-0316a.jpg",
+        "width": 2320,
+        "height": 2904,
+        "license": "Public domain",
+        "artist": "Oliver F. Atkins",
+        "caption": "Richard Nixon, Official Presidential Photograph",
+        "id": "P1"
+      },
+      {
+        "file": "File:Richard Nixon.07-08-1971.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Richard_Nixon.07-08-1971.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Richard_Nixon.07-08-1971.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Richard_Nixon.07-08-1971.jpg",
+        "width": 1918,
+        "height": 2708,
+        "license": "Public domain",
+        "artist": "Unknown authorUnknown authorDerivative work: TharonXX",
+        "caption": "Prezydent USA Richard Nixon, 1971",
+        "id": "P2"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-23T16:09:42Z"
+  }
+}

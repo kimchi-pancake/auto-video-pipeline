@@ -1,0 +1,318 @@
+{
+  "id": "ch9ede5c-20261224-01-23fb0",
+  "channel": "웃짬",
+  "status": "NEEDS_REVIEW",
+  "created_at": "2026-12-23T16:07:21Z",
+  "topic": {
+    "title": "ASML",
+    "wiki_title": "ASML",
+    "category": "산업패권",
+    "source": "seed",
+    "angle": "숫자로 보면 얼마나 심각했나",
+    "score": 0.6259,
+    "components": {
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 0.8,
+      "evidence": 0.6,
+      "performance": 0.475,
+      "stimulus": 0.35,
+      "explore": 0.307
+    },
+    "explain": "관심 0.45 · 적합 1.00 · 신선도 0.80 · 근거 0.60 · 성과prior 0.48(n=1) · 탐색 0.31 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.6819,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.8,
+        "evidence": 1.0,
+        "performance": 0.475,
+        "stimulus": 0.35,
+        "explore": 0.307
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.80 · 근거 1.00 · 성과prior 0.48(n=1) · 탐색 0.31 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-23T16:07:21Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-23T16:07:21Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-23T16:07:58Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "NEEDS_REVIEW",
+      "at": "2026-12-23T16:09:40Z",
+      "note": "script: LLMValidationError: JSON 응답을 얻지 못했습니다: JSON을 찾지 못했습니다"
+    }
+  ],
+  "attempts": {
+    "script": 1
+  },
+  "error": {
+    "stage": "script",
+    "class": "content_quality",
+    "message": "LLMValidationError: JSON 응답을 얻지 못했습니다: JSON을 찾지 못했습니다",
+    "at": "2026-12-23T16:09:40Z"
+  },
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "hidden_tech",
+      "first_line": "첫 제품은 상업적·기술적 실패였습니다.",
+      "screen_text": "ASML 첫 제품의 실패",
+      "title": "ASML이 첫 제품 실패 후 세계 1위가 된 사연",
+      "promise": "ASML이 첫 제품 실패를 어떻게 극복하고 반도체 장비 시장의 강자가 되었는지 설명합니다.",
+      "evidence_quote": "ASML's first product, the PAS 2000, was a commercial and technical failure, but the company achieved commercial success in the early 1990s with the PAS 5500.",
+      "eval": {
+        "score": 0.9886,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.89,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "hidden_tech",
+        "first_line": "첫 제품은 상업적·기술적 실패였습니다.",
+        "screen_text": "ASML 첫 제품의 실패",
+        "title": "ASML이 첫 제품 실패 후 세계 1위가 된 사연",
+        "promise": "ASML이 첫 제품 실패를 어떻게 극복하고 반도체 장비 시장의 강자가 되었는지 설명합니다.",
+        "evidence_quote": "ASML's first product, the PAS 2000, was a commercial and technical failure, but the company achieved commercial success in the early 1990s with the PAS 5500.",
+        "eval": {
+          "score": 0.9886,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "네덜란드 기업 한 곳의 가치가 유럽 최대의 기술 기업입니다.",
+        "screen_text": "시가총액 약 5150억 달러",
+        "title": "ASML 시가총액이 유럽 기술 기업 1위인 이유",
+        "promise": "ASML의 시장 가치가 얼마나 큰지, 어떤 조건에서 그 가치가 유지되는지 설명합니다.",
+        "evidence_quote": "As of November 2026, ASML had a market capitalization of approximately US$515 billion, making it Europe's largest technology company",
+        "eval": {
+          "score": 0.9575,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.88,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "세계 최첨단 반도체 장비를 한 회사만 만듭니다.",
+        "screen_text": "EUV 독점 기업 ASML",
+        "title": "세계 최첨단 반도체 장비를 한 회사만 만드는 이유",
+        "promise": "ASML이 왜 EUV 노광 장치 시장을 독점하는지, 그 배경과 파급력을 설명합니다.",
+        "evidence_quote": "as of 2026, the world's only commercial manufacturer of extreme ultraviolet (EUV) lithography machines",
+        "eval": {
+          "score": 0.9083,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "인텔과 TSMC, 삼성전자가 함께 투자한 회사가 있습니다.",
+        "screen_text": "경쟁사들이 투자한 장비사",
+        "title": "경쟁사들이 ASML에 투자한 이유",
+        "promise": "인텔, TSMC, 삼성전자가 왜 ASML에 지분을 투자했는지, 그 손익 구조를 설명합니다.",
+        "evidence_quote": "Intel invested $4.1 billion in ASML in July 2012 in exchange for a 15 percent stake. Samsung and TSMC subsequently acquired smaller stakes under the same co-investment program.",
+        "eval": {
+          "score": 0.8706,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.85,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "2010년 ASML의 반도체 리소그래피 장치 점유율은 3분의 2에 달했습니다.",
+        "screen_text": "2010년 점유율 67%",
+        "title": "ASML이 반도체 노광 장치 시장에서 67% 점유율 기록한 배경",
+        "promise": "ASML이 2010년 기준 67% 점유율을 기록한 배경과 경쟁 구도를 설명합니다.",
+        "evidence_quote": "2010년 집계에 따르면 ASML의 반도체 리소그래피 공정 장치 점유율은 67%에 달하였다.",
+        "eval": {
+          "score": 0.7842,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 0.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.88,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "유일한 EUV 장비 제조사와 한때 경쟁사였던 기업의 시가총액 순위가 뒤바뀌었습니다.",
+        "screen_text": "시가총액 역전 ASML vs 어플라이드 머티리얼즈",
+        "title": "ASML이 어플라이드 머티리얼즈를 시가총액으로 앞선 이유",
+        "promise": "EUV 기술 개발로 ASML이 어떻게 어플라이드 머티리얼즈를 앞섰는지 비교 설명합니다.",
+        "evidence_quote": "기술적 난점이 많은 EUV 노광 장치 개발 성공으로 최고의 반도체 제조 장치 업체로 꼽히던 어플라이드 머티어리얼즈의 시가총액을 추월하였다.",
+        "eval": {
+          "score": 0.7602,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": null,
+  "claims": [],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-visual_style-20261221",
+    "variable": "visual_style",
+    "arm": "photo_heavy"
+  },
+  "updated_at": "2026-12-23T16:09:40Z",
+  "pack": {
+    "topic": {
+      "title": "ASML",
+      "wiki_title": "ASML",
+      "category": "산업패권",
+      "source": "seed",
+      "angle": "숫자로 보면 얼마나 심각했나",
+      "score": 0.6259,
+      "components": {
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.8,
+        "evidence": 0.6,
+        "performance": 0.475,
+        "stimulus": 0.35,
+        "explore": 0.307
+      },
+      "explain": "관심 0.45 · 적합 1.00 · 신선도 0.80 · 근거 0.60 · 성과prior 0.48(n=1) · 탐색 0.31 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.6819,
+        "components": {
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 0.8,
+          "evidence": 1.0,
+          "performance": 0.475,
+          "stimulus": 0.35,
+          "explore": 0.307
+        },
+        "explain": "관심 0.45 · 적합 1.00 · 신선도 0.80 · 근거 1.00 · 성과prior 0.48(n=1) · 탐색 0.31 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — ASML",
+        "url": "https://ko.wikipedia.org/wiki/ASML",
+        "published": "2026-12-18",
+        "fetched_at": "2026-12-23",
+        "text": "ASML 홀딩 N.V.(영어: ASML Holding N.V.)은 반도체 제조용 광학 노광 공정 장치를 만드는 네덜란드 굴지의 다국적 기업이다. 극자외선(EUV) 노광 장치를 독점하는 기업으로 널리 알려져 있다.\n\n개요\nASML에서 생산하는 광학 노광(영어: Photolithography 포토리소그라피[*]) 공정 장비는 집적 회로의 패턴을 그릴 때 사용한다. 패턴은 광학적 이미징을 통해 감광 물질이 코팅된 실리콘 웨이퍼 위에 만들어진다(포토레지스트 영어: Photoresist 공법). 이러한 절차는 싱글 웨이퍼 위에 수십번 되풀이된다.\n2010년 집계에 따르면 ASML의 반도체 리소그래피 공정 장치 점유율은 67%에 달하였다. 경쟁 업체로는 캐논, 니콘이 있으나 이들과 기술력 차이를 크게 벌렸으며, 특히 기술적 난점이 많은 EUV 노광 장치 개발 성공으로 최고의 반도체 제조 장치 업체로 꼽히던 어플라이드 머티어리얼즈의 시가총액을 추월하였다.\n\n역사\nASML은 네덜란드 필립스와 필립스에서 분사된 반도체 제조장비 기업 ASMI의 합작회사로 1984년 설립되었다. ASML이라는 사명은 'ASM Lithography'의 약어에서 비롯되었다. 1988년 독립하였으나 필립스는 일부 지분을 계속 보유하였다.\n2012년 미국 인텔은 극자외선 리소그래피 공정 개발을 위해 ASML 지분 15%를 인수하며 41억달러를 투자하였다. 중화민국 TSMC, 대한민국 삼성전자도 비슷한 이유로 지분을 투자하였다. ASML은 2017년 한 해동안 12대의 EUV 장비를 출하하였다.\n2019년 ASML의 EUV 노광장비 중화인민공화국 수출을 미국 연방 정부가 고급 기술 유출 방지를 이유로 막고 있다는 내용이 보도되었다. 이 보도에 대해 ASML은 네덜란드 정부의 수출허가를 기다리는 것일 뿐이라고 답하였다.\n\n같이 보기\n어플라이드 머티어리얼즈\n램 리서치\n도쿄 일렉트론\n\n각주\n\n외부 링크\n(영어) ASML  - 공식 웹사이트\nASML - 페이스북\nASML 리크루팅 - 페이스북",
+        "lang": "ko",
+        "wiki_title": "ASML",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — ASML",
+        "url": "https://en.wikipedia.org/wiki/ASML",
+        "published": "2026-12-23",
+        "fetched_at": "2026-12-23",
+        "text": "ASML Holding N.V. (originally an abbreviation of Advanced Semiconductor Materials Lithography) is a Dutch multinational technology company that develops and manufactures photolithography machines used to produce integrated circuits. It is the largest supplier to the semiconductor industry and, as of 2026, the world's only commercial manufacturer of extreme ultraviolet (EUV) lithography machines, which are required to manufacture the most advanced semiconductor chips. As of November 2026, ASML had a market capitalization of approximately US$515 billion, making it Europe's largest technology company and one of its most valuable companies overall.\nASML was founded in 1984 as a joint venture between the Dutch technology companies Philips and ASM International and became an independent publicly traded company four years later. The company was established to complete development of a lithography machine that Philips had been developing internally, but initially had no market-ready products. ASML's first product, the PAS 2000, was a commercial and technical failure, but the company achieved commercial success in the early 1990s with the PAS 5500. By 2002, it had become the world's largest supplier of lithography machines.\nMeanwhile, in 1997, ASML began developing its EUV lithography technology. To help fund the expensive research and development required, Intel invested $4.1 billion in ASML in July 2012 in exchange for a 15 percent stake. Samsung and TSMC subsequently acquired smaller stakes under the same co-investment program. ASML completed development of the first commercially viable EUV machines in the late 2010s. During the 2010s and 2020s, the government of the United States imposed increasingly stringent controls on ASML's sales of semiconductor manufacturing equipment to China, citing concerns including national security and the protection of advanced semiconductor technology.\nASML's corporate headquarters are in Veldhoven, near Eindhoven, in the Netherlands, where the company conducts research and development and manufactures and assembles its products. Additionally the company has offices in more than a dozen countries. ASML employs more than 42,000 people and has a network of nearly 5,000 direct suppliers.\nIn September 2026, ASML began construction of a new manufacturing campus near Eindhoven Airport as part of a major expansion of its production capacity. The 35-hectar BIC North site is planned to eventually accommodate up to 20,000 workers. Its first phase, scheduled for completion in 2029, will include offices, logistics facilities and cleanroom space, including a new facility designed to improve and accelerate the assembly of ASML's lithography systems. \n\nHistory\n\nBackground\nASML can be traced back to the 1970s and the Dutch electronics company Philips. The firm, having observed that the wider electronics industry had been struggling to shrink features without losing accuracy or letting contamination/flaws increase, decided to develop its own prototype lithography machines, harnessing Philips' established knowledge in the fields of optics and precision mechanics. By the early 1980s, Philips had projected that considerable additional investment would be necessary to complete its development, but this need came at a time in which the company was trying to reduce expenditure. Accordingly, in 1984, the company elected to spin-off its lithography machine activities into a joint venture with another Dutch firm, ASM International, which specialised in the supply of equipment to the semiconductor industry.\nThe new entity used a different business strategy to established competitors; lacking the capital, time, and expertise to realistically pursue vertical integration, instead, the joint venture opted to outsource various major components, including motors and optics, to other parties so that it could dedicate its resources and attention on the assembly and optimisation of the final machine. This decision shaped the machine as well, which adopted a modular design and used clearly defined subsystems. Early on, ASML struggled to secure business, having no market share and no brand recognition at the start of its operations. Furthermore, the firm's first product, the PAS 2000, was a commercial and technical failure, having used oil pressure (instead of electric motors) to move the wafer during exposure, which had a tendency to leak; future lithograph machines made by ASML would use conventional electric motors instead.\nThe design was improved shortly after, using electric motors and, as one of the first contribution of a newly hired Martin van den Brink, a grid profile to improve the precision of the alignment. The resulting PAS 2400 wasn't as accurate as ASML was hoping for, but it could expose 90 wafers per hour, and it was used as a demonstrator in 1985 to win a first contract with AMD that promised to deliver 25 machines by 1987. In 1986, the company, which had grown from 17 employees to over 200, delivered the first truly competitive wafer stepper to Philips: the PAS 2500. This model was the result of ASML's new policy of splitting the design into modular subsystems and outsourcing the manufacturing as much as possible; for instance, it was equipped with a standard lens from Carl Zeiss.\n\nIndependence and commercial breakout\nBy the start of 1988, Philips was reportedly considering shutting down the joint venture entirely after ASM International pulled out. However, sufficient support was present on Philip's board to continue with operations, giving ASML the time to develop another lithography machine, the PAS 5500. Accordingly, in 1988, ASML became an independent publicly traded entity; that same year, it first adopted the name ASML, which is its official name and not an abbreviation.\nIn 1991, ASML released the PAS 5500, which quickly became the company's first commercial breakout. In contrast to the more precise contemporary lithography machines from competing firm Nikon, the modular design used by ASML meant that its machines could be fixed quickly on site, reducing downtime and making it possible to extend the machine’s operating life. The serviceability advantage was reportedly the key factor that led to IBM ordering the PAS 5500 over its Japanese counterparts. The first company to operate the PAS 5500 was Micron Technology, one of the world's largest producers of computer memory and storage; it became ASML's largest customer for a time.",
+        "lang": "en",
+        "wiki_title": "ASML",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:ASML 8 Tower.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/ASML_8_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/ASML_8_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:ASML_8_Tower.jpg",
+        "width": 1331,
+        "height": 2000,
+        "license": "CC BY 3.0",
+        "artist": "Johfrael",
+        "caption": "ASML 8 Tower",
+        "id": "P1"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-23T16:07:21Z"
+  }
+}
