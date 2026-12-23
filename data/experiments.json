@@ -1,16 +1,5 @@
 {
  "active": {
-  "도개": {
-   "id": "도개-hook_pref-20261206",
-   "variable": "hook_pref",
-   "arms": [
-    "result_first",
-    "surprising_fact"
-   ],
-   "desc": "훅 유형 선호",
-   "min_n": 6,
-   "started_at": "2026-12-06"
-  },
   "웃짬": {
    "id": "웃짬-visual_style-20261221",
    "variable": "visual_style",
@@ -346,6 +335,21 @@
     }
    },
    "at": "2026-12-21"
+  },
+  {
+   "channel": "도개",
+   "id": "도개-hook_pref-20261206",
+   "result": {
+    "result_first": {
+     "n": 7,
+     "median_views": 37
+    },
+    "surprising_fact": {
+     "n": 6,
+     "median_views": 4.0
+    }
+   },
+   "at": "2026-12-23"
   }
  ]
 }
