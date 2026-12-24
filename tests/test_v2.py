@@ -276,3 +276,31 @@ def test_qc_ignores_black_bands():
     assert not _frame_ok(_visual(im))[0]
     im.paste(Image.linear_gradient("L").resize((1080, 920)).convert("RGB"), (0, 440))
     assert _visual(im).size == (1080, 920) and _frame_ok(_visual(im))[0]
+
+
+def test_photos_fall_back_to_category_when_search_busy(monkeypatch):
+    from v2.sources import wiki
+
+    def info(title):
+        return {"title": title, "imageinfo": [{"mime": "image/jpeg", "width": 1600, "height": 1200, "url": "u", "descriptionurl": "p",
+                                               "extmetadata": {"LicenseShortName": {"value": "CC BY 4.0"}}}]}
+
+    def fake(url, params=None, **kw):
+        if params.get("list") == "search":
+            return {"error": {"code": "cirrussearch-too-busy-error"}}
+        if params.get("prop") == "pageprops":
+            return {"query": {"pages": [{"pageprops": {"wikibase_item": "Q1"}}]}}
+        if params["action"] == "wbgetclaims":
+            return {"claims": {"P373": [{"mainsnak": {"datavalue": {"value": "Ondol"}}}]}}
+        if params.get("list") == "categorymembers":
+            return {"query": {"categorymembers": [{"ns": 6, "title": f"File:Ondol {i}.jpg"} for i in range(30)]}}
+        if params.get("prop") == "imageinfo":
+            return {"query": {"pages": [info(t) for t in params["titles"].split("|")]}}
+        return {"query": {"pages": []}}
+    monkeypatch.setattr(wiki, "get_json", fake)
+    monkeypatch.setattr(wiki.time, "sleep", lambda s: None)
+    monkeypatch.setattr(wiki, "fetch_article", lambda t, l="ko": {"title": t, "url": "u", "published": "", "fetched_at": "", "text": "가" * 2000})
+    monkeypatch.setattr(wiki, "langlink", lambda *a: None)
+    pack = research.build_pack({"title": "온돌"}, default_profiles()["dogae"])
+    assert len(pack["photos"]) == 12 and len({p["file"] for p in pack["photos"]}) == 12
+    assert pack["photos"][-1]["file"] != "File:Ondol 11.jpg"  # 앞에서만 뽑지 않는다

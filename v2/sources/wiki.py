@@ -10,10 +10,15 @@ from __future__ import annotations
 
 import html
 import re
+import time
 from datetime import datetime, timezone
 from typing import Dict, List, Optional
 
+from utils.logger import get_logger
 from v2.sources.http import get_json
+
+logger = get_logger(__name__)
+_COMMONS = "https://commons.wikimedia.org/w/api.php"
 
 _SKIP_FILE = re.compile(
     r"(logo|icon|flag of|coat of arms|symbol|commons-|wiki|button|edit-|question|ambox|pictogram|disambig|"
@@ -169,10 +174,19 @@ def article_images(title: str, lang: str = "ko", extra_lang: Optional[str] = "en
 
 def commons_search_images(query: str, limit: int = 10) -> List[Dict]:
     """커먼즈 직접 검색(문서에 사진이 부족할 때 보충). 같은 라이선스 필터를 거친다."""
-    data = get_json("https://commons.wikimedia.org/w/api.php", {
-        "action": "query", "list": "search", "srsearch": f"{query} filetype:bitmap", "srnamespace": 6, "srlimit": 20,
-        "format": "json", "formatversion": 2,
-    })
+    data: Dict = {}
+    for attempt in range(2):
+        data = get_json(_COMMONS, {
+            "action": "query", "list": "search", "srsearch": f"{query} filetype:bitmap", "srnamespace": 6, "srlimit": 20,
+            "format": "json", "formatversion": 2,
+        })
+        if "error" not in data:
+            break
+        # 검색 서버가 붐비면 HTTP 200에 오류만 담아 준다(cirrussearch-too-busy-error). 예전엔 '사진 없음'으로 오해해
+        # 도개 소재가 전부 탈락했다(2026-12-24). 한 번 더 해보고, 안 되면 호출부가 분류 목록으로 넘어간다.
+        logger.warning("커먼즈 검색 오류(%d/2) '%s': %s", attempt + 1, query, data["error"].get("code"))
+        if attempt == 0:
+            time.sleep(4)
     titles = [h["title"] for h in data.get("query", {}).get("search", [])]
     out = []
     for e in _imageinfo(titles):
@@ -180,6 +194,47 @@ def commons_search_images(query: str, limit: int = 10) -> List[Dict]:
         if a:
             out.append(a)
     return out[:limit]
+
+
+def _commons_category(title: str, lang: str = "ko") -> Optional[str]:
+    """위키백과 문서 → 위키데이터 → 커먼즈 분류 이름(P373). 이름을 추측하지 않으므로 다른 대상의 사진이 섞이지 않는다."""
+    pages = get_json(_api(lang), {"action": "query", "prop": "pageprops", "ppprop": "wikibase_item", "redirects": 1, "titles": title,
+                                  "format": "json", "formatversion": 2}).get("query", {}).get("pages", [])
+    item = ((pages[0].get("pageprops") or {}) if pages else {}).get("wikibase_item")
+    if not item:
+        return None
+    claims = get_json("https://www.wikidata.org/w/api.php", {"action": "wbgetclaims", "entity": item, "property": "P373", "format": "json"})
+    for c in (claims.get("claims") or {}).get("P373", []):
+        value = ((c.get("mainsnak") or {}).get("datavalue") or {}).get("value")
+        if value:
+            return value
+    return None
+
+
+def commons_category_images(title: str, lang: str = "ko", limit: int = 12) -> List[Dict]:
+    """문서와 연결된 커먼즈 분류의 사진. 검색 서버를 쓰지 않아 검색이 막혀도 동작한다. 같은 라이선스 필터를 거친다."""
+    cat = _commons_category(title, lang)
+    if not cat:
+        return []
+
+    def members(name: str) -> List[Dict]:
+        return get_json(_COMMONS, {"action": "query", "list": "categorymembers", "cmtitle": f"Category:{name}", "cmtype": "file|subcat",
+                                   "cmlimit": 200, "format": "json", "formatversion": 2}).get("query", {}).get("categorymembers", [])
+
+    def usable(rows: List[Dict]) -> List[Dict]:
+        files = [r["title"] for r in rows if r["ns"] == 6 and not _SKIP_FILE.search(r["title"])][:120]
+        return [a for a in (_to_asset(e) for e in _imageinfo(files)) if a]
+
+    rows = members(cat)
+    found = usable(rows)
+    for sub in [r["title"].split(":", 1)[1] for r in rows if r["ns"] == 14][:4]:
+        if len(found) >= 4:
+            break
+        have = {a["file"] for a in found}
+        found += [a for a in usable(members(sub)) if a["file"] not in have]
+    if len(found) > limit:  # 연속 촬영한 비슷한 사진만 몰리지 않게 목록 전체에서 고르게 뽑는다
+        found = [found[i * len(found) // limit] for i in range(limit)]
+    return found
 
 
 def credit_line(asset: Dict) -> str:

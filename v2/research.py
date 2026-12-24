@@ -16,7 +16,10 @@ from datetime import datetime, timezone
 from typing import Dict, List, Optional
 
 from v2.channels import ChannelProfile, load_v2_config
+from utils.logger import get_logger
 from v2.sources import wiki
+
+logger = get_logger(__name__)
 
 MAX_SOURCE_CHARS = 6500
 
@@ -63,12 +66,15 @@ def build_pack(topic: Dict, profile: ChannelProfile) -> Dict:
         except Exception:
             photos = []
         if len(photos) < cfg["min_free_photos"]:
-            try:
-                extra = wiki.commons_search_images(ko["title"])
-                have = {p["file"] for p in photos}
-                photos += [p for p in extra if p["file"] not in have]
-            except Exception:
-                pass
+            # 검색 → (막혔거나 몇 장 안 나오면) 문서와 연결된 커먼즈 분류
+            for find in (wiki.commons_search_images, wiki.commons_category_images):
+                if len(photos) >= 4:
+                    break
+                try:
+                    have = {p["file"] for p in photos}
+                    photos += [p for p in find(ko["title"]) if p["file"] not in have]
+                except Exception as e:  # noqa: BLE001
+                    logger.warning("사진 보충 실패(%s, %s): %s", ko["title"], find.__name__, e)
     for i, p in enumerate(photos, 1):
         p["id"] = f"P{i}"
 
