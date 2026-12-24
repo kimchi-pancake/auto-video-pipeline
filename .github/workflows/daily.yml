@@ -2,6 +2,21 @@ name: Daily Script Prepare
 
 on:
   workflow_dispatch:
+    inputs:
+      force:
+        description: "새벽(0~4시 KST)에도 강제로 대본 생성"
+        required: false
+        type: boolean
+        default: false
+  # 2026-12-24: 대본 생성을 01:00 → 09:10 KST로 옮김. OpenRouter 무료 모델의 하루 사용 횟수가 09:00 KST(00:00 UTC)에
+  # 초기화되므로, 그 직후에 돌려야 좋은 모델이 대본을 쓴다. GitHub schedule은 늦거나 빠질 수 있어 두 번 더 건다 —
+  # v2.run plan은 오늘 만든 job 수를 세므로 이미 만들었으면 아무것도 새로 만들지 않고, 아래 concurrency가 겹침을 막는다.
+  # Cloudflare Worker의 01:00 KST 트리거는 아래 gate 단계에서 건너뛴다.
+  schedule:
+    - cron: "10 0 * * *"   # 09:10 KST
+    - cron: "10 2 * * *"   # 11:10 KST (예비)
+    - cron: "10 5 * * *"   # 14:10 KST (예비)
+  # ── 아래는 예전 기록 ──
   # 이 워크플로우 자체의 GitHub 네이티브 schedule: cron은 일부러 안 씁니다.
   # 2026-07-20에 실제로 겪은 사고: 07:00 UTC로 걸어둔 schedule 트리거가
   # 3시간 15분 늦게(10:15 UTC)에야 발동했는데, 이 경로엔 "이미 실행 중이면
@@ -19,6 +34,10 @@ on:
   # 작업)을 기다리지 않아도 됩니다. Worker는 이미지 생성이 끝나면
   # assemble_daily.yml을 직접 트리거합니다.
 
+concurrency:
+  group: daily-plan
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -30,16 +49,34 @@ jobs:
     # 2026-11-01: 쇼츠만 하루 5개로 바뀌었고 생성 예산(45분)을 코드에서 따로 걸어둠 — 여유분 포함 90분.
     timeout-minutes: 90
     steps:
+      - name: Skip the old 01:00 KST trigger
+        id: gate
+        env:
+          EVENT: ${{ github.event_name }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          hour=$(TZ=Asia/Seoul date +%-H)
+          if [ "$EVENT" = "workflow_dispatch" ] && [ "$FORCE" != "true" ] && [ "$hour" -lt 4 ]; then
+            echo "새벽 트리거는 건너뜁니다 — 대본은 09:10 KST에 만듭니다."
+            echo "go=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=yes" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/checkout@v4
+        if: steps.gate.outputs.go == 'yes'
 
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.go == 'yes'
         with:
           python-version: "3.12"
 
       - name: Install Python dependencies
+        if: steps.gate.outputs.go == 'yes'
         run: pip install -r requirements-headless.txt
 
       - name: Write secrets to config files
+        if: steps.gate.outputs.go == 'yes'
         env:
           CONFIG_JSON: ${{ secrets.CONFIG_JSON }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -63,6 +100,7 @@ jobs:
           sed -i '1s/^\xEF\xBB\xBF//' config/config.json
 
       - name: Generate daily scripts + kick off AI image generation
+        if: steps.gate.outputs.go == 'yes'
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
@@ -71,7 +109,7 @@ jobs:
         run: python -m v2.run plan
 
       - name: Commit queued scripts + state
-        if: always()
+        if: always() && steps.gate.outputs.go == 'yes'
         run: |
           git config user.name "auto-video-pipeline-bot"
           git config user.email "actions@users.noreply.github.com"
@@ -114,7 +152,7 @@ jobs:
       # dispatchWorkflow를 잘 쓰고 있는 Worker에게 요청만 던지는 걸로
       # 바꿨습니다(새 시크릿 필요 없이 IMAGE_GEN_SECRET 재사용).
       - name: Trigger assembly now that the queue is safely committed
-        if: always()
+        if: always() && steps.gate.outputs.go == 'yes'
         env:
           DISCORD_WORKER_URL: ${{ secrets.DISCORD_WORKER_URL }}
           IMAGE_GEN_SECRET: ${{ secrets.IMAGE_GEN_SECRET }}
