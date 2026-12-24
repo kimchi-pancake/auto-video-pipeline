@@ -21,10 +21,13 @@ import random
 import re
 from typing import Dict, List, Optional
 
+from utils.logger import get_logger
 from v2 import DATA
 from v2.channels import ChannelProfile, load_v2_config
 from v2.llm import LLMError, call_json
 from v2.sources import trends
+
+logger = get_logger(__name__)
 
 # (한국어 위키 문서 제목, 카테고리)
 SEEDS_DOGAE = [
@@ -190,7 +193,9 @@ def add_appeal(profile: ChannelProfile, cands: List[dict], ctx: dict, limit: int
         return
     by_title = {c["title"]: c for c in batch}
     for r in rows if isinstance(rows, list) else []:
-        c = by_title.get(r.get("title")) if isinstance(r, dict) else None
+        t = str(r.get("title") or "").strip() if isinstance(r, dict) else ""
+        # 목록에 붙여 준 '(카테고리)'까지 제목으로 돌려주는 모델이 있다
+        c = by_title.get(t) or by_title.get(re.sub(r"\s*\([^()]*\)$", "", t))
         if c is None:
             continue
         try:
@@ -200,6 +205,7 @@ def add_appeal(profile: ChannelProfile, cands: List[dict], ctx: dict, limit: int
         c["reach"], c["subs"], c["appeal"] = reach, subs, round((reach + subs) / 100, 3)
         if str(r.get("angle") or "").strip():
             c["angle"] = str(r["angle"]).strip()[:60]
+    logger.info("%s 소재 평가: %d/%d개 반영", profile.name, sum("appeal" in c for c in batch), len(batch))
 
 
 def _triage_prompt(profile: ChannelProfile, items: List[dict]) -> str:

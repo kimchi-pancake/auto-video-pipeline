@@ -331,9 +331,9 @@ def test_appeal_moves_ranking_and_tolerates_bad_rows(monkeypatch):
     cands = [{"title": t, "category": "역사유산", "source": "seed", "angle": "x"} for t in ("온돌", "청계천", "한지")]
     ctx = {"channel": "도개", "insights": {}, "recent_titles": [], "category_counts": {}, "explore_c": 0.35}
     monkeypatch.setattr(topics, "call_json", lambda *a, **k: [{"title": "온돌", "reach": 48, "subs": 45, "angle": "왜 바닥부터 데웠나"},
-                                                              {"title": "청계천", "reach": "높음", "subs": 3}, "쓰레기", {"title": "없는것", "reach": 1, "subs": 1}])
+                                                              {"title": "청계천", "reach": "높음", "subs": 3}, "쓰레기", {"title": "한지 (역사유산)", "reach": 20, "subs": 10}, {"title": "없는것", "reach": 1, "subs": 1}])
     topics.add_appeal(prof, cands, ctx, rng=random.Random(1))
-    assert cands[0]["appeal"] == 0.93 and cands[0]["angle"] == "왜 바닥부터 데웠나" and "appeal" not in cands[1]
+    assert cands[0]["appeal"] == 0.93 and cands[0]["angle"] == "왜 바닥부터 데웠나" and "appeal" not in cands[1] and cands[2]["appeal"] == 0.3
     assert topics.score(cands[0], ctx)["score"] > topics.score(cands[1], ctx)["score"]
     assert abs(sum(topics.WEIGHTS.values()) - 1) < 1e-9
 
