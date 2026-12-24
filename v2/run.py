@@ -100,6 +100,9 @@ def stage_preview(store: JobStore, profiles: List[ChannelProfile], only: Optiona
             cand, rec = p["candidate"], {"channel": prof.name, "topic": p["candidate"]}
             try:
                 pack = p["pack"] or research.build_pack(cand, prof)
+                if not pack["photos"]:  # 사진 검색이 막힌 때에도 실제와 같은 조건으로 시험하게, 같은 소재로 만든 job의 사진 목록을 빌린다
+                    old = next((j for j in store.list(prof.name) if j["topic"]["title"] == cand["title"] and (j.get("pack") or {}).get("photos")), None)
+                    pack["photos"] = old["pack"]["photos"] if old else []
                 rec["hook"] = hooks.generate(cand, pack, prof, [], [])
                 rec["script"] = script_mod.write(cand, pack, rec["hook"]["chosen"], prof)
                 rec["photos"] = len(pack["photos"])

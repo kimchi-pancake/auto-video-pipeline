@@ -336,3 +336,17 @@ def test_appeal_moves_ranking_and_tolerates_bad_rows(monkeypatch):
     assert cands[0]["appeal"] == 0.93 and cands[0]["angle"] == "왜 바닥부터 데웠나" and "appeal" not in cands[1]
     assert topics.score(cands[0], ctx)["score"] > topics.score(cands[1], ctx)["score"]
     assert abs(sum(topics.WEIGHTS.values()) - 1) < 1e-9
+
+
+def test_normalize_hanja_paren_vs_volt():
+    assert normalize_narration("신인공식(神人共食) 관념") == "신인공식 관념"
+    assert normalize_narration("달러 vs 금") == "달러 대 금"
+    assert normalize_narration("1.2 V") == "1.2볼트"
+
+
+def test_repair_prompt_carries_previous_answer(monkeypatch):
+    from v2 import llm
+    seen, answers = [], ['{"a": 1 "b": 2}', '{"a": 1}']
+    monkeypatch.setattr(llm, "call_text", lambda p, max_tokens=0: (seen.append(p), answers[len(seen) - 1])[1])
+    assert llm.call_json("P", repairs=1) == {"a": 1}
+    assert '{"a": 1 "b": 2}' in seen[1] and "문법 오류" in seen[1]

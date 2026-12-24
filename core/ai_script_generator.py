@@ -135,7 +135,7 @@ def _openrouter_free_models() -> list[str]:
 # 크기가 품질을 완벽히 대변하진 않으니, 실측으로 뒤집히면 MODEL_SCORE_OVERRIDE에 점수를 직접 넣으면 된다.
 _KNOWN_SIZES = {  # 이름 일부: (전체B, 활성B)
     "deepseek": (671, 37), "kimi-k2": (1000, 32), "glm-4.5-air": (106, 12), "glm-4.5": (355, 32),
-    "glm-4.6": (355, 32), "llama-4-maverick": (400, 17), "llama-4-scout": (109, 17),
+    "glm-4.6": (355, 32), "glm-5": (744, 40), "llama-4-maverick": (400, 17), "llama-4-scout": (109, 17),
     "gpt-oss-120b": (117, 5.1), "gpt-oss-20b": (21, 3.6),
 }
 MODEL_SCORE_OVERRIDE: dict[str, float] = {}
