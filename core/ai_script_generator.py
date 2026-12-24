@@ -235,6 +235,7 @@ MODEL_EXTRA_BODY: dict[str, dict] = {
     "nvidia/nemotron-3-super-120b-a12b": {"reasoning": {"enabled": False}},
     "nvidia/nemotron-3-ultra-550b-a55b": {"reasoning": {"enabled": False}},
     "nvidia/nemotron-3.5-super-vl-120b-a12b": {"reasoning": {"enabled": False}},
+    "z-ai/glm-5.3:free": {"reasoning": {"enabled": False}},
 }
 
 # 롱폼 분량이 목표에 못 미칠 때 "처음부터 다시 굴리기(full regen)" 대신 "지금
@@ -623,6 +624,11 @@ def _call_openrouter(prompt: str, max_tokens: int = 16000) -> str:
                     break
                 raise ScriptGenerationError(f"API 오류: {e}") from e
 
+            if finish_reason == "length" and next_model:
+                # 추론형 무료 모델이 토큰을 생각에 다 쓰고 끊기는 경우(2026-12-24 glm-5.3:free) — 전체를 실패시키지 말고 넘어간다
+                logger.warning("%s 응답이 토큰 한도에서 잘림 — 다음 모델 %s로 넘어갑니다.", model, next_model)
+                _start_cooldown(model)
+                break
             if finish_reason == "length":
                 raise ScriptGenerationError(
                     "모델 응답이 토큰 한도에 걸려 끝까지 안 끝났습니다. 다시 시도해보세요."

@@ -377,3 +377,26 @@ def test_photos_fall_back_to_category_when_search_busy(monkeypatch):
     pack = research.build_pack({"title": "온돌"}, default_profiles()["dogae"])
     assert len(pack["photos"]) == 12 and len({p["file"] for p in pack["photos"]}) == 12
     assert pack["photos"][-1]["file"] != "File:Ondol 11.jpg"  # 앞에서만 뽑지 않는다
+
+
+def test_repeated_error_drops_previous_answer(monkeypatch):
+    from v2 import llm
+    seen = []
+    monkeypatch.setattr(llm, "call_text", lambda p, max_tokens=0: (seen.append(p), '{"bad": 1}')[1])
+
+    def check(d):
+        raise ValueError("같은 오류")
+    with pytest.raises(llm.LLMValidationError):
+        llm.call_json("P", validate=check, repairs=3)
+    assert '{"bad": 1}' in seen[1] and '{"bad": 1}' not in seen[2] and "같은 오류" in seen[2]
+
+
+def test_truncated_reply_moves_to_next_model(monkeypatch):
+    import core.ai_script_generator as g
+    monkeypatch.setenv("OPENROUTER_API_KEY", "x")
+    monkeypatch.setenv("NVIDIA_API_KEY", "y")
+    monkeypatch.setattr(g, "_free_models_cache", [])
+    monkeypatch.setattr(g, "_model_cooldown_until", {})
+    seen = []
+    monkeypatch.setattr(g, "_stream_once", lambda c, model, p, max_tokens=0: (seen.append(model), ("잘림", "length") if len(seen) == 1 else ("OK", "stop"))[1])
+    assert g._call_openrouter("hi") == "OK" and len(set(seen)) == 2

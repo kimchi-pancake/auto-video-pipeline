@@ -213,7 +213,9 @@ def validate(script: Dict, pack: Dict, profile: ChannelProfile, hook: Dict) -> N
         elif t == "steps":
             items = v.get("items") or []
             if not (2 <= len(items) <= 4) or any(len(str(x)) > 18 for x in items):
-                raise ValueError(f"장면 {i+1}: steps 항목 2~4개, 각 18자 이내")
+                long = [str(x) for x in items if len(str(x)) > 18]
+                raise ValueError(f"장면 {i+1}: steps 항목은 2~4개, 각 18자 이내(지금 {len(items)}개"
+                                 + (f", 너무 긴 항목: {long}" if long else "") + ") — 더 짧은 말로 줄여라")
         elif t == "text":
             if not v.get("headline") or len(v["headline"]) > 24:
                 raise ValueError(f"장면 {i+1}: text.headline 24자 이내 필요")
