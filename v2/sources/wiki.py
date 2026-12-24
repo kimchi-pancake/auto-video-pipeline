@@ -48,6 +48,27 @@ def license_ok(short_name: str) -> bool:
     return bool(_LICENSE_OK.search(s))
 
 
+_POW = re.compile(r"(?<![\d.,])(\d{1,3})<sup[^>]*>\s*([-−–]?)(\d{1,3})\s*</sup>")
+_KO_POW10 = {4: "1만", 5: "10만", 6: "100만", 7: "1000만", 8: "1억", 9: "10억", 10: "100억", 11: "1000억", 12: "1조", 13: "10조", 14: "100조", 15: "1000조"}
+
+
+def _pow_text(m: re.Match, lang: str) -> str:
+    base, neg, exp = m.group(1), bool(m.group(2)), int(m.group(3))
+    scaled = re.search(r"[×x·*]\s*(</span>)?\s*$", m.string[max(0, m.start() - 20):m.start()])  # 4.2×10²² 꼴은 풀지 않는다
+    if base == "10" and not neg and not scaled and exp in _KO_POW10:
+        return _KO_POW10[exp] if lang == "ko" else f"{10 ** exp:,}"
+    return f"{base}의 {'-' if neg else ''}{exp}제곱" if lang == "ko" else f"{base}^{'-' if neg else ''}{exp}"
+
+
+def extract_to_text(raw: str, lang: str) -> str:
+    """HTML 본문 → 글자. 평문 추출(explaintext)은 위첨자를 지워 10⁸을 108로 만들기 때문에 직접 변환한다."""
+    t = _POW.sub(lambda m: _pow_text(m, lang), raw)
+    t = re.sub(r"<(style|script|math)\b.*?</\1>", "", t, flags=re.S | re.I)
+    t = re.sub(r"</(p|li|h[1-6]|dd|dt|tr|blockquote|div)>|<br\s*/?>", "\n", t, flags=re.I)
+    t = html.unescape(re.sub(r"<[^>]+>", "", t)).replace("\xa0", " ")
+    return re.sub(r"[ \t]*\n\s*", "\n", t).strip()
+
+
 def _api(lang: str) -> str:
     return f"https://{lang}.wikipedia.org/w/api.php"
 
@@ -62,7 +83,7 @@ def fetch_article(title: str, lang: str = "ko") -> Optional[Dict]:
                 return None
             t = hit
         data = get_json(_api(lang), {
-            "action": "query", "prop": "extracts|info", "explaintext": 1, "exsectionformat": "plain",
+            "action": "query", "prop": "extracts|info", "exsectionformat": "plain",
             "redirects": 1, "inprop": "url", "titles": t, "format": "json", "formatversion": 2,
         })
         pages = data.get("query", {}).get("pages", [])
@@ -70,7 +91,7 @@ def fetch_article(title: str, lang: str = "ko") -> Optional[Dict]:
             p = pages[0]
             return {
                 "title": p["title"], "lang": lang, "url": p.get("fullurl") or f"https://{lang}.wikipedia.org/wiki/{p['title']}",
-                "text": p["extract"], "fetched_at": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+                "text": extract_to_text(p["extract"], lang), "fetched_at": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
                 "published": (p.get("touched") or "")[:10],
             }
     return None

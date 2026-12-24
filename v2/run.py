@@ -83,6 +83,32 @@ def _notify_planned(job: Dict) -> None:
         notify_discord(f"⚠️ [{job['channel']}] 기획 보류({job['status']}) — {job['topic']['title']}: {(job.get('error') or {}).get('message','')[:120]}")
 
 
+def stage_preview(store: JobStore, profiles: List[ChannelProfile], only: Optional[str], titles: List[str]) -> None:
+    """대본만 시험 생성한다. job을 만들지 않으므로 영상·업로드로 이어지지 않는다. 결과: archive/preview/*.json"""
+    import json
+    from v2 import hooks, research, script as script_mod
+    out = ROOT / "archive" / "preview"
+    out.mkdir(parents=True, exist_ok=True)
+    for prof in profiles:
+        if only and prof.name != only:
+            continue
+        if titles:
+            picks = [{"candidate": {"title": t, "wiki_title": t, "category": "", "source": "preview", "angle": ""}, "pack": None} for t in titles]
+        else:
+            picks = plan.pick_topics(prof, store, limit=1)
+        for i, p in enumerate(picks):
+            cand, rec = p["candidate"], {"channel": prof.name, "topic": p["candidate"]}
+            try:
+                pack = p["pack"] or research.build_pack(cand, prof)
+                rec["hook"] = hooks.generate(cand, pack, prof, [], [])
+                rec["script"] = script_mod.write(cand, pack, rec["hook"]["chosen"], prof)
+                rec["photos"] = len(pack["photos"])
+            except Exception as e:  # noqa: BLE001
+                rec["error"] = f"{type(e).__name__}: {e}"
+            (out / f"{prof.key}-{i}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
+            logger.info("미리보기 %s '%s': %s", prof.name, cand["title"], rec.get("error") or "완료")
+
+
 # ── produce ──────────────────────────────────────────────
 
 def produce_job(store: JobStore, job: Dict, prof: ChannelProfile, workroot: Path) -> Dict:
@@ -216,9 +242,10 @@ def status(store: JobStore) -> None:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("stage", choices=["plan", "produce", "publish", "assemble", "measure", "all", "status", "approve", "english"])
+    ap.add_argument("stage", choices=["plan", "produce", "publish", "assemble", "measure", "all", "status", "approve", "english", "preview"])
     ap.add_argument("job_id", nargs="?")
     ap.add_argument("--channel")
+    ap.add_argument("--topics", default="", help="preview: 쉼표로 구분한 소재(비우면 자동 선정)")
     ap.add_argument("--store")
     ap.add_argument("--work", help="렌더 작업 폴더(기본: 임시)")
     a = ap.parse_args(argv)
@@ -237,6 +264,9 @@ def main(argv=None) -> int:
         prof = _profile_for(profiles, job)
         j = publish.approve(store, a.job_id, prof)
         notify_discord(f"✅ [{j['channel']}] 승인 → 예약공개 {j['youtube']['scheduled_at'][5:16]} — {j['script']['title']}")
+        return 0
+    if a.stage == "preview":
+        stage_preview(store, profiles, a.channel, [t.strip() for t in a.topics.split(",") if t.strip()])
         return 0
     if a.stage == "english":
         stage_english(store, profiles, a.channel)

@@ -4,12 +4,16 @@ on:
   workflow_dispatch:
     inputs:
       stage:
-        description: "plan | produce | publish | assemble | measure | all"
+        description: "plan | produce | publish | assemble | measure | all | preview(대본만 시험, 업로드 없음)"
         required: true
         default: "plan"
         type: string
       channel:
         description: "채널명(비우면 전체)"
+        required: false
+        type: string
+      topics:
+        description: "preview 전용: 소재 목록(쉼표 구분, 비우면 자동 선정)"
         required: false
         type: string
   # 이 워크플로우도 daily.yml과 같은 이유로 GitHub 네이티브 schedule: cron을
@@ -76,6 +80,7 @@ jobs:
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           CHANNEL: ${{ inputs.channel }}
+          TOPICS: ${{ inputs.topics }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -83,7 +88,7 @@ jobs:
           IMAGE_GEN_SECRET: ${{ secrets.IMAGE_GEN_SECRET }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           # Worker가 못 그린 씬을 러너가 NVIDIA로 직접 채운다(image/nvidia_direct.py)
-        run: python -m v2.run "$STAGE" ${CHANNEL:+--channel "$CHANNEL"}
+        run: python -m v2.run "$STAGE" ${CHANNEL:+--channel "$CHANNEL"} ${TOPICS:+--topics "$TOPICS"}
 
       # 렌더링은 성공했는데 유튜브 업로드만 실패하는 경우(자격증명 만료 등)가
       # 있었는데, 이 러너는 job이 끝나면 파일시스템이 통째로 사라져서 archive/

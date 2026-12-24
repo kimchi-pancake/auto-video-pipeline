@@ -100,8 +100,10 @@ def wait_processed(yt, video_id: str, timeout_s: int = 600) -> bool:
 def build_description(job: Dict) -> str:
     sc = job["script"]
     lines = [sc.get("title", ""), ""]
-    # 한 줄 요약: 첫 장면 + 마지막 장면
-    lines.append(sc["scenes"][-1]["narration"])
+    # 한 줄 요약: 대본이 쓴 설명(검사 통과분), 없으면 마지막 장면
+    lines.append(sc.get("description") or sc["scenes"][-1]["narration"])
+    if sc.get("hashtags"):
+        lines += ["", " ".join("#" + t for t in sc["hashtags"])]
     lines += ["", "[출처]"]
     seen = set()
     for c in job.get("claims") or []:
@@ -177,7 +179,7 @@ def upload_job(store: JobStore, job: Dict, profile: ChannelProfile) -> Dict:
             up = YouTubeUploader(ycfg)
             if not up.authenticate():
                 return store.fail(job, "upload", "auth", "YouTube 인증 실패")
-            tags = ["Shorts", job["topic"].get("category", "")] + (ycfg.get("shorts_tags") or [])
+            tags = ["Shorts", job["topic"].get("category", "")] + job["script"].get("hashtags", []) + (ycfg.get("shorts_tags") or [])
             vid = up.upload(video_path=job["files"]["video"], title=title, description=build_description(job),
                             tags=[t for t in tags if t][:15], privacy="private",
                             thumbnail_path=job["files"].get("thumbnail"))

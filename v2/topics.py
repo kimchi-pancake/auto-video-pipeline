@@ -103,7 +103,9 @@ def category_prior(channel: str, category: str, insights: dict) -> tuple[float, 
     return (perf * n + 0.5 * k) / (n + k), n
 
 
-WEIGHTS = {"interest": 0.20, "fit": 0.20, "novelty": 0.18, "evidence": 0.14, "performance": 0.10, "explore": 0.06, "stimulus": 0.12}
+# appeal: LLM 편집자가 매긴 (조회수 잠재력 50 + 구독 전환 잠재력 50)/100. 성과 예측이 아니라 소재 간 우선순위용 주관 평가.
+WEIGHTS = {"appeal": 0.34, "interest": 0.10, "fit": 0.12, "novelty": 0.14, "evidence": 0.10, "performance": 0.08, "explore": 0.05, "stimulus": 0.07}
+APPEAL_DEFAULT = 0.45  # 평가를 못 받은 후보
 
 # 시선을 끄는 정도(손익·위기·반전·비밀). 허위·낚시가 아니라 "소재 자체가 가진 긴장"을 점수화한다.
 STIM_WORDS = ["파산", "붕괴", "폭락", "위기", "몰락", "전쟁", "제재", "거품", "빚", "부도", "동결", "초인플레", "공황", "실패",
@@ -122,7 +124,7 @@ ANGLES_DOGAE = [
 
 def score(candidate: dict, ctx: dict) -> dict:
     ch, insights = ctx["channel"], ctx["insights"]
-    comps = {}
+    comps = {"appeal": candidate.get("appeal", APPEAL_DEFAULT)}
     src = candidate["source"]
     if src == "seed":
         comps["interest"] = 0.45
@@ -148,8 +150,56 @@ def score(candidate: dict, ctx: dict) -> dict:
     if comps["novelty"] < 0.25:
         total_score *= 0.3
     return {"score": round(total_score, 4), "components": {k: round(v, 3) for k, v in comps.items()},
-            "explain": f"관심 {comps['interest']:.2f} · 적합 {comps['fit']:.2f} · 신선도 {comps['novelty']:.2f} · "
+            "explain": f"매력 {comps['appeal']:.2f} · 관심 {comps['interest']:.2f} · 적합 {comps['fit']:.2f} · 신선도 {comps['novelty']:.2f} · "
                        f"근거 {comps['evidence']:.2f} · 성과prior {perf:.2f}(n={n}) · 탐색 {comps['explore']:.2f} · 자극 {comps['stimulus']:.2f}"}
+
+
+def _appeal_prompt(profile: ChannelProfile, items: List[dict]) -> str:
+    lines = "\n".join(f"- {i['title']} ({i.get('category', '')})" for i in items)
+    return f"""{profile.persona}
+
+아래 소재 후보를 쇼츠 한 편으로 만들 때의 우선순위를 매겨라.
+{lines}
+
+[reach: 조회수 잠재력 0~50]
+대중적 관심도, 첫 1초에 시선을 끄는 힘, 의외성, 영상으로 보여주기 좋은 정도.
+[subs: 구독 전환 잠재력 0~50]
+채널 정체성과의 연결, 후속 영상으로 이어질 수 있는지, 이 영상을 본 사람이 채널의 다른 영상도 볼지.
+
+높게 줄 소재: 당연하게 여기지만 원리를 모르는 것, 결과는 유명한데 과정은 모르는 것, 상식과 사실이 다른 것, 예상과 정반대 결과가 난 것, 규모·비용·시간 차이가 극적인 것, 짧은 이야기 하나로 완결되는 것.
+낮게 줄 소재: 용어 설명으로 끝날 것, 일반인이 관심 없을 것, 이야기가 없는 것. 후하게 주지 말고 점수를 넓게 벌려라.
+
+angle: 그 소재에서 가장 흥미로운 질문 한 줄(30자 이내). 백과사전 문서로 답할 수 있는 것만. 지어낸 사실을 전제로 묻지 마라.
+
+JSON 배열만 출력: [{{"title":"입력과 똑같은 제목","reach":0,"subs":0,"angle":""}}]"""
+
+
+def add_appeal(profile: ChannelProfile, cands: List[dict], ctx: dict, limit: int = 36, rng: Optional[random.Random] = None) -> None:
+    """아직 안 쓴 소재 일부를 편집자 관점으로 평가해 cand['appeal'](0~1)과 소재에 맞는 angle을 채운다. 실패하면 기존 점수만 쓴다."""
+    rng = rng or random.Random()
+    fresh = [c for c in cands if 1.0 - max_similarity(c["title"], ctx["recent_titles"]) >= 0.25]
+    trend = [c for c in fresh if c["source"] != "seed"][:limit // 3]
+    seeds = [c for c in fresh if c["source"] == "seed"]
+    rng.shuffle(seeds)
+    batch = trend + seeds[:limit - len(trend)]
+    if not batch:
+        return
+    try:
+        rows = call_json(_appeal_prompt(profile, batch), repairs=1, max_tokens=6000)
+    except LLMError:
+        return
+    by_title = {c["title"]: c for c in batch}
+    for r in rows if isinstance(rows, list) else []:
+        c = by_title.get(r.get("title")) if isinstance(r, dict) else None
+        if c is None:
+            continue
+        try:
+            reach, subs = (min(50.0, max(0.0, float(r[k]))) for k in ("reach", "subs"))
+        except (KeyError, TypeError, ValueError):
+            continue
+        c["reach"], c["subs"], c["appeal"] = reach, subs, round((reach + subs) / 100, 3)
+        if str(r.get("angle") or "").strip():
+            c["angle"] = str(r["angle"]).strip()[:60]
 
 
 def _triage_prompt(profile: ChannelProfile, items: List[dict]) -> str:
@@ -228,7 +278,7 @@ def rank(profile: ChannelProfile, cands: List[dict], ctx: dict, top: int = 6, rn
     pool = scored[:top * 2]
     out = []
     while pool and len(out) < top:
-        weights = [max(p["score"], 0.01) ** 2 for p in pool]
+        weights = [max(p["score"], 0.01) ** 6 for p in pool]  # 점수 차이가 실제 선택에 드러나게
         pick = rng.choices(pool, weights=weights, k=1)[0]
         pool.remove(pick)
         out.append(pick)
