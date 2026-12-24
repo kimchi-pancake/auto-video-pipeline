@@ -28,7 +28,7 @@ on:
   # concurrency 그룹으로 두 트리거가 겹쳐도 동시에 두 잡이 돌지 않게 막습니다.
 
 concurrency:
-  group: v2-manual
+  group: v2-bakeoff
   cancel-in-progress: false
 
 permissions:
@@ -44,15 +44,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Install ffmpeg
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg
-
-      - name: Register Korean fonts (fontconfig) for subtitle burn-in
-        run: |
-          sudo mkdir -p /usr/share/fonts/truetype/custom
-          sudo cp assets/fonts/*.ttf /usr/share/fonts/truetype/custom/
-          sudo fc-cache -f
 
       - name: Install Python dependencies
         run: pip install -r requirements-headless.txt
@@ -88,7 +79,7 @@ jobs:
           IMAGE_GEN_SECRET: ${{ secrets.IMAGE_GEN_SECRET }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           # Worker가 못 그린 씬을 러너가 NVIDIA로 직접 채운다(image/nvidia_direct.py)
-        run: python -m v2.run "$STAGE" ${CHANNEL:+--channel "$CHANNEL"} ${TOPICS:+--topics "$TOPICS"}
+        run: python tools/model_bakeoff.py
 
       # 렌더링은 성공했는데 유튜브 업로드만 실패하는 경우(자격증명 만료 등)가
       # 있었는데, 이 러너는 job이 끝나면 파일시스템이 통째로 사라져서 archive/
@@ -103,24 +94,3 @@ jobs:
           path: archive/
           retention-days: 3
           if-no-files-found: ignore
-
-      - name: Commit updated state
-        if: always()
-        run: |
-          git config user.name "auto-video-pipeline-bot"
-          git config user.email "actions@users.noreply.github.com"
-          # daily_generate.py가 queue/pending_scripts/에서 input_dir로 옮겨간
-          # 대본(더 이상 큐에 없음)을 삭제로 반영합니다.
-          git add -A -- data
-          git add -A -- queue/pending_scripts
-          [ -f config/video_registry.json ] && git add config/video_registry.json
-          # Worker가 백그라운드로 커밋해둔 AI 이미지는 합성이 끝나면 더 필요
-          # 없습니다. 2시간 넘은(=이미 끝났거나 죽은 런) 폴더만 안전하게
-          # 정리합니다(동시에 도는 다른 채널의 런이 아직 쓰고 있을 수 있어서).
-          if [ -d assets/pending_images ]; then
-            find assets/pending_images -mindepth 1 -maxdepth 1 -type d -mmin +120 -print0 \
-              | xargs -0 -r git rm -rq --ignore-unmatch -r
-          fi
-          git diff --staged --quiet || git commit -m "update video registry [skip ci]"
-          git pull --rebase --autostash
-          git push
