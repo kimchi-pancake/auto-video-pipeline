@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261224-02-e9dee",
   "channel": "웃짬",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-23T16:09:42Z",
   "topic": {
     "title": "닉슨 쇼크",
@@ -85,6 +85,11 @@
       "status": "SCHEDULED",
       "at": "2026-12-23T16:14:46Z",
       "note": "예약공개 12-24 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-24T13:56:32Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -719,7 +724,7 @@
     "variable": "visual_style",
     "arm": "photo_heavy"
   },
-  "updated_at": "2026-12-23T16:14:46Z",
+  "updated_at": "2026-12-24T13:56:32Z",
   "pack": {
     "topic": {
       "title": "닉슨 쇼크",
