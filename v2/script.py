@@ -19,8 +19,8 @@ from v2.sources import worldbank
 
 logger = get_logger(__name__)
 
-CHARS_PER_SEC = 5.4          # Edge-TTS 한국어 +12~14% 기준 대략치
-MIN_CHARS, MAX_CHARS = 80, 420
+CHARS_PER_SEC = 6.3          # 2026-12 업로드 영상 실측(글자 수 ÷ 영상 길이, 5.8~7.1)
+MIN_CHARS, MAX_CHARS = 80, 370  # 370자 ≈ 59초
 VISUAL_TYPES = ("photo", "chart", "stat", "compare", "steps", "text")
 
 _FILLER = re.compile(
@@ -55,7 +55,7 @@ PROMPT_RULES = """[이야기 만드는 법]
    전문용어는 꼭 필요할 때만 쓰고 바로 쉬운 말로 풀어라. 소재의 말투 예시(내용은 베끼지 마라):
    - 나쁨: "소금은 삼투압을 통해 미생물의 수분을 제거하여 부패를 억제합니다."  → 좋음: "소금을 뿌리면 세균 몸에서 물이 빠져나갑니다. 말라 죽으니 음식이 안 상하는 거죠."
    - 나쁨: "해당 정책은 수입업자의 비용 부담을 증가시켰습니다."  → 좋음: "그런데 그 세금, 외국 회사가 낸 게 아닙니다. 물건을 들여온 자국 회사가 냈습니다."
-7. 길이는 소재에 맞게 정한다: target_seconds(15~60)를 먼저 정하고 나레이션 전체 글자 수(공백 포함)를 약 target_seconds×5.4자에 맞춰라(35초 ≈ 190자, 60초 ≈ 325자, 최대 400자). 장면은 4~11개. 장면당 글자 수는 억지로 맞추지 말되 100자를 넘기지 마라. 이야기가 짧으면 짧게 끝내라.
+7. 길이는 소재에 맞게 정한다: target_seconds(15~60)를 먼저 정하고 나레이션 전체 글자 수(공백 포함)를 약 target_seconds×6.3자에 맞춰라(25초 ≈ 160자, 35초 ≈ 220자, 50초 ≈ 315자). 360자를 넘으면 탈락이니 넘칠 것 같으면 문장을 줄이지 말고 덜 중요한 장면을 통째로 빼라. 장면은 4~11개. 장면당 글자 수는 억지로 맞추지 말되 100자를 넘기지 마라. 이야기가 짧으면 짧게 끝내라.
 8. 나레이션과 화면 문구에는 알파벳·한자를 쓰지 마라(약어도 한글로: 국제통화기금, 엠에스지). 숫자는 아라비아 숫자 사용 가능.
 [사실 검증]
 9. 숫자·연도·이름·사건·원인·결과는 [근거 자료]에 있는 것만 써라. 자료에 없으면 쓰지 말고, 있는 다른 사실로 채워라. 근거가 부족한 말을 단정하지 마라. 자료가 '설', '추정', '~로 전해진다'라고 하면 나레이션과 제목도 그렇게 말해라.
@@ -220,7 +220,7 @@ def validate(script: Dict, pack: Dict, profile: ChannelProfile, hook: Dict) -> N
             if not v.get("headline") or len(v["headline"]) > 24:
                 raise ValueError(f"장면 {i+1}: text.headline 24자 이내 필요")
     if not (MIN_CHARS <= chars <= MAX_CHARS):
-        raise ValueError(f"나레이션 총 {chars}자 — {MIN_CHARS}~{MAX_CHARS}자여야 함")
+        raise ValueError(f"나레이션 총 {chars}자 — {MIN_CHARS}~{MAX_CHARS}자여야 함. 길면 덜 중요한 장면을 통째로 빼서 350자 이하로 맞춰라")
     if len(set(kinds)) < 3:
         raise ValueError("서로 다른 시각 유형을 3종 이상 써야 함")
     for a, b, c in zip(kinds, kinds[1:], kinds[2:]):

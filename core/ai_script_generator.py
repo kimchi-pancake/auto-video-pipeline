@@ -239,7 +239,7 @@ MODEL_EXTRA_BODY: dict[str, dict] = {
     "nvidia/nemotron-3-ultra-550b-a55b": {"reasoning": {"enabled": False}},
     "nvidia/nemotron-3.5-super-vl-120b-a12b": {"reasoning": {"enabled": False}},
     "z-ai/glm-5.3:free": {"reasoning": {"effort": "low"}},  # 추론을 끄면 400(필수 모델)
-    "particle-ai/particle-1:free": {"reasoning": {"enabled": False}},
+    "particle-ai/particle-1:free": {"reasoning": {"enabled": True}},  # 켜면 대본당 약 7분이지만 3편 중 3편 통과(끄면 1편)
 }
 
 # 롱폼 분량이 목표에 못 미칠 때 "처음부터 다시 굴리기(full regen)" 대신 "지금
