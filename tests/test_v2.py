@@ -400,3 +400,12 @@ def test_truncated_reply_moves_to_next_model(monkeypatch):
     seen = []
     monkeypatch.setattr(g, "_stream_once", lambda c, model, p, max_tokens=0: (seen.append(model), ("잘림", "length") if len(seen) == 1 else ("OK", "stop"))[1])
     assert g._call_openrouter("hi") == "OK" and len(set(seen)) == 2
+
+
+def test_steps_items_and_compare_labels_are_normalized():
+    s = _good_script()
+    s["scenes"][2]["visual"]["items"] = ["IMF 위기 발생", "정부 IT 투자", "초고속망 구축"]
+    s["scenes"][3]["visual"] = {"type": "compare", "title": "t", "a": {"label": "KTX", "value": 14}, "b": {"label": "가", "value": 1441}}
+    sm.normalize_script(s)
+    assert s["scenes"][2]["visual"]["items"] == ["국제통화기금 위기 발생", "정부 아이티 투자", "초고속망 구축"]
+    assert s["scenes"][3]["visual"]["a"]["label"] == "케이티엑스"

@@ -98,6 +98,11 @@ def normalize_script(script: Dict) -> Dict:
         for k in ("big", "small", "headline", "sub", "title", "unit"):
             if isinstance(v.get(k), str):
                 v[k] = normalize_narration(v[k])
+        if isinstance(v.get("items"), list):
+            v["items"] = [normalize_narration(str(x)).strip() for x in v["items"]]
+        for side in ("a", "b"):
+            if isinstance(v.get(side), dict) and isinstance(v[side].get("label"), str):
+                v[side]["label"] = normalize_narration(v[side]["label"])
     if isinstance(script, dict) and isinstance(script.get("title"), str):
         script["title"] = normalize_narration(script["title"])
     return script
@@ -180,7 +185,7 @@ def validate(script: Dict, pack: Dict, profile: ChannelProfile, hook: Dict) -> N
                 raise ValueError(f"장면 {i+1} 화면 문구({k})에 한자/알파벳이 있음 — 한글로 써라: {v[k][:30]}")
         for it in v.get("items", []) or []:
             if _CJK.search(str(it)) or _LATIN.search(str(it)):
-                raise ValueError(f"장면 {i+1} steps 항목에 한자/알파벳이 있음 — 한글로 써라")
+                raise ValueError(f"장면 {i+1} steps 항목에 한자/알파벳이 있음 — 한글로 써라: {it}")
         if t == "photo":
             if v.get("id") not in photo_ids:
                 raise ValueError(f"장면 {i+1}: 없는 사진 id {v.get('id')} (사용 가능: {sorted(photo_ids)})")
