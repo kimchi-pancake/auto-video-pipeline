@@ -232,3 +232,15 @@ def test_i18n_number_check_and_srt():
     assert i18n.check_numbers("세계 7위가 됐다", "It became number one") is not None
     srt = i18n.build_srt([[0.0, 2.5], [2.5, 5.0]], ["Hello there.", "Second line."])
     assert "00:00:02,500 --> 00:00:05,000" in srt
+
+
+def test_category_prior_stays_in_range_and_seeds_unique():
+    from v2 import topics
+    ins = {"c": {"categories": {"hot": {"n": 5, "relative": 4.0}, "mid": {"n": 5, "relative": 1.0}, "cold": {"n": 50, "relative": 0.0}}}}
+    hot, mid, cold = (topics.category_prior("c", k, ins)[0] for k in ("hot", "mid", "cold"))
+    assert 0 <= cold < mid == 0.5 < hot <= 1
+    for seeds, cats in ((topics.SEEDS_DOGAE, default_profiles()["dogae"].categories),
+                        (topics.SEEDS_UJJJAM, default_profiles()["ujjjam"].categories)):
+        titles = [t.rstrip("?") for t, _ in seeds]
+        assert len(titles) == len(set(titles))
+        assert all(c in cats for _, c in seeds)

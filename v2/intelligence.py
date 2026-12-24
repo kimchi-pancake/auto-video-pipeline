@@ -78,7 +78,7 @@ def _group(rows: List[Dict], key: str) -> Dict[str, Dict]:
         views = [r["views"] for r in rs]
         pct = [r["avg_pct"] for r in rs if r.get("avg_pct") is not None]
         out[g] = {"n": len(rs), "median_views": statistics.median(views),
-                  "relative": round(statistics.median(views) / med, 2) if med else 0.5,
+                  "relative": round(statistics.median(views) / med, 2) if med else 1.0,
                   "median_avg_view_pct": round(statistics.median(pct), 1) if pct else None,
                   "confidence": confidence(len(rs))}
     return out
