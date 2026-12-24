@@ -19,8 +19,8 @@ from v2.sources import worldbank
 
 logger = get_logger(__name__)
 
-CHARS_PER_SEC = 6.3          # 2026-12 업로드 영상 실측(글자 수 ÷ 영상 길이, 5.8~7.1)
-MIN_CHARS, MAX_CHARS = 80, 370  # 370자 ≈ 59초
+CHARS_PER_SEC = 8.4          # 2026-12-24 수퍼토닉 M1 1.15배 실측(342자 → 40.9초)
+MIN_CHARS, MAX_CHARS = 80, 370  # 370자 ≈ 44초. 폴백인 Edge 목소리(초당 6.3자)로는 ≈ 59초라 이 이상 늘리지 않는다
 VISUAL_TYPES = ("photo", "chart", "stat", "compare", "steps", "text")
 
 _FILLER = re.compile(

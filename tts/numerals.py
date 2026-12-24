@@ -41,3 +41,9 @@ def spell_hard_numbers(text: str) -> str:
             s += " 점 " + "".join(_D[int(c)] for c in frac)
         return s + (" 퍼센트" if pct else "")
     return _HARD.sub(rep, text)
+
+
+def spoken_length(token: str) -> float:
+    """어절을 소리 내어 읽을 때의 대략적인 길이(글자 수). 숫자는 한글로 읽은 길이로 센다."""
+    s = re.sub(r"\d+", lambda m: sino(int(m.group(0))), spell_hard_numbers(token))
+    return len(re.sub(r"[^가-힣A-Za-z]", "", s)) + 0.5

@@ -478,6 +478,18 @@ def test_supertonic_audio_is_trimmed(tmp_path):
     from tts.tts_engine import TTSEngine
     eng = TTSEngine({"provider": "supertonic"})
     x = np.concatenate([np.zeros(22050), 0.5 * np.sin(np.arange(44100) * 0.06), np.zeros(22050)])
-    assert abs(eng._save_trimmed(x, 44100, str(tmp_path / "a.mp3")) - 1.33) < 0.03 and (tmp_path / "a.mp3").stat().st_size > 5000
+    assert abs(eng._save_trimmed(x, 44100, str(tmp_path / "a.mp3")).size / 44100 - 1.33) < 0.03 and (tmp_path / "a.mp3").stat().st_size > 5000
     with pytest.raises(RuntimeError):
         eng._save_trimmed(np.zeros(1000), 44100, str(tmp_path / "b.mp3"))
+
+
+def test_word_times_snap_to_comma_pause():
+    np = pytest.importorskip("numpy")
+    from tts.tts_engine import estimate_words
+    r = 1000
+    tone = lambda s: 0.5 * np.sin(np.arange(int(s * r)) * 1.0)
+    x = np.concatenate([np.zeros(50), tone(1.0), np.zeros(200), tone(2.0), np.zeros(280)])
+    w = estimate_words("가나다 라마바, 2000년 사라졌습니다.", x, r)
+    assert [t for *_, t in w] == ["가나다", "라마바,", "2000년", "사라졌습니다."]
+    assert abs(w[1][1] - 1.05) < 0.05 and abs(w[2][0] - 1.25) < 0.05 and abs(w[-1][1] - 3.25) < 0.02
+    assert all(a[1] <= b[0] + 1e-6 for a, b in zip(w, w[1:]))
