@@ -393,14 +393,18 @@ class FFmpegWrapper:
         gpu_codec: str = "h264_nvenc",
         threads: int = 4,
         fonts_dir: Optional[str] = None,
+        pad: Optional[tuple] = None,
     ) -> None:
-        """ASS 자막을 영상에 하드코딩합니다."""
+        """ASS 자막을 영상에 하드코딩합니다.
+        pad=(전체폭, 전체높이, 세로위치)를 주면 영상을 그 크기의 검은 화면에 얹은 뒤 자막을 입힙니다."""
         # Windows 경로의 드라이브 콜론을 이스케이프하고 필터 옵션 값은 따옴표로 감쌈
         ass_escaped = str(ass_path).replace("\\", "/").replace(":", "\\:")
         vf = f"ass='{ass_escaped}'"
         if fonts_dir:
             fonts_dir_escaped = str(fonts_dir).replace("\\", "/").replace(":", "\\:")
             vf += f":fontsdir='{fonts_dir_escaped}'"
+        if pad:
+            vf = f"pad={pad[0]}:{pad[1]}:(ow-iw)/2:{pad[2]}:black,{vf}"
 
         video_codec = gpu_codec if gpu else codec
         encode_args = (

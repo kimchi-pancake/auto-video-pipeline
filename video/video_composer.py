@@ -64,6 +64,8 @@ class VideoComposer:
         self._zoom_scale  = config.get("pan_zoom_scale",  1.05)
         self._min_dur     = config.get("min_scene_duration", 3.0)
         self._outro_hold  = config.get("outro_hold", 0.5)
+        # (전체폭, 전체높이, 세로위치) — 주면 width x height 영상을 검은 화면 안의 창으로 배치
+        self._canvas_pad  = config.get("canvas_pad")
 
         # 2026-11-08 "편집족 스타일": 모든 씬이 똑같이 천천히 줌인 + 0.8초 페이드로 이어지던
         # 걸, 씬마다 다른 카메라 무빙(줌인/줌아웃/좌우·상하 팬)과 짧고 다양한 전환(0.3초)으로
@@ -217,6 +219,7 @@ class VideoComposer:
             gpu_codec=self._gpu_codec,
             threads=self._threads,
             fonts_dir=str(self._fonts_dir) if self._fonts_dir else None,
+            pad=self._canvas_pad,
         )
 
         elapsed = time.time() - start

@@ -134,6 +134,12 @@ class SubtitleBuilder:
             if is_portrait:
                 self._margin_v = config.get("dynamic_margin_v_shorts", 380)
             self._margin_h = config.get("dynamic_margin_h", 60)
+        # 3단 레이아웃(위 큰 제목 / 가운데 시각자료 / 아래 자막). v2/render.py 만 켠다.
+        # {"title_font": 글꼴이름, "title_font_file": 경로, "title_center_y", "title_max_w", "title_max_h", "caption_top"}
+        self._band = config.get("band_layout") if (self._dynamic and is_portrait) else None
+        if self._band:
+            self._alignment = 8
+            self._margin_v = int(self._band["caption_top"])
         self._chunk_max_chars = int(config.get("chunk_max_chars", 18))
         self._chunk_target = int(config.get("chunk_target_chars", 12))
         self._chunk_max_words = int(config.get("chunk_max_words", 3))
@@ -372,8 +378,23 @@ class SubtitleBuilder:
         cut = min(spaces, key=lambda i: abs(i - mid))
         return [title[:cut].strip(), title[cut + 1:].strip()]
 
+    @staticmethod
+    def _band_title_size(lines: List[str], font_file: str, max_w: int, max_h: int) -> int:
+        """가장 긴 줄이 max_w, 전체 줄 높이가 max_h 를 넘지 않는 가장 큰 ASS 글자 크기."""
+        from PIL import ImageFont
+        f = ImageFont.truetype(str(font_file), 200)
+        widest = max(f.getlength(ln) for ln in lines)
+        line_h = sum(f.getmetrics())  # ASS 글자 크기 = 줄 높이(ascent+descent)
+        return int(min(max_w * line_h / widest, max_h / len(lines)))
+
     def _write_ass_dynamic(self, chunks, path: Path, title: Optional[str], total: float) -> None:
         title_size = int(self._cfg.get("title_font_size_shorts", 88))
+        band = self._band
+        wrapped: List[str] = []
+        if title:
+            wrapped = [w.replace("{", "(").replace("}", ")") for w in self._wrap_title(title, 6 if band else 11)]
+        if band and wrapped:
+            title_size = self._band_title_size(wrapped, band["title_font_file"], int(band["title_max_w"]), int(band["title_max_h"]))
         header = (
             "[Script Info]\n"
             "ScriptType: v4.00+\n"
@@ -396,12 +417,14 @@ class SubtitleBuilder:
         )
         lines: List[str] = []
         if title:
-            wrapped = [w.replace("{", "(").replace("}", ")") for w in self._wrap_title(title)]
             # 두 줄이면 둘째 줄을 노랑으로 — 편집 쇼츠의 흔한 상단 제목 모양.
             if len(wrapped) == 2:
                 body = f"{wrapped[0]}\\N{{\\c{self._highlight_color}}}{wrapped[1]}"
             else:
                 body = wrapped[0]
+            if band:
+                body = (f"{{\\an5\\pos({self._video_width // 2},{int(band['title_center_y'])})\\q2"
+                        f"\\fn{band['title_font']}\\b0\\bord0\\shad0}}") + body
             lines.append(
                 f"Dialogue: 1,{_ass_time(0)},{_ass_time(total + 2)},Title,,0,0,0,,"
                 f"{{\\fad(250,0)}}{body}\n"

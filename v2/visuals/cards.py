@@ -11,7 +11,7 @@ from PIL import Image, ImageDraw
 
 from v2.sources.worldbank import COUNTRIES
 from v2.visuals.common import (CONTENT_BOTTOM, CONTENT_TOP, H, W, draw_text_center, ease_in_out, ease_out, fit_font,
-                               font, gradient_bg, hex_rgb, render_animation, wrap)
+                               font, gradient_bg, hex_rgb, render_animation, wrap, WIN_H, WIN_TOP)
 
 WHITE = (245, 247, 250)
 MUTED = (150, 160, 178)
@@ -63,11 +63,14 @@ def kinetic_text(profile, headline: str, sub: str, out: Path) -> Path:
     def draw(t: float) -> Image.Image:
         img = _bg(profile)
         d = ImageDraw.Draw(img)
-        f = fit_font(d, headline, 900, 110, 64)
-        # 단어 단위로 줄바꿈 후 단어별 순차 등장
-        lines = wrap(d, headline, f, 900)
+        # 세 줄 안에 들어가는 가장 큰 글자로, 창 한가운데에. 단어별 순차 등장
+        for size in range(150, 60, -6):
+            f = font(size)
+            lines = wrap(d, headline, f, 960)
+            if len(lines) <= 3 and all(w in " ".join(lines).split() for w in words):
+                break
         line_h = int(f.size * 1.35)
-        y0 = CONTENT_TOP + 160 - (len(lines) * line_h) // 2 + 150
+        y0 = WIN_TOP + (WIN_H - len(lines) * line_h - (90 if sub else 0)) // 2
         idx = 0
         total_words = max(len(words), 1)
         for li, line in enumerate(lines):
@@ -99,7 +102,8 @@ def steps(profile, title: str, items: List[str], out: Path) -> Path:
             draw_text_center(d, (W // 2, CONTENT_TOP - 10), title, tf, MUTED)
         box_h, gap = 150, 58
         total = n * box_h + (n - 1) * gap
-        y = CONTENT_TOP + 70 + (CONTENT_BOTTOM - CONTENT_TOP - 70 - total) // 2
+        top = CONTENT_TOP + 70 if title else WIN_TOP + 20  # 카드 제목과 겹치지 않게
+        y = top + max(WIN_TOP + WIN_H - 20 - top - total, 0) // 2
         for i, it in enumerate(items):
             p = ease_out((t * (n + 0.6) - i) / 0.9)
             if p <= 0:

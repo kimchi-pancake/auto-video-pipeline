@@ -23,11 +23,13 @@ from utils.logger import get_logger
 from v2 import ROOT
 from v2.channels import ChannelProfile
 from v2.visuals import resolve as vresolve
+from v2.visuals.common import H, W, WIN_H, WIN_TOP
 from video.ffmpeg_wrapper import FFmpegWrapper
 from video.video_composer import VideoComposer
 
 logger = get_logger(__name__)
 
+TITLE_FONT = ROOT / "assets" / "fonts" / "BlackHanSans-Regular.ttf"
 BGM_BY_MOOD = {"calm": 0, "tense": 1, "bright": 2}
 
 
@@ -92,6 +94,8 @@ def render(job: Dict, profile: ChannelProfile, work: Path, assets: List[Dict]) -
         raise RuntimeError(f"TTS 실패 세그먼트 {len(failed)}개")
 
     sub_cfg = dict(cfg.section("subtitle"))
+    sub_cfg["band_layout"] = {"title_font": "Black Han Sans", "title_font_file": str(TITLE_FONT), "title_center_y": 258,
+                              "title_max_w": 1000, "title_max_h": 376, "caption_top": 1400}
     srt, ass = SubtitleBuilder(sub_cfg, work / "video", min_scene_duration=0.8, video_width=1080, video_height=1920).build(
         scene_audios, title=job["hook"]["chosen"].get("screen_text") or story.raw_title)
 
@@ -101,10 +105,10 @@ def render(job: Dict, profile: ChannelProfile, work: Path, assets: List[Dict]) -
                                    is_video=(a["kind"] == "anim"), source="anim" if a["kind"] == "anim" else "photo"))
 
     vcfg = dict(cfg.section("video"))
-    vcfg.update({"width": 1080, "height": 1920, "min_scene_duration": 0.8, "dynamic_edit": True, "duck_bgm": True,
-                 "loudnorm": True, "sfx": True, "bgm_volume": 0.30, "dynamic_crossfade": 0.28, "pan_zoom_scale": 1.10})
+    vcfg.update({"width": W, "height": WIN_H, "canvas_pad": (W, H, WIN_TOP), "min_scene_duration": 0.8, "dynamic_edit": True, "duck_bgm": True,
+                 "loudnorm": True, "sfx": True, "bgm_volume": 0.12, "dynamic_crossfade": 0.28, "pan_zoom_scale": 1.10})
     mood = job["script"].get("bgm_mood", "calm")
-    choices = profile.bgm_choices or ["piano.mp3"]
+    choices = profile.bgm_choices or ["lovely.mp3"]
     bgm = choices[min(BGM_BY_MOOD.get(mood, 0), len(choices) - 1)]
     video_path = out_dir / "video.mp4"
     VideoComposer(vcfg, work / "video", fonts_dir=ROOT / "assets" / "fonts").compose(

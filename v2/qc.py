@@ -15,6 +15,7 @@ from PIL import Image, ImageStat
 
 from utils.config_manager import get_config
 from v2.topics import max_similarity
+from v2.visuals.common import H, W, WIN_H, WIN_TOP
 
 
 def _bins():
@@ -35,10 +36,15 @@ def _frame(video: str, t: float) -> Image.Image | None:
     return Image.open(io.BytesIO(r.stdout)).convert("RGB")
 
 
+def _visual(im: Image.Image | None) -> Image.Image | None:
+    """시각자료 창만 잘라낸다 — 위아래 검은 띠까지 재면 멀쩡한 화면도 '검은 화면'으로 나온다."""
+    return im.crop((0, WIN_TOP, W, WIN_TOP + WIN_H)) if im is not None and im.size == (W, H) else im
+
+
 def _frame_ok(im: Image.Image | None) -> tuple[bool, str]:
     if im is None:
         return False, "프레임을 읽지 못함"
-    g = im.convert("L").resize((108, 192))
+    g = im.convert("L").resize((108, 92))
     st = ImageStat.Stat(g)
     mean, std = st.mean[0], st.stddev[0]
     if mean < 16:
@@ -69,10 +75,10 @@ def check_video(video: str, ass: str) -> List[Dict]:
     add("duration", 8 <= dur <= 75, f"{dur:.1f}s (허용 8~75초)")
     add("audio_stream", a is not None, "")
 
-    first = [_frame(video, t) for t in (0.15, 0.7)]
+    first = [_visual(_frame(video, t)) for t in (0.15, 0.7)]
     oks = [_frame_ok(f) for f in first]
     add("first_frame", all(o[0] for o in oks), "; ".join(o[1] for o in oks))
-    last_ok = _frame_ok(_frame(video, max(dur - 0.6, 0.1)))
+    last_ok = _frame_ok(_visual(_frame(video, max(dur - 0.6, 0.1))))
     add("last_frame", last_ok[0], last_ok[1])
 
     sil = _run([ff, "-hide_banner", "-i", video, "-af", "silencedetect=noise=-42dB:d=1.6", "-f", "null", "-"], timeout=180)

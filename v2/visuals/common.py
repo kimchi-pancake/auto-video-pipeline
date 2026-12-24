@@ -1,7 +1,7 @@
 """
 v2/visuals/common.py — 공용 그리기 도구(Pillow), 애니메이션 → mp4 변환(ffmpeg 파이프).
-화면 구역(1080x1920): 상단 제목 ~y 140-420(자막 빌더가 그림), 내용 y 440-1250, 하단 자막 ~y 1300-1500.
-카드/차트는 내용 구역 안에만 그린다.
+화면 구역(1080x1920): 검정 + 큰 제목 y 0-440 / 시각자료 창 y 440-1360 / 검정 + 자막 y 1360-1920.
+카드/차트는 1080x1920 좌표로 창 안에만 그리고, 저장할 때 창(1080x920)만 잘라낸다. 검은 띠는 자막을 입힐 때 붙인다.
 """
 from __future__ import annotations
 
@@ -16,6 +16,7 @@ from v2 import ROOT
 
 W, H = 1080, 1920
 CONTENT_TOP, CONTENT_BOTTOM = 470, 1270
+WIN_TOP, WIN_H = 440, 920  # 시각자료 창(줌·전환은 이 안에서만 일어난다)
 FONT_BOLD = ROOT / "assets" / "fonts" / "NanumGothicBold.ttf"
 FONT_REG = ROOT / "assets" / "fonts" / "NanumGothic.ttf"
 
@@ -124,14 +125,14 @@ def render_animation(draw_fn: Callable[[float], Image.Image], seconds: float, ou
     (장면 길이가 더 길어도 반복 재생되지 않게 — 합성 단계는 'anim' 소스를 마지막 프레임으로 연장한다)."""
     out_path = Path(out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    cmd = [ffmpeg_bin(), "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps),
+    cmd = [ffmpeg_bin(), "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{WIN_H}", "-r", str(fps),
            "-i", "-", "-c:v", "libx264", "-preset", "ultrafast", "-crf", "20", "-pix_fmt", "yuv420p", str(out_path)]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE, stderr=subprocess.PIPE)
     n = max(int(seconds * fps), 2)
     last = b""
     try:
         for i in range(n):
-            frame = draw_fn(i / (n - 1)).convert("RGB")
+            frame = draw_fn(i / (n - 1)).convert("RGB").crop((0, WIN_TOP, W, WIN_TOP + WIN_H))
             last = frame.tobytes()
             p.stdin.write(last)
         for _ in range(int(hold * fps)):

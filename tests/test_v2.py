@@ -244,3 +244,35 @@ def test_category_prior_stays_in_range_and_seeds_unique():
         titles = [t.rstrip("?") for t, _ in seeds]
         assert len(titles) == len(set(titles))
         assert all(c in cats for _, c in seeds)
+
+
+# ── 3단 화면(위 제목 / 가운데 창 / 아래 자막) ──
+
+@pytest.mark.parametrize("title", ["누가 얻고 누가 잃었나", "숙성 2~3일의 비밀", "뜨거울수록 통하는 반도체", "반도체"])
+def test_band_title_fits(title):
+    from PIL import ImageFont
+    from subtitle.subtitle_builder import SubtitleBuilder
+    from v2.render import TITLE_FONT
+    lines = SubtitleBuilder._wrap_title(title, 6)
+    size = SubtitleBuilder._band_title_size(lines, TITLE_FONT, 1000, 376)
+    f = ImageFont.truetype(str(TITLE_FONT), 200)
+    em = size * 200 / sum(f.getmetrics())
+    assert size * len(lines) <= 376 and size >= 100
+    assert max(f.getlength(ln) for ln in lines) * em / 200 <= 1001
+
+
+@pytest.mark.parametrize("size", [(1600, 900), (800, 1200), (1200, 1000), (400, 3000)])
+def test_photo_canvas_is_window_size(tmp_path, size):
+    from PIL import Image
+    from v2.visuals.photos import compose_canvas
+    Image.new("RGB", size, (200, 120, 40)).save(tmp_path / "a.png")
+    assert Image.open(compose_canvas(tmp_path / "a.png", tmp_path / "b.jpg")).size == (1080, 920)
+
+
+def test_qc_ignores_black_bands():
+    from PIL import Image
+    from v2.qc import _frame_ok, _visual
+    im = Image.new("RGB", (1080, 1920))
+    assert not _frame_ok(_visual(im))[0]
+    im.paste(Image.linear_gradient("L").resize((1080, 920)).convert("RGB"), (0, 440))
+    assert _visual(im).size == (1080, 920) and _frame_ok(_visual(im))[0]
