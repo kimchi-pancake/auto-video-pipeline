@@ -92,6 +92,7 @@ MODEL = "qwen/qwen3-235b-a22b-2507"  # 유료 — 크레딧이 0이라 2026-12-0
 # 다 실패해도 기존처럼 NVIDIA 직접 호출(NVIDIA_MODELS)로 넘어간다.
 USE_PAID_OPENROUTER = False  # 크레딧을 충전하면 True로 바꾸면 qwen3-235b를 다시 1순위로 쓴다
 OPENROUTER_FREE_PREFERRED = [
+    "particle-ai/particle",
     "qwen/qwen3", "deepseek/deepseek", "moonshotai/kimi", "z-ai/glm", "meta-llama/llama-4",
     "google/gemma", "openai/gpt-oss", "mistralai/mistral",
 ]
@@ -138,7 +139,9 @@ _KNOWN_SIZES = {  # 이름 일부: (전체B, 활성B)
     "glm-4.6": (355, 32), "glm-5": (744, 40), "llama-4-maverick": (400, 17), "llama-4-scout": (109, 17),
     "gpt-oss-120b": (117, 5.1), "gpt-oss-20b": (21, 3.6),
 }
-MODEL_SCORE_OVERRIDE: dict[str, float] = {}
+# 2026-12-24 실측(비빔밥 훅 프롬프트): particle-1:free는 28초에 근거가 맞는 후보를 냈다. 같은 날 nemotron-3-ultra는 404,
+# NVIDIA의 kimi-k3.1-pro·glm-5.3-flash·step-5·minimax-m3.1은 전부 5분 뒤 504였다.
+MODEL_SCORE_OVERRIDE: dict[str, float] = {"particle-ai/particle-1:free": 400.0}
 _UNKNOWN_MODEL_SCORE = 20.0
 
 
@@ -235,7 +238,8 @@ MODEL_EXTRA_BODY: dict[str, dict] = {
     "nvidia/nemotron-3-super-120b-a12b": {"reasoning": {"enabled": False}},
     "nvidia/nemotron-3-ultra-550b-a55b": {"reasoning": {"enabled": False}},
     "nvidia/nemotron-3.5-super-vl-120b-a12b": {"reasoning": {"enabled": False}},
-    "z-ai/glm-5.3:free": {"reasoning": {"enabled": False}},
+    "z-ai/glm-5.3:free": {"reasoning": {"effort": "low"}},  # 추론을 끄면 400(필수 모델)
+    "particle-ai/particle-1:free": {"reasoning": {"enabled": False}},
 }
 
 # 롱폼 분량이 목표에 못 미칠 때 "처음부터 다시 굴리기(full regen)" 대신 "지금
