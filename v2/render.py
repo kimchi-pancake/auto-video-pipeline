@@ -69,6 +69,21 @@ def _fix_durations(ff: FFmpegWrapper, scene_audios) -> None:
                     seg.duration = real
 
 
+def tts_config(profile: ChannelProfile) -> Dict:
+    cfg = get_config()
+    tts_cfg = dict(cfg.section("tts"))
+    voices = dict(tts_cfg.get("voices", {}))
+    voices["나레이터"] = {"voice": profile.voice, "rate": profile.voice_rate, "pitch": profile.voice_pitch, "volume": "+0%",
+                       "supertonic_voice": profile.supertonic_voice, "supertonic_speed": profile.supertonic_speed}
+    tts_cfg["voices"] = voices
+    tts_cfg["default_voice"] = profile.voice
+    tts_cfg["provider"] = profile.tts_provider
+    tts_cfg["ffmpeg_path"] = cfg.get("video.ffmpeg_path", "ffmpeg")
+    # CI(데이터센터 IP)에서는 Edge-TTS가 동시 요청을 거절("No audio was received")하므로 천천히·여러 번
+    tts_cfg.update({"max_workers": 2, "retry_count": 6, "retry_delay": 3})
+    return tts_cfg
+
+
 def render(job: Dict, profile: ChannelProfile, work: Path, assets: List[Dict]) -> Dict:
     cfg = get_config()
     work = Path(work)
@@ -79,14 +94,9 @@ def render(job: Dict, profile: ChannelProfile, work: Path, assets: List[Dict]) -
 
     story = build_story(job)
 
-    tts_cfg = dict(cfg.section("tts"))
-    voices = dict(tts_cfg.get("voices", {}))
-    voices["나레이터"] = {"voice": profile.voice, "rate": profile.voice_rate, "pitch": profile.voice_pitch, "volume": "+0%"}
-    tts_cfg["voices"] = voices
-    tts_cfg["default_voice"] = profile.voice
-    # CI(데이터센터 IP)에서는 Edge-TTS가 동시 요청을 거절("No audio was received")하므로 천천히·여러 번
-    tts_cfg.update({"max_workers": 2, "retry_count": 6, "retry_delay": 3})
-    scene_audios = TTSBuilder(tts_cfg, work / "tts").build(story)
+    tts = TTSBuilder(tts_config(profile), work / "tts")
+    scene_audios = tts.build(story)
+    voice = f"supertonic-3:{profile.supertonic_voice}" if tts.provider == "supertonic" else profile.voice
     ff = FFmpegWrapper(ffmpeg=cfg.get("video.ffmpeg_path", "ffmpeg"), ffprobe=cfg.get("video.ffprobe_path", "ffprobe"))
     _fix_durations(ff, scene_audios)
     failed = [s for sa in scene_audios for s in sa.segments if not s.success]
@@ -132,4 +142,4 @@ def render(job: Dict, profile: ChannelProfile, work: Path, assets: List[Dict]) -
     except Exception as e:  # noqa: BLE001
         logger.warning("자막 타이밍 저장 실패(영어 자막 생략): %s", e)
     return {"video": str(video_path), "thumbnail": str(thumb) if thumb else None, "ass": str(out_dir / "subtitles.ass"),
-            "bgm": bgm, "voice": profile.voice, "cues": cues}
+            "bgm": bgm, "voice": voice, "cues": cues}

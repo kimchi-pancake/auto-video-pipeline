@@ -449,3 +449,47 @@ def test_busy_model_gets_patience_but_daily_limit_does_not(monkeypatch):
         monkeypatch.setattr(g, "_stream_once", fake)
         assert g._call_openrouter("hi") == "OK"
         assert sum("particle" in m for m in seen) == want_first
+
+
+def test_hard_numbers_are_spelled_for_tts_only():
+    from tts.numerals import sino, spell_hard_numbers as f
+    assert [sino(n) for n in (5048, 10000, 110000, 100000000, 1441)] == ["오천사십팔", "만", "십일만", "일억", "천사백사십일"]
+    assert f("나스닥은 5,048.62를 찍고 78%가 빠졌다") == "나스닥은 오천사십팔 점 육이를 찍고 칠십팔 퍼센트가 빠졌다"
+    assert f("1971년 3명, 200배") == "1971년 3명, 200배" and f("97.0%") == "구십칠 점 영 퍼센트"
+
+
+def test_supertonic_failure_falls_back_to_edge_for_whole_video(monkeypatch, tmp_path):
+    from tts.tts_engine import TTSEngine
+    eng = TTSEngine({"provider": "supertonic", "voices": {"나레이터": {"voice": "ko-KR-X", "supertonic_voice": "M1"}}})
+    monkeypatch.setattr(eng, "_run_supertonic", lambda r: (_ for _ in ()).throw(RuntimeError("no model")))
+    used = []
+
+    async def edge(req):
+        used.append(req.voice)
+        open(req.output_path, "wb").write(b"0" * 16000)
+        return []
+    monkeypatch.setattr(eng, "_generate_once_edge", edge)
+    reqs = [eng.build_request(f"r{i}", "나레이터", "안녕", str(tmp_path / f"{i}.mp3")) for i in range(2)]
+    assert all(r.success for r in eng.generate_all(reqs)) and used == ["ko-KR-X"] * 2 and eng.provider == "edge"
+
+
+def test_supertonic_audio_is_trimmed(tmp_path):
+    np = pytest.importorskip("numpy")
+    from tts.tts_engine import TTSEngine
+    eng = TTSEngine({"provider": "supertonic"})
+    x = np.concatenate([np.zeros(22050), 0.5 * np.sin(np.arange(44100) * 0.06), np.zeros(22050)])
+    assert abs(eng._save_trimmed(x, 44100, str(tmp_path / "a.mp3")).size / 44100 - 1.33) < 0.03 and (tmp_path / "a.mp3").stat().st_size > 5000
+    with pytest.raises(RuntimeError):
+        eng._save_trimmed(np.zeros(1000), 44100, str(tmp_path / "b.mp3"))
+
+
+def test_word_times_snap_to_comma_pause():
+    np = pytest.importorskip("numpy")
+    from tts.tts_engine import estimate_words
+    r = 1000
+    tone = lambda s: 0.5 * np.sin(np.arange(int(s * r)) * 1.0)
+    x = np.concatenate([np.zeros(50), tone(1.0), np.zeros(200), tone(2.0), np.zeros(280)])
+    w = estimate_words("가나다 라마바, 2000년 사라졌습니다.", x, r)
+    assert [t for *_, t in w] == ["가나다", "라마바,", "2000년", "사라졌습니다."]
+    assert abs(w[1][1] - 1.05) < 0.05 and abs(w[2][0] - 1.25) < 0.05 and abs(w[-1][1] - 3.25) < 0.02
+    assert all(a[1] <= b[0] + 1e-6 for a, b in zip(w, w[1:]))
