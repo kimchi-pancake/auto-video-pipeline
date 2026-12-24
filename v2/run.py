@@ -112,6 +112,21 @@ def stage_preview(store: JobStore, profiles: List[ChannelProfile], only: Optiona
             logger.info("미리보기 %s '%s': %s", prof.name, cand["title"], rec.get("error") or "완료")
 
 
+def stage_voice(profiles: List[ChannelProfile], only: Optional[str]) -> None:
+    """목소리만 시험한다(업로드 없음). 실제 렌더와 같은 설정으로 한 문장씩 만든다. 결과: archive/preview/voice-*.mp3"""
+    from tts.tts_engine import TTSEngine
+    from v2.render import tts_config
+    out = ROOT / "archive" / "preview"
+    out.mkdir(parents=True, exist_ok=True)
+    for prof in profiles:
+        if only and prof.name != only:
+            continue
+        eng = TTSEngine(tts_config(prof))
+        texts = ["2000년 3월 나스닥은 5,048.62를 찍었습니다.", "2002년에는 정점 대비 78%가 사라졌습니다."]
+        res = eng.generate_all([eng.build_request(f"v{i}", "나레이터", t, str(out / f"voice-{prof.key}-{i}.mp3")) for i, t in enumerate(texts)])
+        logger.info("목소리 시험 %s: %s, %s", prof.name, eng.provider, [(r.success, round(r.duration, 1), round(r.elapsed, 1)) for r in res])
+
+
 # ── produce ──────────────────────────────────────────────
 
 def produce_job(store: JobStore, job: Dict, prof: ChannelProfile, workroot: Path) -> Dict:
@@ -245,7 +260,7 @@ def status(store: JobStore) -> None:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("stage", choices=["plan", "produce", "publish", "assemble", "measure", "all", "status", "approve", "english", "preview"])
+    ap.add_argument("stage", choices=["plan", "produce", "publish", "assemble", "measure", "all", "status", "approve", "english", "preview", "voice"])
     ap.add_argument("job_id", nargs="?")
     ap.add_argument("--channel")
     ap.add_argument("--topics", default="", help="preview: 쉼표로 구분한 소재(비우면 자동 선정)")
@@ -270,6 +285,9 @@ def main(argv=None) -> int:
         return 0
     if a.stage == "preview":
         stage_preview(store, profiles, a.channel, [t.strip() for t in a.topics.split(",") if t.strip()])
+        return 0
+    if a.stage == "voice":
+        stage_voice(profiles, a.channel)
         return 0
     if a.stage == "english":
         stage_english(store, profiles, a.channel)

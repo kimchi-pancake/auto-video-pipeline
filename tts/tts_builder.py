@@ -103,6 +103,10 @@ class TTSBuilder:
         self._total_requests = 0
         self._completed_requests = 0
 
+    @property
+    def provider(self) -> str:
+        return self._engine.provider
+
     def build(self, story: StoryData) -> List[SceneAudio]:
         """
         전체 씬의 TTS를 생성하고 SceneAudio 목록을 반환합니다.

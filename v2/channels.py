@@ -53,6 +53,10 @@ class ChannelProfile:
     voice: str = "ko-KR-HyunsuMultilingualNeural"
     voice_rate: str = "+14%"
     voice_pitch: str = "+0Hz"
+    # 2026-12-24 사용자가 샘플 5번(수퍼토닉 남자 M1)을 고름. 위 voice는 수퍼토닉이 실패했을 때만 쓰는 Edge 목소리.
+    tts_provider: str = "supertonic"
+    supertonic_voice: str = "M1"
+    supertonic_speed: float = 1.15
     categories: List[str] = field(default_factory=list)
     persona: str = ""
     tone_rules: str = ""

@@ -40,6 +40,12 @@ jobs:
           sudo cp assets/fonts/*.ttf /usr/share/fonts/truetype/custom/
           sudo fc-cache -f
 
+      - name: Cache voice model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/supertonic3
+          key: supertonic3-1.3.1
+
       - name: Install Python dependencies
         run: pip install -r requirements-headless.txt
 

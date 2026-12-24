@@ -15,6 +15,8 @@ from __future__ import annotations
 
 import asyncio
 import os
+import subprocess
+import tempfile
 import time
 from dataclasses import dataclass
 from pathlib import Path
@@ -27,6 +29,9 @@ from openai import AsyncOpenAI
 from utils.logger import get_logger
 
 logger = get_logger(__name__)
+
+# 문장 앞뒤에 남기는 무음. 뒤쪽이 곧 문장 사이 쉼이 된다.
+SUPERTONIC_LEAD_SEC, SUPERTONIC_TAIL_SEC = 0.05, 0.28
 
 _ENV_PATH = Path(__file__).parent.parent / ".env"
 
@@ -97,6 +102,8 @@ class TTSEngine:
         self._openai_model = config.get("openai_model", "gpt-4o-mini-tts")
         self._openai_default_voice = config.get("openai_default_voice", "onyx")
         self._openai_client: Optional[AsyncOpenAI] = None
+        self._ffmpeg = config.get("ffmpeg_path", "ffmpeg")
+        self._supertonic_steps = int(config.get("supertonic_steps", 10))
         if self._provider == "openai":
             load_dotenv(_ENV_PATH)
             api_key = os.environ.get("OPENAI_API_KEY", "").strip()
@@ -123,7 +130,7 @@ class TTSEngine:
         voice_cfg = self._voices.get(speaker, {})
         if self._provider == "openai":
             voice = voice_cfg.get("openai_voice", self._openai_default_voice)
-        else:
+        else:  # supertonic도 여기서는 Edge 목소리를 담아 둔다 — 실패하면 이 목소리로 폴백
             voice = voice_cfg.get("voice", self._default_voice)
         return TTSRequest(
             request_id=request_id,
@@ -145,6 +152,12 @@ class TTSEngine:
             return []
 
         logger.info("Starting TTS generation: %d requests", len(requests))
+        if self._provider == "supertonic":
+            try:
+                return self._run_supertonic(requests)
+            except Exception as e:  # noqa: BLE001 — 한 영상 안에서 목소리가 섞이지 않게 전부 Edge로 다시 만든다
+                logger.warning("Supertonic 실패 — 이 영상은 Edge-TTS로 만듭니다: %s", e)
+                self._provider = "edge"
         results = asyncio.run(self._run_all(requests))
 
         success = sum(1 for r in results if r.success)
@@ -152,6 +165,68 @@ class TTSEngine:
             "TTS complete: %d/%d succeeded", success, len(results)
         )
         return results
+
+    @property
+    def provider(self) -> str:
+        """실제로 쓰인 provider(폴백했으면 "edge")."""
+        return self._provider
+
+    def _run_supertonic(self, requests: List[TTSRequest]) -> List[TTSResult]:
+        """로컬 ONNX 모델(supertonic-3)로 문장을 차례로 만든다. 어절 타이밍은 없어서 자막은 글자 수 비례로 나눈다."""
+        from supertonic import TTS
+        from tts.numerals import spell_hard_numbers
+
+        # 스레드를 제한하지 않으면 메모리가 작은 PC에서 오히려 수십 배 느려진다(2026-12-24 실측)
+        model = TTS(auto_download=True, intra_op_num_threads=min(4, os.cpu_count() or 4), inter_op_num_threads=1)
+        styles: Dict[str, object] = {}
+        results: List[TTSResult] = []
+        for n, req in enumerate(requests, 1):
+            start = time.time()
+            vc = self._voices.get(req.speaker, {})
+            name = vc.get("supertonic_voice", "M1")
+            if name not in styles:
+                styles[name] = model.get_voice_style(voice_name=name)
+            wav, _ = model.synthesize(spell_hard_numbers(req.text), voice_style=styles[name], total_steps=self._supertonic_steps,
+                                      speed=float(vc.get("supertonic_speed", 1.15)), lang="ko")
+            duration = self._save_trimmed(wav, model.sample_rate, req.output_path)
+            results.append(TTSResult(request_id=req.request_id, output_path=req.output_path, duration=duration, success=True,
+                                     elapsed=time.time() - start, words=[]))
+            if self._progress_callback:
+                try:
+                    self._progress_callback(n, len(requests), req.request_id)
+                except Exception:
+                    pass
+        logger.info("Supertonic 완료: %d문장, %.1f초", len(results), sum(r.duration for r in results))
+        return results
+
+    def _save_trimmed(self, wav, rate: int, path: str) -> float:
+        """앞뒤 무음(문장마다 약 0.5초씩)을 줄여 mp3로 저장하고 길이를 돌려준다. 소리가 없으면 예외."""
+        import wave
+        import numpy as np
+
+        x = np.asarray(wav, dtype=np.float32).ravel()
+        peak = float(np.abs(x).max()) if x.size else 0.0
+        if peak < 0.01:
+            raise RuntimeError("Supertonic이 소리를 만들지 못했습니다.")
+        loud = np.flatnonzero(np.abs(x) > 0.02 * peak)
+        a = max(0, int(loud[0] - SUPERTONIC_LEAD_SEC * rate))
+        b = int(loud[-1] + SUPERTONIC_TAIL_SEC * rate)
+        x = x[a:b]
+        x = np.pad(x, (0, max(0, (b - a) - x.size)))
+        Path(path).parent.mkdir(parents=True, exist_ok=True)
+        fd, tmp = tempfile.mkstemp(suffix=".wav", dir=str(Path(path).parent))
+        os.close(fd)
+        try:
+            with wave.open(tmp, "wb") as f:
+                f.setnchannels(1)
+                f.setsampwidth(2)
+                f.setframerate(rate)
+                f.writeframes((np.clip(x, -1, 1) * 32767).astype("<i2").tobytes())
+            subprocess.run([self._ffmpeg, "-y", "-loglevel", "error", "-i", tmp, "-c:a", "libmp3lame", "-b:a", "160k", str(path)],
+                           check=True, capture_output=True, timeout=60)
+        finally:
+            os.unlink(tmp)
+        return x.size / rate
 
     # ─────────────────────────────────────────
     # 비동기 내부 구현
