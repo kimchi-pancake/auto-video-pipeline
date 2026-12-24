@@ -8,9 +8,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-MODELS = ["moonshotai/kimi-k3.1-pro", "z-ai/glm-5.3-flash", "stepfun-ai/step-5-preview", "minimaxai/minimax-m3.1-flash",
-          "qwen/qwen4-35b-a3b", "thinkingmachines/inkling-2-small", "nvidia/nemotron-3.5-super-vl-120b-a12b"]
-TOPICS = [("ujjjam", "닉슨 쇼크"), ("dogae", "비빔밥")]
+MODELS = ["particle-off", "particle-on", "glm-low"]
+SPEC = {"particle-off": ("particle-ai/particle-1:free", {"reasoning": {"enabled": False}}),
+        "particle-on": ("particle-ai/particle-1:free", {"reasoning": {"enabled": True}}),
+        "glm-low": ("z-ai/glm-5.3:free", {"reasoning": {"effort": "low"}})}
+TOPICS = [("ujjjam", "닉슨 쇼크"), ("dogae", "비빔밥"), ("ujjjam2", "반도체")]
 OUT = ROOT / "archive" / "preview"
 
 
@@ -18,11 +20,12 @@ def one(model: str, only: str) -> None:
     import core.ai_script_generator as g
     from v2 import hooks, research, script as sm
     from v2.channels import default_profiles
-    g.NVIDIA_MODELS[:] = [model]
-    g._free_models_cache = []
+    g.NVIDIA_MODELS[:] = []
+    g._free_models_cache = [SPEC[model][0]]
+    g.MODEL_EXTRA_BODY[SPEC[model][0]] = SPEC[model][1]
     slug = re.sub(r"\W+", "-", model)
     for key, title in [t for t in TOPICS if t[0] == only]:
-        prof = default_profiles()[key]
+        prof = default_profiles()[key.rstrip("2")]
         t0 = time.time()
         rec = {"channel": prof.name, "model": model, "topic": {"title": title, "category": "", "angle": ""}}
         try:

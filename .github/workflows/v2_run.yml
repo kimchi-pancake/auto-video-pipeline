@@ -79,7 +79,7 @@ jobs:
           IMAGE_GEN_SECRET: ${{ secrets.IMAGE_GEN_SECRET }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           # Worker가 못 그린 씬을 러너가 NVIDIA로 직접 채운다(image/nvidia_direct.py)
-        run: python tools/model_probe.py
+        run: python tools/model_bakeoff.py
 
       # 렌더링은 성공했는데 유튜브 업로드만 실패하는 경우(자격증명 만료 등)가
       # 있었는데, 이 러너는 job이 끝나면 파일시스템이 통째로 사라져서 archive/
