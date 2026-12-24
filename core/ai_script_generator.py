@@ -489,14 +489,34 @@ _MODEL_COOLDOWN_SEC = 45 * 60
 _model_cooldown_until: dict[str, float] = {}
 
 
+# 2026-12-24: particle-1:free의 429는 대부분 몇 분 안에 풀리는 공급자 혼잡이었다. 3번(1분)만 해보고 45분을 막아 두는 바람에
+# 대본 대부분을 약한 폴백 모델이 썼다. 이 모델은 더 오래 기다리되, 한 실행에서 기다리는 총 시간은 제한한다(배치 제한 90분).
+PATIENT_MODELS = {"particle-ai/particle-1:free"}
+PATIENT_WAIT_SEC = 40
+PATIENT_COOLDOWN_SEC = 4 * 60
+_patience_left = 25 * 60.0
+
+
+def _wait_patiently(model: str, err: Exception) -> bool:
+    """참을성 있게 기다릴 모델이면 잠깐 쉬고 True. 하루 한도 소진(per-day)이거나 대기 예산을 다 썼으면 False."""
+    global _patience_left
+    import time
+    if model not in PATIENT_MODELS or "per-day" in str(err).lower() or _patience_left < PATIENT_WAIT_SEC:
+        return False
+    _patience_left -= PATIENT_WAIT_SEC
+    logger.info("%s 혼잡(429) — %s초 대기(남은 대기 예산 %.0f초): %s", model, PATIENT_WAIT_SEC, _patience_left, str(err)[:160])
+    time.sleep(PATIENT_WAIT_SEC)
+    return True
+
+
 def _cooling_down(model: str) -> bool:
     import time
     return _model_cooldown_until.get(model, 0.0) > time.time()
 
 
-def _start_cooldown(model: str) -> None:
+def _start_cooldown(model: str, seconds: float = _MODEL_COOLDOWN_SEC) -> None:
     import time
-    _model_cooldown_until[model] = time.time() + _MODEL_COOLDOWN_SEC
+    _model_cooldown_until[model] = time.time() + seconds
 
 
 def _call_openrouter(prompt: str, max_tokens: int = 16000) -> str:
@@ -545,7 +565,10 @@ def _call_openrouter(prompt: str, max_tokens: int = 16000) -> str:
             logger.info("%s는 최근 실패해서 건너뜁니다.", model)
             continue
 
-        for attempt in range(1, MAX_RATE_LIMIT_RETRIES + 1):
+        patient_tries = 0
+        attempt = 0
+        while attempt < MAX_RATE_LIMIT_RETRIES:
+            attempt += 1
             try:
                 text, finish_reason = _stream_once(client, model, prompt, max_tokens=max_tokens)
             except openai.AuthenticationError as e:
@@ -561,6 +584,15 @@ def _call_openrouter(prompt: str, max_tokens: int = 16000) -> str:
             except openai.APIConnectionError as e:
                 raise ScriptGenerationError("네트워크 연결에 실패했습니다. 인터넷 연결을 확인하세요.") from e
             except openai.RateLimitError as e:
+                if patient_tries < 8 and _wait_patiently(model, e):
+                    patient_tries += 1
+                    attempt -= 1
+                    continue
+                if model in PATIENT_MODELS and next_model:
+                    daily = "per-day" in str(e).lower()
+                    logger.warning("%s가 계속 429 — 다음 모델 %s로 넘어갑니다. (%s)", model, next_model, str(e)[:160])
+                    _start_cooldown(model, _MODEL_COOLDOWN_SEC if daily else PATIENT_COOLDOWN_SEC)
+                    break
                 if attempt < MAX_RATE_LIMIT_RETRIES:
                     wait = RATE_LIMIT_BACKOFF_SEC * attempt
                     logger.warning(

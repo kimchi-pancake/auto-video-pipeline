@@ -90,6 +90,22 @@ REVIEW_RULES = """[할 일] 위 규칙으로 쓴 아래 초안을 냉정한 편�
 from v2.textnorm import normalize_narration  # noqa: E402
 
 
+def _soften_card(v: Dict) -> Dict:
+    """대본 내용과 무관한 카드 형식 실수는 버리지 않고 더 단순한 카드로 바꾼다(숫자 근거는 validate가 그대로 검사)."""
+    if isinstance(v.get("sub"), str) and (_LATIN.search(v["sub"]) or _CJK.search(v["sub"])):
+        v["sub"] = ""  # 부제는 없어도 되는 칸
+    def text(*options) -> Dict:
+        head = next((str(o).strip() for o in options if o and 2 <= len(str(o).strip()) <= 24), None)
+        return {"type": "text", "headline": head, "sub": ""} if head else v
+    if v.get("type") == "stat" and (not v.get("big") or not v.get("small") or len(str(v["big"])) > 14):
+        return text(v.get("big"), v.get("small"))
+    if v.get("type") == "steps":
+        items = v.get("items") or []
+        if not (2 <= len(items) <= 4) or any(len(str(x)) > 18 for x in items):
+            return text(v.get("title"))
+    return v
+
+
 def normalize_script(script: Dict) -> Dict:
     for sc in script.get("scenes", []) if isinstance(script, dict) else []:
         if isinstance(sc.get("narration"), str):
@@ -103,6 +119,8 @@ def normalize_script(script: Dict) -> Dict:
         for side in ("a", "b"):
             if isinstance(v.get(side), dict) and isinstance(v[side].get("label"), str):
                 v[side]["label"] = normalize_narration(v[side]["label"])
+        if v:
+            sc["visual"] = _soften_card(v)
     if isinstance(script, dict) and isinstance(script.get("title"), str):
         script["title"] = normalize_narration(script["title"])
     return script
@@ -224,6 +242,7 @@ def validate(script: Dict, pack: Dict, profile: ChannelProfile, hook: Dict) -> N
         elif t == "text":
             if not v.get("headline") or len(v["headline"]) > 24:
                 raise ValueError(f"장면 {i+1}: text.headline 24자 이내 필요")
+            nums_extra += [str(v["headline"]), str(v.get("sub") or "")]
     if not (MIN_CHARS <= chars <= MAX_CHARS):
         raise ValueError(f"나레이션 총 {chars}자 — {MIN_CHARS}~{MAX_CHARS}자여야 함. 길면 덜 중요한 장면을 통째로 빼서 350자 이하로 맞춰라")
     if len(set(kinds)) < 3:

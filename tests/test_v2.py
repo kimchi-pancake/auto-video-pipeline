@@ -409,3 +409,43 @@ def test_steps_items_and_compare_labels_are_normalized():
     sm.normalize_script(s)
     assert s["scenes"][2]["visual"]["items"] == ["국제통화기금 위기 발생", "정부 아이티 투자", "초고속망 구축"]
     assert s["scenes"][3]["visual"]["a"]["label"] == "케이티엑스"
+
+
+def test_bad_cards_become_text_but_numbers_still_checked():
+    prof = default_profiles()["dogae"]
+    s = _good_script()
+    s["scenes"][4] = {"narration": "그런데 왜 하필 비였을까요?", "visual": {"type": "photo", "id": "P1"}, "claims": []}
+    s["scenes"][1]["visual"] = {"type": "stat", "big": "1441년에 만들어진 측우기", "small": ""}
+    s["scenes"][3]["visual"]["sub"] = "Ookla 기준"
+    sm.normalize_script(s)
+    assert s["scenes"][1]["visual"] == {"type": "text", "headline": "1441년에 만들어진 측우기", "sub": ""} and s["scenes"][3]["visual"]["sub"] == ""
+    sm.validate(s, PACK, prof, HOOK)
+    s["scenes"][1]["visual"]["headline"] = "1999년 측우기"
+    with pytest.raises(ValueError, match="1999"):
+        sm.validate(s, PACK, prof, HOOK)
+
+
+def test_busy_model_gets_patience_but_daily_limit_does_not(monkeypatch):
+    import openai
+    import core.ai_script_generator as g
+    try:
+        import httpx2 as httpx
+    except ImportError:
+        import httpx
+    monkeypatch.setenv("OPENROUTER_API_KEY", "x")
+    monkeypatch.setenv("NVIDIA_API_KEY", "y")
+    monkeypatch.setattr(g, "_free_models_cache", ["particle-ai/particle-1:free"])
+    monkeypatch.setattr("time.sleep", lambda s: None)
+    for msg, want_first in (("temporarily rate-limited upstream", 5), ("free-models-per-day", 1)):
+        monkeypatch.setattr(g, "_model_cooldown_until", {})
+        monkeypatch.setattr(g, "_patience_left", 1500.0)
+        seen = []
+
+        def fake(client, model, prompt, max_tokens=0):
+            seen.append(model)
+            if "particle" in model and len(seen) < 5:
+                raise openai.RateLimitError(msg, response=httpx.Response(429, request=httpx.Request("POST", "https://x")), body=None)
+            return "OK", "stop"
+        monkeypatch.setattr(g, "_stream_once", fake)
+        assert g._call_openrouter("hi") == "OK"
+        assert sum("particle" in m for m in seen) == want_first
