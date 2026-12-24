@@ -278,6 +278,79 @@ def test_qc_ignores_black_bands():
     assert _visual(im).size == (1080, 920) and _frame_ok(_visual(im))[0]
 
 
+def test_superscript_survives_extract():
+    from v2.sources.wiki import extract_to_text as f
+    assert f("<p>미량(10<sup>8</sup>분의 1 정도)</p>", "ko") == "미량(1억분의 1 정도)"
+    assert f("<p>4.2<span>×</span>10<sup>22</sup>개, 1 cm<sup>3</sup></p>", "ko") == "4.2×10의 22제곱개, 1 cm3"
+    assert f("<p>4.2<span>×</span>10<sup>8</sup>개</p>", "ko") == "4.2×10의 8제곱개"
+    assert f("<p>1 in 10<sup>8</sup></p><p>b</p>", "en") == "1 in 100,000,000\nb"
+
+
+def test_bridge_scene_allowed_but_not_unsourced_fact():
+    prof = default_profiles()["dogae"]
+    s = _good_script()
+    s["scenes"][4] = {"narration": "그런데 왜 하필 비였을까요?", "visual": {"type": "photo", "id": "P1"}, "claims": []}
+    sm.validate(s, PACK, prof, HOOK)
+    for bad in ("장영실은 우주선도 발사했습니다.", "마치 1450년의 컴퓨터처럼 정확했습니다."):
+        s["scenes"][4]["narration"] = bad
+        with pytest.raises(ValueError):
+            sm.validate(s, PACK, prof, HOOK)
+
+
+def test_compare_of_years_blocked():
+    prof = default_profiles()["dogae"]
+    s = _good_script()
+    s["scenes"][3]["visual"] = {"type": "compare", "title": "도입 연도", "a": {"label": "가", "value": 1441}, "b": {"label": "나", "value": 1441}, "unit": "년"}
+    with pytest.raises(ValueError, match="연도"):
+        sm.validate(s, PACK, prof, HOOK)
+
+
+def test_review_failure_keeps_valid_draft(monkeypatch):
+    from v2.llm import LLMValidationError
+    calls = []
+    good = _good_script()
+    good["scenes"][4] = {"narration": "그런데 왜 하필 비였을까요?", "visual": {"type": "photo", "id": "P1"}, "claims": []}
+    good["description"], good["hashtags"] = "1999년에 나온 이야기입니다. 측우기 이야기.", ["#측우기", "세종 대왕", "측우기"]
+
+    def fake(prompt, validate=None, **kw):
+        calls.append(prompt)
+        if len(calls) == 2:
+            raise LLMValidationError("x")
+        validate(good)
+        return good
+    monkeypatch.setattr(sm, "call_json", fake)
+    out = sm.write({"title": "측우기"}, PACK, HOOK, default_profiles()["dogae"])
+    assert len(calls) == 2 and out["reviewed"] is False
+    assert out["description"] == "" and out["hashtags"] == ["측우기", "세종대왕"]  # 대본에 없는 연도가 든 설명은 버린다
+
+
+def test_appeal_moves_ranking_and_tolerates_bad_rows(monkeypatch):
+    import random
+    from v2 import topics
+    prof = default_profiles()["dogae"]
+    cands = [{"title": t, "category": "역사유산", "source": "seed", "angle": "x"} for t in ("온돌", "청계천", "한지")]
+    ctx = {"channel": "도개", "insights": {}, "recent_titles": [], "category_counts": {}, "explore_c": 0.35}
+    monkeypatch.setattr(topics, "call_json", lambda *a, **k: [{"title": "온돌", "reach": 48, "subs": 45, "angle": "왜 바닥부터 데웠나"},
+                                                              {"title": "청계천", "reach": "높음", "subs": 3}, "쓰레기", {"title": "한지 (역사유산)", "reach": 20, "subs": 10}, {"title": "없는것", "reach": 1, "subs": 1}])
+    topics.add_appeal(prof, cands, ctx, rng=random.Random(1))
+    assert cands[0]["appeal"] == 0.93 and cands[0]["angle"] == "왜 바닥부터 데웠나" and "appeal" not in cands[1] and cands[2]["appeal"] == 0.3
+    assert topics.score(cands[0], ctx)["score"] > topics.score(cands[1], ctx)["score"]
+    assert abs(sum(topics.WEIGHTS.values()) - 1) < 1e-9
+
+
+def test_normalize_hanja_paren_vs_volt():
+    assert normalize_narration("신인공식(神人共食) 관념") == "신인공식 관념"
+    assert normalize_narration("달러 vs 금") == "달러 대 금"
+    assert normalize_narration("1.2 V") == "1.2볼트"
+
+
+def test_repair_prompt_carries_previous_answer(monkeypatch):
+    from v2 import llm
+    seen, answers = [], ['{"a": 1 "b": 2}', '{"a": 1}']
+    monkeypatch.setattr(llm, "call_text", lambda p, max_tokens=0: (seen.append(p), answers[len(seen) - 1])[1])
+    assert llm.call_json("P", repairs=1) == {"a": 1}
+    assert '{"a": 1 "b": 2}' in seen[1] and "문법 오류" in seen[1]
+
 def test_photos_fall_back_to_category_when_search_busy(monkeypatch):
     from v2.sources import wiki
 
@@ -304,3 +377,26 @@ def test_photos_fall_back_to_category_when_search_busy(monkeypatch):
     pack = research.build_pack({"title": "온돌"}, default_profiles()["dogae"])
     assert len(pack["photos"]) == 12 and len({p["file"] for p in pack["photos"]}) == 12
     assert pack["photos"][-1]["file"] != "File:Ondol 11.jpg"  # 앞에서만 뽑지 않는다
+
+
+def test_repeated_error_drops_previous_answer(monkeypatch):
+    from v2 import llm
+    seen = []
+    monkeypatch.setattr(llm, "call_text", lambda p, max_tokens=0: (seen.append(p), '{"bad": 1}')[1])
+
+    def check(d):
+        raise ValueError("같은 오류")
+    with pytest.raises(llm.LLMValidationError):
+        llm.call_json("P", validate=check, repairs=3)
+    assert '{"bad": 1}' in seen[1] and '{"bad": 1}' not in seen[2] and "같은 오류" in seen[2]
+
+
+def test_truncated_reply_moves_to_next_model(monkeypatch):
+    import core.ai_script_generator as g
+    monkeypatch.setenv("OPENROUTER_API_KEY", "x")
+    monkeypatch.setenv("NVIDIA_API_KEY", "y")
+    monkeypatch.setattr(g, "_free_models_cache", [])
+    monkeypatch.setattr(g, "_model_cooldown_until", {})
+    seen = []
+    monkeypatch.setattr(g, "_stream_once", lambda c, model, p, max_tokens=0: (seen.append(model), ("잘림", "length") if len(seen) == 1 else ("OK", "stop"))[1])
+    assert g._call_openrouter("hi") == "OK" and len(set(seen)) == 2

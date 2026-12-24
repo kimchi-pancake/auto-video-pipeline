@@ -8,9 +8,11 @@ import re
 
 # (단위 정규식, 한글). 숫자는 그대로 두고 단위만 바꾼다.
 _UNIT_WORDS = [
-    ("cm", "센티미터"), ("mm", "밀리미터"), ("km", "킬로미터"), ("kg", "킬로그램"), ("m", "미터"), ("t", "톤"),
+    ("cm", "센티미터"), ("mm", "밀리미터"), ("km", "킬로미터"), ("kg", "킬로그램"), ("m", "미터"), ("t", "톤"), ("V", "볼트"),
 ]
 _UNIT_RES = [(re.compile(r"(?<=\d)\s*" + u + r"(?![A-Za-z])"), w) for u, w in _UNIT_WORDS]
+_HANJA_PAREN = re.compile("\\s*[(（][㐀-䶿一-鿿\\s·,]+[)）]")
+_VS = re.compile(r"\s*(?<![A-Za-z])(?:vs|VS|Vs)\.?(?![A-Za-z])\s*")
 _KMH = re.compile(r"km/h(?![A-Za-z])")
 _CELSIUS = re.compile("(?<=\\d)\\s*℃")
 
@@ -46,6 +48,8 @@ def fix_josa_after(text: str, word: str) -> str:
 
 
 def normalize_narration(text: str) -> str:
+    text = _HANJA_PAREN.sub("", text)  # 신인공식(神人共食) → 신인공식
+    text = _VS.sub(" 대 ", text)
     text = _KMH.sub("킬로미터 매시", text)
     for rx, word in _UNIT_RES:
         text = rx.sub(word, text)

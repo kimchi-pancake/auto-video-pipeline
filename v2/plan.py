@@ -47,6 +47,7 @@ def pick_topics(profile: ChannelProfile, store: JobStore, rng: Optional[random.R
     recent = store.recent_titles(profile.name) + _legacy_titles(profile.name)
     ctx, cands = topics.discover(profile, recent, rng)
     ctx["category_counts"] = topics.category_usage(store.list(profile.name))
+    topics.add_appeal(profile, cands, ctx, rng=rng)
     ranked = topics.rank(profile, cands, ctx, top=8, rng=rng)
     cfg = load_v2_config()
     n = 0
