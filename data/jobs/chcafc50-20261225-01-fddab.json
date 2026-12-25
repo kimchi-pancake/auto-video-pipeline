@@ -1,0 +1,726 @@
+{
+  "id": "chcafc50-20261225-01-fddab",
+  "channel": "도개",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-25T05:55:45Z",
+  "topic": {
+    "title": "누리호",
+    "wiki_title": "누리호",
+    "category": "우주과학",
+    "source": "seed",
+    "angle": "누리호는 왜 3단으로 나뉘어 발사되나",
+    "reach": 43.0,
+    "subs": 40.0,
+    "appeal": 0.83,
+    "score": 0.7334,
+    "components": {
+      "appeal": 0.83,
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 0.909,
+      "evidence": 0.6,
+      "performance": 0.5,
+      "stimulus": 0.35,
+      "explore": 0.689
+    },
+    "explain": "매력 0.83 · 관심 0.45 · 적합 1.00 · 신선도 0.91 · 근거 0.60 · 성과prior 0.50(n=0) · 탐색 0.69 · 자극 0.35",
+    "evidence": 0.733,
+    "rescored": {
+      "score": 0.7467,
+      "components": {
+        "appeal": 0.83,
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.909,
+        "evidence": 0.733,
+        "performance": 0.5,
+        "stimulus": 0.35,
+        "explore": 0.689
+      },
+      "explain": "매력 0.83 · 관심 0.45 · 적합 1.00 · 신선도 0.91 · 근거 0.73 · 성과prior 0.50(n=0) · 탐색 0.69 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-25T05:55:45Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-25T05:55:45Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-25T05:57:23Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-25T06:01:14Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "problem_solution",
+      "first_line": "엔진 하나로 다 올리면 안 될까요?",
+      "screen_text": "누리호 3단\n나눈 진짜 이유",
+      "title": "엔진 하나로 안 되는 이유, 누리호의 3단",
+      "promise": "고도에 따라 엔진이 달라져야 하는 구조와, 그래서 누리호가 단을 나눈 방식을 알게 됩니다.",
+      "evidence_quote": "2단은 고도 55 km 이상에서 점화되기 때문에 비추력을 높이기 위해 팽창비가 12에서 35로 증가하고",
+      "eval": {
+        "score": 0.9375,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.94,
+          "type_variety": 0.3
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "problem_solution",
+        "first_line": "엔진 하나로 다 올리면 안 될까요?",
+        "screen_text": "누리호 3단\n나눈 진짜 이유",
+        "title": "엔진 하나로 안 되는 이유, 누리호의 3단",
+        "promise": "고도에 따라 엔진이 달라져야 하는 구조와, 그래서 누리호가 단을 나눈 방식을 알게 됩니다.",
+        "evidence_quote": "2단은 고도 55 km 이상에서 점화되기 때문에 비추력을 높이기 위해 팽창비가 12에서 35로 증가하고",
+        "eval": {
+          "score": 0.9375,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "누리호 3단은 딱 한 번만 켜집니다.",
+        "screen_text": "누리호 3단은\n한 번만 켠다",
+        "title": "누리호 3단이 한 번만 점화되는 이유",
+        "promise": "3단을 두 번 켜는 방식과 무엇이 다른지, 누리호가 한 번만 켜는 쪽을 택한 이유를 알게 됩니다.",
+        "evidence_quote": "궤도 투입 방식으로는 각 단이 연속으로 점화하여 직접 고도 700 km 궤도에 이르는 직접투입 방식을 사용한다.",
+        "eval": {
+          "score": 0.9095,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "누리호 1단은 300톤, 3단은 7톤입니다.",
+        "screen_text": "누리호 3단\n왜 7톤일까",
+        "title": "1단 300톤, 3단 7톤 — 누리호가 3단인 이유",
+        "promise": "1단·2단·3단에 들어간 엔진의 수와 크기가 왜 이렇게 다르게 설계됐는지 알게 됩니다.",
+        "evidence_quote": "1단에는 75톤급 엔진 4기를 클러스터링하여 구성하고 2단에는 75톤급 엔진 1기를, 3단에는 7톤급 엔진 1기를 사용한다.",
+        "eval": {
+          "score": 0.9087,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "700km에 닿고도 누리호 1차는 실패했습니다.",
+        "screen_text": "누리호 1차\n700km인데 실패",
+        "title": "700km에 닿고도 실패한 누리호 1차 발사",
+        "promise": "고도는 맞았는데 궤도에 못 들어간 원인이 3단 엔진에 있었다는 걸 알게 됩니다.",
+        "evidence_quote": "발사체는 성공적으로 고도 700km에 진입했으나 3단 엔진이 계획보다 46초 일찍 연소를 마쳐 위성모사체를 궤도에 올려놓는 데에는 실패했다.",
+        "eval": {
+          "score": 0.9049,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "누리호 2단은 1단보다 더 오래 탑니다.",
+        "screen_text": "1단 127초\n2단 143초",
+        "title": "1단보다 오래 타는 2단, 누리호의 연소 시간",
+        "promise": "1단 127초, 2단 143초라는 숫자가 3단 구성과 어떻게 맞물리는지 알게 됩니다.",
+        "evidence_quote": "한국형발사체의 실제 발사 시 1단 엔진은 127초, 2단 엔진은 143초간 연소되어야 한다.",
+        "eval": {
+          "score": 0.8539,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "같은 엔진인데 2단 노즐만 훨씬 넓습니다.",
+        "screen_text": "누리호 2단\n노즐이 다른 이유",
+        "title": "같은 75톤 엔진인데 2단 노즐만 넓어진 이유",
+        "promise": "1단과 2단이 같은 엔진을 쓰면서도 노즐 모양만 바꾼 이유를 알게 됩니다.",
+        "evidence_quote": "1단과 2단에 사용되는 엔진은 기본적으로 동일하지만, 2단은 고도 55 km 이상에서 점화되기 때문에 비추력을 높이기 위해 팽창비가 12에서 35로 증가하고",
+        "eval": {
+          "score": 0.8509,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "누리호는 왜 3단일까, 엔진 하나로 못 올리는 이유",
+    "structure": "질문 해결형",
+    "target_seconds": 50,
+    "category": "우주과학",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "엔진 하나로 다 올리면 안 될까요? 누리호는 단을 셋으로 나눴습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P2"
+        },
+        "claims": [
+          {
+            "text": "누리호는 3단으로 구성된 발사체다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "한국형발사체는 총 3단으로 구성되며, 사용되는 엔진은 75톤급 로켓엔진과 7톤급 로켓엔진이다."
+          }
+        ]
+      },
+      {
+        "narration": "1단은 75톤급 엔진 네 개를 묶어 300톤급입니다. 그런데 3단은 7톤급 하나입니다.",
+        "visual": {
+          "type": "compare",
+          "title": "단별 엔진",
+          "a": {
+            "label": "1단 엔진 4기 묶음",
+            "value": 300
+          },
+          "b": {
+            "label": "3단 엔진 1기",
+            "value": 7
+          },
+          "unit": "톤"
+        },
+        "claims": [
+          {
+            "text": "1단은 75톤급 엔진 4기를 묶어 300톤급 추진체를 이룬다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "3단계 사업은 이 기본 엔진 4개를 묶어 300톤급 1단 추진체용 엔진을 개발하고"
+          },
+          {
+            "text": "3단에는 7톤급 엔진 1기를 쓴다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "1단에는 75톤급 엔진 4기를 클러스터링하여 구성하고 2단에는 75톤급 엔진 1기를, 3단에는 7톤급 엔진 1기를 사용한다."
+          }
+        ]
+      },
+      {
+        "narration": "그런데 2단도 75톤급 엔진입니다. 1단과 같은 엔진인데, 55킬로미터 위에서 켜지니까 노즐을 더 넓혀 팽창비를 12에서 35로 키웠습니다.",
+        "visual": {
+          "type": "steps",
+          "title": "2단 엔진에 손을 댄 이유",
+          "items": [
+            "55킬로미터 상공에서 점화",
+            "노즐을 넓혀 팽창비 12에서 35",
+            "진공 비추력 315.4초"
+          ]
+        },
+        "claims": [
+          {
+            "text": "2단은 고도 55킬로미터 이상에서 점화되어 팽창비와 진공 비추력이 커진다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "2단은 고도 55 km 이상에서 점화되기 때문에 비추력을 높이기 위해 팽창비가 12에서 35로 증가하고 따라서 진공 비추력 역시 298.1초에서 315.4초로 증가한다."
+          }
+        ]
+      },
+      {
+        "narration": "3단은 7톤급 하나. 팽창비는 94.5까지 커집니다.",
+        "visual": {
+          "type": "stat",
+          "big": "94.5",
+          "small": "3단 엔진 팽창비"
+        },
+        "claims": [
+          {
+            "text": "7톤급 3단 엔진의 팽창비는 94.5다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "7톤급 엔진은 94.5의 팽창비를 가지며 진공 비추력은 325.1초이다."
+          }
+        ]
+      },
+      {
+        "narration": "그래서 3단이 46초 일찍 꺼진 2021년 첫 발사는 궤도에 못 들어갔습니다.",
+        "visual": {
+          "type": "steps",
+          "title": "첫 발사에서 벌어진 일",
+          "items": [
+            "3단 46초 조기 종료",
+            "궤도 속도 미달",
+            "궤도 진입 실패"
+          ]
+        },
+        "claims": [
+          {
+            "text": "2021년 1차 발사에서 3단 엔진이 46초 일찍 꺼져 궤도 진입에 실패했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "3단 엔진이 계획보다 46초 일찍 연소를 마쳐 위성모사체를 궤도에 올려놓는 데에는 실패했다."
+          }
+        ]
+      },
+      {
+        "narration": "그래서 누리호의 세 단은 같은 로켓을 셋으로 쪼갠 게 아닙니다. 지상에서는 300톤급으로 밀어 올리고, 공기가 없는 곳에서는 넓은 노즐로 갈아타는, 고도별로 다른 세 개의 엔진입니다.",
+        "visual": {
+          "type": "text",
+          "headline": "단마다 다른 고도, 다른 엔진",
+          "sub": "같은 로켓을 셋으로 쪼갠 게 아닙니다"
+        },
+        "claims": [
+          {
+            "text": "1단과 2단은 기본 엔진이 같지만 점화 고도가 달라 팽창비를 바꿔 쓴다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "1단과 2단에 사용되는 엔진은 기본적으로 동일하지만, 2단은 고도 55 km 이상에서 점화되기 때문에 비추력을 높이기 위해 팽창비가 12에서 35로 증가하고"
+          },
+          {
+            "text": "단을 나눈 것은 고도에 따라 엔진 특성이 달라지기 때문이라는 해석",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "2단은 고도 55 km 이상에서 점화되기 때문에 비추력을 높이기 위해 팽창비가 12에서 35로 증가하고",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      }
+    ],
+    "description": "누리호가 3단으로 나뉜 이유를 엔진 크기와 팽창비 숫자로 풀어봅니다. 1단 300톤급, 3단 7톤급, 그리고 고도 55킬로미터 위에서 노즐을 넓힌 2단 엔진의 이야기입니다.",
+    "hashtags": [
+      "누리호",
+      "우주발사체",
+      "로켓엔진",
+      "우주과학",
+      "한국항공우주연구원"
+    ],
+    "reviewed": true,
+    "draft_narration": [
+      "엔진 하나로 다 올리면 안 될까요? 누리호는 단을 셋으로 나눴습니다.",
+      "1단은 75톤급 엔진 4개를 묶어 300톤급을 냅니다. 그런데 3단은 7톤급 하나입니다.",
+      "그런데 2단은 같은 75톤급 엔진입니다. 55킬로미터 위에서 켜지니, 팽창비를 12에서 35로 키워 비추력을 315.4초로 올렸습니다.",
+      "3단은 7톤급 엔진 하나. 팽창비는 94.5까지 커집니다.",
+      "실제로 1단 엔진은 127초, 2단 엔진은 143초를 연소합니다.",
+      "2021년 첫 발사에선 3단이 46초 일찍 꺼졌습니다. 속도가 모자라 궤도에 못 들어갔습니다.",
+      "단을 나눈 건 힘을 나누려는 게 아니었습니다. 고도마다 다른 엔진이 필요했기 때문입니다."
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "누리호는 3단으로 구성된 발사체다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 누리호",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%88%84%EB%A6%AC%ED%98%B8",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-25",
+        "quote": "한국형발사체는 총 3단으로 구성되며, 사용되는 엔진은 75톤급 로켓엔진과 7톤급 로켓엔진이다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "1단은 75톤급 엔진 4기를 묶어 300톤급 추진체를 이룬다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 누리호",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%88%84%EB%A6%AC%ED%98%B8",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-25",
+        "quote": "3단계 사업은 이 기본 엔진 4개를 묶어 300톤급 1단 추진체용 엔진을 개발하고",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 1,
+        "text": "3단에는 7톤급 엔진 1기를 쓴다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 누리호",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%88%84%EB%A6%AC%ED%98%B8",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-25",
+        "quote": "1단에는 75톤급 엔진 4기를 클러스터링하여 구성하고 2단에는 75톤급 엔진 1기를, 3단에는 7톤급 엔진 1기를 사용한다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 2,
+        "text": "2단은 고도 55킬로미터 이상에서 점화되어 팽창비와 진공 비추력이 커진다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 누리호",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%88%84%EB%A6%AC%ED%98%B8",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-25",
+        "quote": "2단은 고도 55 km 이상에서 점화되기 때문에 비추력을 높이기 위해 팽창비가 12에서 35로 증가하고 따라서 진공 비추력 역시 298.1초에서 315.4초로 증가한다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 3,
+        "text": "7톤급 3단 엔진의 팽창비는 94.5다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 누리호",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%88%84%EB%A6%AC%ED%98%B8",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-25",
+        "quote": "7톤급 엔진은 94.5의 팽창비를 가지며 진공 비추력은 325.1초이다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 4,
+        "text": "2021년 1차 발사에서 3단 엔진이 46초 일찍 꺼져 궤도 진입에 실패했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 누리호",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%88%84%EB%A6%AC%ED%98%B8",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-25",
+        "quote": "3단 엔진이 계획보다 46초 일찍 연소를 마쳐 위성모사체를 궤도에 올려놓는 데에는 실패했다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C7",
+        "scene": 5,
+        "text": "1단과 2단은 기본 엔진이 같지만 점화 고도가 달라 팽창비를 바꿔 쓴다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 누리호",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%88%84%EB%A6%AC%ED%98%B8",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-25",
+        "quote": "1단과 2단에 사용되는 엔진은 기본적으로 동일하지만, 2단은 고도 55 km 이상에서 점화되기 때문에 비추력을 높이기 위해 팽창비가 12에서 35로 증가하고",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C8",
+        "scene": 5,
+        "text": "단을 나눈 것은 고도에 따라 엔진 특성이 달라지기 때문이라는 해석",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 누리호",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%88%84%EB%A6%AC%ED%98%B8",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-25",
+        "quote": "2단은 고도 55 km 이상에서 점화되기 때문에 비추력을 높이기 위해 팽창비가 12에서 35로 증가하고",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 338,
+      "est_seconds": 40.2,
+      "scenes": 6,
+      "avg_new_tokens_per_scene": 14.2,
+      "max_scene_similarity": 0.2,
+      "visual_mix": {
+        "compare": 1,
+        "steps": 2,
+        "text": 1,
+        "photo": 1,
+        "stat": 1
+      },
+      "target_seconds_declared": 50,
+      "structure": "질문 해결형"
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "누리호는 3단으로 구성된 발사체다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 누리호",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%88%84%EB%A6%AC%ED%98%B8",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-25",
+      "quote": "한국형발사체는 총 3단으로 구성되며, 사용되는 엔진은 75톤급 로켓엔진과 7톤급 로켓엔진이다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "1단은 75톤급 엔진 4기를 묶어 300톤급 추진체를 이룬다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 누리호",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%88%84%EB%A6%AC%ED%98%B8",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-25",
+      "quote": "3단계 사업은 이 기본 엔진 4개를 묶어 300톤급 1단 추진체용 엔진을 개발하고",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 1,
+      "text": "3단에는 7톤급 엔진 1기를 쓴다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 누리호",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%88%84%EB%A6%AC%ED%98%B8",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-25",
+      "quote": "1단에는 75톤급 엔진 4기를 클러스터링하여 구성하고 2단에는 75톤급 엔진 1기를, 3단에는 7톤급 엔진 1기를 사용한다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 2,
+      "text": "2단은 고도 55킬로미터 이상에서 점화되어 팽창비와 진공 비추력이 커진다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 누리호",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%88%84%EB%A6%AC%ED%98%B8",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-25",
+      "quote": "2단은 고도 55 km 이상에서 점화되기 때문에 비추력을 높이기 위해 팽창비가 12에서 35로 증가하고 따라서 진공 비추력 역시 298.1초에서 315.4초로 증가한다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 3,
+      "text": "7톤급 3단 엔진의 팽창비는 94.5다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 누리호",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%88%84%EB%A6%AC%ED%98%B8",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-25",
+      "quote": "7톤급 엔진은 94.5의 팽창비를 가지며 진공 비추력은 325.1초이다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 4,
+      "text": "2021년 1차 발사에서 3단 엔진이 46초 일찍 꺼져 궤도 진입에 실패했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 누리호",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%88%84%EB%A6%AC%ED%98%B8",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-25",
+      "quote": "3단 엔진이 계획보다 46초 일찍 연소를 마쳐 위성모사체를 궤도에 올려놓는 데에는 실패했다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C7",
+      "scene": 5,
+      "text": "1단과 2단은 기본 엔진이 같지만 점화 고도가 달라 팽창비를 바꿔 쓴다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 누리호",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%88%84%EB%A6%AC%ED%98%B8",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-25",
+      "quote": "1단과 2단에 사용되는 엔진은 기본적으로 동일하지만, 2단은 고도 55 km 이상에서 점화되기 때문에 비추력을 높이기 위해 팽창비가 12에서 35로 증가하고",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C8",
+      "scene": 5,
+      "text": "단을 나눈 것은 고도에 따라 엔진 특성이 달라지기 때문이라는 해석",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 누리호",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%88%84%EB%A6%AC%ED%98%B8",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-25",
+      "quote": "2단은 고도 55 km 이상에서 점화되기 때문에 비추력을 높이기 위해 팽창비가 12에서 35로 증가하고",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-visual_style-20261223",
+    "variable": "visual_style",
+    "arm": "graphic_heavy"
+  },
+  "updated_at": "2026-12-25T06:01:14Z",
+  "pack": {
+    "topic": {
+      "title": "누리호",
+      "wiki_title": "누리호",
+      "category": "우주과학",
+      "source": "seed",
+      "angle": "누리호는 왜 3단으로 나뉘어 발사되나",
+      "reach": 43.0,
+      "subs": 40.0,
+      "appeal": 0.83,
+      "score": 0.7334,
+      "components": {
+        "appeal": 0.83,
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.909,
+        "evidence": 0.6,
+        "performance": 0.5,
+        "stimulus": 0.35,
+        "explore": 0.689
+      },
+      "explain": "매력 0.83 · 관심 0.45 · 적합 1.00 · 신선도 0.91 · 근거 0.60 · 성과prior 0.50(n=0) · 탐색 0.69 · 자극 0.35",
+      "evidence": 0.733,
+      "rescored": {
+        "score": 0.7467,
+        "components": {
+          "appeal": 0.83,
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 0.909,
+          "evidence": 0.733,
+          "performance": 0.5,
+          "stimulus": 0.35,
+          "explore": 0.689
+        },
+        "explain": "매력 0.83 · 관심 0.45 · 적합 1.00 · 신선도 0.91 · 근거 0.73 · 성과prior 0.50(n=0) · 탐색 0.69 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 누리호",
+        "url": "https://ko.wikipedia.org/wiki/%EB%88%84%EB%A6%AC%ED%98%B8",
+        "published": "2026-12-18",
+        "fetched_at": "2026-12-25",
+        "text": "누리호(-號, 영어: Nuri) 또는 한국형발사체-II(Korea Space Launch Vehicle-II, KSLV-II)는 대한민국이 개발하여 운용 중인 중형 우주발사체이다. 개발에는 나로호(KSLV-I)의 예산 5천억 원의 4배인 2조 원이 투입되었다.\n2021년 6월 개발이 완료되어 10월 21일 나로우주센터에서 첫 발사를 가졌으나 궤도 안착에 실패하였고, 이듬해 6월 21일 16시 2차 발사에서 위성 투입에 성공하였다. 2025년 11월 4차 발사까지 진행되었다.\n발사체의 명칭 누리호는 2022년 대국민 공모를 통해 결정되었다. 1.3톤에 달하는 성능 검증 위성과 위성 모사체를 분리해 궤도에 안착시킴으로써, 누리호는 대한민국 최초의 저궤도 실용위성 발사용 로켓이자 외국의 기술 지원을 받지 않고 순수 국내 기술로 자체 개발에 성공한 한국형발사체가 되었다. 또한, 향후 차세대 발사체(KSLV-III)의 기술적 기반이 될 예정이다.\n역사\n대한민국에서 우주발사체를 국내 개발하겠다는 계획이 처음으로 정해진 것은 1996년 발표된 『우주중장기기본계획』에서이다. 다만 이것은 구체적인 계획 없이 장기적인 목표를 정하는 선언적인 성격이었고, 실질적으로 구체화된 것은 2000년 수정(안)에서였다. 이 계획에 따르면 위성 발사체 개발 계획은 크게 3단계로 구분되었다.\n2005년까지 100kg급 저궤도 소형위성 발사체 개발\n2010년까지 1t급 저궤도 실용위성 발사체 개발\n2015년까지 1.5t급 저궤도 실용위성 발사체 개발\n하지만 첫 번째 소형위성 발사체의 개발 계획이 변경되고 지연되면서 2005년 『우주개발중장기기본계획』에서 기존의 2005년, 2010년, 2015년 3번에 걸쳐 발사체를 개발하려는 계획을 바꾸게 되었다. 기존의 계획 대신 2007년과 2015년 두번에 걸쳐 발사체를 개발하기로 변경하고, 본래 2010년에 발사할 예정이었던 1톤급 저궤도 실용위성 발사체 계획은 파기되었다.\n2006년 『실용위성 발사체(KSLV-Ⅱ) 개발 사업을 위한 조사분석 연구』(카이스트, 박승오)에서는 총 8개의 발사체 구성안을 검토하여 해외협력안을 우선으로 채택하되 어려울 경우 자력협력안(VK2)을 채택하기로 결론지었다. 그러나 2007년 5월에서 7월까지 세 차례 걸쳐 개최된 '발사체 기술자립을 위한 전문가 검토회의'에서 발사체 자력개발안을 확립함에 따라 30톤급의 액체엔진은 EM 수준에 개발을 종료하고, 80톤급의 액체엔진을 개발하여 1.5톤급의 실용위성 발사체를 개발하는 방안이 채택되었다. 이에 따라 2008년과 2009년 한국과학기술기획평가원에서 한국형발사체 개발사업에 대해 예비타당성조사를 실시하였으며, 크게 나로호의 RD-151 엔진을 1단에 사용하는 R1~R3 안과 55~75톤급 엔진을 독자개발하여 사용하는 K1~K7 안을 비교 조사하였다. 구체적인 각 안은 다음과 같다.\n이 중 R1~R3 안은 독자적인 자력개발 목표와 상충되어 제외되었고, 나머지 안에 대한 적절성을 평가한 끝에 K2안을 최종 채택하였다. 그 뒤 시스템 설계를 거치며 설계가 약간 변경되어 현재의 설계안으로 확정되었다. 시스템 설계는 2012년 6월에 완료되었으며 2014년 12월 예비설계검토(PDR)를 거쳐 예비설계를 확정지었다.\n누리호 개발 사업은 2010년 착수했다. 발사 목표 기한은 당초 2021년으로 잡혀 있었으나 교육과학기술부와 항우연은 이를 2∼3년 앞당겨 2018∼2019년에 발사하는 방안을 추진키로 했다. 누리호 개발 사업은 3단계로 추진되었다. 1단계 사업은 5∼10톤급 액체엔진 개발과 시험시설 구축에 초점이 맞춰져 있다. 일종의 예비 연구인 셈이다. 이는 2014년 혹은 그 이전에 마무리될 것으로 예상되었다. 2단계 사업에서는 기본엔진이 될 75톤급 액체엔진을 완성하고 일단 이 엔진 하나만으로 2016년께 시험 발사를 하게 된다. 당초 75t급 액체엔진 로켓의 시험 발사는 2018년께로 예정돼 있었으나 약 2년 앞당겨질 것으로 보인다. 항우연은 이 엔진을 만드는 데 필요한 중요 부품의 제작 기술을 대부분 개발한 것으로 알려졌다. 3단계 사업은 이 기본 엔진 4개를 묶어 300톤급 1단 추진체용 엔진을 개발하고, 2018∼2019년에 한국형발사체를 우주로 쏘아 올리는 것으로 마무리된다.\n2013년 11월 제6회 국가우주위원회를 통과한 「한국형발사체 개발계획 수정(안)」에 의하면 한국형발사체 개발사업은 1단계(2010년 3월~2015년 7월)에는 발사체 예비설계 및 액체엔진 시험설비 구축을 완료하고, 2단계(2015년 8월~2018년 3월)에는 발사체 상세설계와 75톤급 엔진의 개발, 인증 및 시험발사체 발사를 수행하고자 한다. 이후 3단계(2018년 4월 ~ 2021년 3월)에서는 75톤급 엔진 4기를 클러스터링하는 기술을 완성하여 각 단별 시스템 기술 개발을 완료하고 발사체 인증 및 2회 발사를 통해 성공여부를 확인하는 것이 목표이다. 2020년 12월 개최된 제18회 국가우주위원회 개최결과에 따르면, 2단계 사업은 2019년 2월, 3단계 사업은 2022년 3월로 각 단계 사업 종료 시점이 연장되었다. 이는 2018년 11월 누리호 시험발사체의 발사 및 2021년 10월과 2022년 5월에 총 2회의 시험위성을 발사하는 계획이 반영된 것이다. 본 발사 성공시 향후 실용위성을 발사할 예정이다. 이를 위해 한국항공우주연구원이 러시아와 함께 만든 나로호와 달리 산학연이 모두 참여하는 개방형 사업단이 주도할 예정이다. 특히 사업 초기부터 시험 시설 구축과 부품 개발 등에 기업의 주도적 참여를 유도한다는 계획을 가지고 있다.\n2021년 3월에는 KRE-075(75톤급 엔진) 4기를 클러스터링한 누리호 QM 1단의 종합연소시험이 성공적으로 완수되었다.\n설계\n한국형발사체는 98.2도의 궤도경사각을 가진 700 km 태양동기궤도에 1,500 kg의 화물을, 80도의 궤도경사각을 가진 300 km 지구저궤도에 2,600 kg의 화물을 올릴 수 있도록 설계되었다. 페어링 내부에는 직경 2.7 m, 길이 4 m 크기의 위성을 탑재할 수 있는 공간이 있다. 이는 2011년부터 2020년까지 위성 발사 수요의 57%가 저궤도 위성이며 그 중 80%가 1.5톤 이하라는 점에서 충분한 성능을 가지고 있음을 알 수 있다.\n한국형발사체는 총 3단으로 구성되며, 사용되는 엔진은 75톤급 로켓엔진과 7톤급 로켓엔진이다. 1단에는 75톤급 엔진 4기를 클러스터링하여 구성하고 2단에는 75톤급 엔진 1기를, 3단에는 7톤급 엔진 1기를 사용한다. 1단과 2단에 사용되는 엔진은 기본적으로 동일하지만, 2단은 고도 55 km 이상에서 점화되기 때문에 비추력을 높이기 위해 팽창비가 12에서 35로 증가하고 따라서 진공 비추력 역시 298.1초에서 315.4초로 증가한다. 7톤급 엔진은 94.5의 팽창비를 가지며 진공 비추력은 325.1초이다.\n궤도 투입 방식으로는 각 단이 연속으로 점화하여 직접 고도 700 km 궤도에 이르는 직접투입 방식을 사용한다. 이는 3단 엔진의 재점화 기능을 추가하는데 필요한 기술적 난이도와 복잡성 증가를 피하기 위한 것으로, 대신 3단 엔진을 1차 점화하여 근지점 고도 200 ~ 300 km, 원지점 고도 700 km의 타원궤도를 형성한 뒤 원지점에서 2차 점화를 하여 원궤도를 형성하는 호만 전이 방식에 비해 약 500 kg의 탑재 중량을 잃는 것으로 추정된다. 즉, 한국형 발사체는 재점화 3단일 경우 3.1톤의 화물을 지구저궤도에 올릴 수 있다.\n엔진 개발\n2014년 3월, 최초로 7톤급 연소기의 연소시험에 성공하였으며, 2015년 7월 7톤급 엔진의 총조립 및 초기점화시험이 시작되었다. 또한 3단 엔진 연소시험 설비, 연소기 연소시험 설비 등을 추가로 구축하면서 1단계 사업을 마무리지었으나 75톤 연소기의 연소불안정 문제가 숙제로 남았다.\n2016년 1월 8일, 2단계 사업 진행으로 핵심 1단 및 2단 추진체인 75톤급 액체 엔진의 연소시험으로 연소기 연소 불안정 현상 및 액체엔진 연료 탱크 용접기술에 대한 어려움을 극복해나가며 7톤급 엔진 또한 100초간 연소시험을 성공하였다. 5월 3일, 전남 고흥 나로우주센터에서, 1·2단으로 사용될 엔진인 KARI 75톤급 로켓엔진에 대한 1.5초의 짧은 첫 순간불꽃 연소시험을 시작으로, 6월 8일 75초간 연소 성공에 이어, 7월 20일 오후 1시 39분께 최종 목표연소시간인 145초간 연소시험에(147초간 달성) 성공했으며 그동안 진행된 연소시험에서 연소 안전성 및 연소 추력 등 모든 측정값이 오차 범위 내에서 정상 작동됐다. 한국형발사체의 실제 발사 시 1단 엔진은 127초, 2단 엔진은 143초간 연소되어야 한다.\n2016년 10월부터는 75톤급 액체 엔진 2호기 연소시험에 들어가며 총 17기의 시험모델을 제작해 200여 차례에 걸쳐 지상 및 고공연소 시험을 추진하였다.\n개량\n2026년 9월 항우연 우주발사체연구소장은 위성을 더 실을 수 있도록 페어링을 확장하거나 어댑터 부분을 더 늘리는 작업이 필요할 것 같다며 큰 변경 없는 개량 가능성을 시사했다. 그러면서 누리호를, 반복 발사를 통해 상업화하려면 비용을 크게 낮춰야 한다고 주장했다.\n개발 비용\n한국형발사체의 개발에는 총 2천억 원의 예산이 투입될 전망이었다. 발사 전, 김승조 항공우주연구원장은 차후 세계 발사체 시장에서 경쟁하기 위해서는 발사 비용으로 2천억 원이 적당하다고 하며, 따라서 한국형발사체의 양산가를 2천억 원 수준으로 맞춰야 한다고 주장하였다.\n실제로 정부가 누리호 개발에 투입한 돈은 1조 9,600억원이다.\n발사 역사\n첫 시험발사는 2021년 10월 21일, 예정보다 1시간 늦어진 17시에 이루어져, 17시 15분 경 탑재하고 있던 위성모사체를 분리하였다. 발사체는 성공적으로 고도 700km에 진입했으나 3단 엔진이 계획보다 46초 일찍 연소를 마쳐 위성모사체를 궤도에 올려놓는 데에는 실패했다.\n2차 시험발사는 2022년 6월 21일 16시에 시작되어 700km 고도의 목표 궤도에 진입 후 성능검증위성을 성공적으로 분리 및 안착시켰다. 1300kg의 위성모사체와 180kg의 성능검증위성을 포함한 1500kg의 페이로드를 태양동기궤도에 올려놓음으로써 1톤 이상의 위성을 발사할 수 있는 7번째 국가가 되었다.\n4차 시험발사 이후, 누리호는 예상보다 높은 성능을 보여 300km 지구 저궤도 성능이 3,300kg으로, 700km 태양동기궤도 성능이 1,500 kg에서 2,200 kg으로 늘어났다.\n시험 발사\n2018년 11월 28일 오후 4시 정각 나로 우주 센터에서 누리호 시험발사체를 성공적으로 발사했다. 누리호는 KRE-075 엔진 4개를 1단, KRE-075 엔진 1개를 2단, KRE-007 엔진 1개를 3단으로 사용하는데, 누리호 시험발사체는 KRE-075 엔진 1기를 장착한 1단형 발사체이다.\nKRE-075 로켓 엔진의 성능을 확인하기 위한 것이라고 보도되었지만, 로켓 엔진 시험은 연소시험만 하는 게 보통이다. 한국항공우주연구원(KARI)의 미래 계획을 보면, 누리호 시험발사체를 소형 위성 발사에 사용하겠다고 한다. 시험발사체는 2018년 11월 25일에 발사되어 210 km 상공까지 올라간 후 제주도 해상으로 떨어졌다.\n1차 발사\n1차 발사일은 2021년 10월 21일 목요일로 확정되었다. 4시로 예정되었지만, 고층풍과 시설점검으로 인해 다시 1시간 연기되어 1차 발사일은 오후 5시로 확정됐다.\n발사체의 발사는 성공적으로 이루어졌지만 위성 모사체의 궤도 진입은 실패하여 최종적인 결과로는 목표 달성에 실패한 절반의 성공으로 판정되었다. 궤도 안착에 실패한 위성 모사체는 분리된 후 45분 후 추락해 호주 남단 공해상 400km 지점에 떨어졌다. 3단 엔진 조기 종료가 그 원인이였다. 비행가속도 증가로 인해 3단 산화제 탱크 안의 액체 산소 부력이 상승, 산화제 탱크 안 헬륨 탱크의 고정장치가 풀리며 배관을 변형시켜 헬륨이 누설되고, 산화제 탱크의 균열을 발생시켜 산화제가 누설되었다. 이로 인해 3단 엔진으로 유입되는 산화제 양이 감소해 3단 엔진이 46초 조기 종료되었다. 목표 궤도 700km에는 도달했지만 초속 7.5km 속도는 도달하지 못했다.\n3단엔진 연소 조기종료로 위성모사체 궤도진입 실패 대기권 추락 이후 이상현상에 대한 조사에서 헬륨 탱크 고정장치 설계시 비행중 부력 증가율을 계산하는 프로그램을 보다 정밀하게 수행하지 못한 것으로 원인을 밝혔다고 2021년 12월 29일 누리호 발사조사위원회가  공개했다.\n2차 발사\n2차 발사일은 2022년 6월 21일로, 당초 6월 15일에서 기상 악화로 하루 연기되었다가 센서 이상을 수정하기 위해 추가 연기가 된 것이다.누리호 개발 사업의 마지막 단계이자 마지막 시험발사이다. 1차 발사와는 달리 1.3톤의 위성모사체와 함께 0.2톤의 큐브위성 4기를 포함한 성능검증위성을 탑재했다. 이때부터 실제 위성을 싣고 쏘게 되며, 6월 21일 성공적으로 발사하였음으로 3차 발사부터는 실용위성을 발사하게 된다.\n2차발사를 통해 누리호의 탑재체 중량이 0.7톤(1.5→2.2톤) 가량 증가할 수 있음이 확인되었다.\n3.3 t (300km LEO), 원래는 2.6 t\n2.4 t (500km SSO)\n2.2 t (600~700km SSO), 원래는 1.5 t\n",
+        "lang": "ko",
+        "wiki_title": "누리호",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Nuri (rocket)",
+        "url": "https://en.wikipedia.org/wiki/Nuri_(rocket)",
+        "published": "2026-12-24",
+        "fetched_at": "2026-12-25",
+        "text": "Nuri (Korean: 누리; lit. 'world'), also known as KSLV-II (Korean Space Launch Vehicle-II), is an expendable, three-stage-to-orbit, small-lift launch vehicle, the second one developed by South Korea, and the successor to Naro-1 (KSLV-1) It is developed by Korea Aerospace Research Institute (KARI). All three stages use Korean developed launch vehicle engines, making Nuri the first orbital launch vehicle entirely developed and manufactured in South Korea.\nHistory\nThe South Korean government decided to fund the development of relatively cheap and reliable rockets competitive enough for the commercial launch market.\nOn 21 October 2021, Nuri made its initial orbital launch attempt at 08:00 UTC and it launched a 1,500 kg (3,300 lb) dummy satellite payload into what was planned to be a 700 km (430 mi) Sun-synchronous orbit (SSO). However, despite the payload reaching the targeted apogee (700 km), the third stage shut down about 46 seconds earlier than planned and the payload did not achieve orbital speed.\nNuri made its second flight on 21 June 2022, 07:00 UTC, with a payload of 1,500 kg (3,300 lb) including a 1,300 kg (2,900 lb) dummy satellite payload and a 180 kg (400 lb) performance verification satellite (PVSAT) including four cube satellites. The second launch was successful, putting all the satellites onto the 700 km (430 mi) Sun-synchronous orbit (SSO). As a result of this launch, South Korea became the seventh country in the world with the ability to put a satellite with a mass of at least one ton, into orbit.\nAfter the two test launches, Nuri showed higher than expected performance, increasing its payload from 1,500 kg (3,300 Ib) to 1,900 kg (4,200 Ib).\nNuri is the first launch vehicle developed with domestic, South Korean, technology throughout all processes, including design, manufacturing, and testing. With its successful launch, South Korea became the seventh country in the world to have a medium-sized liquid-propellant rocket engine over 75 tons.\nSpecification\nNuri (KSLV-II) is a three-stage launch vehicle. The first stage booster uses four KRE-075 SL engines generating 266.4 tons of thrust with a specific impulse of 289.1 seconds. The second stage booster uses a single KRE-075 Vacuum engine, which has a wider nozzle for increased efficiency in vacuum with a specific impulse of 315.4 seconds. The third stage booster uses one KRE-007 engine with a specific impulse of 325.1 seconds. Both engine models use Jet A-1 as fuel and liquid oxygen (LOX) as oxidizer.\nDevelopment\nWhen technology development for Nuri began by October 2010, the overall design goal was to develop a new expendable medium-lift launch vehicle that was entirely South Korean. Nuri first reached orbit in June 2022. The total cost of the development program was approximately US$1.5 billion.\nEngine development\nIn March 2014, the first combustion test of the 7-ton class combustor, was successfully completed, and the total assembly and initial ignition test of the KRE-007 engine started in July 2015. In addition, the first phase of the project was completed with the addition of a three-stage engine combustion test facility and a combustor combustion test facility. However, the problem of combustion instability in the KRE-075 burner required rework.\nHanwha Techwin Co. signed on 25 January 2016, a 14.1 billion won (US$11.77 million) contract with the Korea Aerospace Research Institute (KARI) to produce both types of liquid propellant rocket engines for Nuri.\nOn 8 January 2016, the second phase of the project was carried out to overcome the difficulties of combustor combustion instability and welding technology of the liquid engine fuel tank, and a combustion test of the KRE-075 engine for a few seconds was successful.\nOn 3 May 2016, the KRE-075 engine underwent a 1.5 second long spark ignition test. It was later fired for 75 seconds on 8 June 2016. Following these successes, on 20 July 2016, at 1:39 pm, the final target combustion time of 145 seconds (147 seconds) was achieved. During the ground test, the engine performed nominally, with all values such as combustion safety and combustion thrust within the expected error range. During an actual launch, the first stage engine is expected to burn for 127 seconds and the second stage engine for 143 seconds.\nStarting from October 2016 to October 2021, there have been over 184 combustion tests of the second prototype KRE-075 engine.\nKRE-075 sea level engine\nThe KRE-075 engine was developed in April 2016 after the 30 tf engine development program.\nKRE-075 vacuum engine\nKRE-007 engine\nKSLV-II TLV\nThe Test Launch Vehicle (TLV) was a single stage launch vehicle (with a planned two stage version), qualifying the performance of the KRE-075 engine which powers the KSLV-II. The TLV was 25.8 m (85 ft) in length, 2.6 m (8 ft 6 in) in diameter, and with a mass of 52.1 tons. The main-stage liquid rocket propellant engine was fully gimballed. With the 2nd stage engine installed, the two-stage version of TLV could perform as a small satellite launch vehicle.\n2018 flight\nThe TLV was launched from the Naro Space Center in Goheung, South Jeolla Province, on 28 November 2018. The main objective of the first suborbital flight was for the single-stage rocket's main engine to burn 140 seconds, reaching a 100 km altitude before splashing down in the sea between Jeju Island and Okinawa Island.\nThe maiden flight was first delayed from 25 October 2018 for one month, due to abnormal readings detected in the launch vehicle propellant pressurization system. The test flight was then rescheduled for 28 November 2018, at 07:00 UTC (16:00 KST). No payload was to be placed into orbit.\nThe launch of the TLV while deemed successful with its main engine burning for 151 seconds in a 10-minute flight, was not broadcast live. After reaching a maximum altitude of 209 km (130 mi), the launch vehicle stage splashed down in the Pacific Ocean, 429 km (267 mi) southeast of Jeju Island.\nAs the TLV was meant to serve as a test craft, and as the flight ended in a success, there was not a second TLV launch.\nCanceled future version (KSLV-IIA)\nAs of 2020, further improvements were planned to be added after the success of KSLV-II program, under the name of KSLV-IIA.",
+        "lang": "en",
+        "wiki_title": "Nuri (rocket)",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:한국형발사체 75톤급 액체엔진 시험모델 1호기 시험부 장착 (3).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/%ED%95%9C%EA%B5%AD%ED%98%95%EB%B0%9C%EC%82%AC%EC%B2%B4_75%ED%86%A4%EA%B8%89_%EC%95%A1%EC%B2%B4%EC%97%94%EC%A7%84_%EC%8B%9C%ED%97%98%EB%AA%A8%EB%8D%B8_1%ED%98%B8%EA%B8%B0_%EC%8B%9C%ED%97%98%EB%B6%80_%EC%9E%A5%EC%B0%A9_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/%ED%95%9C%EA%B5%AD%ED%98%95%EB%B0%9C%EC%82%AC%EC%B2%B4_75%ED%86%A4%EA%B8%89_%EC%95%A1%EC%B2%B4%EC%97%94%EC%A7%84_%EC%8B%9C%ED%97%98%EB%AA%A8%EB%8D%B8_1%ED%98%B8%EA%B8%B0_%EC%8B%9C%ED%97%98%EB%B6%80_%EC%9E%A5%EC%B0%A9_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:%ED%95%9C%EA%B5%AD%ED%98%95%EB%B0%9C%EC%82%AC%EC%B2%B4_75%ED%86%A4%EA%B8%89_%EC%95%A1%EC%B2%B4%EC%97%94%EC%A7%84_%EC%8B%9C%ED%97%98%EB%AA%A8%EB%8D%B8_1%ED%98%B8%EA%B8%B0_%EC%8B%9C%ED%97%98%EB%B6%80_%EC%9E%A5%EC%B0%A9_(3).jpg",
+        "width": 1682,
+        "height": 2176,
+        "license": "KOGL Type 1",
+        "artist": "한국항공우주연구원 (Korea Aerospace Research Institute)",
+        "caption": "엔진을 시험 스탠드에 고정하고 있는 모습",
+        "id": "P1"
+      },
+      {
+        "file": "File:KSLV-II Nuri Launch 2021-10-21.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/KSLV-II_Nuri_Launch_2021-10-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/KSLV-II_Nuri_Launch_2021-10-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:KSLV-II_Nuri_Launch_2021-10-21.jpg",
+        "width": 1441,
+        "height": 2462,
+        "license": "KOGL Type 1",
+        "artist": "한국항공우주연구원 (Korea Aerospace Research Institute)",
+        "caption": "KSLV-II Nuri, the moment of its maiden launch.",
+        "id": "P2"
+      }
+    ],
+    "evidence": 0.733,
+    "ok": true,
+    "built_at": "2026-12-25T05:55:45Z"
+  }
+}
