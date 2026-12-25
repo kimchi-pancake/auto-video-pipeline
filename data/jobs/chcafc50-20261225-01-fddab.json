@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20261225-01-fddab",
   "channel": "도개",
-  "status": "SCRIPT_READY",
+  "status": "SCHEDULED",
   "created_at": "2026-12-25T05:55:45Z",
   "topic": {
     "title": "누리호",
@@ -60,6 +60,36 @@
       "status": "SCRIPT_READY",
       "at": "2026-12-25T06:01:14Z",
       "note": "대본·주장 검증 완료"
+    },
+    {
+      "status": "ASSETS_READY",
+      "at": "2026-12-25T06:25:52Z",
+      "note": "장면 자료 6개 확보"
+    },
+    {
+      "status": "RENDERING",
+      "at": "2026-12-25T06:25:52Z",
+      "note": "합성 시작"
+    },
+    {
+      "status": "QUALITY_CHECK",
+      "at": "2026-12-25T06:26:32Z",
+      "note": "합성 완료"
+    },
+    {
+      "status": "READY_TO_UPLOAD",
+      "at": "2026-12-25T06:26:35Z",
+      "note": "품질 검사 통과"
+    },
+    {
+      "status": "UPLOADING",
+      "at": "2026-12-25T06:27:24Z",
+      "note": "업로드 시작"
+    },
+    {
+      "status": "SCHEDULED",
+      "at": "2026-12-25T06:28:06Z",
+      "note": "예약공개 12-25 20:00"
     }
   ],
   "attempts": {},
@@ -619,20 +649,186 @@
       "note": "출처 본문에서 인용 확인"
     }
   ],
-  "assets": null,
-  "files": {},
-  "qc": null,
+  "assets": [
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:KSLV-II Nuri Launch 2021-10-21.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:KSLV-II_Nuri_Launch_2021-10-21.jpg",
+          "license": "KOGL Type 1",
+          "artist": "한국항공우주연구원 (Korea Aerospace Research Institute)",
+          "caption": "KSLV-II Nuri, the moment of its maiden launch."
+        }
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "compare"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    }
+  ],
+  "files": {
+    "video": "/tmp/v2_work/chcafc50-20261225-01-fddab/out/video.mp4",
+    "thumbnail": "/tmp/v2_work/chcafc50-20261225-01-fddab/out/thumbnail_shorts.jpg",
+    "ass": "/tmp/v2_work/chcafc50-20261225-01-fddab/out/subtitles.ass",
+    "bgm": "lovely.mp3",
+    "voice": "supertonic-3:M1",
+    "cues": [
+      [
+        0.0,
+        1.977
+      ],
+      [
+        1.977,
+        3.977
+      ],
+      [
+        3.977,
+        7.641
+      ],
+      [
+        7.641,
+        9.851
+      ],
+      [
+        9.851,
+        12.19
+      ],
+      [
+        12.19,
+        20.343
+      ],
+      [
+        20.343,
+        21.902
+      ],
+      [
+        21.902,
+        24.281
+      ],
+      [
+        24.281,
+        29.951
+      ],
+      [
+        29.951,
+        33.945
+      ],
+      [
+        33.945,
+        42.072
+      ]
+    ]
+  },
+  "qc": {
+    "passed": true,
+    "failed": [],
+    "checks": [
+      {
+        "name": "claims_verified",
+        "ok": true,
+        "detail": "8개 중 미검증 0개"
+      },
+      {
+        "name": "photo_licenses",
+        "ok": true,
+        "detail": "사진 1장, 라이선스 기록 누락 0장"
+      },
+      {
+        "name": "not_duplicate",
+        "ok": true,
+        "detail": "최근 제목과 최대 유사도 0.10"
+      },
+      {
+        "name": "visual_fallbacks",
+        "ok": true,
+        "detail": "대체된 장면 0개"
+      },
+      {
+        "name": "playable",
+        "ok": true,
+        "detail": "42.6s"
+      },
+      {
+        "name": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "name": "duration",
+        "ok": true,
+        "detail": "42.6s (허용 8~75초)"
+      },
+      {
+        "name": "audio_stream",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "first_frame",
+        "ok": true,
+        "detail": "밝기 112/편차 51; 밝기 111/편차 51"
+      },
+      {
+        "name": "last_frame",
+        "ok": true,
+        "detail": "밝기 47/편차 49"
+      },
+      {
+        "name": "no_long_silence",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "audible",
+        "ok": true,
+        "detail": "평균 -19.4dB"
+      },
+      {
+        "name": "subtitle_sync",
+        "ok": true,
+        "detail": "자막 25개, 마지막 42.2s / 영상 42.6s"
+      }
+    ]
+  },
   "youtube": {
-    "video_id": null,
-    "scheduled_at": null,
-    "privacy": null
+    "video_id": "pwgXnGcFhiA",
+    "scheduled_at": "2026-12-25T20:00:00+09:00",
+    "privacy": "private"
   },
   "experiment": {
     "id": "도개-visual_style-20261223",
     "variable": "visual_style",
     "arm": "graphic_heavy"
   },
-  "updated_at": "2026-12-25T06:01:14Z",
+  "updated_at": "2026-12-25T06:28:06Z",
   "pack": {
     "topic": {
       "title": "누리호",
@@ -722,5 +918,27 @@
     "evidence": 0.733,
     "ok": true,
     "built_at": "2026-12-25T05:55:45Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Why Nuri Rocket Has Three Stages",
+      "summary": "Nuri’s three stages are not one rocket split into three. They are three different engines optimized by altitude—300 tons on the ground, wide nozzles where there is no air.",
+      "sentences": [
+        "Can't one engine lift everything?",
+        "Nuri divides its stages into three.",
+        "Stage one clusters four 75-ton engines for 300 tons total.",
+        "Stage three is a single 7-ton engine.",
+        "Stage two also uses a 75-ton engine.",
+        "It uses the same engine as stage one, but igniting at 55 kilometers, its nozzle expands from ratio 12 to 35.",
+        "Stage three is one 7-ton engine.",
+        "Its expansion ratio reaches 94.5.",
+        "Because stage three shut down 46 seconds early in the first 2021 launch, it failed to reach orbit.",
+        "Nuri’s three stages are not one rocket split into three.",
+        "It lifts at 300 tons on the ground and switches to wide nozzles in vacuum, three different engines for different altitudes."
+      ]
+    }
   }
 }

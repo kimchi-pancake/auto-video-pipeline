@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261225-01-0a736",
   "channel": "웃짬",
-  "status": "SCRIPT_READY",
+  "status": "SCHEDULED",
   "created_at": "2026-12-25T06:03:32Z",
   "topic": {
     "title": "예금보험",
@@ -62,6 +62,36 @@
       "status": "SCRIPT_READY",
       "at": "2026-12-25T06:15:29Z",
       "note": "대본·주장 검증 완료"
+    },
+    {
+      "status": "ASSETS_READY",
+      "at": "2026-12-25T06:24:58Z",
+      "note": "장면 자료 6개 확보"
+    },
+    {
+      "status": "RENDERING",
+      "at": "2026-12-25T06:24:58Z",
+      "note": "합성 시작"
+    },
+    {
+      "status": "QUALITY_CHECK",
+      "at": "2026-12-25T06:25:37Z",
+      "note": "합성 완료"
+    },
+    {
+      "status": "READY_TO_UPLOAD",
+      "at": "2026-12-25T06:25:40Z",
+      "note": "품질 검사 통과"
+    },
+    {
+      "status": "UPLOADING",
+      "at": "2026-12-25T06:26:36Z",
+      "note": "업로드 시작"
+    },
+    {
+      "status": "SCHEDULED",
+      "at": "2026-12-25T06:27:24Z",
+      "note": "예약공개 12-25 20:00"
     }
   ],
   "attempts": {},
@@ -533,20 +563,179 @@
       "note": "출처 본문에서 인용 확인"
     }
   ],
-  "assets": null,
-  "files": {},
-  "qc": null,
+  "assets": [
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    }
+  ],
+  "files": {
+    "video": "/tmp/v2_work/ch9ede5c-20261225-01-0a736/out/video.mp4",
+    "thumbnail": "/tmp/v2_work/ch9ede5c-20261225-01-0a736/out/thumbnail_shorts.jpg",
+    "ass": "/tmp/v2_work/ch9ede5c-20261225-01-0a736/out/subtitles.ass",
+    "bgm": "lovely.mp3",
+    "voice": "supertonic-3:M1",
+    "cues": [
+      [
+        0.0,
+        2.181
+      ],
+      [
+        2.181,
+        7.733
+      ],
+      [
+        7.733,
+        10.86
+      ],
+      [
+        10.86,
+        14.651
+      ],
+      [
+        14.651,
+        16.863
+      ],
+      [
+        16.863,
+        21.741
+      ],
+      [
+        21.741,
+        24.059
+      ],
+      [
+        24.059,
+        28.316
+      ],
+      [
+        28.316,
+        35.513
+      ],
+      [
+        35.513,
+        39.125
+      ],
+      [
+        39.125,
+        43.266
+      ]
+    ]
+  },
+  "qc": {
+    "passed": true,
+    "failed": [],
+    "checks": [
+      {
+        "name": "claims_verified",
+        "ok": true,
+        "detail": "6개 중 미검증 0개"
+      },
+      {
+        "name": "photo_licenses",
+        "ok": true,
+        "detail": "사진 0장, 라이선스 기록 누락 0장"
+      },
+      {
+        "name": "not_duplicate",
+        "ok": true,
+        "detail": "최근 제목과 최대 유사도 0.10"
+      },
+      {
+        "name": "visual_fallbacks",
+        "ok": true,
+        "detail": "대체된 장면 0개"
+      },
+      {
+        "name": "playable",
+        "ok": true,
+        "detail": "43.8s"
+      },
+      {
+        "name": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "name": "duration",
+        "ok": true,
+        "detail": "43.8s (허용 8~75초)"
+      },
+      {
+        "name": "audio_stream",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "first_frame",
+        "ok": true,
+        "detail": "밝기 27/편차 17; 밝기 33/편차 32"
+      },
+      {
+        "name": "last_frame",
+        "ok": true,
+        "detail": "밝기 34/편차 24"
+      },
+      {
+        "name": "no_long_silence",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "audible",
+        "ok": true,
+        "detail": "평균 -19.3dB"
+      },
+      {
+        "name": "subtitle_sync",
+        "ok": true,
+        "detail": "자막 28개, 마지막 43.4s / 영상 43.8s"
+      }
+    ]
+  },
   "youtube": {
-    "video_id": null,
-    "scheduled_at": null,
-    "privacy": null
+    "video_id": "7mtT90-vFSQ",
+    "scheduled_at": "2026-12-25T20:00:00+09:00",
+    "privacy": "private"
   },
   "experiment": {
     "id": "웃짬-visual_style-20261221",
     "variable": "visual_style",
     "arm": "graphic_heavy"
   },
-  "updated_at": "2026-12-25T06:15:29Z",
+  "updated_at": "2026-12-25T06:27:24Z",
   "pack": {
     "topic": {
       "title": "예금보험",
@@ -613,5 +802,27 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-12-25T06:03:32Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Deposit Insurance Limit Rises from 50 million to 100 million Won",
+      "summary": "On January 1, 2001, the limit was set at 50 million won. That figure continued until 2025, when it rose to 100 million won.",
+      "sentences": [
+        "The deposit insurance limit has doubled.",
+        "The limit, which was 50 million won since 2001, became 100 million won on September 1, 2025.",
+        "However, this limit was not originally 50 million won.",
+        "The 1997 Asian financial crisis completely changed the limit.",
+        "Originally, it was 20 million won per person.",
+        "Immediately after the financial crisis, the government decided to guarantee full principal and interest until the end of 2002.",
+        "However, full guarantees caused side effects.",
+        "Financial institutions facing liquidity crises attracted deposits with high interest rates.",
+        "So after August 1998, deposits up to 20 million won were guaranteed for principal and interest, and only principal for the excess.",
+        "On January 1, 2001, the limit was set at 50 million won.",
+        "That figure continued until 2025, when it rose to 100 million won."
+      ]
+    }
   }
 }
