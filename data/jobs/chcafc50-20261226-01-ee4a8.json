@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20261226-01-ee4a8",
   "channel": "도개",
-  "status": "SCRIPT_READY",
+  "status": "SCHEDULED",
   "created_at": "2026-12-26T05:48:01Z",
   "topic": {
     "title": "LNG 운반선",
@@ -60,6 +60,36 @@
       "status": "SCRIPT_READY",
       "at": "2026-12-26T05:57:51Z",
       "note": "대본·주장 검증 완료"
+    },
+    {
+      "status": "ASSETS_READY",
+      "at": "2026-12-26T06:14:30Z",
+      "note": "장면 자료 6개 확보"
+    },
+    {
+      "status": "RENDERING",
+      "at": "2026-12-26T06:14:30Z",
+      "note": "합성 시작"
+    },
+    {
+      "status": "QUALITY_CHECK",
+      "at": "2026-12-26T06:15:22Z",
+      "note": "합성 완료"
+    },
+    {
+      "status": "READY_TO_UPLOAD",
+      "at": "2026-12-26T06:15:27Z",
+      "note": "품질 검사 통과"
+    },
+    {
+      "status": "UPLOADING",
+      "at": "2026-12-26T06:16:06Z",
+      "note": "업로드 시작"
+    },
+    {
+      "status": "SCHEDULED",
+      "at": "2026-12-26T06:16:53Z",
+      "note": "예약공개 12-26 20:00"
     }
   ],
   "attempts": {},
@@ -604,20 +634,196 @@
       "note": "출처 본문에서 인용 확인"
     }
   ],
-  "assets": null,
-  "files": {},
-  "qc": null,
+  "assets": [
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Buque gasero \"LNG AKWA IBOM\". Compañía NLNG. Tenerife, España. Spain.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Buque_gasero_%22LNG_AKWA_IBOM%22._Compa%C3%B1%C3%ADa_NLNG._Tenerife,_Espa%C3%B1a._Spain.jpg",
+          "license": "CC BY 4.0",
+          "artist": "CARLOS TEIXIDOR CADENAS",
+          "caption": "Buque metanero o gasero de tanques esféricos (para transporte de gas licuado), atracado en el muelle sur del puerto de Santa Cruz de Tenerife. Buque matriculado"
+        }
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Gas tanker (54410346573).jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Gas_tanker_(54410346573).jpg",
+          "license": "CC BY 2.0",
+          "artist": "Phil Parker from Leamington Spa, UK",
+          "caption": "Gas tanker (54410346573)"
+        }
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Liquid natural gas membrane tank.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Liquid_natural_gas_membrane_tank.jpg",
+          "license": "CC0",
+          "artist": "Thinfourth",
+          "caption": "Technigaz Mark III type LNG membrane inside an LNG carrier. Photograph taken during routine inspection in a docking period also shows the pump tower in the back"
+        }
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    }
+  ],
+  "files": {
+    "video": "/tmp/v2_work/chcafc50-20261226-01-ee4a8/out/video.mp4",
+    "thumbnail": "/tmp/v2_work/chcafc50-20261226-01-ee4a8/out/thumbnail_shorts.jpg",
+    "ass": "/tmp/v2_work/chcafc50-20261226-01-ee4a8/out/subtitles.ass",
+    "bgm": "simple.mp3",
+    "voice": "supertonic-3:M1",
+    "cues": [
+      [
+        0.0,
+        3.119
+      ],
+      [
+        3.119,
+        10.253
+      ],
+      [
+        10.253,
+        14.659
+      ],
+      [
+        14.659,
+        20.687
+      ],
+      [
+        20.687,
+        23.963
+      ],
+      [
+        23.963,
+        28.118
+      ],
+      [
+        28.118,
+        30.53
+      ],
+      [
+        30.53,
+        33.864
+      ],
+      [
+        33.864,
+        38.332
+      ],
+      [
+        38.332,
+        41.307
+      ]
+    ]
+  },
+  "qc": {
+    "passed": true,
+    "failed": [],
+    "checks": [
+      {
+        "name": "claims_verified",
+        "ok": true,
+        "detail": "8개 중 미검증 0개"
+      },
+      {
+        "name": "photo_licenses",
+        "ok": true,
+        "detail": "사진 3장, 라이선스 기록 누락 0장"
+      },
+      {
+        "name": "not_duplicate",
+        "ok": true,
+        "detail": "최근 제목과 최대 유사도 0.00"
+      },
+      {
+        "name": "visual_fallbacks",
+        "ok": true,
+        "detail": "대체된 장면 0개"
+      },
+      {
+        "name": "playable",
+        "ok": true,
+        "detail": "41.8s"
+      },
+      {
+        "name": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "name": "duration",
+        "ok": true,
+        "detail": "41.8s (허용 8~75초)"
+      },
+      {
+        "name": "audio_stream",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "first_frame",
+        "ok": true,
+        "detail": "밝기 126/편차 57; 밝기 126/편차 57"
+      },
+      {
+        "name": "last_frame",
+        "ok": true,
+        "detail": "밝기 44/편차 46"
+      },
+      {
+        "name": "no_long_silence",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "audible",
+        "ok": true,
+        "detail": "평균 -19.3dB"
+      },
+      {
+        "name": "subtitle_sync",
+        "ok": true,
+        "detail": "자막 27개, 마지막 41.4s / 영상 41.8s"
+      }
+    ]
+  },
   "youtube": {
-    "video_id": null,
-    "scheduled_at": null,
-    "privacy": null
+    "video_id": "inI_UKgL3A8",
+    "scheduled_at": "2026-12-26T20:00:00+09:00",
+    "privacy": "private"
   },
   "experiment": {
     "id": "도개-visual_style-20261223",
     "variable": "visual_style",
     "arm": "photo_heavy"
   },
-  "updated_at": "2026-12-26T05:57:51Z",
+  "updated_at": "2026-12-26T06:16:53Z",
   "pack": {
     "topic": {
       "title": "LNG 운반선",
@@ -779,5 +985,8 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-12-26T05:48:01Z"
+  },
+  "i18n": {
+    "done": {}
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261226-01-174bd",
   "channel": "웃짬",
-  "status": "SCRIPT_READY",
+  "status": "SCHEDULED",
   "created_at": "2026-12-26T06:00:52Z",
   "topic": {
     "title": "서브프라임 모기지 사태",
@@ -60,6 +60,36 @@
       "status": "SCRIPT_READY",
       "at": "2026-12-26T06:11:53Z",
       "note": "대본·주장 검증 완료"
+    },
+    {
+      "status": "ASSETS_READY",
+      "at": "2026-12-26T06:13:27Z",
+      "note": "장면 자료 7개 확보"
+    },
+    {
+      "status": "RENDERING",
+      "at": "2026-12-26T06:13:27Z",
+      "note": "합성 시작"
+    },
+    {
+      "status": "QUALITY_CHECK",
+      "at": "2026-12-26T06:14:20Z",
+      "note": "합성 완료"
+    },
+    {
+      "status": "READY_TO_UPLOAD",
+      "at": "2026-12-26T06:14:23Z",
+      "note": "품질 검사 통과"
+    },
+    {
+      "status": "UPLOADING",
+      "at": "2026-12-26T06:15:27Z",
+      "note": "업로드 시작"
+    },
+    {
+      "status": "SCHEDULED",
+      "at": "2026-12-26T06:16:06Z",
+      "note": "예약공개 12-26 20:00"
     }
   ],
   "attempts": {},
@@ -643,20 +673,214 @@
       "note": "출처 본문에서 인용 확인"
     }
   ],
-  "assets": null,
-  "files": {},
-  "qc": null,
+  "assets": [
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Foreclosure auction.jpeg",
+          "page": "https://commons.wikimedia.org/wiki/File:Foreclosure_auction.jpeg",
+          "license": "CC BY 2.0",
+          "artist": "Casey Serin",
+          "caption": "Foreclosure auction 2007"
+        }
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "compare"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Foreclosure copper pipes cut out.jpeg",
+          "page": "https://commons.wikimedia.org/wiki/File:Foreclosure_copper_pipes_cut_out.jpeg",
+          "license": "CC BY 2.0",
+          "artist": "Matthew N. Stroller",
+          "caption": "Foreclosure. Sign telling people that they have taken the copper pipes out, trying to prevent theft."
+        }
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Protest Credit Crisis.jpeg",
+          "page": "https://commons.wikimedia.org/wiki/File:Protest_Credit_Crisis.jpeg",
+          "license": "CC BY 2.0",
+          "artist": "Binary Ape",
+          "caption": "Protest during the financial crisis, Manchester UK."
+        }
+      }
+    }
+  ],
+  "files": {
+    "video": "/tmp/v2_work/ch9ede5c-20261226-01-174bd/out/video.mp4",
+    "thumbnail": "/tmp/v2_work/ch9ede5c-20261226-01-174bd/out/thumbnail_shorts.jpg",
+    "ass": "/tmp/v2_work/ch9ede5c-20261226-01-174bd/out/subtitles.ass",
+    "bgm": "lovely.mp3",
+    "voice": "supertonic-3:M1",
+    "cues": [
+      [
+        0.0,
+        2.963
+      ],
+      [
+        2.963,
+        5.392
+      ],
+      [
+        5.392,
+        7.71
+      ],
+      [
+        7.71,
+        11.912
+      ],
+      [
+        11.912,
+        14.351
+      ],
+      [
+        14.351,
+        19.336
+      ],
+      [
+        19.336,
+        22.298
+      ],
+      [
+        22.298,
+        24.125
+      ],
+      [
+        24.125,
+        28.228
+      ],
+      [
+        28.228,
+        30.449
+      ],
+      [
+        30.449,
+        34.135
+      ],
+      [
+        34.135,
+        36.348
+      ],
+      [
+        36.348,
+        39.645
+      ]
+    ]
+  },
+  "qc": {
+    "passed": true,
+    "failed": [],
+    "checks": [
+      {
+        "name": "claims_verified",
+        "ok": true,
+        "detail": "9개 중 미검증 0개"
+      },
+      {
+        "name": "photo_licenses",
+        "ok": true,
+        "detail": "사진 3장, 라이선스 기록 누락 0장"
+      },
+      {
+        "name": "not_duplicate",
+        "ok": true,
+        "detail": "최근 제목과 최대 유사도 0.04"
+      },
+      {
+        "name": "visual_fallbacks",
+        "ok": true,
+        "detail": "대체된 장면 0개"
+      },
+      {
+        "name": "playable",
+        "ok": true,
+        "detail": "40.1s"
+      },
+      {
+        "name": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "name": "duration",
+        "ok": true,
+        "detail": "40.1s (허용 8~75초)"
+      },
+      {
+        "name": "audio_stream",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "first_frame",
+        "ok": true,
+        "detail": "밝기 106/편차 64; 밝기 107/편차 64"
+      },
+      {
+        "name": "last_frame",
+        "ok": true,
+        "detail": "밝기 82/편차 45"
+      },
+      {
+        "name": "no_long_silence",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "audible",
+        "ok": true,
+        "detail": "평균 -19.6dB"
+      },
+      {
+        "name": "subtitle_sync",
+        "ok": true,
+        "detail": "자막 27개, 마지막 39.8s / 영상 40.1s"
+      }
+    ]
+  },
   "youtube": {
-    "video_id": null,
-    "scheduled_at": null,
-    "privacy": null
+    "video_id": "3wahMAPIIao",
+    "scheduled_at": "2026-12-26T20:00:00+09:00",
+    "privacy": "private"
   },
   "experiment": {
     "id": "웃짬-visual_style-20261221",
     "variable": "visual_style",
     "arm": "photo_heavy"
   },
-  "updated_at": "2026-12-26T06:11:53Z",
+  "updated_at": "2026-12-26T06:16:06Z",
   "pack": {
     "topic": {
       "title": "서브프라임 모기지 사태",
@@ -830,5 +1054,29 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-12-26T06:00:52Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "U.S. Profited From Bailouts, But Who Took the Loss?",
+      "summary": "The government's books ended in profit. But lost jobs and homes weren't recorded.",
+      "sentences": [
+        "The U.S. government actually made a profit from the bailouts.",
+        "The settlement of the 2008 financial crisis ended in the black.",
+        "In September 2008, Lehman Brothers collapsed.",
+        "The government abandoned Lehman and put $85 billion into an insurer.",
+        "The Treasury put out $62.6 billion.",
+        "$39 billion came back, and they received $32.3 billion more in interest.",
+        "So the books showed a $10.9 billion profit.",
+        "But there are people who were left out.",
+        "In 2008 and 2009, 9 million people lost their jobs.",
+        "That is 6% of the total workforce.",
+        "Household net worth lost $13 trillion, 20% of it gone.",
+        "The government's books ended in profit.",
+        "But lost jobs and homes weren't recorded there."
+      ]
+    }
   }
 }
