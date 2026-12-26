@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261226-01-174bd",
   "channel": "웃짬",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-26T06:00:52Z",
   "topic": {
     "title": "서브프라임 모기지 사태",
@@ -90,6 +90,11 @@
       "status": "SCHEDULED",
       "at": "2026-12-26T06:16:06Z",
       "note": "예약공개 12-26 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-26T13:08:50Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -880,7 +885,7 @@
     "variable": "visual_style",
     "arm": "photo_heavy"
   },
-  "updated_at": "2026-12-26T06:16:06Z",
+  "updated_at": "2026-12-26T13:08:50Z",
   "pack": {
     "topic": {
       "title": "서브프라임 모기지 사태",
