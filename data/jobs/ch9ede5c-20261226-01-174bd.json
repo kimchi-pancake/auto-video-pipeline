@@ -1,0 +1,834 @@
+{
+  "id": "ch9ede5c-20261226-01-174bd",
+  "channel": "웃짬",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-26T06:00:52Z",
+  "topic": {
+    "title": "서브프라임 모기지 사태",
+    "wiki_title": "서브프라임 모기지 사태",
+    "category": "금융위기",
+    "source": "seed",
+    "angle": "집값이 오를 때 대출이 왜 위험해지나?",
+    "reach": 48.0,
+    "subs": 46.0,
+    "appeal": 0.94,
+    "score": 0.7717,
+    "components": {
+      "appeal": 0.94,
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.63,
+      "stimulus": 0.35,
+      "explore": 0.245
+    },
+    "explain": "매력 0.94 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.63(n=4) · 탐색 0.24 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.8117,
+      "components": {
+        "appeal": 0.94,
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 0.63,
+        "stimulus": 0.35,
+        "explore": 0.245
+      },
+      "explain": "매력 0.94 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.63(n=4) · 탐색 0.24 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-26T06:00:52Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-26T06:00:52Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-26T06:02:32Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-26T06:11:53Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "surprising_fact",
+      "first_line": "구제금융으로 미국 정부는 오히려 이익을 냈습니다",
+      "screen_text": "서브프라임 구제금융\n오히려 이익",
+      "title": "미국 구제금융, 이자까지 따져보니 이익이었습니다",
+      "promise": "누가 손실을 떠안았는지, 그리고 그 돈이 어떻게 돌아왔는지 정리해 드립니다.",
+      "evidence_quote": "A total of $626 billion was invested, loaned, or granted due to various bailout measures, while $390 billion had been returned to the Treasury. The Treasury had earned another $323 billion in interest, resulting in a $109 billion profit as of January 2021.",
+      "eval": {
+        "score": 0.9914,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.91,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "surprising_fact",
+        "first_line": "구제금융으로 미국 정부는 오히려 이익을 냈습니다",
+        "screen_text": "서브프라임 구제금융\n오히려 이익",
+        "title": "미국 구제금융, 이자까지 따져보니 이익이었습니다",
+        "promise": "누가 손실을 떠안았는지, 그리고 그 돈이 어떻게 돌아왔는지 정리해 드립니다.",
+        "evidence_quote": "A total of $626 billion was invested, loaned, or granted due to various bailout measures, while $390 billion had been returned to the Treasury. The Treasury had earned another $323 billion in interest, resulting in a $109 billion profit as of January 2021.",
+        "eval": {
+          "score": 0.9914,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "9백만 명이 일자리를 잃었습니다. 시작은 집값이었습니다",
+        "screen_text": "서브프라임\n900만 실업",
+        "title": "900만 명이 일자리를 잃은 사건, 출발점은 집값",
+        "promise": "집값 하락이 어떻게 전 세계 신용경색과 대량 실업으로 번졌는지 따라갑니다.",
+        "evidence_quote": "미국은 심각한 수준의 경제 공황에 접어들어 2008년과 2009년 동안 전체 노동인구의 6%에 해당하는 900만 명의 노동자들이 실업자가 됐다.",
+        "eval": {
+          "score": 0.907,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.63,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "서브프라임 대출 90%에 금리 인상 조건이 붙었습니다",
+        "screen_text": "서브프라임 90%\n금리 인상 조건",
+        "title": "2006년 서브프라임 대출 90%에 붙은 조건",
+        "promise": "낮은 금리로 시작한 대출이 몇 년 뒤 갚기 어려운 빚으로 바뀌는 과정을 보여드립니다.",
+        "evidence_quote": "이 서브프라임 모기지의 대부분(2006년 기준으로 90% 이상)은 일정 기간 후 이자율이 상승하는 조건이 붙었다.",
+        "eval": {
+          "score": 0.9046,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "리먼은 버리고 AIG는 살렸습니다",
+        "screen_text": "리먼은 버리고\nAIG는 살렸다",
+        "title": "리먼은 파산, AIG는 살렸다 — 대마불사의 기준",
+        "promise": "누가 살아남고 누가 무너졌는지, 그 사이에 오간 논란을 정리해 드립니다.",
+        "evidence_quote": "미 정부가 리먼을 구하는 것을 거부한 지 이틀 만에 AIG를 구제키로 함으로써 '대마불사'의 기준을 어떻게 정하는지에 관한 논란을 불러왔다",
+        "eval": {
+          "score": 0.8514,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "이 대출은 은행이 아니라 전 세계 투자자가 샀습니다",
+        "screen_text": "서브프라임이\n증권으로 팔렸다",
+        "title": "미국 집 대출이 전 세계 투자자의 자산이 된 과정",
+        "promise": "평범한 주택 대출이 어떻게 세계 금융기관의 손실로 연결됐는지 설명해 드립니다.",
+        "evidence_quote": "증권화된 서브프라임 모기지론은 높은 수익률이 보장되며 신용등급이 높은 상품으로 알려져 거래량이 폭증했다.",
+        "eval": {
+          "score": 0.8424,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.82,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "집값이 오를수록 대출이 더 위험해졌습니다",
+        "screen_text": "서브프라임\n집값이 키운 빚",
+        "title": "집값이 오르던 시절, 대출이 더 위험했던 이유",
+        "promise": "집값 상승이 왜 대출 부실의 씨앗이 됐는지, 그 구조를 짚어드립니다.",
+        "evidence_quote": "주택가격 때문에 파산하더라도 주택가격 상승으로 보전되어 금융회사가 손해를 보지 않는 구조여서 거래량은 대폭 증가하였다",
+        "eval": {
+          "score": 0.8361,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 0.4,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "구제금융으로 이익을 낸 미국, 손실은 누가 냈나",
+    "structure": "의외의 사실형",
+    "target_seconds": 55,
+    "category": "금융위기",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "구제금융으로 미국 정부는 오히려 이익을 냈습니다. 2008년 금융위기 결산은 흑자였습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P1"
+        },
+        "claims": [
+          {
+            "text": "미국 정부는 구제금융 자금을 이자까지 포함해 회수해 흑자를 냈다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "the Treasury had earned another $323 billion in interest, resulting in a $109 billion profit as of January 2021"
+          }
+        ]
+      },
+      {
+        "narration": "2008년 9월 리먼이 무너졌습니다. 정부는 리먼은 버리고, 보험사에는 850억 달러를 넣었습니다.",
+        "visual": {
+          "type": "stat",
+          "big": "850억 달러",
+          "small": "보험사 구제금융"
+        },
+        "claims": [
+          {
+            "text": "미국 정부는 리먼 브러더스에 대한 구제금융을 거부했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "미 재무부가 리먼 브러더스에 대한 구제금융을 불가입장을 고수했다"
+          },
+          {
+            "text": "연방준비제도는 2008년 9월 16일 거대 보험사에 850억 달러 구제금융을 제공했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "2008년 9월 16일 AIG에 850억 달러의 구제금융을 제공키로 하였다"
+          }
+        ]
+      },
+      {
+        "narration": "재무부가 내놓은 돈은 626억 달러. 390억 달러가 돌아왔고, 이자로 323억 달러를 더 받았습니다.",
+        "visual": {
+          "type": "compare",
+          "title": "미국 구제금융 회수 결과",
+          "a": {
+            "label": "투입·대출·지원",
+            "value": 626
+          },
+          "b": {
+            "label": "재무부 회수",
+            "value": 390
+          },
+          "unit": "10억 달러"
+        },
+        "claims": [
+          {
+            "text": "구제금융으로 626억 달러가 투입·대출·지원됐고 390억 달러가 재무부로 돌아왔다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "A total of $626 billion was invested, loaned, or granted due to various bailout measures, while $390 billion had been returned to the Treasury."
+          },
+          {
+            "text": "재무부는 이자로 323억 달러를 추가로 받았다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "The Treasury had earned another $323 billion in interest"
+          }
+        ]
+      },
+      {
+        "narration": "그래서 장부에는 109억 달러 이익이 찍혔습니다. 그런데 빠진 사람들이 있습니다.",
+        "visual": {
+          "type": "text",
+          "headline": "정부 장부는 흑자",
+          "sub": "그런데 빠진 사람들"
+        },
+        "claims": [
+          {
+            "text": "구제금융 결산에서 109억 달러 이익이 발생했다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "resulting in a $109 billion profit as of January 2021"
+          }
+        ]
+      },
+      {
+        "narration": "2008년과 2009년, 900만 명이 일자리를 잃었습니다. 전체 노동인구의 6%입니다.",
+        "visual": {
+          "type": "stat",
+          "big": "900만 명",
+          "small": "2008~2009년 실업자"
+        },
+        "claims": [
+          {
+            "text": "2008년과 2009년 사이 전체 노동인구의 6%인 900만 명이 실업자가 됐다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "2008년과 2009년 동안 전체 노동인구의 6%에 해당하는 900만 명의 노동자들이 실업자가 됐다"
+          }
+        ]
+      },
+      {
+        "narration": "가계 순자산은 13조 달러, 20%가 사라졌습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P2"
+        },
+        "claims": [
+          {
+            "text": "미국 가구순자산이 13조 달러, 20%가량 줄었다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "미국의 가구순자산은 공황전 2007년 2분기에서 13조 달러 (20%)가량 추락해"
+          }
+        ]
+      },
+      {
+        "narration": "정부의 계산서는 이익으로 끝났습니다. 다만 거기엔 잃어버린 일자리와 집이 적히지 않았습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P4"
+        },
+        "claims": [
+          {
+            "text": "구제금융의 이익 계산에는 실업과 가계 자산 손실이 반영되지 않았다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "U.S. household net worth declined by nearly $13 trillion (20%) from its Q2 2007 pre-crisis peak",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      }
+    ],
+    "description": "미국 정부는 구제금융으로 109억 달러 이익을 냈습니다. 그런데 그 결산표에 적히지 않은 900만 명의 일자리와 13조 달러의 가계 자산이 있었습니다.",
+    "hashtags": [
+      "서브프라임",
+      "금융위기",
+      "구제금융",
+      "미국경제",
+      "세계금융위기"
+    ],
+    "reviewed": false,
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "미국 정부는 구제금융 자금을 이자까지 포함해 회수해 흑자를 냈다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Subprime mortgage crisis",
+        "source_url": "https://en.wikipedia.org/wiki/Subprime_mortgage_crisis",
+        "published": "2026-12-26",
+        "checked_at": "2026-12-26",
+        "quote": "the Treasury had earned another $323 billion in interest, resulting in a $109 billion profit as of January 2021",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "미국 정부는 리먼 브러더스에 대한 구제금융을 거부했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 서브프라임 모기지 사태",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EB%B8%8C%ED%94%84%EB%9D%BC%EC%9E%84_%EB%AA%A8%EA%B8%B0%EC%A7%80_%EC%82%AC%ED%83%9C",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-26",
+        "quote": "미 재무부가 리먼 브러더스에 대한 구제금융을 불가입장을 고수했다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 1,
+        "text": "연방준비제도는 2008년 9월 16일 거대 보험사에 850억 달러 구제금융을 제공했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 서브프라임 모기지 사태",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EB%B8%8C%ED%94%84%EB%9D%BC%EC%9E%84_%EB%AA%A8%EA%B8%B0%EC%A7%80_%EC%82%AC%ED%83%9C",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-26",
+        "quote": "2008년 9월 16일 AIG에 850억 달러의 구제금융을 제공키로 하였다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 2,
+        "text": "구제금융으로 626억 달러가 투입·대출·지원됐고 390억 달러가 재무부로 돌아왔다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Subprime mortgage crisis",
+        "source_url": "https://en.wikipedia.org/wiki/Subprime_mortgage_crisis",
+        "published": "2026-12-26",
+        "checked_at": "2026-12-26",
+        "quote": "A total of $626 billion was invested, loaned, or granted due to various bailout measures, while $390 billion had been returned to the Treasury.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 2,
+        "text": "재무부는 이자로 323억 달러를 추가로 받았다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Subprime mortgage crisis",
+        "source_url": "https://en.wikipedia.org/wiki/Subprime_mortgage_crisis",
+        "published": "2026-12-26",
+        "checked_at": "2026-12-26",
+        "quote": "The Treasury had earned another $323 billion in interest",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 3,
+        "text": "구제금융 결산에서 109억 달러 이익이 발생했다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Subprime mortgage crisis",
+        "source_url": "https://en.wikipedia.org/wiki/Subprime_mortgage_crisis",
+        "published": "2026-12-26",
+        "checked_at": "2026-12-26",
+        "quote": "resulting in a $109 billion profit as of January 2021",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C7",
+        "scene": 4,
+        "text": "2008년과 2009년 사이 전체 노동인구의 6%인 900만 명이 실업자가 됐다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 서브프라임 모기지 사태",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EB%B8%8C%ED%94%84%EB%9D%BC%EC%9E%84_%EB%AA%A8%EA%B8%B0%EC%A7%80_%EC%82%AC%ED%83%9C",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-26",
+        "quote": "2008년과 2009년 동안 전체 노동인구의 6%에 해당하는 900만 명의 노동자들이 실업자가 됐다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C8",
+        "scene": 5,
+        "text": "미국 가구순자산이 13조 달러, 20%가량 줄었다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 서브프라임 모기지 사태",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EB%B8%8C%ED%94%84%EB%9D%BC%EC%9E%84_%EB%AA%A8%EA%B8%B0%EC%A7%80_%EC%82%AC%ED%83%9C",
+        "published": "2026-12-20",
+        "checked_at": "2026-12-26",
+        "quote": "미국의 가구순자산은 공황전 2007년 2분기에서 13조 달러 (20%)가량 추락해",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C9",
+        "scene": 6,
+        "text": "구제금융의 이익 계산에는 실업과 가계 자산 손실이 반영되지 않았다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Subprime mortgage crisis",
+        "source_url": "https://en.wikipedia.org/wiki/Subprime_mortgage_crisis",
+        "published": "2026-12-26",
+        "checked_at": "2026-12-26",
+        "quote": "U.S. household net worth declined by nearly $13 trillion (20%) from its Q2 2007 pre-crisis peak",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 335,
+      "est_seconds": 39.9,
+      "scenes": 7,
+      "avg_new_tokens_per_scene": 10.1,
+      "max_scene_similarity": 0.13,
+      "visual_mix": {
+        "photo": 3,
+        "stat": 2,
+        "compare": 1,
+        "text": 1
+      },
+      "target_seconds_declared": 55,
+      "structure": "의외의 사실형"
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "미국 정부는 구제금융 자금을 이자까지 포함해 회수해 흑자를 냈다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Subprime mortgage crisis",
+      "source_url": "https://en.wikipedia.org/wiki/Subprime_mortgage_crisis",
+      "published": "2026-12-26",
+      "checked_at": "2026-12-26",
+      "quote": "the Treasury had earned another $323 billion in interest, resulting in a $109 billion profit as of January 2021",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "미국 정부는 리먼 브러더스에 대한 구제금융을 거부했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 서브프라임 모기지 사태",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EB%B8%8C%ED%94%84%EB%9D%BC%EC%9E%84_%EB%AA%A8%EA%B8%B0%EC%A7%80_%EC%82%AC%ED%83%9C",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-26",
+      "quote": "미 재무부가 리먼 브러더스에 대한 구제금융을 불가입장을 고수했다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 1,
+      "text": "연방준비제도는 2008년 9월 16일 거대 보험사에 850억 달러 구제금융을 제공했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 서브프라임 모기지 사태",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EB%B8%8C%ED%94%84%EB%9D%BC%EC%9E%84_%EB%AA%A8%EA%B8%B0%EC%A7%80_%EC%82%AC%ED%83%9C",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-26",
+      "quote": "2008년 9월 16일 AIG에 850억 달러의 구제금융을 제공키로 하였다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 2,
+      "text": "구제금융으로 626억 달러가 투입·대출·지원됐고 390억 달러가 재무부로 돌아왔다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Subprime mortgage crisis",
+      "source_url": "https://en.wikipedia.org/wiki/Subprime_mortgage_crisis",
+      "published": "2026-12-26",
+      "checked_at": "2026-12-26",
+      "quote": "A total of $626 billion was invested, loaned, or granted due to various bailout measures, while $390 billion had been returned to the Treasury.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 2,
+      "text": "재무부는 이자로 323억 달러를 추가로 받았다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Subprime mortgage crisis",
+      "source_url": "https://en.wikipedia.org/wiki/Subprime_mortgage_crisis",
+      "published": "2026-12-26",
+      "checked_at": "2026-12-26",
+      "quote": "The Treasury had earned another $323 billion in interest",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 3,
+      "text": "구제금융 결산에서 109억 달러 이익이 발생했다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Subprime mortgage crisis",
+      "source_url": "https://en.wikipedia.org/wiki/Subprime_mortgage_crisis",
+      "published": "2026-12-26",
+      "checked_at": "2026-12-26",
+      "quote": "resulting in a $109 billion profit as of January 2021",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C7",
+      "scene": 4,
+      "text": "2008년과 2009년 사이 전체 노동인구의 6%인 900만 명이 실업자가 됐다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 서브프라임 모기지 사태",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EB%B8%8C%ED%94%84%EB%9D%BC%EC%9E%84_%EB%AA%A8%EA%B8%B0%EC%A7%80_%EC%82%AC%ED%83%9C",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-26",
+      "quote": "2008년과 2009년 동안 전체 노동인구의 6%에 해당하는 900만 명의 노동자들이 실업자가 됐다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C8",
+      "scene": 5,
+      "text": "미국 가구순자산이 13조 달러, 20%가량 줄었다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 서브프라임 모기지 사태",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EB%B8%8C%ED%94%84%EB%9D%BC%EC%9E%84_%EB%AA%A8%EA%B8%B0%EC%A7%80_%EC%82%AC%ED%83%9C",
+      "published": "2026-12-20",
+      "checked_at": "2026-12-26",
+      "quote": "미국의 가구순자산은 공황전 2007년 2분기에서 13조 달러 (20%)가량 추락해",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C9",
+      "scene": 6,
+      "text": "구제금융의 이익 계산에는 실업과 가계 자산 손실이 반영되지 않았다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Subprime mortgage crisis",
+      "source_url": "https://en.wikipedia.org/wiki/Subprime_mortgage_crisis",
+      "published": "2026-12-26",
+      "checked_at": "2026-12-26",
+      "quote": "U.S. household net worth declined by nearly $13 trillion (20%) from its Q2 2007 pre-crisis peak",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-visual_style-20261221",
+    "variable": "visual_style",
+    "arm": "photo_heavy"
+  },
+  "updated_at": "2026-12-26T06:11:53Z",
+  "pack": {
+    "topic": {
+      "title": "서브프라임 모기지 사태",
+      "wiki_title": "서브프라임 모기지 사태",
+      "category": "금융위기",
+      "source": "seed",
+      "angle": "집값이 오를 때 대출이 왜 위험해지나?",
+      "reach": 48.0,
+      "subs": 46.0,
+      "appeal": 0.94,
+      "score": 0.7717,
+      "components": {
+        "appeal": 0.94,
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.63,
+        "stimulus": 0.35,
+        "explore": 0.245
+      },
+      "explain": "매력 0.94 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.63(n=4) · 탐색 0.24 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.8117,
+        "components": {
+          "appeal": 0.94,
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 0.63,
+          "stimulus": 0.35,
+          "explore": 0.245
+        },
+        "explain": "매력 0.94 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.63(n=4) · 탐색 0.24 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 서브프라임 모기지 사태",
+        "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EB%B8%8C%ED%94%84%EB%9D%BC%EC%9E%84_%EB%AA%A8%EA%B8%B0%EC%A7%80_%EC%82%AC%ED%83%9C",
+        "published": "2026-12-20",
+        "fetched_at": "2026-12-26",
+        "text": "서브프라임 모기지 사태(subprime mortgage crisis)는 미국에서 2007년 하반기부터 2010년까지의 일련의 경제위기 사건들로, 국제금융시장에 신용경색을 불러 2008년 세계 금융 위기를 일으키는 데 직접적인 영향을 준 전세계적 금융 위기이다. 미국에서 부동산 거품이 꺼진 후 발생한 부동산 가격의 급락으로 촉발됐으며, 이는 모기지론 부실, 대규모 차압 및 주택저당증권 가치 하락을 일으켰다. 이로 인한 부동산 투자 침체 이후 대침체가 발생했으며, 그 후 소비자지출 및 사업 투자가 감소하는 현상이 일어났다. 소비자지출의 경우 높은 가정부채와 부동산 가격 감소폭이 높은 지역에서 감소세가 특히 높았다.\n모기지 사태 발발 직전의 부동산 거품은 주택저당증권(MBS)와 부채 담보부 증권(CDO)로 이뤄져있었다. 이 증권 상품들은 초기에 이자율로 인한 고수익율과 신용평가기관의 저위험 평가로 인기를 누렸다. 2007년 하반기부터 경제위기의 조짐이 보였으나 아직 위기 전이었고, 2008년 9월 리먼 브라더스를 필두로 대형 대부업체들의 파산으로 본격적으로 가시화됐다.\n모기지 사태 원인으로는 금융 기관, 규제, 신용평가기관, 정부 부동산 정책, 소비자를 포함한 다양한 요인들이 거론됐다. 이 중 근인은 서브프라임 모기지의 증가와 부동산 투기 급증 두 가지였다. 고위험성 금융상품인 서브프라임 모기지의 비율은 2004년 8% 이하에서 2006년 추정치 20%로 급증했으며, 일부 미국 지역에선 이보다 현저히 높은 서브프라임 모기지 비율을 기록했다. 이 서브프라임 모기지의 대부분(2006년 기준으로 90% 이상)은 일정 기간 후 이자율이 상승하는 조건이 붙었다. 동시기, 부동산 투기 또한 증가해, 소유 부동산에 거주하지 않는 투자자의 모기지 비율이 2000년 20%에서 2006–2007년 경 35%로 상승했다. 이 투자자들은 프라임 평가를 받은 이들을 포함해도 부동산 가격 하락시 채무 불이행(디폴트)을 선언하는 비중이 비투자자들보다 훨씬 높았다. 이는 고위험성 모기지 상품의 대출조건 완화로 말미암아 생긴 변화로, 미국의 가정부채를 증가하는 현상으로 이어졌다. 가처분 소득에 대한 가정부채 비율은 1990년 77%에서 2007년 말 127%까지 치솟았다.\n미국 거주지 가격이 2006년 중반 정점을 기록하고 급락하자, 차입자가 대출을 상환하는 데에 차질이 생겼다. 변동 금리 모기지가 계약기간 후 이자율을 높여 월세가 증가하자, 모기지 연체 수가 급증했다. 때문에 서프프라임 모기지를 포함한 모기지 론으로 구성된 증권은 가치를 상실하면서 이에 투자한 국제금융기업들의 손실이 발생했다. 국제 투자자들은 사금융 대출이 감소하면서 모기지 기반 대출 및 증권들의 구입을 사양하게 됐다. 미국의 신용 및 경제 건전성에 대한 우려가 높아지자, 이에 따라 전세계적 신용위축과 미국과 유럽의 경제성장률 감소가 발생했다.\n개요\n서브프라임 모기지 경제위기는 미국과 유럽 국가들에 장기간의 악영향을 끼쳤다. 미국은 심각한 수준의 경제 공황에 접어들어 2008년과 2009년 동안 전체 노동인구의 6%에 해당하는 900만 명의 노동자들이 실업자가 됐다. 미국 실업률은 2014년 5월에 들어서야 공황 이전인 2007년 12월경 수치로 회복됐다. 미국의 가구순자산은 공황전 2007년 2분기에서 13조 달러 (20%)가량 추락해 2012년 4분기에서야 원래 수치로 회복할 수 있었다. 미국 부동산 가격과 주식시장은 2009년 초까지 각각 평균 30%, 50% 감소했으며, 주식은 2012년 9월에 들어서야 2007년 12월의 수치로 회복했다. 유럽 또한 서브프라임 모기지 사태로 인해 유럽 국가 부채 위기를 겪었으며, 2008년부터 2012년까지 실업 해결 및 금융 건전성 회복에 추정치 9400억 유로를 투입해야 했다.\n원인\n서브 프라임 모기지 사태\n사태의 발단은 2000년대 초반부터 시작되었다. 2000년대 초반 IT버블 붕괴, 911테러, 아프간/이라크 전쟁 등으로, 미국 경기가 악화되자 이에 미국은 경기부양책으로 초 저금리 정책을 펼쳤다. 이에 따라 주택융자 금리가 인하되었고 그러자 부동산가격이 상승하기 시작했다. 주택담보대출인 서브프라임모기지의 대출금리보다 높은 상승률을 보이는 주택가격 때문에 파산하더라도 주택가격 상승으로 보전되어 금융회사가 손해를 보지 않는 구조여서 거래량은 대폭 증가하였다. 증권화된 서브프라임 모기지론은 높은 수익률이 보장되며 신용등급이 높은 상품으로 알려져 거래량이 폭증했다.\n하지만, 2004년 미국이 저금리 정책을 종료하면서 미국 부동산 버블이 꺼지기 시작했으며, 서브프라임모기지론 금리가 올라갔고 저소득층 대출자들은 원리금을 제대로 갚지 못하게 된다. 증권화되어 거래된 서브프라임 모기지론을 구매한 금융기관들은 대출금 회수불능사태에 빠져 손실이 발생했고, 그 과정에 여러 기업들이 부실화된다. 미 정부는 개입을 공식적으로 부정했고 미국의 대형 금융사, 증권회사의 파산이 이어졌다. 이것이 세계적인 신용경색을 가져왔고 실물경제에 악영향을 주었고, 이는 세계 경제시장에까지 타격을 주어 2008년 이후에 세계금융위기까지 이어지게 되었다.\n영향\n2007년 4월 - 미국 2위의 서브프라임 모기지 대출회사인 뉴센추리 파이낸셜이 파산신청을 하였다.\n2007년 8월 - 미국 10위권인 아메리칸 홈 모기지 인베스트먼트(AHMI)사가 델라웨어주 웰밍턴 파산법원에 파산보호를 신청하였다. AHMI는 알트-A 등급(프라임과 서브프라임의 중간 등급) 모기지가 전문인 업체이다.\n세계 3위 은행인 HSBC는 미국 주택시장에 뛰어 들었다가 107억 달러(약 10조 1,000억 원)를 회수 못할 위기에 놓였다.\n미국 보험사인 CAN 파이낸셜이 서브프라임 투자로 9,100만 달러의 손실을 입었다.\nAIG는 최악의 경우 50억 달러의 손실을 기록할 것으로 추정되었다.\n스탠더드 앤드 푸어스 (S&P)는 미국의 대출회사들이 성장세를 유지하기 위해 최근 수년간 신용도가 낮은 사람들에 대한 대출을 늘려왔다면서, 부동산 서브프라임 위기가 자동차 서브프라임 위기로 확산될 수 있다고 보고서를 발표했다.\n산은경제연구소, 삼성경제연구소 등 한국의 일부 경제관련단체에서는 미국의 서브프라임 모기지 부실이 미국 가계소비 위축에 따른 미국 경기의 급격한 침체로 이어질 경우, 한국내 금융시장 충격과 대미수출도 지장을 우려하고 있다. 미국은 세계 GDP의 20%를 차지하는 매우 큰 경제시장이다.\n2007년 8월 9일 프랑스 최대은행 BNP 파리바은행은 자사의 3개 자산유동화증권(ABS)펀드에 대한 자산가치 평가 및 환매를 일시 중단했다. 서브프라임 부실로 인한 신용경색이 그 이유이다. 상환을 중단한 3개 펀드는 BNP파리바 ABS유리보, 파베스트 다이나믹ABS, BNP파리바ABS에오니아 등이고, 그 규모는 27억 5천만 유로에 달한다.\n대응\n벤 버냉키 미국 연방준비제도이사회(FED) 의장이 서브프라임 모기지 부실에 따른 금융손실이 최대 1천억 달러(약 91조 7천억 원)로 추산된다고 미국 상원 은행위원회의 청문회에서 밝혔다. 그러나 미국 경제 전반에 주는 영향은 제한적일 것이라고 말했다.\n리먼브라더스 구제금융 거부함\n미국 연방준비제도이사회(FED)와 미 재무부가 리먼 브러더스에 대한 구제금융을 불가입장을 고수했다. 미국 정부의 이런 입장은 우선 국민 세금으로 개별 업체의 경영부실에 따른 손실을 막아주는 것은 좋지 않은 선례를 남겨 도덕적 해이를 확산시킬 우려가 있다는 점을 의식한 것으로 분석된다.\nAIG 구제금융\n미국 연방준비제도이사회(FED)는 2008년 9월 16일 AIG에 850억 달러의 구제금융을 제공키로 하였다. FED는 AIG의 무질서한 몰락은 이미 심각한 금융시장의 취약성을 더 심화시키고 자금조달 비용을 크게 높이는데다 가계의 자산을 감소시키고 경제의 활력을 더욱 약화시키는 결과를 가져올 수 있기 때문에 이런 결정을 내렸다고 밝혔다. 부시대통령도 FED의 조치에 지지한다면서 금융시장의 안정을 강조하며 대변인을 통해 밝혔다. 정부도 이번 AIG 구제로 납세자 부담은 없을 것으로 밝히며 '도덕적 해이'에 대한 비난에 미리 대응하는 모습을 보이고 있다. 그러나 AIG 구제는 리먼브러더스는 몰락하게 놔둔 것과 비교해 누구는 살리고 누구는 몰락하게 놔두는가에 관한 '대마불사'의 기준을 둘러싼 논란을 불러오고 다른 기업들도 정부에 손을 벌리게 하는 여지를 만들어 준 것으로 분석되고 있다. AIG는 정부의 지원을 받는 대가로 경영진 교체, 자산매각 등의 구조조정을 겪을 것으로 보인다.\n로이터 통신은 미 정부가 리먼을 구하는 것을 거부한 지 이틀 만에 AIG를 구제키로 함으로써 '대마불사'의 기준을 어떻게 정하는지에 관한 논란을 불러왔다고 전했다. 뉴욕대의 누리엘 루비니 교수는 로이터에 자동차나 항공사 등도 정부의 도움을 청할 것이라면서 \"이익은 사유화하고 손실은 사회화하는 시스템이 지속되고 있다\"고 말해 경영 잘못으로 어려움에 빠진 기업들을 정부가 납세자 부담으로 구제하는 것에 문제를 제기했다.\n비판\n미국 재무부는 TARP라는 특수 기금을 창설하여 금융 기관들에게 퍼부었으나 엉뚱한 회사에까지 돈을 퍼 주어서 도덕적 해이를 유발했다는 비판을 받았다. 그 대표적인 경우가 아메리칸 익스프레스(American Express)에 대한 구제금융과 에이비스(Avis)에 대한 구제금융이다..\n아메리칸 익스프레스 구제금융\n제2금융권의 거물이었던 아메리칸 익스프레스는 금융위기가 진행 중이던 때에 금융지주회사로의 전환을 신청하고 그에 필요한 자본금을 확충하기 위해서 수십억 달러 규모의 구제금융을 신청했다. 그 결과 구제금융은 '먼저 먹는 사람이 임자인' 눈먼 돈이 되었다는 비난이 쏟아졌다.\n에이비스 구제금융\n렌터카 업체인 에이비스는 금융기관들을 대상으로 하던 TARP에 구제금융을 신청했다. 에이비스의 논리는 재무부가 에이비스에게 구제금융을 지원해 주면 에이비스가 더 많은 렌터카를 구입해 둘 것이며, 그러면 미국 자동차업체가 살아날 수 있다는 억지 논리였다. 이 사례 역시 업계의 도덕적 해이를 잘 보여주는 예다.\n각주\n같이 보기\n세계금융위기\n모기지 론\n외부 링크\nThe US sub-prime crisis in graphics - BBC",
+        "lang": "ko",
+        "wiki_title": "서브프라임 모기지 사태",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Subprime mortgage crisis",
+        "url": "https://en.wikipedia.org/wiki/Subprime_mortgage_crisis",
+        "published": "2026-12-26",
+        "fetched_at": "2026-12-26",
+        "text": "The American subprime mortgage crisis was a multinational financial crisis that occurred between 2007 and 2010, contributing to the 2008 financial crisis. It led to a severe economic recession, with millions becoming unemployed and many businesses going bankrupt. The U.S. government intervened with a series of measures to stabilize the financial system, including the Troubled Asset Relief Program (TARP) and the American Recovery and Reinvestment Act of 2009 (ARRA).\nThe collapse of the 2000s United States housing bubble and high interest rates led to unprecedented numbers of borrowers missing mortgage repayments and becoming delinquent. This ultimately led to mass foreclosures and the devaluation of housing-related securities. The housing bubble preceding the crisis was financed with mortgage-backed securities (MBSes) and collateralized debt obligations (CDOs), which initially offered higher interest rates (i.e., better returns) than government securities, along with attractive risk ratings from rating agencies. Despite being highly rated, most of these financial instruments were made up of high-risk subprime mortgages.\nWhile elements of the crisis first became more visible during 2007, several major financial institutions collapsed in late 2008, with significant disruption in the flow of credit to businesses and consumers and the onset of a severe global recession. Most notably, Lehman Brothers, a major mortgage lender, filed for bankruptcy in September 2008. There were many causes of the crisis, with commentators assigning different levels of blame to financial institutions, regulators, credit agencies, government housing policies, and consumers, among others. Two proximate causes were the rise in subprime lending and the increase in housing speculation. Investors, even those with \"prime\", or low-risk, credit ratings, were much more likely to default than non-investors when prices fell. These changes were part of a broader trend of lowered lending standards and higher-risk mortgage products, which contributed to U.S. households becoming increasingly indebted.\nThe crisis had severe, long-lasting consequences for the U.S. and European economies. The U.S. entered a deep recession, with nearly 9 million jobs lost during 2008 and 2009, roughly 6% of the workforce. The number of jobs did not return to the December 2007 pre-crisis peak until May 2014. U.S. household net worth declined by nearly $13 trillion (20%) from its Q2 2007 pre-crisis peak, recovering by Q4 2012. U.S. housing prices fell nearly 30% on average and the U.S. stock market fell approximately 50% by early 2009, with stocks regaining their December 2007 level during September 2012. One estimate of lost output and income from the crisis comes to \"at least 40% of 2007 gross domestic product\". Europe also continued to struggle with its own economic crisis, with elevated unemployment and severe banking impairments estimated at €940 billion between 2008 and 2012. As of January 2018, U.S. bailout funds had been fully recovered by the government, when interest on the loans is taken into consideration. A total of $626 billion was invested, loaned, or granted due to various bailout measures, while $390 billion had been returned to the Treasury. The Treasury had earned another $323 billion in interest, resulting in a $109 billion profit as of January 2021.\nBackground and timeline of events\nThe immediate cause of the crisis was the bursting of the United States housing bubble which peaked in approximately 2006. An increase in loan incentives such as easy initial terms and a long-term trend of rising housing prices had encouraged borrowers to assume risky mortgages in the anticipation that they would be able to quickly refinance at easier terms. However, once interest rates began to rise and housing prices started to drop moderately in 2006–2007 in many parts of the U.S., borrowers were unable to refinance. Defaults and foreclosure activity increased dramatically as easy initial terms expired, home prices fell, and adjustable-rate mortgage (ARM) interest rates reset higher.\nAs housing prices fell, global investor demand for mortgage-related securities evaporated. This became apparent by July 2007, when investment bank Bear Stearns announced that two of its hedge funds had imploded. These funds had invested in securities that derived their value from mortgages. When the value of these securities dropped, lenders demanded that these hedge funds provide additional collateral. This created a cascade of selling in these securities, which lowered their value further. Economist Mark Zandi wrote that this 2007 event was \"arguably the proximate catalyst\" for the financial market disruption that followed.\nSeveral other factors set the stage for the rise and fall of housing prices, and related securities widely held by financial firms. In the years leading up to the crisis, the U.S. received large amounts of foreign money from fast-growing economies in Asia and oil-producing/exporting countries. This inflow of funds combined with low U.S. interest rates from 2002 to 2004 contributed to easy credit conditions, which fueled both housing and credit bubbles. Loans of various types (e.g., mortgage, credit card, and auto) were easy to obtain and consumers assumed an unprecedented debt load.\nAs part of the housing and credit booms, the number of financial agreements called mortgage-backed securities (MBS), which derive their value from mortgage payments and housing prices, greatly increased. Such financial innovation enabled institutions and investors worldwide to invest in the U.S. housing market. As housing prices declined, major global financial institutions that had borrowed and invested heavily in MBS reported significant losses. Defaults and losses on other loan types also increased significantly as the crisis expanded from the housing market to other parts of the economy. Total losses were estimated in the trillions of U.S. dollars globally.\nWhile the housing and credit bubbles were growing, a series of factors caused the financial system to become increasingly fragile. Policymakers did not recognize the increasingly important role played by financial institutions such as investment banks and hedge funds, also known as the shadow banking system. These entities were not subject to the same regulations as depository banking.",
+        "lang": "en",
+        "wiki_title": "Subprime mortgage crisis",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Foreclosure auction.jpeg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Foreclosure_auction.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Foreclosure_auction.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Foreclosure_auction.jpeg",
+        "width": 1600,
+        "height": 1200,
+        "license": "CC BY 2.0",
+        "artist": "Casey Serin",
+        "caption": "Foreclosure auction 2007",
+        "id": "P1"
+      },
+      {
+        "file": "File:Foreclosure copper pipes cut out.jpeg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Foreclosure_copper_pipes_cut_out.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Foreclosure_copper_pipes_cut_out.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Foreclosure_copper_pipes_cut_out.jpeg",
+        "width": 1600,
+        "height": 1200,
+        "license": "CC BY 2.0",
+        "artist": "Matthew N. Stroller",
+        "caption": "Foreclosure. Sign telling people that they have taken the copper pipes out, trying to prevent theft.",
+        "id": "P2"
+      },
+      {
+        "file": "File:Icesave.jpeg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Icesave.jpeg/1920px-Icesave.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Icesave.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Icesave.jpeg",
+        "width": 3000,
+        "height": 2000,
+        "license": "CC BY 2.0",
+        "artist": "artyvee",
+        "caption": "Adaptation of Icesave Logo (Icesave is an Icelandic bank) after Icesave went bankrupt and the Dutch Government promised to help Dutch savers.",
+        "id": "P3"
+      },
+      {
+        "file": "File:Protest Credit Crisis.jpeg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Protest_Credit_Crisis.jpeg/1920px-Protest_Credit_Crisis.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Protest_Credit_Crisis.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Protest_Credit_Crisis.jpeg",
+        "width": 2588,
+        "height": 3888,
+        "license": "CC BY 2.0",
+        "artist": "Binary Ape",
+        "caption": "Protest during the financial crisis, Manchester UK.",
+        "id": "P4"
+      },
+      {
+        "file": "File:Sign of the Times-Foreclosure.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Sign_of_the_Times-Foreclosure.jpg/1920px-Sign_of_the_Times-Foreclosure.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Sign_of_the_Times-Foreclosure.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Sign_of_the_Times-Foreclosure.jpg",
+        "width": 3456,
+        "height": 2592,
+        "license": "CC BY 2.0",
+        "artist": "respres",
+        "caption": "Sign of the times - Foreclosure",
+        "id": "P5"
+      },
+      {
+        "file": "File:FDIC Bank Profits - Q1 Profile.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/FDIC_Bank_Profits_-_Q1_Profile.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/FDIC_Bank_Profits_-_Q1_Profile.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:FDIC_Bank_Profits_-_Q1_Profile.png",
+        "width": 960,
+        "height": 720,
+        "license": "Public domain",
+        "artist": "FDIC",
+        "caption": "U.S. FDIC banking profits - Q1 2008 This data is from a quarterly report from the U.S. Federal Depository Insurance Corporation (FDIC), which discusses bank fin",
+        "id": "P6"
+      },
+      {
+        "file": "File:CDO - FCIC and IMF Diagram.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/CDO_-_FCIC_and_IMF_Diagram.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/CDO_-_FCIC_and_IMF_Diagram.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:CDO_-_FCIC_and_IMF_Diagram.png",
+        "width": 960,
+        "height": 720,
+        "license": "Public domain",
+        "artist": "Farcaster at en.wikipedia",
+        "caption": "IMF and FCIC Diagram of MBS and CDO This diagram is from a 2008 IMF report and was included at the Financial Crisis Inquiry Commission website. Reference: IMF a",
+        "id": "P7"
+      },
+      {
+        "file": "File:Synthetic CDO Diagram - FCIC.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Synthetic_CDO_Diagram_-_FCIC.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Synthetic_CDO_Diagram_-_FCIC.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Synthetic_CDO_Diagram_-_FCIC.png",
+        "width": 960,
+        "height": 720,
+        "license": "Public domain",
+        "artist": "Financial Crisis Inquiry Commission",
+        "caption": "Synthetic CDO Diagram Summary This is a diagram of an illustrative synthetic CDO, from page 144 of the FCIC Report. The explanation below was written by a Wikip",
+        "id": "P8"
+      },
+      {
+        "file": "File:2007 Events montage 16-grid version.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/2007_Events_montage_16-grid_version.jpg/1920px-2007_Events_montage_16-grid_version.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/2007_Events_montage_16-grid_version.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:2007_Events_montage_16-grid_version.jpg",
+        "width": 4096,
+        "height": 3698,
+        "license": "CC BY 4.0",
+        "artist": "From a variety of images credited above.",
+        "caption": "16 major events of 2007. From top to bottom, left to right: Assassination of Benazir Bhutto Bronze Night Google Street View Virginia Tech shooting 2007–2008 Ken",
+        "id": "P9"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-26T06:00:52Z"
+  }
+}

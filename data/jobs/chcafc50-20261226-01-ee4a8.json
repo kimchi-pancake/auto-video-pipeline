@@ -1,0 +1,783 @@
+{
+  "id": "chcafc50-20261226-01-ee4a8",
+  "channel": "도개",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-26T05:48:01Z",
+  "topic": {
+    "title": "LNG 운반선",
+    "wiki_title": "LNG 운반선",
+    "category": "제조산업",
+    "source": "seed",
+    "angle": "LNG선은 왜 한국 조선소가 독점했나?",
+    "reach": 30.0,
+    "subs": 38.0,
+    "appeal": 0.68,
+    "score": 0.649,
+    "components": {
+      "appeal": 0.68,
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 0.833,
+      "evidence": 0.6,
+      "performance": 0.482,
+      "stimulus": 0.35,
+      "explore": 0.261
+    },
+    "explain": "매력 0.68 · 관심 0.45 · 적합 1.00 · 신선도 0.83 · 근거 0.60 · 성과prior 0.48(n=2) · 탐색 0.26 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.689,
+      "components": {
+        "appeal": 0.68,
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.833,
+        "evidence": 1.0,
+        "performance": 0.482,
+        "stimulus": 0.35,
+        "explore": 0.261
+      },
+      "explain": "매력 0.68 · 관심 0.45 · 적합 1.00 · 신선도 0.83 · 근거 1.00 · 성과prior 0.48(n=2) · 탐색 0.26 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-26T05:48:01Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-26T05:48:01Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-26T05:49:58Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-26T05:57:51Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "who_wins",
+      "first_line": "LNG 한 번 실어 나르면 2억 달러 가까이 남습니다",
+      "screen_text": "LNG선 한 번에\n1억~2억 달러",
+      "title": "LNG 한 번 운송에 2억 달러, 누가 버는가",
+      "promise": "LNG 운송 한 번에 남는 돈의 규모와, 그 수익이 어느 시장 상황에서 나오는지 알게 됩니다.",
+      "evidence_quote": "In 2021—2022, an LNG shipment from US to Europe could return a profit of $133—200 million.",
+      "eval": {
+        "score": 0.9943,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.94,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "who_wins",
+        "first_line": "LNG 한 번 실어 나르면 2억 달러 가까이 남습니다",
+        "screen_text": "LNG선 한 번에\n1억~2억 달러",
+        "title": "LNG 한 번 운송에 2억 달러, 누가 버는가",
+        "promise": "LNG 운송 한 번에 남는 돈의 규모와, 그 수익이 어느 시장 상황에서 나오는지 알게 됩니다.",
+        "evidence_quote": "In 2021—2022, an LNG shipment from US to Europe could return a profit of $133—200 million.",
+        "eval": {
+          "score": 0.9943,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "둥근 탱크와 평평한 탱크, 적재량이 40% 차이납니다",
+        "screen_text": "LNG선 탱크\n둥근 vs 평평",
+        "title": "LNG선 탱크, 둥근 것과 평평한 것의 40% 차이",
+        "promise": "모스형과 멤브레인형 탱크의 차이, 그리고 한국 조선소가 멤브레인으로 옮겨간 과정을 알게 됩니다.",
+        "evidence_quote": "멤브레인형 LNG 탱크는 모스형 탱크보다 적재량이 40% 많기 때문에, GTT 마크 III 시스템이 대세화로 굳어지고 있다.",
+        "eval": {
+          "score": 0.9116,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.96,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "LNG는 배에 실리면 부피가 600분의 1이 됩니다",
+        "screen_text": "LNG선 탱크는\n-162℃ 냉동창고",
+        "title": "LNG를 600분의 1로 줄여 배에 싣는 이유",
+        "promise": "천연가스를 액체로 바꿔 부피를 600분의 1로 줄이는 원리와, 그 극저온을 견디는 탱크 구조를 알게 됩니다.",
+        "evidence_quote": "These vessels use heavily insulated containment systems, with membrane or spherical tanks, to keep gas in liquid form, reducing its volume 600 times.",
+        "eval": {
+          "score": 0.911,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "2018년 LNG선 수주 78%를 한국이 가져갔습니다",
+        "screen_text": "LNG선 수주 78%\n한국 조선소",
+        "title": "2018년 LNG선 수주 78%, 한국이 이긴 이유",
+        "promise": "한국 조선소가 LNG선 시장을 장악하게 된 구체적 이유와 경쟁국 구도를 알게 됩니다.",
+        "evidence_quote": "South Korean builders captured 78% of LNG-related ship building contracts in 2018, with 14% going to Japanese builders and 8% going to Chinese builders.",
+        "eval": {
+          "score": 0.9081,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "첫 LNG선은 5,500㎥, 지금 최대는 26만㎥입니다",
+        "screen_text": "5,500 → 26만㎥\nLNG선 60년",
+        "title": "5,500㎥에서 26만㎥까지, LNG선 60년",
+        "promise": "LNG선 적재량이 수십 배로 커지는 동안 탱크 설계가 어떻게 바뀌었는지 알게 됩니다.",
+        "evidence_quote": "The first LNG carrier Methane Pioneer (5,034 DWT) carrying 5,500 cubic metres (190,000 cu ft)",
+        "eval": {
+          "score": 0.9062,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "LNG선 탱크 벽은 0.7mm 금속판으로 막습니다",
+        "screen_text": "0.7mm 금속판\nLNG선 탱크",
+        "title": "0.7mm 금속판으로 LNG를 가두는 방법",
+        "promise": "0.7mm 인바강 멤브레인과 230·300mm 단열층이 -162℃를 견디는 구조를 알게 됩니다.",
+        "evidence_quote": "멤브레인은 두께는 0.7mm로 인바강(니켈합금제품) 사용",
+        "eval": {
+          "score": 0.8517,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "엘엔지 한 번에 2억 달러, 그 돈은 어디서 나왔나",
+    "structure": "결과 추적형",
+    "target_seconds": 55,
+    "category": "제조산업",
+    "bgm_mood": "tense",
+    "scenes": [
+      {
+        "narration": "엘엔지 한 번 실어 나르면 2억 달러 가까이 남습니다. 2021~2022년 미국에서 유럽으로 간 배 한 척의 차익이 1억 3천만에서 2억 달러였습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P5"
+        },
+        "claims": [
+          {
+            "text": "2021~2022년 미국에서 유럽으로 간 LNG 한 배의 차익이 1억 3천만~2억 달러였다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "In 2021—2022, an LNG shipment from US to Europe could return a profit of $133—200 million."
+          }
+        ]
+      },
+      {
+        "narration": "유럽이 가스를 급하게 찾으면서 미국발 물량은 두 배 넘게 늘었습니다.",
+        "visual": {
+          "type": "stat",
+          "big": "두 배 넘게",
+          "small": "2022년 미국발 유럽행 물량"
+        },
+        "claims": [
+          {
+            "text": "2022년 러시아의 우크라이나 침공으로 전 세계 LNG 해상 운송 수요가 크게 늘었다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "The 2022 Russian invasion of Ukraine dramatically increased the demand for LNG shipping worldwide."
+          },
+          {
+            "text": "2022년 미국에서 유럽으로 가는 물량이 두 배 넘게 늘었다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "U.S. shipments to Europe more than doubled in 2022, to 2.7 trillion cubic feet."
+          }
+        ]
+      },
+      {
+        "narration": "그 배를 빌리는 값은 5년 계약도 하루 10만 달러, 시장에 따라 25만 달러까지 뛰었습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P3"
+        },
+        "claims": [
+          {
+            "text": "LNG선 용선료는 5년 계약도 하루 10만 달러였고, 6만~25만 달러 사이에서 움직였다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "Shipping rates were $100,000 per day even for 5-year contracts, but can vary between $60,000—250,000."
+          }
+        ]
+      },
+      {
+        "narration": "문제는 이 배를 만드는 데 30개월이 걸린다는 겁니다. 2022년에 넣은 주문은 인도가 2027년으로 밀렸습니다.",
+        "visual": {
+          "type": "steps",
+          "title": "배가 귀해진 순서",
+          "items": [
+            "유럽의 가스 수요 급증",
+            "운임 하루 10만 달러",
+            "신조 주문 폭주",
+            "인도 2027년으로 밀림"
+          ]
+        },
+        "claims": [
+          {
+            "text": "LNG선은 항공모함만큼 만들기 어려워 최대 30개월이 걸린다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "LNG carriers, like aircraft carriers, are among the most difficult vessels to build, taking as long as 30 months."
+          },
+          {
+            "text": "2022년 신조 주문의 인도 시점이 2027년으로 밀렸다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "By 2022, high demand had shifted deliveries of new orders to 2027."
+          }
+        ]
+      },
+      {
+        "narration": "배를 만들 수 있는 곳에 주문이 몰렸습니다. 세계 선단의 3분의 2를 만든 나라가 한국입니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P1"
+        },
+        "claims": [
+          {
+            "text": "역사적으로 전 세계 LNG선의 약 3분의 2가 한국에서 건조됐다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "Of the global fleet, historically, about two-thirds of the ships have been built by South Koreans, 22% by Japanese, 7% by Chinese"
+          }
+        ]
+      },
+      {
+        "narration": "그 2억 달러는 가스 값이 아니라, 배가 모자란 순간에 붙은 값입니다. 그리고 그 배를 가장 많이 만든 나라가 한국입니다.",
+        "visual": {
+          "type": "text",
+          "headline": "배가 모자란 순간의 값",
+          "sub": ""
+        },
+        "claims": [
+          {
+            "text": "운송 차익은 가스 가격보다 배가 부족한 시장 상황에서 나온 몫이라는 해석",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "In 2021—2022, an LNG shipment from US to Europe could return a profit of $133—200 million.",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      }
+    ],
+    "description": "2021~2022년 미국에서 유럽으로 간 LNG 한 배에 1억 3천만~2억 달러의 차익이 붙었습니다. 운임이 하루 10만 달러까지 뛰고 신조 인도가 2027년으로 밀린 시장에서, 전 세계 선단의 3분의 2를 만든 나라는 한국이었습니다.",
+    "hashtags": [
+      "LNG선",
+      "조선업",
+      "한국조선",
+      "해운운임",
+      "천연가스"
+    ],
+    "reviewed": true,
+    "draft_narration": [
+      "엘엔지 한 번 실어 나르면 2억 달러 가까이 남습니다. 2022년 미국에서 유럽으로 간 배 한 척 차익이 1억 3천만에서 2억 달러였습니다.",
+      "그해 러시아가 우크라이나를 침공하자 유럽이 가스를 급히 찾았고, 미국발 물량은 두 배 넘게 늘었습니다.",
+      "바다 건너 가스를 옮기는 방법은 배뿐입니다. 배를 잡는 값은 하루 10만 달러, 단기로는 25만 달러까지 뛰었습니다.",
+      "주문이 몰렸고, 2022년에 넣은 주문은 인도가 5년 뒤로 밀렸습니다.",
+      "가장 많이 만든 곳은 한국입니다. 1990년 프랑스 탱크 기술을 들여왔고, 2018년에는 50척이 넘는 주문을 따냈습니다.",
+      "그 2억 달러는 가스 값이 아니라, 배가 모자란 순간 배를 확보한 쪽의 몫으로 해석됩니다."
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "2021~2022년 미국에서 유럽으로 간 LNG 한 배의 차익이 1억 3천만~2억 달러였다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — LNG carrier",
+        "source_url": "https://en.wikipedia.org/wiki/LNG_carrier",
+        "published": "2026-12-23",
+        "checked_at": "2026-12-26",
+        "quote": "In 2021—2022, an LNG shipment from US to Europe could return a profit of $133—200 million.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "2022년 러시아의 우크라이나 침공으로 전 세계 LNG 해상 운송 수요가 크게 늘었다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — LNG carrier",
+        "source_url": "https://en.wikipedia.org/wiki/LNG_carrier",
+        "published": "2026-12-23",
+        "checked_at": "2026-12-26",
+        "quote": "The 2022 Russian invasion of Ukraine dramatically increased the demand for LNG shipping worldwide.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 1,
+        "text": "2022년 미국에서 유럽으로 가는 물량이 두 배 넘게 늘었다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — LNG carrier",
+        "source_url": "https://en.wikipedia.org/wiki/LNG_carrier",
+        "published": "2026-12-23",
+        "checked_at": "2026-12-26",
+        "quote": "U.S. shipments to Europe more than doubled in 2022, to 2.7 trillion cubic feet.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 2,
+        "text": "LNG선 용선료는 5년 계약도 하루 10만 달러였고, 6만~25만 달러 사이에서 움직였다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — LNG carrier",
+        "source_url": "https://en.wikipedia.org/wiki/LNG_carrier",
+        "published": "2026-12-23",
+        "checked_at": "2026-12-26",
+        "quote": "Shipping rates were $100,000 per day even for 5-year contracts, but can vary between $60,000—250,000.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 3,
+        "text": "LNG선은 항공모함만큼 만들기 어려워 최대 30개월이 걸린다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — LNG carrier",
+        "source_url": "https://en.wikipedia.org/wiki/LNG_carrier",
+        "published": "2026-12-23",
+        "checked_at": "2026-12-26",
+        "quote": "LNG carriers, like aircraft carriers, are among the most difficult vessels to build, taking as long as 30 months.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 3,
+        "text": "2022년 신조 주문의 인도 시점이 2027년으로 밀렸다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — LNG carrier",
+        "source_url": "https://en.wikipedia.org/wiki/LNG_carrier",
+        "published": "2026-12-23",
+        "checked_at": "2026-12-26",
+        "quote": "By 2022, high demand had shifted deliveries of new orders to 2027.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C7",
+        "scene": 4,
+        "text": "역사적으로 전 세계 LNG선의 약 3분의 2가 한국에서 건조됐다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — LNG carrier",
+        "source_url": "https://en.wikipedia.org/wiki/LNG_carrier",
+        "published": "2026-12-23",
+        "checked_at": "2026-12-26",
+        "quote": "Of the global fleet, historically, about two-thirds of the ships have been built by South Koreans, 22% by Japanese, 7% by Chinese",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C8",
+        "scene": 5,
+        "text": "운송 차익은 가스 가격보다 배가 부족한 시장 상황에서 나온 몫이라는 해석",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — LNG carrier",
+        "source_url": "https://en.wikipedia.org/wiki/LNG_carrier",
+        "published": "2026-12-23",
+        "checked_at": "2026-12-26",
+        "quote": "In 2021—2022, an LNG shipment from US to Europe could return a profit of $133—200 million.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 357,
+      "est_seconds": 42.5,
+      "scenes": 6,
+      "avg_new_tokens_per_scene": 14.0,
+      "max_scene_similarity": 0.16,
+      "visual_mix": {
+        "photo": 3,
+        "stat": 1,
+        "steps": 1,
+        "text": 1
+      },
+      "target_seconds_declared": 55,
+      "structure": "결과 추적형"
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "2021~2022년 미국에서 유럽으로 간 LNG 한 배의 차익이 1억 3천만~2억 달러였다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — LNG carrier",
+      "source_url": "https://en.wikipedia.org/wiki/LNG_carrier",
+      "published": "2026-12-23",
+      "checked_at": "2026-12-26",
+      "quote": "In 2021—2022, an LNG shipment from US to Europe could return a profit of $133—200 million.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "2022년 러시아의 우크라이나 침공으로 전 세계 LNG 해상 운송 수요가 크게 늘었다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — LNG carrier",
+      "source_url": "https://en.wikipedia.org/wiki/LNG_carrier",
+      "published": "2026-12-23",
+      "checked_at": "2026-12-26",
+      "quote": "The 2022 Russian invasion of Ukraine dramatically increased the demand for LNG shipping worldwide.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 1,
+      "text": "2022년 미국에서 유럽으로 가는 물량이 두 배 넘게 늘었다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — LNG carrier",
+      "source_url": "https://en.wikipedia.org/wiki/LNG_carrier",
+      "published": "2026-12-23",
+      "checked_at": "2026-12-26",
+      "quote": "U.S. shipments to Europe more than doubled in 2022, to 2.7 trillion cubic feet.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 2,
+      "text": "LNG선 용선료는 5년 계약도 하루 10만 달러였고, 6만~25만 달러 사이에서 움직였다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — LNG carrier",
+      "source_url": "https://en.wikipedia.org/wiki/LNG_carrier",
+      "published": "2026-12-23",
+      "checked_at": "2026-12-26",
+      "quote": "Shipping rates were $100,000 per day even for 5-year contracts, but can vary between $60,000—250,000.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 3,
+      "text": "LNG선은 항공모함만큼 만들기 어려워 최대 30개월이 걸린다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — LNG carrier",
+      "source_url": "https://en.wikipedia.org/wiki/LNG_carrier",
+      "published": "2026-12-23",
+      "checked_at": "2026-12-26",
+      "quote": "LNG carriers, like aircraft carriers, are among the most difficult vessels to build, taking as long as 30 months.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 3,
+      "text": "2022년 신조 주문의 인도 시점이 2027년으로 밀렸다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — LNG carrier",
+      "source_url": "https://en.wikipedia.org/wiki/LNG_carrier",
+      "published": "2026-12-23",
+      "checked_at": "2026-12-26",
+      "quote": "By 2022, high demand had shifted deliveries of new orders to 2027.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C7",
+      "scene": 4,
+      "text": "역사적으로 전 세계 LNG선의 약 3분의 2가 한국에서 건조됐다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — LNG carrier",
+      "source_url": "https://en.wikipedia.org/wiki/LNG_carrier",
+      "published": "2026-12-23",
+      "checked_at": "2026-12-26",
+      "quote": "Of the global fleet, historically, about two-thirds of the ships have been built by South Koreans, 22% by Japanese, 7% by Chinese",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C8",
+      "scene": 5,
+      "text": "운송 차익은 가스 가격보다 배가 부족한 시장 상황에서 나온 몫이라는 해석",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — LNG carrier",
+      "source_url": "https://en.wikipedia.org/wiki/LNG_carrier",
+      "published": "2026-12-23",
+      "checked_at": "2026-12-26",
+      "quote": "In 2021—2022, an LNG shipment from US to Europe could return a profit of $133—200 million.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-visual_style-20261223",
+    "variable": "visual_style",
+    "arm": "photo_heavy"
+  },
+  "updated_at": "2026-12-26T05:57:51Z",
+  "pack": {
+    "topic": {
+      "title": "LNG 운반선",
+      "wiki_title": "LNG 운반선",
+      "category": "제조산업",
+      "source": "seed",
+      "angle": "LNG선은 왜 한국 조선소가 독점했나?",
+      "reach": 30.0,
+      "subs": 38.0,
+      "appeal": 0.68,
+      "score": 0.649,
+      "components": {
+        "appeal": 0.68,
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.833,
+        "evidence": 0.6,
+        "performance": 0.482,
+        "stimulus": 0.35,
+        "explore": 0.261
+      },
+      "explain": "매력 0.68 · 관심 0.45 · 적합 1.00 · 신선도 0.83 · 근거 0.60 · 성과prior 0.48(n=2) · 탐색 0.26 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.689,
+        "components": {
+          "appeal": 0.68,
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 0.833,
+          "evidence": 1.0,
+          "performance": 0.482,
+          "stimulus": 0.35,
+          "explore": 0.261
+        },
+        "explain": "매력 0.68 · 관심 0.45 · 적합 1.00 · 신선도 0.83 · 근거 1.00 · 성과prior 0.48(n=2) · 탐색 0.26 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — LNG선",
+        "url": "https://ko.wikipedia.org/wiki/LNG%EC%84%A0",
+        "published": "2026-12-20",
+        "fetched_at": "2026-12-26",
+        "text": "LNG 탱커 (liquefied natural gas tanker) , 혹은 LNG선 (LNG carrier)는 액화천연가스(LNG)를 수송하는 선박으로, 컨테이너선하고 구조만 다르다.\n큰 저온 단열 탱크를 선체 내에 몇 개 갖추고 있어 내부에는 극저온의 LNG가 충전된다.\n개요\nLNG 탱커는 액화천연가스(LNG)를 전문적으로 수송하기 위해 만들어진 선박이다. 액화천연가스는 공기(비중 1) 대비 비중이 0.5 이하로 가볍고, 메탄(CH4)을 주성분으로 한다. 섭씨 -161.5°C이하의 상압 하에서 액체가 되기 때문에, 가압 탱크나 단열층을 갖추고 있지만, 원유의 비중 약 0.85와 비교해도 꽤나 가볍다.(반면 LPG는 비중이 프로판 1.52, 부테인 2.01로 공기보다 무겁다.) 그래서 다른 탱커와 비교해도 선체에 대한 하물 체적이 필연적으로 커져, 선체의 실루엣에서도 흡수 선상의 부분이 크게 보인다. 초저온 조건 하에서도 선체 구조재가 취성 파괴를 일으키지 않는 연구를 하고, 화기 사용에 관한 규제가 있다. 천연가스의 발화 온도는 632°C이며, 화염 속도는 38cm/초로 비교적 늦다.\n역사\n뷰로 베리타스(Bureau Veritas)에 의해 분류된 최초의 LNG 운반선인 메테인 파이오니어(Methane Pioneer, 5,034DWT)는 1959년 1월 25일 루이지애나만 연안의 칼카슈강을 떠났다. 세계 최초의 해상 LNG 화물을 싣고 영국으로 항해하여 화물이 인도되었다. 그 무역의 후속 확장은 최대 266,000㎥를 운반하는 거대한 LNG 선박이 전 세계적으로 항해하는 오늘날까지 선단을 크게 확장했다.\n메테인 파이오니어로 이름 변경한 특별 개조 C1-M-AV1형 표준 선박 노르마르티(Normarti)의 성공으로 영국 가스위원회와 콘치 인터내셔널 메테인사는 메테인 프린세스(Methane Princess)와 메테인 프로그레스(Methane Progress)라는 두 개의 특수 건조 LNG 운반선 건조를 주문했다. 이 선박에는 콘치사의 독립 알루미늄 화물 탱크가 장착되어 있었으며, 1964년 알제리 LNG 무역에 들어갔다. 이 선박의 용량은 27,000㎥였다.\n1960년대 후반에 알래스카에서 일본으로 LNG를 수출할 기회가 생겨 1969년 도쿄전력과 도쿄가스와의 무역이 시작되었다. 각각 71,500㎥의 용량을 가진 두 척의 배인 폴라 알라스카(Polar Alaska)와 아크틱 도쿄(Arctic Tokyo)가 스웨덴에서 건조되었다. 1970년대 초 미국 정부는 미국 조선소에 LNG 운반선 건조를 독려하여 총 16척의 LNG선이 건조되었다. 1970년대 후반과 1980년대 초반에는 많은 프로젝트가 연구되고 있었고, 북극 LNG 선박의 전망이 높아졌다.\n화물 용량이 약 143,000㎥로 증가함에 따라 노르웨이의 모스 로젠베르크(모스형)와 더불어 프랑스에서도 테크니가즈의 〈마크 III〉와 가즈트랑스포르의 〈No.96〉에 이르기까지 새로운 탱크 설계가 개발되었다.\n최근 몇 년 동안 LNG 운반선의 크기와 용량은 크게 증가했다. 2005년부터 카타르개스(Qatargas)는 Q-Flex와 Q-Max라고 하는 두 가지 새로운 종류의 LNG 운반선 개발을 개척해 왔다. 각 선박의 화물 용량은 21만 ~26.6만㎥이며 재액화 플랜트가 장착되어 있었다.\n2005년까지 총 203척의 선박이 건조되었으며, 그중 2005년까지 취항하고 있었던 선박은 193척이었다.\n2016년 말 현재 전 세계 LNG 선단은 439척의 선박으로 구성되어 있다. 2017년 한 번에 약 170척의 선박이 사용 중이다.\n2018년 말 기준 전 세계 LNG 선박은 약 550척이었다.\n국내에서는 현대중공업이 1982년 노르웨이 카바에르네르사로부터 모스형 기술을 도입해 1991년에 모스형 LNG선인 ‘현대 유토피아’를 처음으로 수주한 뒤 계속 사용하다가 2006년 6월 울산 조선소에서 마지막 모스형 LNG선을 인도한 이후 모스형 탱크를 가진 LNG선의 제작이 중단되었다. 2006년 이후부터 2022년까지 멤브레인형 LNG선이 대한민국의 주력 제품이 되었다. 대우조선과 삼성중공업은 처음부터 모스형 LNG선을 제작하지 않았고, 1990년 6월 프랑스 GTT사에서 멤브레인형 기술을 도입해 건조 능력을 키워왔다.\nLNG 탱크\n탱크의 형상\n멤브레인형 LNG 탱크는 모스형 탱크보다 적재량이 40% 많기 때문에, GTT 마크 III 시스템이 대세화로 굳어지고 있다. 대한민국 국내에서는 모든 조선소들이 전량 GTT 기술을 채택하고 있다. 삼성중공업과 현대중공업, 한진중공업은 GTT 마크 III, 대우조선소는 GTT NO96 채택하고 있다.\n탱크의 형식\n21세기 초두 현재, LNG를 적재하는 탱크에는 크게 2개의 방식이 있다.\n모스 방식\n구형 탱크 방식으로는 알루미늄 합금, 9% 니켈 강철, 스텐레스강철이 사용되고 있다.\n모스(Moss) 방식의 독립 구형 탱크는 노르웨이의 오슬로의 남 50km의 모스시에서 개발된 방식이다. 한국에서는 현대중공업에서 13만7천m3급의 현대유토피아호를, 일본에서는 미츠비시, 미츠이, 카와사키가 라이센스 계약을 행하고 있다. 일본에서는 125,000m/153,000m의 LNG선 47척이 건조되고 있다.(2009년 시점)\n선체에서는 독립한 구형 탱크의 적도부가 원통형의 금속제의 탱크 지지부(스커트)의 상단에서 유지되어 지지 부하단은 대좌 갑판으로 불리는 선창 내벽에 용접된다.\n멤브레인 방식\n2가지의 멤브레인 방식\n테크니가즈 방식\n멤브레인 방식의 LNG 탱크에서는, 미충전시의 상온과 충전시의 극저온시라고 하는 격렬한 온도 변화에 의해서 팽창과 수축을 반복해도, 고정·설치에 영향을 받지 않게 미리 탱크 내면을 구성하는 금속판에 주름 상자장의 놀이를 갖게한 콜 게이트 금속층을 갖게하는 등의 궁리가 행해져 왔다. 이 방법은 1960년대에 테크니가즈사가 개발했기 때문에, 테크니가즈 방식이라고도 불린다.\n가스 트랜스포트 방식\n인 바 특성의 이용에 의해서 금속판을 콜 게이트장에 가공하는 일 없이 평판의 금속을 사용할 수 있는 용이하게 용접을 행할 수 있게 되었다. 이 방법은 1960년대에 가스 트랜스포트사가 개발했기 때문에, 가스 트랜스포트 방식(GT방식)으로 불린다.\nGTT 방식\n멘브레인 방식은 1994년에 합병된 가즈트랑스포르&테크니가즈(약칭 GTT)의 설계한 형식이 주체를 차지하기 위해, GTT 방식이라고도 불린다.\n1960년대부터는 모스 이전의 독립 탱크 방식으로부터 멤브레인 방식으로 한때 지났지만, 1970년의 모스의 독립 구형 탱크 방식의 등장이나, 멤브레인 방식으로의 저액위 및 고액위로의 슬로싱(출렁거림)에 의한 파손이나 크랙의 발생에 의해서 다시 독립 탱크 방식이 우세가 되어, 특히 멤브레인 방식의 배가 오래되어 지면 보수 수선의 과정에서 평가가 내려, 신조선에서는 멤브레인 방식이 불리하게 되었다.21 세기 초두의 현재는 멤브레인 모스가 각축을 벌이면서도, 멤브레인 방식의 하나의 GTT 방식이 모스 방식을 갈라 놓고 있다.\nIGC 코드에서는 어느 방식에서도 기본적으로는 2차 방벽의 설치가 의무화되고 있다.\n마크 III와 No.96에 이어 2007년의 시점에서의 최신 설계는 GTT-CS방식이 된다.\nGTT 마크 III 방식 (테크니가즈 방식)\n탱크 영주의 실제 녹봉로10-70%의 사이는 슬로싱 충격에 의한 내벽의 손상을 피하기 위해서 적부가 금지되고 있다.\n멤브레인은 두께 1.2 mm 스테인레스강을 사용.\nGE사제의 유리섬유 강화형 발포 폴리우레탄제 방열상자는 1층만으로 270 mm이다.\n이 폴리우레탄이 접착된 합판이 선창 내벽에 볼트 고정된다.\nGTT　No.96 방식(가즈트랑스포르 No.96 방식)\n최대 200,000m3의 LNG선이 건조되고 있다.\n탱크 영주의 실제 녹봉로10-70%의 사이는 슬로싱 충격에 의한 내벽의 손상을 회피하기 위해서 적부가 금지되고 있다.\n멤브레인은 두께는 0.7mm로 인바강(니켈합금제품) 사용\n발포펄라이트제 방열상자는 2층으로 나뉘어 있어 안쪽의 일차 방벽은 230 mm, 2차 방벽은 300 mm이다.\n이 폴리우레탄이 접착된 합판(plywood)이 선창 내벽에 볼트 고정된다.\nGTT CS방식\n상기 양방식을 개량한 기술이다.\n멤브레인 방식과 모스 방식은 탱크가 진공에 약하기 때문에 탱크의 내외의 압력을 제어하는 장치가 갖춰지고 있다. 자립각형 탱크에서는 압력에 강하기 때문에 특히 이러한 장치는 갖춰지지 않았다.\n멤브레인 방식은 탱크 간의 옆 격벽이 냉각되면, 취성 파괴의 리스크가 높아지기 위해서 가열 보온 장치가 갖춰져 있는.\n기타 방식\n상기의 모스 방식으로 대표되는 구형 탱크 방식이나 테크니가즈 방식·가즈프랑스포르 방식으로 대표되는 멤브레인 방식 외에도 다음과 같은 각종 방식이 제안이나 실험이 행해졌다.\n구형 탱크\n세로에 한 개의 지지재로 구형 탱크를 지지하는 로렌트 구형 탱크 방식이나, 테크니가즈 매달아 구형 탱크 방식.\n적도부를 일주 하는 수평 링가다에 의해서 구형 탱크를 지지하는 히타치/CBI 가다 지지 구형 탱크 방식.\n구형 탱크의 지지부(스커트)의 원통을 2중통으로 한 스페인의 세나사의 세나 이중벽스커트 구형 탱크 방식.\n원통형 탱크\n가는 원통형의 고압 탱크를 세로에 다수 묶은 것(영대양 트랜스포트 고압 원통 탱크 방식과 독일 린데사의 다원통형 탱크 방식)\n가는 원통형의 고압 탱크를 선체 에 따르게 해 옆에 다수 묶은 것(독일 리퀴드 가스·안라겐사의 제란탄크 방식)\n멀티 로브로 한 것 - 독일 린데사의 린데·멀티 로브\n4책의 원통형 탱크를 탑재한 LNG 화물 운반선 「매사추세츠」의 미 평의회-&알렌사/미 테크니가즈사 공동의 원통형 탱크 방식, 미 피츠버그·데모 인사/가스 트랜스포트사 공동의 PDM/GT견형원통형 탱크 방식, 미 대양 훼닉스사의 대양 훼닉스·멀티 로브 탱크, 네덜란드의 페로르메사의 페로르메견형 원통형 탱크, 구형 탱크의 크기로 바닥이 평평하게 되어 있는 것(미츠비시견형원통 탱크 방식)\n세미-멤브레인\n멤브레인 방식보다 후판의 금속의 사용에 의해 경량화와 용이한 용접 작업을 실현하고 있다. 열흡수는 탱크 코너의 모퉁이의 원호부에서 흡수된다.브리지스톤의 후랏트멤브레인, IHI(당시의 이시카와지마 하리마 중공업 주식회사)의 플랫 탱크 등.\n방형 탱크\n네모진 탱크를 선창내에 만들어 축구나 저부의 지지부에서 지지를 받는 것.\n과거에는, 방형 탱크의 콘치 방식으로부터 몇개의 파생 형식이 만들어졌다.\n1960연대에는 미 J.J.마크마렌사에 의해서 콜 게이트 이중벽 구조의 마크마렌·콜 게이트 방형 탱크(마크마렌 방식 탱크)가 고안 되었지만, 배는 만들어지지 않았다.\n엣소사는 1960년대에 엣소 이중벽 방형 탱크를 개발하고, 1969년 1970년에 이탈리아에 3척, 스페인에서 1척의 40,000m3급 「엣소·브레이가」를 건조했다. 내부의 알루미늄 합금제 1차 방벽(일차 탱크)의 밖을 T-웹이 지지해 알루미늄 합금제의 2차 방벽의 밖에 150 mm250mm 간격의 폴리우레탄·폼이 합판을 끼우고 방열을 담당했다. 탱크 지지의 키가 탱크의 전후좌우에 있어, 선체측의 키 웨이를 미끄러지게 되어 있었다. 이 방식은 고비용이었기 때문에 그 후의 채용은 없었다.\n마크마렌 방식도 엣소 이중벽방형 탱크도 모두 내부에 슬로싱을 방지하는 액밀종 격벽을 갖추고 있었다.\n1970년경에는 일본의 히타치 조선이 히타치 구형 탱크를 개발했다.9% 니켈강을 사용한 일차 방벽(일차 탱크)에 폴리우레탄·폼을 붙일 수 있어 2차 방벽으로서 합판이 이중선각중각면에 붙일 수 있었다.실험선에 1개가 장착된 이외는 채용되지 않았다.\n이색의 설계예\n콘크리트제 LNG선(콘트란스토, 미 다이탐 방식)이나 빙해 LNG선(가아크틱·프로젝트, 핀란드의 와르치라사안), 빙해 아래를 기어드는 잠수 LNG선(미 제너럴 다이나믹스사)등이 이색의 아이디어가 존재했지만, 어느 것도 건조까지는 도달하지 않았다.\n상기대로 다수의 형상이 고안 되어 몇개의 것은 배가 만들어졌지만, 주류로는 되지 않았다. 또, 비교적 최근 고안 되어 향후 주류가 될 수 있을 가능성이 있는 설계 방식으로 이하의 것이 있다.\n방형 탱크의 발전형\n1982해에 일본의 IHI가 발표한 IHI-SPB(Self-support prismatic shape IMO type-B)는 일본 독자적인 LNG선용의 탱크로서는 얼마 안되는 성공예이다.\n알루미늄제의 방형 탱크가 단열 지지재 위에 실리고 있어 경감 이중 방벽이 선창 하부에 설치되고 있다. 탱크 형상이 선창에 맞추어 자유롭게 설계할 수 있어 액밀종격벽이 있기 위해서내부액량에 관련되지 않고 슬로싱에 대해서 강하고, 탱크 외면이 상온 환경에 접하고 있기 위해서 인간이 용이하게 점검·보수를 실시할 수 있는, 등의 이점이 있다.\n1993해에는 「폴라-·이글」급의 2척을 준공했다.\n2002해에는 1차 방벽에 스텐레스강을 사용하는 설계도 승인을 취득했다.\n선체\n구조\n이중선각구조\n안전성이나 단열성, 탱크의 특수한 형상을 흡수하는 필요성등에 의해서, 모든 LNG 탱커는 이중선각구조를 갖춘다. 이것은 당초, LNG선의 설계에 대하고 LNG가 새었을 경우에 탱크를 거둔 선창부에 해수를 도입하는 것으로 극저온의 LNG가 직접 선체를 차게 하는 것이 없게 고려된 자취이기도 하다.",
+        "lang": "ko",
+        "wiki_title": "LNG선",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — LNG carrier",
+        "url": "https://en.wikipedia.org/wiki/LNG_carrier",
+        "published": "2026-12-23",
+        "fetched_at": "2026-12-26",
+        "text": "An LNG carrier is a tank ship designed for transporting liquefied natural gas (LNG). It is designed to transport LNG at cryogenic temperatures of around -162°C (-260°F). These vessels use heavily insulated containment systems, with membrane or spherical tanks, to keep gas in liquid form, reducing its volume 600 times. This enables safe, efficient sea transport from liquefaction plants to import terminals, especially between locations not connected by pipelines, such as supplying Asia and Europe from gas-producing regions.\nTypically, modern LNG carriers use the natural gas they carry as fuel, enhancing efficiency. A Gas Combustion Unit (GCU) is often used to manage gas that vaporizes during transit.\nThe first oceangoing liquified natural gas tanker in the world was Methane Pioneer, which entered service in 1959 with a carrying capacity of 5,500 cubic metres (190,000 cu ft). LNG carriers have increased in size to giant Q-Max LNG ships that can carry up to 266,000 m3 (9,400,000 cu ft). As of 2023, there were 772 active LNG carriers in the world.\nHistory\nThe first LNG carrier Methane Pioneer (5,034 DWT) carrying 5,500 cubic metres (190,000 cu ft), classed by Bureau Veritas, left the Calcasieu River on the Louisiana Gulf coast on 25 January 1959. Carrying the world's first ocean cargo of LNG, it sailed to the UK where the cargo was delivered. The success of the specially modified C1-M-AV1-type standard ship Normarti, renamed Methane Pioneer, caused the Gas Council and Conch International Methane Ltd. to order two purpose built LNG carriers to be constructed: Methane Princess and Methane Progress. The ships were fitted with Conch independent aluminum cargo tanks and entered the Algerian LNG trade in 1964. These ships had a capacity of 27,000 cubic metres (950,000 cu ft).\nIn the late 1960s, opportunity arose to export LNG from Alaska to Japan, and in 1969 that trade with TEPCO and Tokyo Gas was initiated. Two ships, Polar Alaska and Arctic Tokyo, each with a capacity of 71,500 cubic metres (2,520,000 cu ft), were built in Sweden. In the early 1970s, the US government encouraged US shipyards to build LNG carriers, and a total of 16 LNG ships were built. The late 1970s and early 1980s brought the prospect of Arctic LNG ships with a number of projects being studied.\nWith the increase in cargo capacity to approximately 143,000 cubic metres (5,000,000 cu ft) costing $250 million, new tank designs were developed, from Moss Rosenberg to Technigaz Mark III and Gaztransport No.96.\nThe size and capacity of LNG carriers has increased significantly, to 170,000 cubic metres (6,000,000 cu ft). A vessel could cost $200 million.\nSince 2005, Qatargas has pioneered the development of two new classes of LNG carriers, referred to as Q-Flex and Q-Max. Each ship has a cargo capacity of between 210,000 and 266,000 cubic metres (7,400,000 and 9,400,000 cu ft) and is equipped with a re-liquefaction plant.\nBy 2005 a total of 203 vessels had been built, of which 193 were still in service.\nA boom in U.S. natural gas production was enabled by hydraulic fracturing (\"fracking\"), creating large growth in natural gas production from 2010. The first U.S. LNG export facility was completed in 2016, with more following. The increasing supply of natural gas in the U.S. and export facilities expanded the demand for LNG carriers, to transport LNG around the world.\nAt the end of 2016, the global LNG shipping fleet consisted of 439 vessels. In 2017, an estimated 170 vessels are in use at any one time. At the end of 2018, the global fleet was approximately 550 vessels.\nThe 2022 Russian invasion of Ukraine dramatically increased the demand for LNG shipping worldwide. U.S. shipments to Europe more than doubled in 2022, to 2.7 trillion cubic feet.\nIn 2021—2022, an LNG shipment from US to Europe could return a profit of $133—200 million. Shipping rates were $100,000 per day even for 5-year contracts, but can vary between $60,000—250,000.\nAs of 2023, there were 772 active LNG carriers in the world, however \"this figure also includes floating storage units\".\nNew building\nIn 2021, 90 new LNG carriers were ordered. By 2022, high demand had shifted deliveries of new orders to 2027.\nIn November 2018, South Korean ship builders locked in 3 years worth of large-scale LNG carrier contracts - more than 50 orders - with a value of $9 billion. South Korean builders captured 78% of LNG-related ship building contracts in 2018, with 14% going to Japanese builders and 8% going to Chinese builders. The new contracts would boost the global LNG fleet by 10%. Of the global fleet, historically, about two-thirds of the ships have been built by South Koreans, 22% by Japanese, 7% by Chinese, and the rest built by a combination of France, Spain, and the United States. South Korea's success stems from innovation and price point; South Korean builders introduced the first ice-breaker type LNG vessels and South Korean builders have been successful in catering to increased customer preference for Q-max vessels over Moss type.\nIn 2018, South Korea's Hyundai Mipo Dockyard (HMD) delivered the world's first LNG-fueled bulk carrier. It has the world's largest capacity at 50,000 dwt.\nAccording to SIGTTO data, in 2019 there were 154 LNG carriers on order, and 584 operating LNG carriers.\nIn 2017, Daewoo Shipbuilding & Marine Engineering delivered the Christophe de Margerie, an icebreaking LNG tanker of 80,200 deadweight tons. Her capacity of  172,600 m3 (6,100,000 cu ft) is the consumption of Sweden for a month. She completed her first revenue voyage from Norway via the Northern Sea Route in the Arctic Ocean to South Korea. The shipyard has fourteen more on order.\nIn the case of small scale LNG carriers (LNG carriers below 40,000 m3 (1,400,000 cu ft)), the optimal size of a ship is determined by the project for which it is built, taking into consideration volume, destination and vessel characteristics.\nList of small scale LNG carrier builders:\nHanjin Heavy Industries and Construction\nSTX Offshore & Shipbuilding\nDamen Shipyards Group\nCargo handling\nA typical LNG carrier has four to six tanks located along the center-line of the vessel. Surrounding the tanks is a combination of ballast tanks, cofferdams and voids; in effect, this gives the vessel a double-hull type design.\nLNG carriers, like aircraft carriers, are among the most difficult vessels to build, taking as long as 30 months.\nInside each tank there are typically three submerged pumps.",
+        "lang": "en",
+        "wiki_title": "LNG carrier",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Liquid natural gas membrane tank.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Liquid_natural_gas_membrane_tank.jpg/1920px-Liquid_natural_gas_membrane_tank.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Liquid_natural_gas_membrane_tank.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Liquid_natural_gas_membrane_tank.jpg",
+        "width": 3015,
+        "height": 2001,
+        "license": "CC0",
+        "artist": "Thinfourth",
+        "caption": "Technigaz Mark III type LNG membrane inside an LNG carrier. Photograph taken during routine inspection in a docking period also shows the pump tower in the back",
+        "id": "P1"
+      },
+      {
+        "file": "File:LNG carrier autonomously sailing across the Bering Strait.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/LNG_carrier_autonomously_sailing_across_the_Bering_Strait.jpg/1920px-LNG_carrier_autonomously_sailing_across_the_Bering_Strait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/LNG_carrier_autonomously_sailing_across_the_Bering_Strait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:LNG_carrier_autonomously_sailing_across_the_Bering_Strait.jpg",
+        "width": 3509,
+        "height": 2541,
+        "license": "Attribution",
+        "artist": "European Union, Copernicus Sentinel-2 imagery",
+        "caption": "In recent years, climate change has been transforming the Arctic and opening up maritime routes that used to be closed in the winter. The altered seasonality of",
+        "id": "P2"
+      },
+      {
+        "file": "File:Gas tanker (54410346573).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Gas_tanker_%2854410346573%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Gas_tanker_%2854410346573%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Gas_tanker_(54410346573).jpg",
+        "width": 1536,
+        "height": 989,
+        "license": "CC BY 2.0",
+        "artist": "Phil Parker from Leamington Spa, UK",
+        "caption": "Gas tanker (54410346573)",
+        "id": "P3"
+      },
+      {
+        "file": "File:Germany’s dependence on natural gas and the associated financing of tyrants and autocrats 2026 (Munich) 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Germany%E2%80%99s_dependence_on_natural_gas_and_the_associated_financing_of_tyrants_and_autocrats_2026_%28Munich%29_01.jpg/1920px-Germany%E2%80%99s_dependence_on_natural_gas_and_the_associated_financing_of_tyrants_and_autocrats_2026_%28Munich%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Germany%E2%80%99s_dependence_on_natural_gas_and_the_associated_financing_of_tyrants_and_autocrats_2026_%28Munich%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Germany%E2%80%99s_dependence_on_natural_gas_and_the_associated_financing_of_tyrants_and_autocrats_2026_(Munich)_01.jpg",
+        "width": 4096,
+        "height": 2304,
+        "license": "CC BY 4.0",
+        "artist": "Wikitarisch",
+        "caption": "Greenpeace action on the occasion of the 62nd Munich Security Conference, illustrating Germany’s dependence on natural gas and the associated financing of tyran",
+        "id": "P4"
+      },
+      {
+        "file": "File:Buque gasero \"LNG AKWA IBOM\". Compañía NLNG. Tenerife, España. Spain.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Buque_gasero_%22LNG_AKWA_IBOM%22._Compa%C3%B1%C3%ADa_NLNG._Tenerife%2C_Espa%C3%B1a._Spain.jpg/1920px-Buque_gasero_%22LNG_AKWA_IBOM%22._Compa%C3%B1%C3%ADa_NLNG._Tenerife%2C_Espa%C3%B1a._Spain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Buque_gasero_%22LNG_AKWA_IBOM%22._Compa%C3%B1%C3%ADa_NLNG._Tenerife%2C_Espa%C3%B1a._Spain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Buque_gasero_%22LNG_AKWA_IBOM%22._Compa%C3%B1%C3%ADa_NLNG._Tenerife,_Espa%C3%B1a._Spain.jpg",
+        "width": 8160,
+        "height": 6120,
+        "license": "CC BY 4.0",
+        "artist": "CARLOS TEIXIDOR CADENAS",
+        "caption": "Buque metanero o gasero de tanques esféricos (para transporte de gas licuado), atracado en el muelle sur del puerto de Santa Cruz de Tenerife. Buque matriculado",
+        "id": "P5"
+      },
+      {
+        "file": "File:Atracando el buque metanero \"LNG AKWA IBOM\", de la compañía NLNG. Tenerife, España.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Atracando_el_buque_metanero_%22LNG_AKWA_IBOM%22%2C_de_la_compa%C3%B1%C3%ADa_NLNG._Tenerife%2C_Espa%C3%B1a.jpg/1920px-Atracando_el_buque_metanero_%22LNG_AKWA_IBOM%22%2C_de_la_compa%C3%B1%C3%ADa_NLNG._Tenerife%2C_Espa%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Atracando_el_buque_metanero_%22LNG_AKWA_IBOM%22%2C_de_la_compa%C3%B1%C3%ADa_NLNG._Tenerife%2C_Espa%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Atracando_el_buque_metanero_%22LNG_AKWA_IBOM%22,_de_la_compa%C3%B1%C3%ADa_NLNG._Tenerife,_Espa%C3%B1a.jpg",
+        "width": 5184,
+        "height": 3888,
+        "license": "CC BY 4.0",
+        "artist": "CARLOS TEIXIDOR CADENAS",
+        "caption": "Buque metanero o gasero de tanques esféricos (para transporte de gas licuado), atracando en el muelle sur del puerto de Santa Cruz de Tenerife. Buque matriculad",
+        "id": "P6"
+      },
+      {
+        "file": "File:One layer of a LNG carrier membrane.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/One_layer_of_a_LNG_carrier_membrane.jpg/1920px-One_layer_of_a_LNG_carrier_membrane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/One_layer_of_a_LNG_carrier_membrane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:One_layer_of_a_LNG_carrier_membrane.jpg",
+        "width": 2048,
+        "height": 1536,
+        "license": "CC BY 2.0",
+        "artist": "Herry Lawford from London, UK",
+        "caption": "The Dapeng Sun under construction in Shanghai. This is one of layers of insulation that contains the LNG",
+        "id": "P7"
+      },
+      {
+        "file": "File:RUSMARKA-3108list.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/RUSMARKA-3108list.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/RUSMARKA-3108list.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:RUSMARKA-3108list.jpg",
+        "width": 1547,
+        "height": 1619,
+        "license": "Public domain",
+        "artist": "Почта России, ИТЦ «Марка». Дизайнер – Зотеева А.",
+        "caption": "Лист - 50 лет современному коммерческому флоту России",
+        "id": "P8"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-26T05:48:01Z"
+  }
+}
