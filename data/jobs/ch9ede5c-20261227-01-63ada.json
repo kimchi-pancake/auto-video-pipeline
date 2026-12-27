@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261227-01-63ada",
   "channel": "웃짬",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-27T05:51:07Z",
   "topic": {
     "title": "뱅크런",
@@ -90,6 +90,11 @@
       "status": "SCHEDULED",
       "at": "2026-12-27T06:06:18Z",
       "note": "예약공개 12-27 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-27T13:22:24Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -870,7 +875,7 @@
     "variable": "visual_style",
     "arm": "graphic_heavy"
   },
-  "updated_at": "2026-12-27T06:06:18Z",
+  "updated_at": "2026-12-27T13:22:24Z",
   "pack": {
     "topic": {
       "title": "뱅크런",
