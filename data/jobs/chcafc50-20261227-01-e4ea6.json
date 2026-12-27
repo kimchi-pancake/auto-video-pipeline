@@ -1,0 +1,888 @@
+{
+  "id": "chcafc50-20261227-01-e4ea6",
+  "channel": "도개",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-27T05:38:32Z",
+  "topic": {
+    "title": "문무왕",
+    "wiki_title": "문무왕",
+    "category": "역사유산",
+    "source": "wikipedia_top",
+    "views": 930,
+    "fit": 0.85,
+    "angle": "문무왕은 왜 바다에 묻혔나?",
+    "reach": 38.0,
+    "subs": 38.0,
+    "appeal": 0.76,
+    "score": 0.67,
+    "components": {
+      "appeal": 0.76,
+      "interest": 0.371,
+      "fit": 0.85,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.484,
+      "stimulus": 0.35,
+      "explore": 0.185
+    },
+    "explain": "매력 0.76 · 관심 0.37 · 적합 0.85 · 신선도 1.00 · 근거 0.60 · 성과prior 0.48(n=10) · 탐색 0.19 · 자극 0.35",
+    "evidence": 0.667,
+    "rescored": {
+      "score": 0.6767,
+      "components": {
+        "appeal": 0.76,
+        "interest": 0.371,
+        "fit": 0.85,
+        "novelty": 1.0,
+        "evidence": 0.667,
+        "performance": 0.484,
+        "stimulus": 0.35,
+        "explore": 0.185
+      },
+      "explain": "매력 0.76 · 관심 0.37 · 적합 0.85 · 신선도 1.00 · 근거 0.67 · 성과prior 0.48(n=10) · 탐색 0.19 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-27T05:38:32Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-27T05:38:32Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-27T05:40:45Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-27T05:48:24Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "surprising_fact",
+      "first_line": "신라 왕은 죽어서 용이 되겠다고 유언했습니다",
+      "screen_text": "죽어서 용이 된\n신라 문무왕",
+      "title": "죽어서 용이 되겠다던 문무왕, 왜 바다에 묻혔나",
+      "promise": "문무왕이 유언으로 화장과 바다 장사를 택한 이유와, 그 뒤 감은사·만파식적으로 이어진 이야기를 알 수 있습니다.",
+      "evidence_quote": "그가 죽은 뒤 나라를 지키는 큰 용이 되기를 바랐다고 전하며",
+      "eval": {
+        "score": 0.9909,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.91,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "surprising_fact",
+        "first_line": "신라 왕은 죽어서 용이 되겠다고 유언했습니다",
+        "screen_text": "죽어서 용이 된\n신라 문무왕",
+        "title": "죽어서 용이 되겠다던 문무왕, 왜 바다에 묻혔나",
+        "promise": "문무왕이 유언으로 화장과 바다 장사를 택한 이유와, 그 뒤 감은사·만파식적으로 이어진 이야기를 알 수 있습니다.",
+        "evidence_quote": "그가 죽은 뒤 나라를 지키는 큰 용이 되기를 바랐다고 전하며",
+        "eval": {
+          "score": 0.9909,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "problem_solution",
+        "first_line": "당군을 몰아낸 왕, 왜 무덤을 바다에 두었나",
+        "screen_text": "당군을 몰아낸 왕\n무덤은 바다",
+        "title": "당군을 몰아낸 문무왕, 무덤을 바다에 둔 이유",
+        "promise": "나당 전쟁에서 당군을 몰아낸 문무왕이 죽어서도 나라를 지키려 한 유언의 의미를 알 수 있습니다.",
+        "evidence_quote": "670년~676년의 나당 전쟁에서 신라는 675년 매소성 전투와 676년 기벌포 전투를 거쳐 당군을 한반도에서 물러나게 하였고",
+        "eval": {
+          "score": 0.9412,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.97,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "용이 드나들도록 절에 물길을 냈습니다",
+        "screen_text": "용이 드나들던\n감은사 물길",
+        "title": "바다 무덤 문무왕, 아들이 절에 물길을 낸 이유",
+        "promise": "문무왕 사후 신문왕이 감은사와 이견대를 짓고 바다 용이 드나들 물길까지 만든 배경을 알 수 있습니다.",
+        "evidence_quote": "he built a waterway for the sea dragon to come to and from the sea and land",
+        "eval": {
+          "score": 0.9093,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "왕릉은 산에 쓰는데, 이 왕은 바다에 묻혔습니다",
+        "screen_text": "왕릉 아닌 바다에\n묻힌 문무왕",
+        "title": "왕릉 대신 바다, 문무왕이 대왕암에 묻힌 이유",
+        "promise": "문무왕이 화장 후 동해 어귀 대왕암에 묻히게 된 유조와 절차를 알 수 있습니다.",
+        "evidence_quote": "자신을 불교식으로 화장하고 장례를 검소하게 치르라는 유조(遺詔)를 남겼고, 그 뜻에 따라 동해 어귀의 큰 바위인 대왕암에 장사지냈다.",
+        "eval": {
+          "score": 0.9089,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "병선 100척 이끈 왕, 무덤도 바다에 있습니다",
+        "screen_text": "병선 100척의 왕\n바다에 묻히다",
+        "title": "병선 100척 이끈 문무왕, 무덤도 바다인 이유",
+        "promise": "문무왕이 해양과 바닷길을 경험한 사신·수군 활동과, 바다를 무덤으로 택한 유언을 함께 알 수 있습니다.",
+        "evidence_quote": "660년 나당 연합군이 백제를 공격할 때 태자 법민은 6월 21일 병선 100척을 거느리고 덕물도(덕적도)에 나가 당나라 장수 소정방을 맞이하였다.",
+        "eval": {
+          "score": 0.9069,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "문무왕은 바다에 묻혔습니다. 이유는 유언 한 줄이었죠",
+        "screen_text": "유언 한 줄이\n바다 무덤을 만들다",
+        "title": "바다에 묻힌 문무왕, 유언 한 줄의 정체",
+        "promise": "문무왕이 남긴 유언의 내용과, 아들 신문왕이 그 뜻을 어떻게 이어받았는지 알 수 있습니다.",
+        "evidence_quote": "681년 7월 1일 세상을 떠나면서 자신을 불교식으로 화장하고 장례를 검소하게 치르라는 유조(遺詔)를 남겼고",
+        "eval": {
+          "score": 0.9055,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "죽어서 용이 된 신라 왕, 문무왕의 마지막 유언",
+    "structure": "의외의 사실형",
+    "target_seconds": 55,
+    "category": "역사유산",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "신라 왕은 죽어서 용이 되겠다고 유언했습니다. 681년, 제30대 왕 문무왕의 말입니다.",
+        "visual": {
+          "type": "stat",
+          "big": "681",
+          "small": "문무왕이 남긴 마지막 유언"
+        },
+        "claims": [
+          {
+            "text": "문무왕은 신라 제30대 왕이다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "신라의 제30대 국왕(재위: 661년~681년)이다"
+          },
+          {
+            "text": "문무왕은 681년 7월 1일 세상을 떠났다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "681년 7월 1일 세상을 떠나면서 자신을 불교식으로 화장하고"
+          }
+        ]
+      },
+      {
+        "narration": "유언은 불교식 화장에 검소한 장례. 유해는 동해 어귀 큰 바위, 대왕암에 묻혔습니다.",
+        "visual": {
+          "type": "steps",
+          "title": "마지막 유언",
+          "items": [
+            "불교식 화장",
+            "검소한 장례",
+            "대왕암에 안장"
+          ]
+        },
+        "claims": [
+          {
+            "text": "화장과 검소한 장례를 지시한 유조가 남았다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "자신을 불교식으로 화장하고 장례를 검소하게 치르라는 유조(遺詔)를 남겼고"
+          },
+          {
+            "text": "그 뜻에 따라 대왕암에 장사지냈다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "그 뜻에 따라 동해 어귀의 큰 바위인 대왕암에 장사지냈다"
+          }
+        ]
+      },
+      {
+        "narration": "왜 하필 용일까요. 삼국유사는 나라를 지키는 큰 용이 되기를 바랐다고 전합니다. 외적을 막겠다는 겁니다.",
+        "visual": {
+          "type": "text",
+          "headline": "나라를 지키는 용이 되겠다",
+          "sub": "삼국유사가 전하는 유언의 뜻"
+        },
+        "claims": [
+          {
+            "text": "삼국유사는 나라를 지키는 큰 용이 되기를 바랐다고 전한다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "그가 죽은 뒤 나라를 지키는 큰 용이 되기를 바랐다고 전하며"
+          },
+          {
+            "text": "유언의 뜻은 용이 되어 외적의 침입을 막겠다는 것이었다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "I will become a dragon and thwart foreign invasion"
+          }
+        ]
+      },
+      {
+        "narration": "평생 그 일을 했습니다. 660년 백제, 668년 고구려를 무너뜨리고 676년엔 당군을 몰아냈습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P1"
+        },
+        "claims": [
+          {
+            "text": "660년 당과 함께 백제를 공격했고 668년 고구려를 멸망시켰다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "태자 시절인 660년 당나라와 함께 백제를 공격하는 데 종군하였고"
+          },
+          {
+            "text": "676년 기벌포 전투를 거쳐 당군을 한반도에서 물러나게 했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "676년 기벌포 전투를 거쳐 당군을 한반도에서 물러나게 하였고"
+          }
+        ]
+      },
+      {
+        "narration": "아들 신문왕은 감은사를 지었습니다. 용이 바다와 육지를 오가도록 수로까지 냈습니다.",
+        "visual": {
+          "type": "steps",
+          "title": "아들이 이어받은 유언",
+          "items": [
+            "감은사 건립",
+            "용이 드나들 수로",
+            "바다를 보는 이견대"
+          ]
+        },
+        "claims": [
+          {
+            "text": "신문왕이 감은사와 이견대를 완성했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "이 이야기는 아들 신문왕이 완성한 감은사와 이견대, 만파식적 설화로 이어졌다"
+          },
+          {
+            "text": "신문왕은 용이 바다와 육지를 오가는 수로를 만들었다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "he built a waterway for the sea dragon to come to and from the sea and land"
+          }
+        ]
+      },
+      {
+        "narration": "꿈에 나타난 문무왕과 김유신이 알려준 피리, 만파식적. 불면 적군이 물러나고, 가뭄엔 비를 부르고 홍수엔 비를 멈추게 했다고 합니다.",
+        "visual": {
+          "type": "text",
+          "headline": "피리를 불면 하늘과 땅이 평온",
+          "sub": "문무왕과 김유신이 꿈에 알려준 만파식적"
+        },
+        "claims": [
+          {
+            "text": "꿈에 나타난 문무왕과 김유신이 피리를 불면 하늘과 땅이 평온해진다고 알려줬다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "Blowing on a bamboo flute will calm the heavens and the earth."
+          },
+          {
+            "text": "만파식적은 적군을 물리치고 가뭄에 비를, 홍수에 비 멈춤을 불렀다고 전한다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "would push back enemy troops, cure illnesses, bring rain during drought and halt the rains in floods"
+          }
+        ]
+      },
+      {
+        "narration": "죽어서 용이 된 왕의 유언은 이렇게 피리가 되어 남았습니다.",
+        "visual": {
+          "type": "text",
+          "headline": "유언은 피리가 되었다",
+          "sub": "대왕암에서 만파식적까지"
+        },
+        "claims": [
+          {
+            "text": "문무왕의 이야기는 감은사와 이견대, 만파식적 설화로 이어졌다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "이 이야기는 아들 신문왕이 완성한 감은사와 이견대, 만파식적 설화로 이어졌다"
+          }
+        ]
+      }
+    ],
+    "description": "죽어서 용이 되겠다고 유언한 신라 문무왕. 화장과 바다 장사, 그리고 아들 신문왕이 이어 만든 감은사·수로·만파식적으로 이어지는 이야기를 따라갑니다.",
+    "hashtags": [
+      "문무왕",
+      "신라",
+      "삼국통일",
+      "만파식적",
+      "대왕암"
+    ],
+    "reviewed": true,
+    "draft_narration": [
+      "신라 왕은 죽어서 용이 되겠다고 유언했습니다. 681년, 제30대 왕 문무왕의 마지막 말입니다.",
+      "불교식 화장에 검소한 장례. 유해는 동해 어귀 큰 바위, 대왕암에 묻혔습니다.",
+      "왜 용이었을까요. 삼국유사는 나라를 지키는 큰 용이 되기를 바랐다고 전합니다.",
+      "평생 나라를 지킨 왕입니다. 660년 백제, 668년 고구려를 무너뜨리고 676년에는 당군을 밀어냈습니다.",
+      "죽어서도 마찬가지였습니다. 용이 되어 외적의 침입을 막겠다는 뜻이었습니다.",
+      "아들 신문왕은 감은사를 완성해 아버지를 기리고, 바다를 굽어보는 이견대를 세웠습니다.",
+      "그리고 만파식적입니다. 꿈에 나타난 문무왕과 김유신이 알려준 피리로, 불면 적군이 물러났다고 전해집니다."
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "문무왕은 신라 제30대 왕이다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 문무왕",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EB%AC%B4%EC%99%95",
+        "published": "2026-12-25",
+        "checked_at": "2026-12-27",
+        "quote": "신라의 제30대 국왕(재위: 661년~681년)이다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 0,
+        "text": "문무왕은 681년 7월 1일 세상을 떠났다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 문무왕",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EB%AC%B4%EC%99%95",
+        "published": "2026-12-25",
+        "checked_at": "2026-12-27",
+        "quote": "681년 7월 1일 세상을 떠나면서 자신을 불교식으로 화장하고",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 1,
+        "text": "화장과 검소한 장례를 지시한 유조가 남았다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 문무왕",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EB%AC%B4%EC%99%95",
+        "published": "2026-12-25",
+        "checked_at": "2026-12-27",
+        "quote": "자신을 불교식으로 화장하고 장례를 검소하게 치르라는 유조(遺詔)를 남겼고",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 1,
+        "text": "그 뜻에 따라 대왕암에 장사지냈다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 문무왕",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EB%AC%B4%EC%99%95",
+        "published": "2026-12-25",
+        "checked_at": "2026-12-27",
+        "quote": "그 뜻에 따라 동해 어귀의 큰 바위인 대왕암에 장사지냈다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 2,
+        "text": "삼국유사는 나라를 지키는 큰 용이 되기를 바랐다고 전한다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 문무왕",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EB%AC%B4%EC%99%95",
+        "published": "2026-12-25",
+        "checked_at": "2026-12-27",
+        "quote": "그가 죽은 뒤 나라를 지키는 큰 용이 되기를 바랐다고 전하며",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 2,
+        "text": "유언의 뜻은 용이 되어 외적의 침입을 막겠다는 것이었다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Munmu of Silla",
+        "source_url": "https://en.wikipedia.org/wiki/Munmu_of_Silla",
+        "published": "2026-12-26",
+        "checked_at": "2026-12-27",
+        "quote": "I will become a dragon and thwart foreign invasion",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C7",
+        "scene": 3,
+        "text": "660년 당과 함께 백제를 공격했고 668년 고구려를 멸망시켰다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 문무왕",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EB%AC%B4%EC%99%95",
+        "published": "2026-12-25",
+        "checked_at": "2026-12-27",
+        "quote": "태자 시절인 660년 당나라와 함께 백제를 공격하는 데 종군하였고",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C8",
+        "scene": 3,
+        "text": "676년 기벌포 전투를 거쳐 당군을 한반도에서 물러나게 했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 문무왕",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EB%AC%B4%EC%99%95",
+        "published": "2026-12-25",
+        "checked_at": "2026-12-27",
+        "quote": "676년 기벌포 전투를 거쳐 당군을 한반도에서 물러나게 하였고",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C9",
+        "scene": 4,
+        "text": "신문왕이 감은사와 이견대를 완성했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 문무왕",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EB%AC%B4%EC%99%95",
+        "published": "2026-12-25",
+        "checked_at": "2026-12-27",
+        "quote": "이 이야기는 아들 신문왕이 완성한 감은사와 이견대, 만파식적 설화로 이어졌다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C10",
+        "scene": 4,
+        "text": "신문왕은 용이 바다와 육지를 오가는 수로를 만들었다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Munmu of Silla",
+        "source_url": "https://en.wikipedia.org/wiki/Munmu_of_Silla",
+        "published": "2026-12-26",
+        "checked_at": "2026-12-27",
+        "quote": "he built a waterway for the sea dragon to come to and from the sea and land",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C11",
+        "scene": 5,
+        "text": "꿈에 나타난 문무왕과 김유신이 피리를 불면 하늘과 땅이 평온해진다고 알려줬다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Munmu of Silla",
+        "source_url": "https://en.wikipedia.org/wiki/Munmu_of_Silla",
+        "published": "2026-12-26",
+        "checked_at": "2026-12-27",
+        "quote": "Blowing on a bamboo flute will calm the heavens and the earth.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C12",
+        "scene": 5,
+        "text": "만파식적은 적군을 물리치고 가뭄에 비를, 홍수에 비 멈춤을 불렀다고 전한다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Munmu of Silla",
+        "source_url": "https://en.wikipedia.org/wiki/Munmu_of_Silla",
+        "published": "2026-12-26",
+        "checked_at": "2026-12-27",
+        "quote": "would push back enemy troops, cure illnesses, bring rain during drought and halt the rains in floods",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C13",
+        "scene": 6,
+        "text": "문무왕의 이야기는 감은사와 이견대, 만파식적 설화로 이어졌다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 문무왕",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EB%AC%B4%EC%99%95",
+        "published": "2026-12-25",
+        "checked_at": "2026-12-27",
+        "quote": "이 이야기는 아들 신문왕이 완성한 감은사와 이견대, 만파식적 설화로 이어졌다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 363,
+      "est_seconds": 43.2,
+      "scenes": 7,
+      "avg_new_tokens_per_scene": 11.4,
+      "max_scene_similarity": 0.18,
+      "visual_mix": {
+        "stat": 1,
+        "photo": 1,
+        "text": 3,
+        "steps": 2
+      },
+      "target_seconds_declared": 55,
+      "structure": "의외의 사실형"
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "문무왕은 신라 제30대 왕이다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 문무왕",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EB%AC%B4%EC%99%95",
+      "published": "2026-12-25",
+      "checked_at": "2026-12-27",
+      "quote": "신라의 제30대 국왕(재위: 661년~681년)이다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 0,
+      "text": "문무왕은 681년 7월 1일 세상을 떠났다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 문무왕",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EB%AC%B4%EC%99%95",
+      "published": "2026-12-25",
+      "checked_at": "2026-12-27",
+      "quote": "681년 7월 1일 세상을 떠나면서 자신을 불교식으로 화장하고",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 1,
+      "text": "화장과 검소한 장례를 지시한 유조가 남았다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 문무왕",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EB%AC%B4%EC%99%95",
+      "published": "2026-12-25",
+      "checked_at": "2026-12-27",
+      "quote": "자신을 불교식으로 화장하고 장례를 검소하게 치르라는 유조(遺詔)를 남겼고",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 1,
+      "text": "그 뜻에 따라 대왕암에 장사지냈다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 문무왕",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EB%AC%B4%EC%99%95",
+      "published": "2026-12-25",
+      "checked_at": "2026-12-27",
+      "quote": "그 뜻에 따라 동해 어귀의 큰 바위인 대왕암에 장사지냈다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 2,
+      "text": "삼국유사는 나라를 지키는 큰 용이 되기를 바랐다고 전한다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 문무왕",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EB%AC%B4%EC%99%95",
+      "published": "2026-12-25",
+      "checked_at": "2026-12-27",
+      "quote": "그가 죽은 뒤 나라를 지키는 큰 용이 되기를 바랐다고 전하며",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 2,
+      "text": "유언의 뜻은 용이 되어 외적의 침입을 막겠다는 것이었다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Munmu of Silla",
+      "source_url": "https://en.wikipedia.org/wiki/Munmu_of_Silla",
+      "published": "2026-12-26",
+      "checked_at": "2026-12-27",
+      "quote": "I will become a dragon and thwart foreign invasion",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C7",
+      "scene": 3,
+      "text": "660년 당과 함께 백제를 공격했고 668년 고구려를 멸망시켰다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 문무왕",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EB%AC%B4%EC%99%95",
+      "published": "2026-12-25",
+      "checked_at": "2026-12-27",
+      "quote": "태자 시절인 660년 당나라와 함께 백제를 공격하는 데 종군하였고",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C8",
+      "scene": 3,
+      "text": "676년 기벌포 전투를 거쳐 당군을 한반도에서 물러나게 했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 문무왕",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EB%AC%B4%EC%99%95",
+      "published": "2026-12-25",
+      "checked_at": "2026-12-27",
+      "quote": "676년 기벌포 전투를 거쳐 당군을 한반도에서 물러나게 하였고",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C9",
+      "scene": 4,
+      "text": "신문왕이 감은사와 이견대를 완성했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 문무왕",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EB%AC%B4%EC%99%95",
+      "published": "2026-12-25",
+      "checked_at": "2026-12-27",
+      "quote": "이 이야기는 아들 신문왕이 완성한 감은사와 이견대, 만파식적 설화로 이어졌다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C10",
+      "scene": 4,
+      "text": "신문왕은 용이 바다와 육지를 오가는 수로를 만들었다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Munmu of Silla",
+      "source_url": "https://en.wikipedia.org/wiki/Munmu_of_Silla",
+      "published": "2026-12-26",
+      "checked_at": "2026-12-27",
+      "quote": "he built a waterway for the sea dragon to come to and from the sea and land",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C11",
+      "scene": 5,
+      "text": "꿈에 나타난 문무왕과 김유신이 피리를 불면 하늘과 땅이 평온해진다고 알려줬다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Munmu of Silla",
+      "source_url": "https://en.wikipedia.org/wiki/Munmu_of_Silla",
+      "published": "2026-12-26",
+      "checked_at": "2026-12-27",
+      "quote": "Blowing on a bamboo flute will calm the heavens and the earth.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C12",
+      "scene": 5,
+      "text": "만파식적은 적군을 물리치고 가뭄에 비를, 홍수에 비 멈춤을 불렀다고 전한다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Munmu of Silla",
+      "source_url": "https://en.wikipedia.org/wiki/Munmu_of_Silla",
+      "published": "2026-12-26",
+      "checked_at": "2026-12-27",
+      "quote": "would push back enemy troops, cure illnesses, bring rain during drought and halt the rains in floods",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C13",
+      "scene": 6,
+      "text": "문무왕의 이야기는 감은사와 이견대, 만파식적 설화로 이어졌다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 문무왕",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EB%AC%B4%EC%99%95",
+      "published": "2026-12-25",
+      "checked_at": "2026-12-27",
+      "quote": "이 이야기는 아들 신문왕이 완성한 감은사와 이견대, 만파식적 설화로 이어졌다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-visual_style-20261223",
+    "variable": "visual_style",
+    "arm": "graphic_heavy"
+  },
+  "updated_at": "2026-12-27T05:48:24Z",
+  "pack": {
+    "topic": {
+      "title": "문무왕",
+      "wiki_title": "문무왕",
+      "category": "역사유산",
+      "source": "wikipedia_top",
+      "views": 930,
+      "fit": 0.85,
+      "angle": "문무왕은 왜 바다에 묻혔나?",
+      "reach": 38.0,
+      "subs": 38.0,
+      "appeal": 0.76,
+      "score": 0.67,
+      "components": {
+        "appeal": 0.76,
+        "interest": 0.371,
+        "fit": 0.85,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.484,
+        "stimulus": 0.35,
+        "explore": 0.185
+      },
+      "explain": "매력 0.76 · 관심 0.37 · 적합 0.85 · 신선도 1.00 · 근거 0.60 · 성과prior 0.48(n=10) · 탐색 0.19 · 자극 0.35",
+      "evidence": 0.667,
+      "rescored": {
+        "score": 0.6767,
+        "components": {
+          "appeal": 0.76,
+          "interest": 0.371,
+          "fit": 0.85,
+          "novelty": 1.0,
+          "evidence": 0.667,
+          "performance": 0.484,
+          "stimulus": 0.35,
+          "explore": 0.185
+        },
+        "explain": "매력 0.76 · 관심 0.37 · 적합 0.85 · 신선도 1.00 · 근거 0.67 · 성과prior 0.48(n=10) · 탐색 0.19 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 문무왕",
+        "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EB%AC%B4%EC%99%95",
+        "published": "2026-12-25",
+        "fetched_at": "2026-12-27",
+        "text": "문무왕(文武王, 626년~681년 음력 7월 1일)은 신라의 제30대 국왕(재위: 661년~681년)이다. 성은 김(金), 이름은 법민(法敏)이며, 태종무열왕(김춘추)과 문명왕후의 맏아들이자 김유신의 생질이다. 태자 시절인 660년 당나라와 함께 백제를 공격하는 데 종군하였고, 661년 즉위한 뒤 당군과 함께 백제 부흥군을 진압하고 668년 고구려를 멸망시켰다.\n고구려가 멸망한 뒤 당나라가 옛 백제와 고구려 땅은 물론 신라까지 기미(羈縻) 지배 아래 두려 하자 문무왕은 고구려 부흥 세력을 끌어들이고 옛 백제 땅을 차지하며 당과 맞섰다. 670년~676년의 나당 전쟁에서 신라는 675년 매소성 전투와 676년 기벌포 전투를 거쳐 당군을 한반도에서 물러나게 하였고, 이로써 대동강에서 원산만에 이르는 선의 남쪽을 영역으로 확보하였다. 안으로는 아우들을 중시에 임명하여 왕권을 안정시키는 한편, 중앙 관청의 실무 관원을 늘리고 선부·사록관 등을 설치하였으며, 지방에는 외사정과 소경을 두어 통일 이후 국가 체제의 기틀을 마련하였다.\n681년 7월 1일 세상을 떠나면서 자신을 불교식으로 화장하고 장례를 검소하게 치르라는 유조(遺詔)를 남겼고, 그 뜻에 따라 동해 어귀의 큰 바위인 대왕암에 장사지냈다. 《삼국유사》는 그가 죽은 뒤 나라를 지키는 큰 용이 되기를 바랐다고 전하며 이 이야기는 아들 신문왕이 완성한 감은사와 이견대, 만파식적 설화로 이어졌다. 문무왕은 백제와 고구려를 통합하고 당군을 몰아내어 삼국통일을 완성한 군주로 평가되지만 그 영역이 대동강 이남에 그쳤다는 점에서 불완전한 통일이었다는 지적과 외세를 끌어들였다는 비판도 함께 받는다.\n이름\n이름은 법민(法敏)이다. 고려 때 편찬된 《삼국사기》와 《삼국유사》는 그를 문호왕(文虎王)으로 적었는데, 이는 고려 혜종의 이름 무(武)를 피휘하여 뜻이 통하는 호(虎) 자로 바꾼 것이다. 《삼국유사》 기이편은 그의 조목을 〈문호왕 법민(文虎王法敏)〉이라 하였다.\n시호 문무(文武)는 죽은 뒤에 올린 것이다. 시호에서 '문'과 '무'는 대개 나라를 새로 세우거나 그 기틀을 다진 임금에게 올리며 둘 가운데 하나만 붙이는 것이 일반적인데, 문무왕은 두 글자를 모두 받았다. 주보돈은 이를 통일의 과업을 이룬 무(武)와 통일 국가를 지켜 낼 토대를 마련한 문(文)을 함께 기린 후대의 평가로 풀이하였다. 오늘날에는 '문무대왕(文武大王)'이라고도 부른다.\n생애\n출생과 가계\n《삼국사기》는 문무왕의 출생 연도나 죽을 때의 나이를 적지 않았다. 그러나 문무왕릉비에 56세에 세상을 떠났다고 새겨져 있어 이를 거꾸로 계산하면 진평왕 48년인 626년에 태어난 것이 된다.\n아버지 김춘추와 어머니 문희(文姬)의 혼인에는 꿈을 사고판 이야기가 전해진다. 《삼국사기》에 따르면 김유신의 맏누이 보희(寶姬)가 서악(西岳)에 올라 오줌을 누었더니 서울 안이 가득 차는 꿈을 꾸었는데, 동생 문희가 비단 치마를 주고 그 꿈을 샀다. 열흘 뒤 김유신이 김춘추와 집 앞에서 공을 차다가 일부러 김춘추의 옷끈을 밟아 떨어뜨렸고, 문희가 이를 꿰매 준 것을 계기로 두 사람이 혼인하여 법민을 낳았다. 《삼국유사》는 여기에 김유신이 혼인 전에 아이를 밴 문희를 불태워 죽이겠다고 소문을 내자 선덕왕이 연기를 보고 김춘추에게 문희를 구하게 하였다는 이야기를 덧붙였다. 국사편찬위원회의 《삼국사기》 역주는 법민이 진평왕 때 태어났으므로 이 이야기 속의 '선덕왕'은 즉위하기 전의 덕만공주로 보아야 한다고 말했다.\n《삼국유사》에 따르면 문명왕후가 낳은 아들은 법민을 비롯하여 인문·문왕·노차(老且)·지경(智鏡)·개원(愷元)이고, 다른 부인에게서 난 서자로 개지문(皆知文)·거득(車得)·마득(馬得)이 있었다. 655년 법민이 태자로 책봉될 때 문왕·노차·지경·개원 등 왕자들도 한꺼번에 높은 관등을 받았다. 누이 고타소는 대야성 군주 김품석의 아내였는데, 642년 대야성이 백제에 함락될 때 남편과 함께 죽었다.\n왕비는 파진찬 선품(善品)의 딸인 자의왕후이다. 《삼국유사》 왕력은 왕비의 이름을 자의(慈義) 또는 자눌(慈訥)로 적었다. 맏아들 정명(政明)은 665년 태자로 책봉되었고, 뒤에 즉위하여 신문왕이 되었다.\n당 사행과 태자 책봉\n《삼국사기》는 문무왕이 생김새가 빼어나고 총명하며 지략이 많았다고 적었다. 그는 진덕여왕 4년(650) 6월 진덕여왕이 비단에 수놓아 지은 오언시 〈태평송(太平頌)〉을 가지고 당나라에 사신으로 가서 고종에게 바쳤다. 고종은 이를 가상히 여겨 법민에게 대부경(大府卿)의 벼슬을 주어 돌려보냈다. 국사편찬위원회의 역주는 이 벼슬을 당나라 태부시(太府寺)의 장관인 종3품 태부경(太府卿)으로 보았다. 김창겸은 이 사행을 문무왕이 바다를 건너며 해양과 바닷길의 중요성을 직접 체험한 계기로 보았다.\n654년 아버지 김춘추가 즉위하자 법민은 파진찬으로서 군사를 총괄하는 병부령이 되었고, 이듬해인 태종무열왕 2년(655) 3월 태자로 책봉되었다.\n백제 정벌\n660년 나당 연합군이 백제를 공격할 때 태자 법민은 6월 21일 병선 100척을 거느리고 덕물도(덕적도)에 나가 당나라 장수 소정방을 맞이하였다. 소정방은 법민에게 7월 10일 백제 남쪽에서 신라군과 만나 의자왕의 도성을 치자고 약속하였고, 돌아온 법민의 보고를 들은 태종무열왕은 태자와 대장군 김유신 등에게 정병 5만 명을 거느리고 나아가게 하였다. 김창겸은 법민이 이끈 병선 100척을 이 무렵 신라가 상당한 수군을 갖추고 있었음을 보여 주는 사례로 보았다.\n7월 13일 의자왕이 측근을 데리고 밤에 웅진성으로 달아나자 왕자 부여융이 대좌평 천복 등과 함께 나와 항복하였다. 법민은 부여융을 말 앞에 꿇어앉히고 얼굴에 침을 뱉으며, 지난날 그의 아버지가 자신의 누이를 억울하게 죽여 옥중에 묻은 일로 20년 동안 마음 아프고 골치를 앓았는데 이제 네 목숨이 내 손에 달렸다고 꾸짖었다. 부여융은 땅에 엎드려 아무 말도 하지 못하였다. 7월 18일 의자왕이 태자와 웅진방령군 등을 거느리고 웅진성에서 나와 항복하였다.\n즉위\n661년 6월 태종무열왕이 죽자 태자 법민이 왕위에 올랐다. 같은 달 당나라에서 숙위하던 김인문과 유돈(儒敦)이 돌아와, 당 고종이 이미 소정방에게 35도의 수군과 육군을 이끌고 고구려를 치게 하였으니 신라도 군사를 일으켜 호응하라고 명하였음을 전하였다. 문무왕은 아직 상중이었으나 황제의 명을 따르기로 하였다.\n재위\n백제 부흥 운동 진압 (661년~664년)\n문무왕은 661년 7월 17일 김유신을 대장군으로, 김인문·진주(眞珠)·흠돌(欽突) 등을 대당장군으로 삼는 등 장수들을 임명하고, 8월 몸소 장수들을 거느리고 출정하였다. 그는 옹산성(甕山城)에 웅거하며 길을 막은 백제 부흥군에게 사람을 보내 항복을 타일렀으나 듣지 않자, 9월 25일 성을 에워싸고 27일 성을 깨뜨려 장수를 목 베고 백성은 놓아주었다. 이어 웅현성(熊峴城)을 쌓고, 상주총관 품일(品日)과 일모산군 태수 대당(大幢) 등을 시켜 우술성(雨述城)을 치게 하였다.\n10월 29일 당나라 사신이 왔다는 소식을 듣고 왕경으로 돌아온 문무왕은 사신을 맞아 선왕의 제사를 치렀다. 또 당나라의 함자도총관 유덕민(劉德敏)이 와서 평양을 에워싼 당군에게 군량을 실어 보내라는 황제의 명을 전했다. 662년 정월 당나라는 문무왕을 개부의동삼사(開府儀同三司) 상주국(上柱國) 낙랑군왕(樂浪郡王) 신라왕으로 책봉하였다. 문무왕은 같은 달 김유신·김인문·김양도 등 아홉 장군에게 수레 2천여 대에 쌀 4천 석과 조(租) 2만 2천여 석을 싣고 평양으로 가게 하였다. 김유신 등은 한겨울에 고구려 땅을 지나 2월 6일 당군에 군량을 전하였으나, 군량을 받은 소정방은 곧 군사를 거두어 돌아갔다. 같은 해 2월에는 탐라국의 국주 좌평 도동음률(徒冬音律)이 항복하여 신라의 속국이 되었다. 8월에는 대당총관 진주와 남천주총관 진흠(眞欽)이 병을 핑계로 나랏일을 돌보지 않았다는 죄로 처형되고 그 일족도 함께 죽임을 당하였다.\n663년 정월 문무왕은 남산신성에 큰 창고를 짓고 부산성을 쌓아 왕경의 방비를 굳혔으며, 2월에는 김흠순과 김천존을 시켜 백제 부흥군의 여러 성을 치게 하였다. 그해 4월 당나라는 신라를 계림대도독부(雞林大都督府)로 삼고 문무왕을 계림주대도독으로 임명하였다. 이는 당나라가 백제 땅에 웅진도독부를 둔 것과 마찬가지로 신라 역시 당의 기미 체제 안에 형식적으로 편입하려 한 조치였다.\n복신과 승려 도침이 옛 왕자 부여풍을 왕으로 세워 일으킨 백제 부흥 운동은 663년 내분으로 약해졌다. 그해 당나라가 손인사(孫仁師)가 이끄는 구원군을 보내자 문무왕은 김유신 등 28명(또는 30명)의 장군을 거느리고 당군과 합세하여 두릉윤성·주류성 등 여러 성을 함락시켰고, 부여풍은 몸을 빼어 달아났다. 이 과정에서 백강(白江) 어귀에서는 나당 연합군이 백제를 도우러 온 왜의 수군을 크게 깨뜨렸다(백강 전투). 문무왕은 10월 21일부터 마지막 거점인 임존성을 공격하였으나 함락시키지 못하였고, 11월 4일 군사를 돌려 설리정(舌利停)에서 공을 논하여 상을 내리고 크게 사면하였다.\n당나라는 백제의 옛 왕자 부여융을 웅진도독으로 삼아 옛 백제 땅을 다스리게 하고 신라에게 그와 화친을 맺도록 거듭 요구하였다. 664년 2월 김인문과 이찬 김천존이 당나라 칙사 유인원, 부여융과 웅진에서 맹약을 맺었고, 665년 8월에는 문무왕이 직접 유인원·부여융과 웅진 취리산(就利山)에서 흰 말을 잡아 그 피를 마시며 서로 침범하지 않기로 맹세하였다. 맹세문은 유인궤가 지었고, 그 글은 신라의 종묘에 보관되었다. 훗날 문무왕은 설인귀에게 보낸 답서에서, 임존성이 함락되지도 않은 상황에서 맹약을 맺는 것은 이르다고 거절하였으나 당나라가 거듭 강요하였다고 회고하였다.\n고구려 멸망 (666년~668년)\n664년 7월 문무왕은 김인문·김품일·김군관 등에게 웅진부성의 당군과 함께 고구려의 돌사성(突沙城)을 치게 하여 이를 무너뜨렸다. 666년 4월에는 김천존의 아들 한림(漢林)과 김유신의 아들 삼광을 당나라에 보내 숙위하게 하고, 고구려를 멸하기 위해 군사를 청하였다. 이 무렵 고구려에서는 연개소문이 죽은 뒤 아들들 사이에 다툼이 일어나 맏아들 연남생이 당나라에 투항하였다. 당나라는 666년 12월 이적을 요동도행군대총관으로 삼아 고구려를 치게 하였고, 같은 달 연개소문의 아우 연정토가 12성 763호 3,543명을 거느리고 신라에 투항하였다.\n667년 8월 문무왕은 대각간 김유신 등 30명의 장군을 거느리고 왕경을 떠나 9월 한성정(漢城停)에 이르러 이적의 당군을 기다렸다. 10월 2일 평양 북쪽 200리 지점에 이른 이적은 편지를 보내 신라군을 평양으로 불렀으나, 신라군이 11월 11일 장새(獐塞)에 이르렀을 때 이적은 이미 군사를 돌린 뒤였으므로 문무왕도 돌아왔다. 12월 당나라는 유인원을 통해 문무왕에게 대장군의 정절(旌節)을 내렸다.\n668년 3월 문무왕은 동북방의 요충인 비열홀에 주를 두고 파진찬 용문(龍文)을 총관으로 삼았다. 6월 12일 당나라의 유인궤가 숙위하던 김삼광과 함께 당항진(党項津)에 도착하자 김인문을 보내 맞이하게 하였고, 6월 21일 고구려 원정에 나설 장수들을 다음과 같이 임명하였다.\n6월 22일 웅진부성의 유인원이 고구려의 대곡성(大谷城)·한성(漢城) 등 2군 12성이 귀순하였음을 알려 오자, 김인문·천존·도유 등이 일선주 등 7군과 한성주의 군사를 이끌고 당군의 진영으로 나아갔다. 문무왕은 6월 27일 왕경을 떠났고, 29일 여러 도의 총관이 행군을 시작하였다. 대당대총관 김유신은 풍질(風疾) 때문에 왕경에 남았다. 7월 16일 한성주(漢城州)에 행차한 문무왕은 여러 총관에게 당군과 합류하라고 명하였고, 문영(文穎) 등은 사천(虵川) 들판에서 고구려군을 만나 크게 무찔렀다. 신라군은 9월 21일 당군과 함께 평양을 에워쌌고, 보장왕이 먼저 연남산 등을 보내 항복을 청하였다. 이적은 보장왕과 왕자, 대신 등 20여만 명을 데리고 당나라로 돌아갔으며, 김인문 등이 그를 따라 당나라에 들어갔다.\n10월 22일 문무왕은 김유신에게 태대각간을, 김인문에게 대각간을 주고, 이찬과 장군들을 모두 각간으로 삼았으며 소판 이하에게도 관등을 한 등급씩 올려 주었다. 또 평양성 안팎의 싸움에서 공을 세운 군관과 지방민 출신 군사들에게도 관등과 곡식을 내렸다. 11월 5일 고구려 사람 7천 명을 포로로 이끌고 왕경으로 돌아온 문무왕은, 이튿날 문무 신료를 거느리고 선조의 사당에 나아가 선대의 뜻을 이어 백제와 고구려의 죄를 물어 평정하였음을 고하였다. 그러나 문무왕이 뒷날 설인귀에게 보낸 답서에 따르면, 고구려를 멸망시킨 뒤 공을 세운 신라 장수들의 명단이 당나라 서울에 이르자 당에서는 신라에 아무 공이 없다는 말이 나왔고, 이를 전해 들은 신라 백성들은 더욱 두려워하였다.\n나당 전쟁 (670년~676년)\n배경\n문무왕은 671년 설인귀에게 보낸 답서에서, 648년 아버지 김춘추가 당 태종을 만났을 때 태종이 고구려와 백제를 평정하면 평양 이남의 백제 땅은 모두 신라에게 주겠다고 약속하였다고 주장하였다. 이른바 '신라·당 밀약'으로 불리는 이 기사는 중국과 일본 학계에서 그 사실성을 의심하는 경향이 강하였고, 특히 중국 학계에서는 문무왕이 자기 변호를 위해 꾸며 낸 것으로 보기도 한다.",
+        "lang": "ko",
+        "wiki_title": "문무왕",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Munmu of Silla",
+        "url": "https://en.wikipedia.org/wiki/Munmu_of_Silla",
+        "published": "2026-12-26",
+        "fetched_at": "2026-12-27",
+        "text": "Munmu  (626–681), personal name Kim Pŏmmin, was a Korean monarch who served as the 30th king of the Korean kingdom of Silla. He is usually considered to have been the first ruler of the  Unified Silla period. Munmu was the son of King Muyeol and Munmyeong, who was the younger sister of Kim Yu-sin. Under his father's reign, he held the office of pajinchan, who apparently was responsible for maritime affairs, and played a key role in developing the country's diplomatic links with Tang China. He was born as Kim Pŏmmin and took the name Munmu when he succeeded his father to the throne. After his death, he was known by the title of Dragon King.\nFamily\nFather: King Muyeol\nMother: Queen Munmyeong (문명왕후; 文明王后) of the Gimhae Kim clan\nSpouse: Queen Jaeui, of the Kim clan (자의왕후 김씨; d.681)\nSon: Kim So-myŏng (? – 665)\nSon: Kim Chŏng-myŏng–who became King Sinmun, the 31st of Silla\nUnification of Three Kingdoms\nKing Munmu took the throne in the midst of a long conflict against Baekje and Goguryeo, shortly after General Kyebaek and Baekje had been defeated at Sabi by General Kim Yu-sin in 660. In these struggles, Silla was heavily aided by the Tang.\nThe first years of his reign were spent trying to defeat Goguryeo, following an abortive attempt in 661. Finally, in 667, he ordered another attack which led to the defeat of Goguryeo in 668. After the small isolated pockets of resistance were eliminated, Munmu was the first ruler ever to see the Korean Peninsula unified, although modern scholars, particularly those from North Korea question this notion. Many modern Korean scholars consider Goryeo as the first state to unify the Korean people as Silla failed to conquer parts of Goguryeo and Balhae in the northeast of the Korean Peninsula.\nWar with Tang China\nKing Munmu then faced the challenge of freeing his country from Tang domination. After the fall of Goguryeo, Tang created the Protectorate General to Pacify the East and attempted to place the entire Korean Peninsula, including Silla, under its rule. To prevent this, Munmu forged alliances with Goguryeo resistance leaders such as Geom Mojam and Anseung, and launched a frontal attack on the Tang forces occupying former Baekje territories.  The struggle lasted through the early 670s.\nIn 674, Tang and its former ally, Silla, were in constant battle, as King Munmu had taken over much of former Baekje and Goguryeo territory from the Tang and fostered resistance against them. Emperor Gaozong, in anger, arbitrarily declared King Munmu's brother, Kim In-mun, as the king. However, King Munmu formally apologized and offered tribute, and Emperor Gaozong ordered a withdraw and recalled Kim In-mun.\nIn 675, Li Jinxing (Hanja:李謹行) reached Silla territory with Mohe forces that submitted to Tang. However, the Tang forces were defeated by the Silla army at the Maeso fortress.\nEmperor Gaozong ordered withdrawal of Tang forces from the Korean Peninsula entirely and moved the Protectorate General to Pacify the East to Liaodong, allowing Silla to eventually expel Tang out of the Korean Peninsula and unify the parts of the peninsula south of the Taedong River. This victory, and the maintenance of Silla's independence, is generally regarded as a critical turning point in Korean history.\nAfter Unification Wars\nMunmu ruled over unified Silla for twenty years, until he fell ill in 681. On his deathbed, he left his last will and testament, and abdicated to his son, Prince Sinmun. Before he died he said: \"A country should not be without a king at any time. Let the Prince have my crown before he has my coffin. Cremate my remains and scatter the ashes in the sea where the whales live. I will become a dragon and thwart foreign invasion.\" King Sinmun did as his father asked, and scattered his ashes over Daewangam (the Rock of the Great King), a small rocky islet off the Korean coast. Moreover, King Sinmun built the Gaemun Temple and dedicated it to his father, he built a waterway for the sea dragon to come to and from the sea and land. He also built a pavilion, Eegun, overlooking the islet so that future kings could pay their respects to the King Munmu.\nIn a dream, King Munmu and the general Kim Yu-sin appeared to King Sinmun and said to him: \"Blowing on a bamboo flute will calm the heavens and the earth.\" King Sinmun awoke from the dream, rode out to the sea and received the bamboo flute named Manpa-sikjeok (萬波息笛, 만파식적). It was said that the blowing of this bamboo flute invoked the spirits of King Munmu and General Kim Yu-sin and would push back enemy troops, cure illnesses, bring rain during drought and halt the rains in floods.\nAncestry\nThe Stele of Munmu Wang suggests that he was of the ethnic Xiongnu origin, or at least that parts of his family arrived from the Xiongnu.\nPopular culture\nPortrayed by Baek Seung-hyeon in the 2006 SBS TV series Yeon Gaesomun.\nPortrayed by Moon Hee-won in the 2006 KBS TV series Dae Jo-yeong.\nPortrayed by Park Joo-hyeong in the 2011 MBC TV series Gyebaek.\nPortrayed by Lee Jong-soo in the 2012–2013 KBS1 TV series Dream of the Emperor.\nPortrayed by Yoon Hye Seok in the 2017 KBS TV series Chronicles of Korea\nPortrayed by Lee Hyun-wook in the 2026 TV series, Sword & Silence.\nIn the 2016 DC Comics comic book New Super-Man, King Munmu appears as the source of power for Ahn Kwang-jo, a North Korean refugee with powers over water bodies, able to summon sea creatures to aid.\nIn the Korean webcomic The Gamer, he appears as the Dragon King of the Eastern Sea\nSee also\nHistory of Korea\nSilla–Tang Wars\nThree Kingdoms of Korea\nROKS Munmu (DDH-976)\nTomb of Munmu of Silla\nReferences",
+        "lang": "en",
+        "wiki_title": "Munmu of Silla",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Gyeongju Busanseong South Gate.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Gyeongju_Busanseong_South_Gate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Gyeongju_Busanseong_South_Gate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Gyeongju_Busanseong_South_Gate.jpg",
+        "width": 945,
+        "height": 709,
+        "license": "CC BY 4.0",
+        "artist": "뫼바람 (bkchoicurl)",
+        "caption": "신라 문무왕 3년(663)에 쌓은 신라 산성의 남문터이다.",
+        "id": "P1"
+      }
+    ],
+    "evidence": 0.667,
+    "ok": true,
+    "built_at": "2026-12-27T05:38:32Z"
+  }
+}
