@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20261227-01-e4ea6",
   "channel": "도개",
-  "status": "SCRIPT_READY",
+  "status": "SCHEDULED",
   "created_at": "2026-12-27T05:38:32Z",
   "topic": {
     "title": "문무왕",
@@ -62,6 +62,36 @@
       "status": "SCRIPT_READY",
       "at": "2026-12-27T05:48:24Z",
       "note": "대본·주장 검증 완료"
+    },
+    {
+      "status": "ASSETS_READY",
+      "at": "2026-12-27T06:04:32Z",
+      "note": "장면 자료 7개 확보"
+    },
+    {
+      "status": "RENDERING",
+      "at": "2026-12-27T06:04:32Z",
+      "note": "합성 시작"
+    },
+    {
+      "status": "QUALITY_CHECK",
+      "at": "2026-12-27T06:05:29Z",
+      "note": "합성 완료"
+    },
+    {
+      "status": "READY_TO_UPLOAD",
+      "at": "2026-12-27T06:05:33Z",
+      "note": "품질 검사 통과"
+    },
+    {
+      "status": "UPLOADING",
+      "at": "2026-12-27T06:06:19Z",
+      "note": "업로드 시작"
+    },
+    {
+      "status": "SCHEDULED",
+      "at": "2026-12-27T06:07:12Z",
+      "note": "예약공개 12-27 20:00"
     }
   ],
   "attempts": {},
@@ -791,20 +821,204 @@
       "note": "출처 본문에서 인용 확인"
     }
   ],
-  "assets": null,
-  "files": {},
-  "qc": null,
+  "assets": [
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Gyeongju Busanseong South Gate.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Gyeongju_Busanseong_South_Gate.jpg",
+          "license": "CC BY 4.0",
+          "artist": "뫼바람 (bkchoicurl)",
+          "caption": "신라 문무왕 3년(663)에 쌓은 신라 산성의 남문터이다."
+        }
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    }
+  ],
+  "files": {
+    "video": "/tmp/v2_work/chcafc50-20261227-01-e4ea6/out/video.mp4",
+    "thumbnail": "/tmp/v2_work/chcafc50-20261227-01-e4ea6/out/thumbnail_shorts.jpg",
+    "ass": "/tmp/v2_work/chcafc50-20261227-01-e4ea6/out/subtitles.ass",
+    "bgm": "lovely.mp3",
+    "voice": "supertonic-3:M1",
+    "cues": [
+      [
+        0.0,
+        2.681
+      ],
+      [
+        2.681,
+        5.988
+      ],
+      [
+        5.988,
+        8.271
+      ],
+      [
+        8.271,
+        11.151
+      ],
+      [
+        11.151,
+        12.343
+      ],
+      [
+        12.343,
+        16.077
+      ],
+      [
+        16.077,
+        17.552
+      ],
+      [
+        17.552,
+        18.937
+      ],
+      [
+        18.937,
+        25.672
+      ],
+      [
+        25.672,
+        27.916
+      ],
+      [
+        27.916,
+        30.999
+      ],
+      [
+        30.999,
+        34.873
+      ],
+      [
+        34.873,
+        39.849
+      ],
+      [
+        39.849,
+        43.481
+      ]
+    ]
+  },
+  "qc": {
+    "passed": true,
+    "failed": [],
+    "checks": [
+      {
+        "name": "claims_verified",
+        "ok": true,
+        "detail": "13개 중 미검증 0개"
+      },
+      {
+        "name": "photo_licenses",
+        "ok": true,
+        "detail": "사진 1장, 라이선스 기록 누락 0장"
+      },
+      {
+        "name": "not_duplicate",
+        "ok": true,
+        "detail": "최근 제목과 최대 유사도 0.11"
+      },
+      {
+        "name": "visual_fallbacks",
+        "ok": true,
+        "detail": "대체된 장면 0개"
+      },
+      {
+        "name": "playable",
+        "ok": true,
+        "detail": "44.0s"
+      },
+      {
+        "name": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "name": "duration",
+        "ok": true,
+        "detail": "44.0s (허용 8~75초)"
+      },
+      {
+        "name": "audio_stream",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "first_frame",
+        "ok": true,
+        "detail": "밝기 35/편차 21; 밝기 42/편차 39"
+      },
+      {
+        "name": "last_frame",
+        "ok": true,
+        "detail": "밝기 44/편차 44"
+      },
+      {
+        "name": "no_long_silence",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "audible",
+        "ok": true,
+        "detail": "평균 -19.4dB"
+      },
+      {
+        "name": "subtitle_sync",
+        "ok": true,
+        "detail": "자막 28개, 마지막 43.6s / 영상 44.0s"
+      }
+    ]
+  },
   "youtube": {
-    "video_id": null,
-    "scheduled_at": null,
-    "privacy": null
+    "video_id": "rXpU_JVwOLE",
+    "scheduled_at": "2026-12-27T20:00:00+09:00",
+    "privacy": "private"
   },
   "experiment": {
     "id": "도개-visual_style-20261223",
     "variable": "visual_style",
     "arm": "graphic_heavy"
   },
-  "updated_at": "2026-12-27T05:48:24Z",
+  "updated_at": "2026-12-27T06:07:12Z",
   "pack": {
     "topic": {
       "title": "문무왕",
@@ -884,5 +1098,30 @@
     "evidence": 0.667,
     "ok": true,
     "built_at": "2026-12-27T05:38:32Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "King Munmu of Silla: The King Who Became a Dragon",
+      "summary": "The will of the king who became a dragon remains as a flute today.",
+      "sentences": [
+        "The Silla king left a will to become a dragon after death.",
+        "These were the words of King Munmu, the 30th king, in 681.",
+        "The will was Buddhist cremation and a simple funeral.",
+        "His remains were buried at Daewangam, a large rock at the entrance of the East Sea.",
+        "Why a dragon?",
+        "Samguk Yusa says he wished to become a great dragon to protect the country.",
+        "It means to repel foreign enemies.",
+        "He did this throughout his life.",
+        "He overthrew Baekje in 660, Goguryeo in 668, and drove out Tang forces in 676.",
+        "His son King Sinmun built Gameunsa Temple.",
+        "He even dug a canal so the dragon could move between sea and land.",
+        "In a dream, King Munmu and Kim Yu-sin revealed the flute, Manpasikjeok.",
+        "It is said that if played, enemies retreated; in drought it brought rain; in flood it stopped rain.",
+        "The will of the king who became a dragon remains as this flute today."
+      ]
+    }
   }
 }
