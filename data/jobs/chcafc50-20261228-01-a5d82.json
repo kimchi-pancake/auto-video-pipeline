@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20261228-01-a5d82",
   "channel": "도개",
-  "status": "SCRIPT_READY",
+  "status": "SCHEDULED",
   "created_at": "2026-12-28T06:13:21Z",
   "topic": {
     "title": "K9 자주포",
@@ -60,6 +60,36 @@
       "status": "SCRIPT_READY",
       "at": "2026-12-28T06:21:17Z",
       "note": "대본·주장 검증 완료"
+    },
+    {
+      "status": "ASSETS_READY",
+      "at": "2026-12-28T06:37:50Z",
+      "note": "장면 자료 5개 확보"
+    },
+    {
+      "status": "RENDERING",
+      "at": "2026-12-28T06:37:50Z",
+      "note": "합성 시작"
+    },
+    {
+      "status": "QUALITY_CHECK",
+      "at": "2026-12-28T06:38:28Z",
+      "note": "합성 완료"
+    },
+    {
+      "status": "READY_TO_UPLOAD",
+      "at": "2026-12-28T06:38:33Z",
+      "note": "품질 검사 통과"
+    },
+    {
+      "status": "UPLOADING",
+      "at": "2026-12-28T06:39:18Z",
+      "note": "업로드 시작"
+    },
+    {
+      "status": "SCHEDULED",
+      "at": "2026-12-28T06:40:02Z",
+      "note": "예약공개 12-28 20:00"
     }
   ],
   "attempts": {},
@@ -522,20 +552,190 @@
       "note": "출처 본문에서 인용 확인"
     }
   ],
-  "assets": null,
-  "files": {},
-  "qc": null,
+  "assets": [
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:FOAL EAGLE 2015 - 3 of 26.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:FOAL_EAGLE_2015_-_3_of_26.jpg",
+          "license": "Public domain",
+          "artist": "Spc. Steven Hitchcock",
+          "caption": "Republic of Korea (ROK) Army Soldiers stage K-9 Thunder self-propelled howitzers on line with U.S. Army Soldiers assigned to the 2nd Battalion, 11th Field Artil"
+        }
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:FOAL EAGLE 2015 - 4 of 26.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:FOAL_EAGLE_2015_-_4_of_26.jpg",
+          "license": "Public domain",
+          "artist": "Spc. Steven Hitchcock",
+          "caption": "A U.S. Army Soldier assigned to the 2nd Stryker Brigade, 25th Infantry Division peers into the inside of the K-9 Thunder, a self-propelled howitzer used by the "
+        }
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Lippujuhlan päivän 2017 paraati 104 K9 Thunder.JPG",
+          "page": "https://commons.wikimedia.org/wiki/File:Lippujuhlan_p%C3%A4iv%C3%A4n_2017_paraati_104_K9_Thunder.JPG",
+          "license": "Public domain",
+          "artist": "MKFI",
+          "caption": "Finnish defence forces flag day 2017 parade: K9 Thunder."
+        }
+      }
+    }
+  ],
+  "files": {
+    "video": "/tmp/v2_work/chcafc50-20261228-01-a5d82/out/video.mp4",
+    "thumbnail": "/tmp/v2_work/chcafc50-20261228-01-a5d82/out/thumbnail_shorts.jpg",
+    "ass": "/tmp/v2_work/chcafc50-20261228-01-a5d82/out/subtitles.ass",
+    "bgm": "simple.mp3",
+    "voice": "supertonic-3:M1",
+    "cues": [
+      [
+        0.0,
+        3.08
+      ],
+      [
+        3.08,
+        6.822
+      ],
+      [
+        6.822,
+        9.974
+      ],
+      [
+        9.974,
+        12.414
+      ],
+      [
+        12.414,
+        17.196
+      ],
+      [
+        17.196,
+        21.334
+      ],
+      [
+        21.334,
+        24.53
+      ],
+      [
+        24.53,
+        32.275
+      ],
+      [
+        32.275,
+        35.584
+      ],
+      [
+        35.584,
+        40.529
+      ]
+    ]
+  },
+  "qc": {
+    "passed": true,
+    "failed": [],
+    "checks": [
+      {
+        "name": "claims_verified",
+        "ok": true,
+        "detail": "6개 중 미검증 0개"
+      },
+      {
+        "name": "photo_licenses",
+        "ok": true,
+        "detail": "사진 3장, 라이선스 기록 누락 0장"
+      },
+      {
+        "name": "not_duplicate",
+        "ok": true,
+        "detail": "최근 제목과 최대 유사도 0.05"
+      },
+      {
+        "name": "visual_fallbacks",
+        "ok": true,
+        "detail": "대체된 장면 0개"
+      },
+      {
+        "name": "playable",
+        "ok": true,
+        "detail": "41.1s"
+      },
+      {
+        "name": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "name": "duration",
+        "ok": true,
+        "detail": "41.1s (허용 8~75초)"
+      },
+      {
+        "name": "audio_stream",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "first_frame",
+        "ok": true,
+        "detail": "밝기 77/편차 73; 밝기 77/편차 73"
+      },
+      {
+        "name": "last_frame",
+        "ok": true,
+        "detail": "밝기 139/편차 69"
+      },
+      {
+        "name": "no_long_silence",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "audible",
+        "ok": true,
+        "detail": "평균 -19.0dB"
+      },
+      {
+        "name": "subtitle_sync",
+        "ok": true,
+        "detail": "자막 25개, 마지막 40.6s / 영상 41.1s"
+      }
+    ]
+  },
   "youtube": {
-    "video_id": null,
-    "scheduled_at": null,
-    "privacy": null
+    "video_id": "W4V4eUzbH-w",
+    "scheduled_at": "2026-12-28T20:00:00+09:00",
+    "privacy": "private"
   },
   "experiment": {
     "id": "도개-visual_style-20261223",
     "variable": "visual_style",
     "arm": "photo_heavy"
   },
-  "updated_at": "2026-12-28T06:21:17Z",
+  "updated_at": "2026-12-28T06:40:02Z",
   "pack": {
     "topic": {
       "title": "K9 자주포",
@@ -721,5 +921,26 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-12-28T06:13:21Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "How Korea Developed Turret Technology the UK Refused to Share",
+      "summary": "The drive system's precision is within a tolerance of 1 mil. Self-propelled howitzers with this turret account for nearly half of the global market.",
+      "sentences": [
+        "The UK refused technology transfer, leading to Korea's domestic turret.",
+        "In September 1990, a developer visited Vickers in the UK.",
+        "He went to get the technology, but they told him to buy a finished product instead.",
+        "So he used the card of a domestic tank.",
+        "Using experience from the K1 tank's turret drive, they decided to build an electro-hydraulic unit directly.",
+        "However, the 52-caliber gun had weight imbalance twice that of existing models.",
+        "Even increasing the balance unit did not result in consistent drive force per angle.",
+        "The ADD and Seoul National University of Science and Technology research teams calculated a theoretical model, concluding it could be adjusted without major design changes.",
+        "The resulting drive system has precision within a tolerance of 1 mil.",
+        "Self-propelled howitzers equipped with this turret hold nearly half of the global self-propelled howitzer market."
+      ]
+    }
   }
 }
