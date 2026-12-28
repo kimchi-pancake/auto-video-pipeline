@@ -1,6 +1,6 @@
 {
   "웃짬": {
-    "computed_at": "2026-12-21T01:01:47+00:00",
+    "computed_at": "2026-12-28T01:59:14+00:00",
     "long": [],
     "shorts": [
       {
@@ -14,17 +14,11 @@
         "count": 1,
         "avg_views": 1.0,
         "avg_retention": 0.0
-      },
-      {
-        "category": "물가금리",
-        "count": 1,
-        "avg_views": 1.0,
-        "avg_retention": 0.0
       }
     ]
   },
   "도개": {
-    "computed_at": "2026-12-21T01:01:47+00:00",
+    "computed_at": "2026-12-28T01:59:15+00:00",
     "long": [
       {
         "category": "부부갈등",
@@ -84,14 +78,8 @@
       },
       {
         "category": "직장생활",
-        "count": 1,
-        "avg_views": 2.0,
-        "avg_retention": 0.0
-      },
-      {
-        "category": "생활편의",
-        "count": 1,
-        "avg_views": 0.0,
+        "count": 2,
+        "avg_views": 1.5,
         "avg_retention": 0.0
       }
     ]
