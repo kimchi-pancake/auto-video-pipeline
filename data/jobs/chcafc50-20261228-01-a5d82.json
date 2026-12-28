@@ -1,0 +1,725 @@
+{
+  "id": "chcafc50-20261228-01-a5d82",
+  "channel": "도개",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-28T06:13:21Z",
+  "topic": {
+    "title": "K9 자주포",
+    "wiki_title": "K9 자주포",
+    "category": "첨단기술",
+    "source": "seed",
+    "angle": "K9 자주포는 왜 폴란드에 대량 수출됐나?",
+    "reach": 39.0,
+    "subs": 40.0,
+    "appeal": 0.79,
+    "score": 0.71,
+    "components": {
+      "appeal": 0.79,
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.504,
+      "stimulus": 0.35,
+      "explore": 0.231
+    },
+    "explain": "매력 0.79 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.50(n=4) · 탐색 0.23 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.75,
+      "components": {
+        "appeal": 0.79,
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 0.504,
+        "stimulus": 0.35,
+        "explore": 0.231
+      },
+      "explain": "매력 0.79 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.50(n=4) · 탐색 0.23 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-28T06:13:21Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-28T06:13:21Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-28T06:14:50Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-28T06:21:17Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "contrary_result",
+      "first_line": "영국이 기술 이전을 거부해 국산 포탑이 나왔습니다",
+      "screen_text": "거부당한 기술\n국산 포탑",
+      "title": "포탑 기술을 안 준 영국, K9은 직접 만들었다",
+      "promise": "K9 포탑 구동계가 영국 기술 없이 국산화된 과정을 알 수 있습니다.",
+      "evidence_quote": "Vickers refused the technology transfer.",
+      "eval": {
+        "score": 0.9892,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.89,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "contrary_result",
+        "first_line": "영국이 기술 이전을 거부해 국산 포탑이 나왔습니다",
+        "screen_text": "거부당한 기술\n국산 포탑",
+        "title": "포탑 기술을 안 준 영국, K9은 직접 만들었다",
+        "promise": "K9 포탑 구동계가 영국 기술 없이 국산화된 과정을 알 수 있습니다.",
+        "evidence_quote": "Vickers refused the technology transfer.",
+        "eval": {
+          "score": 0.9892,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "problem_solution",
+        "first_line": "숨어 있는 포진지에 각도를 바꿔 연속 사격합니다",
+        "screen_text": "K9 자주포\n각도 바꿔 연속사격",
+        "title": "K9이 고각을 바꿔 연속 사격하는 이유",
+        "promise": "K9이 한 대로 여러 대가 동시에 쏜 것과 같은 효과를 내는 사격 방식을 알 수 있습니다.",
+        "evidence_quote": "한 목표지점에 고각(高角)을 달리하여 연속사격 할 수 있다.",
+        "eval": {
+          "score": 0.9384,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "폴란드에 먼저 간 건 완성된 포가 아니라 차체입니다",
+        "screen_text": "폴란드 수출\nK9 차체부터",
+        "title": "폴란드에 먼저 간 건 K9 차체였다",
+        "promise": "K9이 차체와 완제품을 나눠 수출하게 된 구조와, 완제품 수출이 향한 곳을 알 수 있습니다.",
+        "evidence_quote": "추가로 차체 수출로 폴란드에 수출하는 데 성공하였고, 완전제 수출로는 인도에 100여대를 파는 데 성공했다.",
+        "eval": {
+          "score": 0.9067,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "2000년 이후 팔린 자주포 절반이 한국산입니다",
+        "screen_text": "자주포 시장\n52%가 K9",
+        "title": "2000년 이후 팔린 자주포 절반이 K9인 이유",
+        "promise": "K9이 세계 자주포 시장의 절반을 차지하게 된 가격·생산·개량 구조를 알 수 있습니다.",
+        "evidence_quote": "As of 2022, the K9 series commands a 52% share of the global self-propelled howitzer market",
+        "eval": {
+          "score": 0.9017,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.86,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "독일 자주포는 100억, K9은 40억입니다",
+        "screen_text": "100억 독일포\n40억 K9",
+        "title": "100억 독일 자주포와 40억 K9, 가격 차이의 근거",
+        "promise": "K9과 PzH2000의 가격 차이가 어디서 나오는지, 성능과 생산 규모를 함께 알 수 있습니다.",
+        "evidence_quote": "동급의 최첨단 자주포인 PzH2000의 가격이 약 100억 원에 이른다는 사실을 감안한다면",
+        "eval": {
+          "score": 0.8787,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "터키엔 기술료를 받지 않고 350대를 팔았습니다",
+        "screen_text": "K9 기술료 0원\n터키 350대",
+        "title": "기술료 없이 350대, K9 터키 수출의 조건",
+        "promise": "K9이 터키에 기술을 넘기고 얻은 것과, 그 뒤 생산이 280대에서 멈춘 이유를 알 수 있습니다.",
+        "evidence_quote": "350대(280대 내수용, 70대 수출용) 판매를 조건으로 무상 기술 이전을 해주었기 때문에 따로 라이센스 비용을 받지는 않는다.",
+        "eval": {
+          "score": 0.8521,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "영국이 거부한 포탑 기술, 한국이 만든 방법",
+    "structure": "사건 서사형",
+    "target_seconds": 50,
+    "category": "첨단기술",
+    "bgm_mood": "tense",
+    "scenes": [
+      {
+        "narration": "영국이 기술 이전을 거부해 국산 포탑이 나왔습니다. 1990년 9월, 개발자가 영국 빅커스를 찾았습니다. 기술을 얻으러 갔더니, 완제품을 사 가라고 했습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P5"
+        },
+        "claims": [
+          {
+            "text": "1990년 9월 한국 개발자가 영국 빅커스를 찾았으나, 빅커스는 자주포 포탑 기술 이전을 거부하고 완제품 판매를 제안했다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "In September 1990, a Korean developer visited the United Kingdom in search of turret design technology which was known to have been developed by British Vickers for AS-90. Vickers refused the technology transfer. Instead, the company offered the AS-90 for sale."
+          }
+        ]
+      },
+      {
+        "narration": "그래서 꺼내 든 카드는 국산 전차였습니다. 케이원 전차의 포탑 구동 경험으로 전기유압 장치를 직접 만들기로 합니다.",
+        "visual": {
+          "type": "steps",
+          "title": "영국 거부 이후",
+          "items": [
+            "포탑 기술 이전 거부",
+            "국산 전차 경험 활용",
+            "전기유압 구동계 개발"
+          ]
+        },
+        "claims": [
+          {
+            "text": "개발진은 케이원 전차의 포탑 설계·구동장치 경험을 활용해 국내 전기유압 구동계를 개발하기로 했다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "Therefore, developers pursued a domestic electrohydraulic driving system, using the experience in turret design and turret driving devices of the K1 MBT."
+          }
+        ]
+      },
+      {
+        "narration": "그런데 52구경장 포신은 무게 불균형이 기존의 두 배였습니다. 균형장치를 키워도 각도마다 구동력이 달랐습니다.",
+        "visual": {
+          "type": "stat",
+          "big": "두 배",
+          "small": "52구경장 포신 무게 불균형"
+        },
+        "claims": [
+          {
+            "text": "52구경장 포신의 불균형 모멘트가 기존 케이오십오의 두 배여서, 용량을 키운 유압 균형장치로도 부족했고 구동 각도에 따라 구동력 차이가 컸다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "researchers found that the disproportionate moment of the 52-caliber was twice of the K55. The balancing machine, which increased the capacity of the existing hydraulic balancing machine, did not sufficiently compensate for the imbalance moment value due to the change in the position of the armament. The driving force was very different depending on the driving angle."
+          }
+        ]
+      },
+      {
+        "narration": "국방과학연구소와 서울과학기술대 연구팀이 이론 모델을 계산해, 큰 설계 변경 없이 맞출 수 있다고 결론지었습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P6"
+        },
+        "claims": [
+          {
+            "text": "국방과학연구소와 서울과학기술대 공동 연구팀이 정확한 이론 모델을 계산해, 큰 설계 변경 없이 시스템 구성을 조정할 수 있다고 결론지었다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "A joint research team from the ADD and Seoul National University of Science and Technology calculated an accurate theoretical model, and concluded that adjustment to system configuration was possible without major design changes."
+          }
+        ]
+      },
+      {
+        "narration": "그렇게 나온 구동계의 정밀도는 표준 오차 1밀 이내. 이 포탑을 단 자주포는 지금 세계 자주포 시장의 절반 가까이를 차지합니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P1"
+        },
+        "claims": [
+          {
+            "text": "국내 설계 구동계는 표준 오차 범위 1밀 이내의 구동 정밀도를 보였다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "Overall, the domestic design showed driving precision of less than 1 mil in the standard error range."
+          },
+          {
+            "text": "자주포 시리즈는 전 세계 자주포 시장의 절반 이상을 점유하게 됐다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "As of 2022, the K9 series commands a 52% share of the global self-propelled howitzer market"
+          }
+        ]
+      }
+    ],
+    "description": "1990년 영국 빅커스가 포탑 기술 이전을 거부하자, 개발진은 국산 전차의 경험으로 전기유압 구동계를 직접 만들었습니다. 포신 무게 불균형을 이론 모델로 풀어낸 끝에 정밀도 1밀 이내의 국산 포탑 구동계가 완성됩니다.",
+    "hashtags": [
+      "자주포",
+      "국산화",
+      "국방과학연구소",
+      "포탑기술",
+      "방산기술"
+    ],
+    "reviewed": true,
+    "draft_narration": [
+      "1990년 9월, 개발자가 영국으로 갔습니다. 자주포 포탑 기술을 얻으러 갔는데, 빅커스는 거부하고 완제품을 사 가라고 했습니다.",
+      "그래서 꺼낸 카드는 국산 전차였습니다. 케이원 전차의 포탑 구동 경험으로 전기유압 장치를 직접 만들기로 합니다.",
+      "그런데 52구경장 포신은 무게 불균형이 기존의 두 배였습니다. 균형장치를 키워도 각도마다 구동력이 달랐습니다.",
+      "국방과학연구소와 서울과학기술대 연구팀이 이론 모델을 계산해, 큰 설계 변경 없이 해결할 수 있다고 봤습니다.",
+      "그렇게 만든 구동계의 정밀도는 표준 오차 1밀 이내. 케이나인은 52구경장 포신으로 40킬로미터 밖을 쏘고, 서 있으면 30초 안에 첫 발을 쏩니다."
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "1990년 9월 한국 개발자가 영국 빅커스를 찾았으나, 빅커스는 자주포 포탑 기술 이전을 거부하고 완제품 판매를 제안했다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — K9 Thunder",
+        "source_url": "https://en.wikipedia.org/wiki/K9_Thunder",
+        "published": "2026-12-26",
+        "checked_at": "2026-12-28",
+        "quote": "In September 1990, a Korean developer visited the United Kingdom in search of turret design technology which was known to have been developed by British Vickers for AS-90. Vickers refused the technology transfer. Instead, the company offered the AS-90 for sale.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "개발진은 케이원 전차의 포탑 설계·구동장치 경험을 활용해 국내 전기유압 구동계를 개발하기로 했다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — K9 Thunder",
+        "source_url": "https://en.wikipedia.org/wiki/K9_Thunder",
+        "published": "2026-12-26",
+        "checked_at": "2026-12-28",
+        "quote": "Therefore, developers pursued a domestic electrohydraulic driving system, using the experience in turret design and turret driving devices of the K1 MBT.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "52구경장 포신의 불균형 모멘트가 기존 케이오십오의 두 배여서, 용량을 키운 유압 균형장치로도 부족했고 구동 각도에 따라 구동력 차이가 컸다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — K9 Thunder",
+        "source_url": "https://en.wikipedia.org/wiki/K9_Thunder",
+        "published": "2026-12-26",
+        "checked_at": "2026-12-28",
+        "quote": "researchers found that the disproportionate moment of the 52-caliber was twice of the K55. The balancing machine, which increased the capacity of the existing hydraulic balancing machine, did not sufficiently compensate for the imbalance moment value due to the change in the position of the armament. The driving force was very different depending on the driving angle.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 3,
+        "text": "국방과학연구소와 서울과학기술대 공동 연구팀이 정확한 이론 모델을 계산해, 큰 설계 변경 없이 시스템 구성을 조정할 수 있다고 결론지었다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — K9 Thunder",
+        "source_url": "https://en.wikipedia.org/wiki/K9_Thunder",
+        "published": "2026-12-26",
+        "checked_at": "2026-12-28",
+        "quote": "A joint research team from the ADD and Seoul National University of Science and Technology calculated an accurate theoretical model, and concluded that adjustment to system configuration was possible without major design changes.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 4,
+        "text": "국내 설계 구동계는 표준 오차 범위 1밀 이내의 구동 정밀도를 보였다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — K9 Thunder",
+        "source_url": "https://en.wikipedia.org/wiki/K9_Thunder",
+        "published": "2026-12-26",
+        "checked_at": "2026-12-28",
+        "quote": "Overall, the domestic design showed driving precision of less than 1 mil in the standard error range.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 4,
+        "text": "자주포 시리즈는 전 세계 자주포 시장의 절반 이상을 점유하게 됐다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — K9 Thunder",
+        "source_url": "https://en.wikipedia.org/wiki/K9_Thunder",
+        "published": "2026-12-26",
+        "checked_at": "2026-12-28",
+        "quote": "As of 2022, the K9 series commands a 52% share of the global self-propelled howitzer market",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 346,
+      "est_seconds": 41.2,
+      "scenes": 5,
+      "avg_new_tokens_per_scene": 15.2,
+      "max_scene_similarity": 0.09,
+      "visual_mix": {
+        "stat": 1,
+        "steps": 1,
+        "photo": 3
+      },
+      "target_seconds_declared": 50,
+      "structure": "사건 서사형"
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "1990년 9월 한국 개발자가 영국 빅커스를 찾았으나, 빅커스는 자주포 포탑 기술 이전을 거부하고 완제품 판매를 제안했다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — K9 Thunder",
+      "source_url": "https://en.wikipedia.org/wiki/K9_Thunder",
+      "published": "2026-12-26",
+      "checked_at": "2026-12-28",
+      "quote": "In September 1990, a Korean developer visited the United Kingdom in search of turret design technology which was known to have been developed by British Vickers for AS-90. Vickers refused the technology transfer. Instead, the company offered the AS-90 for sale.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "개발진은 케이원 전차의 포탑 설계·구동장치 경험을 활용해 국내 전기유압 구동계를 개발하기로 했다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — K9 Thunder",
+      "source_url": "https://en.wikipedia.org/wiki/K9_Thunder",
+      "published": "2026-12-26",
+      "checked_at": "2026-12-28",
+      "quote": "Therefore, developers pursued a domestic electrohydraulic driving system, using the experience in turret design and turret driving devices of the K1 MBT.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "52구경장 포신의 불균형 모멘트가 기존 케이오십오의 두 배여서, 용량을 키운 유압 균형장치로도 부족했고 구동 각도에 따라 구동력 차이가 컸다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — K9 Thunder",
+      "source_url": "https://en.wikipedia.org/wiki/K9_Thunder",
+      "published": "2026-12-26",
+      "checked_at": "2026-12-28",
+      "quote": "researchers found that the disproportionate moment of the 52-caliber was twice of the K55. The balancing machine, which increased the capacity of the existing hydraulic balancing machine, did not sufficiently compensate for the imbalance moment value due to the change in the position of the armament. The driving force was very different depending on the driving angle.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 3,
+      "text": "국방과학연구소와 서울과학기술대 공동 연구팀이 정확한 이론 모델을 계산해, 큰 설계 변경 없이 시스템 구성을 조정할 수 있다고 결론지었다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — K9 Thunder",
+      "source_url": "https://en.wikipedia.org/wiki/K9_Thunder",
+      "published": "2026-12-26",
+      "checked_at": "2026-12-28",
+      "quote": "A joint research team from the ADD and Seoul National University of Science and Technology calculated an accurate theoretical model, and concluded that adjustment to system configuration was possible without major design changes.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 4,
+      "text": "국내 설계 구동계는 표준 오차 범위 1밀 이내의 구동 정밀도를 보였다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — K9 Thunder",
+      "source_url": "https://en.wikipedia.org/wiki/K9_Thunder",
+      "published": "2026-12-26",
+      "checked_at": "2026-12-28",
+      "quote": "Overall, the domestic design showed driving precision of less than 1 mil in the standard error range.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 4,
+      "text": "자주포 시리즈는 전 세계 자주포 시장의 절반 이상을 점유하게 됐다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — K9 Thunder",
+      "source_url": "https://en.wikipedia.org/wiki/K9_Thunder",
+      "published": "2026-12-26",
+      "checked_at": "2026-12-28",
+      "quote": "As of 2022, the K9 series commands a 52% share of the global self-propelled howitzer market",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-visual_style-20261223",
+    "variable": "visual_style",
+    "arm": "photo_heavy"
+  },
+  "updated_at": "2026-12-28T06:21:17Z",
+  "pack": {
+    "topic": {
+      "title": "K9 자주포",
+      "wiki_title": "K9 자주포",
+      "category": "첨단기술",
+      "source": "seed",
+      "angle": "K9 자주포는 왜 폴란드에 대량 수출됐나?",
+      "reach": 39.0,
+      "subs": 40.0,
+      "appeal": 0.79,
+      "score": 0.71,
+      "components": {
+        "appeal": 0.79,
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.504,
+        "stimulus": 0.35,
+        "explore": 0.231
+      },
+      "explain": "매력 0.79 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.50(n=4) · 탐색 0.23 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.75,
+        "components": {
+          "appeal": 0.79,
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 0.504,
+          "stimulus": 0.35,
+          "explore": 0.231
+        },
+        "explain": "매력 0.79 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.50(n=4) · 탐색 0.23 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — K9 자주포",
+        "url": "https://ko.wikipedia.org/wiki/K9_%EC%9E%90%EC%A3%BC%ED%8F%AC",
+        "published": "2026-12-27",
+        "fetched_at": "2026-12-28",
+        "text": "K-9 자주곡사포(K-9自走曲射砲) 혹은 줄여서 K-9 자주포(K-9自走砲, 영어: K-9 Thunder)는 대한민국의 국방과학연구소(ADD)와 삼성중공업에서 최초 개발을 시작, 삼성테크원으로 사업이 넘어간 상태에서삼성 테크원이 독자 개발한 자주포이다. 삼성테크원 인수한 한화가 생산하여 대한민국 육군과 해병대에서 운용하고 있다.\n역사\n미군으로부터 M107 자주포를 도입하여 자주포를 운용해오던 대한민국은 국산화 노력을 통해 1985년부터 K-55 자주포를 생산하여 약 1,000여 대를 실전배치하였다. 이런 노력에도 불구하고 1980년대 당시 한국의 화포 전력은 북한에 비하여 열위에 있었다. 북한군의 포병전력은 수적으로 우위에 있었을 뿐만 아니라 보유한 화포의 절반가량이 자주화 및 차량탑재용이어서 기동성이 뛰어난 포병전력을 보유하고 있었다. 특히, 사정거리가 증가된 야포를 배치하여 군단 종심작전에 대한 화력지원이나 화력전 수행능력을 향상시켜야만 했다. 대한민국 육군은 이런 양적 열세를 질적 우위로 극복하고자 했다.\n이에 따라 KH179와 K-55의 개발경험을 바탕으로 대한민국 육군은 차세대 자주포의 K-9 개발에 착수하였다. 1989년부터 체계개념연구가 시작되어 약 10년간의 집중적인 연구개발을 통해 1999년부터 전력화되었다. 국방과학연구소의 주도로 개발된 차세대 자주포는 삼성중공업, 삼성테크윈, 현대위아, 풍산, 한화, LG정밀 등 백여 개의 업체가 개발에 참여했다. 그래서 K-9은 1990년대 국방과학기술의 총화와도 같은 존재다. 또한 한국이 세계에 자신있게 내놓은 제1호 국산 명품 무기체계가 되었다. 그리고 이 K-9 자주포를 개발하면서 얻은 기술은 K-55 자주포를 개량(K-55A1)하는 데 기반이 되었다. 이후 2018년 8월 22일부터 K-9 자주포의 개량형 K-9A1이 실전배치되기 시작했다.\n2026년 5월, 한화에어로스페이스는 차세대 자주포 K9A2와 짝을 맞추기 위해 K9의 탄약운반 전용 장갑차인 K10의 성능 개량에 착수했다. K10은 2005년 개발 완료 이후 21년 만에 개량이 이뤄지는 것으로, 개발 완료 목표 시점은 2028년이다.\n특징\n포탄의 발사속도, 반응성, 생존성, 기동성을 최대한 발휘하기 위해 탄 취급장치, 뇌관추출기구를 자동화하였고, 격발기구를 유압작동식으로 제작하였다. 급속발사 때는 15초 이내에 초탄 3발을 발사 할 수 있으며, 3분간 분당 6~8발, 1시간 동안 분당 2~3발 사격이 가능하다. 이는 기존 K-55 보다 3배 이상의 화력증대 효과가 있다. 사격임무 접수 후 정지상태에서 초탄 발사시간은 30초, 기동 중에는 60초 이내에 목표물 타격이 가능하다. K-9자주포는 일제사격(TOT:Time On Target)에 유리하며 한 목표지점에 고각(高角)을 달리하여 연속사격 할 수 있다. 이 점을 활용하면 유사시 대부분 갱도형태로 구축된 북한 포진지에 다양한 각도로 효과적인 포격을 가할 수 있다.\nK-9은 52구경장(약 8m)의 155mm 포신을 채용하여 사정거리가 40km 이상으로 늘어났다. K-9은 최대 3분간은 분당 6발의 사격이 가능하므로 기존의 K-55보다 3배 이상의 화력효과를 낼 수 있다. 특히 K-9은 자동장전시스템과 자동포신이동시스템을 갖추고 있다. 즉 K-9의 사격통제용 컴퓨터에 표적위치를 입력하면 자동으로 사격제원을 산출하여 포구를 목표방향으로 지향시키고 탄약을 자동으로 이송, 장전한다. 결과적으로 K-9 자주포는 서 있는 상태에서라면 30초 이내에 초탄을 발사할 수 있다.\n게다가 K-9은 혼자서 사격제원을 바꾸면서 사격을 할 수 있다. 이에 따라 단독 TOT(Time On Target, 다른 위치에서 다른 시간에 쏜 포탄이 같은 위치에 동시에 떨어지도록 하는 사격) 능력을 갖추게 되었다. 이렇게 단독 TOT 능력을 갖추게 되면 한 대의 자주포가 여러 대가 동시에 쏜 것과 같은 효과를 갖는다.\nK-9은 1,000 마력의 디젤엔진을 탑재하여 최대 67km/h까지 달릴 수 있어 K1 시리즈 전차와 동등한 기동능력을 자랑한다. 위치확인장치, 자동 사격통제장치, 포/포탑 구동장치 및 통신장치를 탑재하였기 때문에 스스로 계산한 사격제원 또는 사격지휘소로부터 접수된 사격제원에 따라 포를 자동으로 발사할 수 있다.\n방호력의 측면에서는 전차만큼은 단단하지 않지만 고강도 장갑판을 채용하고 있다. 이에 따라 적 포병화력의 파편이나 중기관총, 대인지뢰 등에 대한 방호력을 갖추고 있다. 또한 화생방전 대응능력을 갖추고 있어 생존성이 향상되었다.\n성능 및 가격 비교\nK-9은 미국이 보유한 자주포 M109A6 팔라딘이나 영국의 자주포 AS90에 비해 현저히 우수한 성능을 발휘하며, 중국의 PLZ-05는 공개된 작동 영상에서 주퇴복좌기와 서스펜션 기능이 형편없다는 사실이 드러났고, 러시아의 2S35 칼리챠-SV는 성능이 검증되지 않았다.\n현존 세계 최강의 자주포라 불리는 독일의 PzH2000에 비하면 분명 탄약 적재량, 연사 속도, 사거리, TOT 등 많은 부분에서 열세이나, 가벼운 무게로 인한 기동성과 특히, 가격 대비 성능에서 우위에 있는 K-9은 세계 최정상급이다.\nK-9은 사격명령 접수로부터 30초 이내에, 기동 중 1분 이내에 초탄을 발사할 수 있다. 15초 동안 3발의 급속사격과 3분 동안 분당 6발의 최대발사속도이므로 1분에 2발을 발사하는 셈이다.\n일반적으로 자주포는 부대 단위로 3~6분 내 일시 사격 이후 즉각 진지 이동한다. 이를 'Shoot & Scoot'이라 하며, 적의 대포병 사격을 회피하기 위한 것이다. K-9은 자동화된 기능으로 이 성능이 우수하다.\nPzH2000은 2002년부터 시작된 독일의 군축과 낮은 가성비로 수출 실적이 저조하여 생산 라인의 가동이 축소되어 유지보수나 업그레이드의 어려움이 더욱 가중될 전망이다. 또한 Pzh2000은 최근 노르웨이군의 극한 실험에서 시동이 걸리지 않는 결함이 노출되었다.\nK-9은 지속적이고 장기적으로 성능을 향상시킬 예정이라 타국의 관심과 수요가 매우 높다. K-9은 국내외를 통틀어 약 2,000여 문이 보급되어 규모의 경제를 실현할 수 있을 정도로 가격이 낮고, 국내 생산 라인도 2021년까지 가동 중이며, 전세계 자주포 시장의 절반 가까이를 점할 정도로 사용국이 많아 유지보수 부담이 적다.\n이런 K-9의 장점에 주목한 터키는 K-9의 기술을 도입하여 자국에서 생산한 T155 FIRTINA 자주포를 운용하고 있다.\nK-9은 대당 가격이 40억 원에 이르는 고가의 무기체계이다. 약 10억 원이었던 K-55 자주포에 비하면 매우 높은 가격이다. 하지만 K-55보다 한 차원 높은 성능인 데다가 동급의 최첨단 자주포인 PzH2000의 가격이 약 100억 원에 이른다는 사실을 감안한다면 가격대비 성능 면에 있어서도 K-9은 우수한 첨단무기체계라고 하겠다. 추가로 차체 수출로 폴란드에 수출하는 데 성공하였고, 완전제 수출로는 인도에 100여대를 파는 데 성공했다.#\n탄약\nKM549A1\n사거리연장 고폭탄, HE-RAP\n최대 사거리 23.5Km(KM119A1), 30.1Km(KM203)\n적용 화기들 M114A2(M1A2), KH179(CN79), SP K55(CN79), K9(CN93)\n155mm탄은 크게 로켓보조추진탄 KM549와 베이스브리드탄 K307으로 나뉜다.로켓보조 추진탄은 포의 사정거리를 연장시키기 위해 로켓보조 추진체를 사용해 탄속을 증가시킨 탄이다. 한국군에서는 일명 랩(RAP)탄으로 부른다. 사정거리 30km에 달성할 수 있는 랩탄은 1980년부터 생산해 사용하고 있지만 점점 줄어드는 추세다. 사정거리를 연장시킬 수 있는 장점이 있는 반면 로켓추진시스템의 불량할 경우 아군의 머리위로 탄이 낙하될 가능성이 있기 때문이다. 또 고체로켓의 연소시 발생하는 진동과 흔들림으로 탄착오차가 상당히 커진다.\nK305\n이중목적 고폭탄, DP-ICM\n유탄(88개)의 공중살포로 전차등의 장갑 파괴와 폭풍 및 파편에 의한 인명살상에 사용\n최대 사거리\nK55 14.4km(KM4A2 추진제), 17.5km(KM119A1 추진제)\nKH179 17.7km(KM119A1 추진제)\n적용 화기들 M114A2(M1A2), KH179(CN79), SP K55(CN79), K9(CN93)\nK308\n연습탄, DP-ICM TP\n최대 사거리\nK55 14.4Km(KM4A2 추진제) 17.5Km(KM119A1 추진제)\nKH179 17.7Km(KM119A1 추진제)\n적용 화기들 M114A2(M1A2), KH179(CN79), SP K55(CN79), K9(CN93)\nK310\n항력감소 이중목적 고폭탄, B/B DP-ICM\n자탄 수량 49개(K221)\n최대 사거리\nK55 22km(KM119A1 추진제)\nKH179 28km(KM203 추진제)\nK9 36km(K676 추진제)\n적용 화기들 M114A2(M1A2), KH179(CN79), SP K55(CN79), K9(CN93)\nK307\n항력감소 고폭탄, B/B HE\n최대 사거리 41km\n적용 화기들 M19, M181, M224 MORTAR\n가격 150만원\n그동안 K-9 자주포는 사거리 연장탄으로 항력감소방식을 사용하는 K307과 K310을 사용했다. 고폭탄이 든 K307은 항력을 제거하는 가스발생기를 탄 끝에 장착해 K9 자주포 기준 최대 40km까지 사격이 가능하다. 반면 자탄, 즉 이중목적고폭탄을 내장한 K310은 사거리가 36km로 알려졌다. 새로운 155㎜ 사거리 연장탄을 K9 자주포에서 운용하면, 고폭탄의 경우 54km, 이중목적고폭탄을 내장한 포탄은 45km의 사거리를 갖는다. 2022년 대량생산을 시작해, 114,000발을 한국군에 납품할 계획이다.\n파생형\nK9A1\n현재 국군이 운용중인 K-9 자주포는 가격대비 출중한 성능을 자랑하지만, 연평도 포격사태(또는 연평도 포격전)를 겪으며 조선민주주의인민공화국의 갱도포병에 대한 신속한 대응 및 조기 제압능력이 요구되면서 K-9과 이를 포함하는 포병체계에 대한 성능개량이 본격적으로 논의되기 시작했다. K-9의 양산이 끝나는 2018년 이후, 창정비 시기에 맞춰 진행될 것으로 추정되고 있다.\n성능개량 수준에 그치지 않고, 완전히 새로운 자주포로 개조하는 형태로 진행될 예정이다. 위치확인, 제원계산, 방열, 송탄 및 장전, 신관장입과 사격까지 거의 모든 과정이 자동화된 무인포탑으로 구성된다. K-9의 차대나 기동체계는 그대로 쓰되 탄약장전장치의 구조를 바꾸고, 둔감장약을 적용하고 장약장전을 자동화시켜 현재의 3분간 최대발사속도 6~8발을 10~12발까지 끌어올린다는 계획인데, 이는 구조와 목표성능이 미국의 차기 자주포 크루세이더의 것과 거의 동일하다.\n이외에도 지속사격능력의 확보를 위한 강선 내마모 코팅-도금기술과 주퇴력 최소화를 위한 연식주퇴 기술이 적용되며, 무인포탑화되어 승무원도 2~3명으로 줄어들고, BTCS를 통해 포탑을 원격으로 제어하는 것도 검토 중이다. 단순히 K-9만 개량하는 것이 아니라 사격지휘체계를 자동화하여 사격신속성을 증대시키기 위한 연구도 진행 중이며, 빠른 표적획득과 피해평가를 돕는 관측포탄과 사거리 100km에 CEP 20m급 초장사정 활공유도포탄이 동시기에 개발되어 함께 운용될 예정이다. 이러한 개량들이 적용된 K-9의 전투력은 시뮬레이션 결과 2~3배 향상될 것으로 예측되었다.\n이후 2018년부터 K-9A1 자주포가 실전배치가 되기 시작했다. 이것은 원래 목표로는 2019년 개량해 실전배치할 예정이었으나 1년 앞서서 개량되기 시작했다. 대한민국 육군의 K-9 자주포 보유 숫자는 1천대를 넘어선 1,300여대 수준으로 전량 2030년대 K-9A1으로 개량될 예정이다.\nK9A2\nK-9A2로 개량하기 위한 연구에 착수했다. K-9A2는 2027년 이후 전력화될 예정이다.\nK9A2는 사격할 표적의 좌표 등 제원만 주어지면 포탄과 장약을 자동으로 고른다. 표준화된 크기로 만들어진 단위장약은 사거리에 맞게 몇 개를 포개면 그만이다. 새로 개발된 단위장약은 충격 등에 둔감해 폭발 사고도 적다. 이렇게 고반응 화포 장치로 시범적으로 적용한 K9A2형은 1분에 9발을 쐈다. 분당 6발을 사격하는 기존의 K9A1에 비해 1.5배나 더 쏜다.\nK9A1은 포탄을 자주포 아랫 부분인 차체 안에 탑재했지만, K9A2는 위에 있는 포탑에 포탄을 가지런히 세워 적재한다. 그래서 포탑이 커진 것이다. K9A2는 차체에 포탄을 싣지 않다 보니 차체 내부에 새로운 공간이 생겼다. 그래서 그 빈 공간에 에어컨과 자동 소화장치를 넣는다.\nK9A3\nK9 자주포의 완전 무인화 버전이다.\n사거리가 70~100 km로 늘어나고, 분당 최대 발사속도는 10발로, 포신도 현재 8m에서 9m로 길어질 전망이다.\nK9MH\nK9 자주포의 차륜형 자주포 모델이다.\n운용 국가\n대한민국\n육군과 해병대에서 2021년 현재 운용 중이다.\n튀르키예\n튀르키예는 한국으로부터 엔진·변속기·구동체계 등을 수입해 현지에서 생산한다. 350대(280대 내수용, 70대 수출용) 판매를 조건으로 무상 기술 이전을 해주었기 때문에 따로 라이센스 비용을 받지는 않는다. 독일의 수출 반대로 280대만 생산되었다.\n핀란드\n2017년 2월 17일, 핀란드는 2024년까지 48대의 중고 K9을 구매하겠다고 밝혔다.\n노르웨이\n",
+        "lang": "ko",
+        "wiki_title": "K9 자주포",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — K9 Thunder",
+        "url": "https://en.wikipedia.org/wiki/K9_Thunder",
+        "published": "2026-12-26",
+        "fetched_at": "2026-12-28",
+        "text": "The K9 Thunder (Korean: K-9 자주곡사포; Hanja: K-9 自走曲射砲; RR: K-9 Jajugoksapo) is a South Korean 155 mm self-propelled howitzer designed and developed by the Agency for Defense Development and private corporations including Samsung Aerospace Industries, Kia Heavy Industry, Dongmyeong Heavy Industries, and Poongsan Corporation for the Republic of Korea Armed Forces, and is now manufactured by Hanwha Aerospace. K9 howitzers operate in groups with the K10 ammunition resupply vehicle variant.\nThe entire K9 fleet operated by the ROK Armed Forces is now undergoing upgrades to K9A1, and a further upgrade variant K9A2 is being tested for production. As of 2022, the K9 series commands a 52% share of the global self-propelled howitzer market—including wheeled variants—for all systems delivered since 2000.\nDevelopment\nIn the 1980s, the ROK Armed Forces embarked on the development of a new artillery system to contest North Korean equipment. The armed forces operated M107 self-propelled guns and K55 self-propelled howitzers. However, they had shorter firing ranges compared to M-1978 Koksan and were outnumbered by various North Korean artillery. With the success in designing and manufacturing the KH178 105 mm and KH179 155 mm towed howitzers, and experience gained by license producing the K55 (KM109A2), the Ministry of Defense ordered the development of a new system that would have a longer firing range, faster firing rate, and high mobility. The development started in 1989 and was led by the Agency for Defense Development (ADD) and Samsung Aerospace Industries (now Hanwha Aerospace).\nSince 1983, the ADD researchers had been collecting and analyzing data for future artillery. They saw that burst fire and quick relocation would become the dominant factor in artillery battles and built an automatic loading system for testing in 1984. In 1987, the ADD offered an upgrade plan to the existing K55 inspired by the United States' M109 Howitzer Improvement Program (standardized in 1990 as M109A6), but was rejected by the Republic of Korea Army in 1988. As a result, and at the beginning of K9 development, the ADD was determined to create a new weapon system and worked on a conceptual model until 1991. Early concepts requested by the military included river crossing capability and the installation of M61 Vulcan as an anti-air weapon, which were later removed due to being unnecessary for such a long-range weapon.\nIn 1989, the only design data the researchers could obtain at that time were the provisions of the four-nation ballistic agreements, namely the United States, the United Kingdom, Germany, and Italy, to secure the homogeneity of the ammunitions—the new 52 caliber gun fires a NATO standard ammunition (L15A1) at a speed of 945 m per second from chamber volume of 3,556 cm3. The first domestic design was prepared by extending and modifying the 155 mm 39 caliber gun used for the KH179. The first firing test was held in January 1992 but experienced many problems due to design errors.\nIn September 1990, a Korean developer visited the United Kingdom in search of turret design technology which was known to have been developed by British Vickers for AS-90. Vickers refused the technology transfer. Instead, the company offered the AS-90 for sale. The developer also visited Marconi, but the negotiations ended with an unsatisfactory result due to a high requested price. Therefore, developers pursued a domestic electrohydraulic driving system, using the experience in turret design and turret driving devices of the K1 MBT. The simulator was built in 1991.\nThe next year, researchers found that the disproportionate moment of the 52-caliber was twice of the K55. The balancing machine, which increased the capacity of the existing hydraulic balancing machine, did not sufficiently compensate for the imbalance moment value due to the change in the position of the armament. The driving force was very different depending on the driving angle. The same problem appeared in Germany's Panzerhaubitze 2000, which was under development. A joint research team from the ADD and Seoul National University of Science and Technology calculated an accurate theoretical model, and concluded that adjustment to system configuration was possible without major design changes.\nMeanwhile, loud noise from hydraulic generators, which can cause hearing loss under long exposure, was also a problem. The engineers of the ADD and Dongmyeong Heavy Industries (now Mottrol) found that the noise was due to excessive shaking of hydraulic pressure, thus creating an experimental device using the principle of Helmholtz attenuators used in car mufflers. The noisy equipment became quieter and the hydraulic pulsation was significantly reduced. Overall, the domestic design showed driving precision of less than 1 mil in the standard error range.\nIn the winter of 1991, the ADD held talks with engineers from Samsung Aerospace Industries' special research institute. The ADD originally demanded that Samsung be in charge of system assembly only, as the company had no experience in developing its own tracked vehicle design despite having the experience in manufacturing K55 under license. The decision was overturned and the manufacture of the MTR (Mobility Test Rig) was decided upon. Samsung worked with KAIST on suspension and Seoul National University & Pohang University of Science and Technology on mobility systems. The engine was co-developed with American AAI Corporation. The test of the MTR was finished in November 1992.\nIn April 1992, BMY Combat Systems (now BAE Systems Land and Armaments) invited members of the ADD for its first M109A6 Paladin release ceremony and expressed interest in participating in Korea's self-propelled howitzer program by upgrading the K55 to Paladin standard. In May, members of BMY Combat Systems and Teledyne Brown visited the ADD, and suggested co-development of a new howitzer based on the P-52, a 52-caliber Paladin variant. This proposal was rejected by Korean developers. Later, during a Data Exchange Agreement meeting, South Korea and the United States confirmed that the U.S. had no claim to any intellectual property rights of the howitzer, to avoid possible disputes in the future.\nFrom 1992 to 1993, the developers explored and confirmed the required operational capability, such as the system suitability of major components and the possibility of reaching the maximum firing range of 40 kilometers (25 mi).",
+        "lang": "en",
+        "wiki_title": "K9 Thunder",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Lippujuhlan päivän 2017 paraati 104 K9 Thunder.JPG",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Lippujuhlan_p%C3%A4iv%C3%A4n_2017_paraati_104_K9_Thunder.JPG/1920px-Lippujuhlan_p%C3%A4iv%C3%A4n_2017_paraati_104_K9_Thunder.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Lippujuhlan_p%C3%A4iv%C3%A4n_2017_paraati_104_K9_Thunder.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Lippujuhlan_p%C3%A4iv%C3%A4n_2017_paraati_104_K9_Thunder.JPG",
+        "width": 6000,
+        "height": 4000,
+        "license": "Public domain",
+        "artist": "MKFI",
+        "caption": "Finnish defence forces flag day 2017 parade: K9 Thunder.",
+        "id": "P1"
+      },
+      {
+        "file": "File:Polish army K9 Thunder 2.webp",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Polish_army_K9_Thunder_2.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Polish_army_K9_Thunder_2.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Polish_army_K9_Thunder_2.webp",
+        "width": 1000,
+        "height": 667,
+        "license": "Public domain",
+        "artist": "Staff Sgt. Matthew Foster",
+        "caption": "A Polish K9 howitzer maneuvers on the firing range for a live fire demonstration in Bemowo Piskie, Poland on March 31, 2023. The 4th Infantry Divisions’s missio",
+        "id": "P2"
+      },
+      {
+        "file": "File:K9 Kõu Kevadtormil.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/K9_K%C3%B5u_Kevadtormil.jpg/1920px-K9_K%C3%B5u_Kevadtormil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/K9_K%C3%B5u_Kevadtormil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:K9_K%C3%B5u_Kevadtormil.jpg",
+        "width": 3024,
+        "height": 4032,
+        "license": "CC BY 2.0",
+        "artist": "Estonian Foreign Ministry",
+        "caption": "K9 Kõu Kevadtormil",
+        "id": "P3"
+      },
+      {
+        "file": "File:Coordinated thunder - 1 of 7.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Coordinated_thunder_-_1_of_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Coordinated_thunder_-_1_of_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Coordinated_thunder_-_1_of_7.jpg",
+        "width": 1577,
+        "height": 956,
+        "license": "Public domain",
+        "artist": "Pfc. Dasol Choi",
+        "caption": "South Korean Soldiers in the 631st Field Artillery Battalion, 26th Mechanized Infantry Division Artillery, coordinate fires from a battery of six K9 Thunder 155",
+        "id": "P4"
+      },
+      {
+        "file": "File:FOAL EAGLE 2015 - 3 of 26.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/FOAL_EAGLE_2015_-_3_of_26.jpg/1920px-FOAL_EAGLE_2015_-_3_of_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/FOAL_EAGLE_2015_-_3_of_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:FOAL_EAGLE_2015_-_3_of_26.jpg",
+        "width": 5760,
+        "height": 3840,
+        "license": "Public domain",
+        "artist": "Spc. Steven Hitchcock",
+        "caption": "Republic of Korea (ROK) Army Soldiers stage K-9 Thunder self-propelled howitzers on line with U.S. Army Soldiers assigned to the 2nd Battalion, 11th Field Artil",
+        "id": "P5"
+      },
+      {
+        "file": "File:FOAL EAGLE 2015 - 4 of 26.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/FOAL_EAGLE_2015_-_4_of_26.jpg/1920px-FOAL_EAGLE_2015_-_4_of_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/FOAL_EAGLE_2015_-_4_of_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:FOAL_EAGLE_2015_-_4_of_26.jpg",
+        "width": 5760,
+        "height": 3840,
+        "license": "Public domain",
+        "artist": "Spc. Steven Hitchcock",
+        "caption": "A U.S. Army Soldier assigned to the 2nd Stryker Brigade, 25th Infantry Division peers into the inside of the K-9 Thunder, a self-propelled howitzer used by the ",
+        "id": "P6"
+      },
+      {
+        "file": "File:FOAL EAGLE 2015 - 5 of 26.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/FOAL_EAGLE_2015_-_5_of_26.jpg/1920px-FOAL_EAGLE_2015_-_5_of_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/FOAL_EAGLE_2015_-_5_of_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:FOAL_EAGLE_2015_-_5_of_26.jpg",
+        "width": 5760,
+        "height": 3840,
+        "license": "Public domain",
+        "artist": "Spc. Steven Hitchcock",
+        "caption": "Crew members of a Republic of Korea (ROK) Army K-9 Thunder, a self-propelled howitzer, go through Pre-Combat Checks (PCC) before conducting field artillery trai",
+        "id": "P7"
+      },
+      {
+        "file": "File:Gyeryong World Military Culture Expo 2022 - 15 of 16.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Gyeryong_World_Military_Culture_Expo_2022_-_15_of_16.jpg/1920px-Gyeryong_World_Military_Culture_Expo_2022_-_15_of_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Gyeryong_World_Military_Culture_Expo_2022_-_15_of_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Gyeryong_World_Military_Culture_Expo_2022_-_15_of_16.jpg",
+        "width": 5543,
+        "height": 3695,
+        "license": "Public domain",
+        "artist": "Kenji Thuloweit",
+        "caption": "Spectators check out a maneuver demonstration at the Gyeryong World Military Culture Expo in Gyeryong, South Korea, Oct. 8. Eighth Army Soldiers, civilians and ",
+        "id": "P8"
+      },
+      {
+        "file": "File:K9 Aiming (9880436).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/K9_Aiming_%289880436%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/K9_Aiming_%289880436%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:K9_Aiming_(9880436).jpg",
+        "width": 1920,
+        "height": 1080,
+        "license": "Public domain",
+        "artist": "Michael Kienzle",
+        "caption": "U.S. Army Mobile Tactical Cannon (MTC) K9MH self-propelled howitzer",
+        "id": "P9"
+      },
+      {
+        "file": "File:K9 Firing 1 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/K9_Firing_1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/K9_Firing_1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:K9_Firing_1_(cropped).jpg",
+        "width": 1120,
+        "height": 630,
+        "license": "Public domain",
+        "artist": "Michael Kienzle",
+        "caption": "K9MH firing during live-fire testing",
+        "id": "P10"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-28T06:13:21Z"
+  }
+}

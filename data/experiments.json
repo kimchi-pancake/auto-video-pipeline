@@ -331,6 +331,14 @@
   "ch9ede5c-20261227-01-63ada": {
    "exp_id": "웃짬-visual_style-20261221",
    "arm": "graphic_heavy"
+  },
+  "chcafc50-20261228-01-a5d82": {
+   "exp_id": "도개-visual_style-20261223",
+   "arm": "photo_heavy"
+  },
+  "ch9ede5c-20261228-01-dbaa5": {
+   "exp_id": "웃짬-visual_style-20261221",
+   "arm": "photo_heavy"
   }
  },
  "history": [
