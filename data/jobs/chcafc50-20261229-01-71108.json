@@ -1,0 +1,764 @@
+{
+  "id": "chcafc50-20261229-01-71108",
+  "channel": "도개",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-29T07:01:10Z",
+  "topic": {
+    "title": "리그 오브 레전드 월드 챔피언십",
+    "wiki_title": "리그 오브 레전드 월드 챔피언십",
+    "category": "스포츠",
+    "source": "seed",
+    "angle": "롤드컵은 왜 5판 3선승제일까",
+    "reach": 40.0,
+    "subs": 22.0,
+    "appeal": 0.62,
+    "score": 0.6034,
+    "components": {
+      "appeal": 0.62,
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 0.591,
+      "evidence": 0.6,
+      "performance": 0.504,
+      "stimulus": 0.35,
+      "explore": 0.402
+    },
+    "explain": "매력 0.62 · 관심 0.45 · 적합 1.00 · 신선도 0.59 · 근거 0.60 · 성과prior 0.50(n=2) · 탐색 0.40 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.6434,
+      "components": {
+        "appeal": 0.62,
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.591,
+        "evidence": 1.0,
+        "performance": 0.504,
+        "stimulus": 0.35,
+        "explore": 0.402
+      },
+      "explain": "매력 0.62 · 관심 0.45 · 적합 1.00 · 신선도 0.59 · 근거 1.00 · 성과prior 0.50(n=2) · 탐색 0.40 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-29T07:01:10Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-29T07:01:10Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-29T07:02:30Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-29T07:09:27Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "number_gap",
+      "first_line": "우승팀은 8강부터 최대 15판을 치러야 합니다",
+      "screen_text": "우승까지\n최대 15판",
+      "title": "롤드컵 우승팀은 8강부터 최대 15판을 칩니다",
+      "promise": "5판 3선승이 세 번 이어질 때 우승까지 필요한 경기 수를 계산해 드립니다.",
+      "evidence_quote": "결승 토너먼트는 8강전부터 결승전까지 치른다. (3-4위전 없음)\n모든 경기는 5전 3선승제로 이루어진다.",
+      "eval": {
+        "score": 0.9104,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 0.3,
+          "no_greeting": 1.0,
+          "novel": 0.94,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "number_gap",
+        "first_line": "우승팀은 8강부터 최대 15판을 치러야 합니다",
+        "screen_text": "우승까지\n최대 15판",
+        "title": "롤드컵 우승팀은 8강부터 최대 15판을 칩니다",
+        "promise": "5판 3선승이 세 번 이어질 때 우승까지 필요한 경기 수를 계산해 드립니다.",
+        "evidence_quote": "결승 토너먼트는 8강전부터 결승전까지 치른다. (3-4위전 없음)\n모든 경기는 5전 3선승제로 이루어진다.",
+        "eval": {
+          "score": 0.9104,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "스위스에선 단판, 8강부터는 5판 3선승입니다",
+        "screen_text": "스위스는 단판\n8강은 5판 3선승",
+        "title": "롤드컵 스위스는 단판, 8강부터는 5판 3선승",
+        "promise": "같은 대회 안에서 경기 수가 달라지는 구간과 그 기준을 알려드립니다.",
+        "evidence_quote": "단판전으로 진행하며 다음 라운드 진행시, 이전 라운드들의 누적 승률을 기준으로 같은 승률 팀끼리 대결을 펼친다.",
+        "eval": {
+          "score": 0.9095,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "2012년 롤드컵 결승은 4판 만에 끝났습니다",
+        "screen_text": "2012 결승\n3대 1",
+        "title": "5판 3선승 무대에서 4판 만에 끝난 2012 결승",
+        "promise": "5판 3선승제가 실제로 몇 판까지 갔는지 실제 사례로 보여드립니다.",
+        "evidence_quote": "In the grand final, Taiwan's professional team Taipei Assassins triumphed over South Korea's Azubu Frost 3 to 1 and claimed the US$1 million in prize money.",
+        "eval": {
+          "score": 0.9077,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "스위스 단계는 같은 전적끼리만 붙게 짜여 있습니다",
+        "screen_text": "같은 전적끼리\n붙는 스위스",
+        "title": "롤드컵 스위스 단계, 같은 전적끼리 붙는 구조",
+        "promise": "스위스 단계에서 다음 상대가 정해지는 기준을 알려드립니다.",
+        "evidence_quote": "단판전으로 진행하며 다음 라운드 진행시, 이전 라운드들의 누적 승률을 기준으로 같은 승률 팀끼리 대결을 펼친다.",
+        "eval": {
+          "score": 0.9072,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "스위스 3승 팀만 5판 3선승 무대에 섭니다",
+        "screen_text": "3승만 8강\n8강은 5판 3선승",
+        "title": "스위스 3승을 쌓아야 5판 3선승 무대에 오릅니다",
+        "promise": "스위스 단계에서 몇 승을 쌓아야 결승 토너먼트에 오르는지 정리해 드립니다.",
+        "evidence_quote": "총 5라운드로 진행하여 3승을 달성한 8팀이 결승 토너먼트에 진출한다.",
+        "eval": {
+          "score": 0.8566,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.97,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "롤드컵 8강부터 결승까지 단판 경기가 한 번도 없습니다",
+        "screen_text": "롤드컵 8강은\n전부 5판 3선승",
+        "title": "롤드컵 8강부터 결승까지는 전부 5판 3선승",
+        "promise": "스위스 단계와 결승 토너먼트의 경기 방식이 어떻게 다른지 숫자로 정리해 드립니다.",
+        "evidence_quote": "모든 경기는 5전 3선승제로 이루어진다.",
+        "eval": {
+          "score": 0.8521,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "롤드컵 우승까지 최대 열다섯 판, 왜 세 번일까",
+    "structure": "의외의 사실형",
+    "target_seconds": 50,
+    "category": "스포츠",
+    "bgm_mood": "bright",
+    "scenes": [
+      {
+        "narration": "우승팀은 8강부터 최대 열다섯 판을 치러야 합니다. 다섯 판 싸워 세 번 이기는 경기를, 세 번 연속으로 해내야 하니까요.",
+        "visual": {
+          "type": "text",
+          "headline": "우승까지 최대 열다섯 판",
+          "sub": "5판 3선승을 세 번"
+        },
+        "claims": [
+          {
+            "text": "결승 토너먼트는 8강부터 결승까지 세 단계이고 모든 경기가 5전 3선승제다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "결승 토너먼트는 8강전부터 결승전까지 치른다. (3-4위전 없음) 모든 경기는 5전 3선승제로 이루어진다."
+          }
+        ]
+      },
+      {
+        "narration": "결승 토너먼트는 8강, 4강, 결승. 3·4위전은 없고, 세 경기가 전부 5전 3선승제입니다.",
+        "visual": {
+          "type": "steps",
+          "title": "결승 토너먼트",
+          "items": [
+            "8강",
+            "4강",
+            "결승"
+          ]
+        },
+        "claims": [
+          {
+            "text": "결승 토너먼트는 8강·4강·결승 세 단계이며 3·4위전이 없다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "결승 토너먼트는 8강전부터 결승전까지 치른다. (3-4위전 없음)"
+          }
+        ]
+      },
+      {
+        "narration": "한 시리즈가 최대 다섯 판이니 세 번이면 열다섯 판. 세 판씩 끝내면 합쳐 아홉 판입니다.",
+        "visual": {
+          "type": "compare",
+          "title": "한 시리즈에 필요한 판 수",
+          "a": {
+            "label": "최대",
+            "value": 5
+          },
+          "b": {
+            "label": "최소",
+            "value": 3
+          },
+          "unit": "판"
+        },
+        "claims": [
+          {
+            "text": "한 시리즈는 최대 5판, 최소 3판으로 끝나므로 세 시리즈 합계는 최대 열다섯 판에서 최소 아홉 판이 된다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "모든 경기는 5전 3선승제로 이루어진다."
+          }
+        ]
+      },
+      {
+        "narration": "그런데 이 8강에 오르기 전에 스위스 스테이지가 한 번 더 있습니다. 16팀이 5라운드를 치르고, 3승을 달성한 8팀이 올라갑니다.",
+        "visual": {
+          "type": "stat",
+          "big": "16팀",
+          "small": "3승을 챙기면 8강 진출"
+        },
+        "claims": [
+          {
+            "text": "스위스 스테이지는 16팀이 참가한다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "16 teams form the swiss stage, where a draw is held every round to determine every team's opponents."
+          },
+          {
+            "text": "5라운드를 치러 3승을 달성한 8팀이 결승 토너먼트에 진출한다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "총 5라운드로 진행하여 3승을 달성한 8팀이 결승 토너먼트에 진출한다."
+          }
+        ]
+      },
+      {
+        "narration": "그래서 8강부터만 세도 우승까지 최소 아홉, 최대 열다섯 판. 스위스까지 더하면 더 길어집니다. 그걸 다 이겨야 받는 우승컵은 무게가 10킬로그램입니다.",
+        "visual": {
+          "type": "stat",
+          "big": "10킬로그램",
+          "small": "우승컵 서머너스 컵의 무게"
+        },
+        "claims": [
+          {
+            "text": "우승까지 필요한 판 수는 8강부터만 세도 최소 아홉 판, 최대 열다섯 판이며 스위스 스테이지가 더해진다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "결승 토너먼트는 8강전부터 결승전까지 치른다. (3-4위전 없음) 모든 경기는 5전 3선승제로 이루어진다."
+          },
+          {
+            "text": "우승컵은 10킬로그램이다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "the 22-pound (10-kilogram) Summoner's Cup"
+          }
+        ]
+      }
+    ],
+    "description": "5판 3선승 시리즈가 세 번 이어지는 결승 토너먼트와, 그 앞에 놓인 스위스 스테이지까지. 우승까지 필요한 경기 수를 계산합니다.",
+    "hashtags": [
+      "롤드컵",
+      "리그오브레전드",
+      "월드챔피언십",
+      "스위스스테이지",
+      "이스포츠"
+    ],
+    "reviewed": false,
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "결승 토너먼트는 8강부터 결승까지 세 단계이고 모든 경기가 5전 3선승제다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 리그 오브 레전드 월드 챔피언십",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EA%B7%B8_%EC%98%A4%EB%B8%8C_%EB%A0%88%EC%A0%84%EB%93%9C_%EC%9B%94%EB%93%9C_%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-29",
+        "quote": "결승 토너먼트는 8강전부터 결승전까지 치른다. (3-4위전 없음) 모든 경기는 5전 3선승제로 이루어진다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "결승 토너먼트는 8강·4강·결승 세 단계이며 3·4위전이 없다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 리그 오브 레전드 월드 챔피언십",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EA%B7%B8_%EC%98%A4%EB%B8%8C_%EB%A0%88%EC%A0%84%EB%93%9C_%EC%9B%94%EB%93%9C_%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-29",
+        "quote": "결승 토너먼트는 8강전부터 결승전까지 치른다. (3-4위전 없음)",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "한 시리즈는 최대 5판, 최소 3판으로 끝나므로 세 시리즈 합계는 최대 열다섯 판에서 최소 아홉 판이 된다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 리그 오브 레전드 월드 챔피언십",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EA%B7%B8_%EC%98%A4%EB%B8%8C_%EB%A0%88%EC%A0%84%EB%93%9C_%EC%9B%94%EB%93%9C_%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-29",
+        "quote": "모든 경기는 5전 3선승제로 이루어진다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 3,
+        "text": "스위스 스테이지는 16팀이 참가한다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — League of Legends World Championship",
+        "source_url": "https://en.wikipedia.org/wiki/League_of_Legends_World_Championship",
+        "published": "2026-12-28",
+        "checked_at": "2026-12-29",
+        "quote": "16 teams form the swiss stage, where a draw is held every round to determine every team's opponents.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 3,
+        "text": "5라운드를 치러 3승을 달성한 8팀이 결승 토너먼트에 진출한다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 리그 오브 레전드 월드 챔피언십",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EA%B7%B8_%EC%98%A4%EB%B8%8C_%EB%A0%88%EC%A0%84%EB%93%9C_%EC%9B%94%EB%93%9C_%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-29",
+        "quote": "총 5라운드로 진행하여 3승을 달성한 8팀이 결승 토너먼트에 진출한다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 4,
+        "text": "우승까지 필요한 판 수는 8강부터만 세도 최소 아홉 판, 최대 열다섯 판이며 스위스 스테이지가 더해진다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 리그 오브 레전드 월드 챔피언십",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EA%B7%B8_%EC%98%A4%EB%B8%8C_%EB%A0%88%EC%A0%84%EB%93%9C_%EC%9B%94%EB%93%9C_%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD",
+        "published": "2026-12-18",
+        "checked_at": "2026-12-29",
+        "quote": "결승 토너먼트는 8강전부터 결승전까지 치른다. (3-4위전 없음) 모든 경기는 5전 3선승제로 이루어진다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C7",
+        "scene": 4,
+        "text": "우승컵은 10킬로그램이다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — League of Legends World Championship",
+        "source_url": "https://en.wikipedia.org/wiki/League_of_Legends_World_Championship",
+        "published": "2026-12-28",
+        "checked_at": "2026-12-29",
+        "quote": "the 22-pound (10-kilogram) Summoner's Cup",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 328,
+      "est_seconds": 39.0,
+      "scenes": 5,
+      "avg_new_tokens_per_scene": 14.6,
+      "max_scene_similarity": 0.11,
+      "visual_mix": {
+        "stat": 2,
+        "compare": 1,
+        "text": 1,
+        "steps": 1
+      },
+      "target_seconds_declared": 50,
+      "structure": "의외의 사실형"
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "결승 토너먼트는 8강부터 결승까지 세 단계이고 모든 경기가 5전 3선승제다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 리그 오브 레전드 월드 챔피언십",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EA%B7%B8_%EC%98%A4%EB%B8%8C_%EB%A0%88%EC%A0%84%EB%93%9C_%EC%9B%94%EB%93%9C_%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-29",
+      "quote": "결승 토너먼트는 8강전부터 결승전까지 치른다. (3-4위전 없음) 모든 경기는 5전 3선승제로 이루어진다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "결승 토너먼트는 8강·4강·결승 세 단계이며 3·4위전이 없다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 리그 오브 레전드 월드 챔피언십",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EA%B7%B8_%EC%98%A4%EB%B8%8C_%EB%A0%88%EC%A0%84%EB%93%9C_%EC%9B%94%EB%93%9C_%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-29",
+      "quote": "결승 토너먼트는 8강전부터 결승전까지 치른다. (3-4위전 없음)",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "한 시리즈는 최대 5판, 최소 3판으로 끝나므로 세 시리즈 합계는 최대 열다섯 판에서 최소 아홉 판이 된다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 리그 오브 레전드 월드 챔피언십",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EA%B7%B8_%EC%98%A4%EB%B8%8C_%EB%A0%88%EC%A0%84%EB%93%9C_%EC%9B%94%EB%93%9C_%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-29",
+      "quote": "모든 경기는 5전 3선승제로 이루어진다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 3,
+      "text": "스위스 스테이지는 16팀이 참가한다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — League of Legends World Championship",
+      "source_url": "https://en.wikipedia.org/wiki/League_of_Legends_World_Championship",
+      "published": "2026-12-28",
+      "checked_at": "2026-12-29",
+      "quote": "16 teams form the swiss stage, where a draw is held every round to determine every team's opponents.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 3,
+      "text": "5라운드를 치러 3승을 달성한 8팀이 결승 토너먼트에 진출한다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 리그 오브 레전드 월드 챔피언십",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EA%B7%B8_%EC%98%A4%EB%B8%8C_%EB%A0%88%EC%A0%84%EB%93%9C_%EC%9B%94%EB%93%9C_%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-29",
+      "quote": "총 5라운드로 진행하여 3승을 달성한 8팀이 결승 토너먼트에 진출한다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 4,
+      "text": "우승까지 필요한 판 수는 8강부터만 세도 최소 아홉 판, 최대 열다섯 판이며 스위스 스테이지가 더해진다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 리그 오브 레전드 월드 챔피언십",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EA%B7%B8_%EC%98%A4%EB%B8%8C_%EB%A0%88%EC%A0%84%EB%93%9C_%EC%9B%94%EB%93%9C_%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD",
+      "published": "2026-12-18",
+      "checked_at": "2026-12-29",
+      "quote": "결승 토너먼트는 8강전부터 결승전까지 치른다. (3-4위전 없음) 모든 경기는 5전 3선승제로 이루어진다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C7",
+      "scene": 4,
+      "text": "우승컵은 10킬로그램이다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — League of Legends World Championship",
+      "source_url": "https://en.wikipedia.org/wiki/League_of_Legends_World_Championship",
+      "published": "2026-12-28",
+      "checked_at": "2026-12-29",
+      "quote": "the 22-pound (10-kilogram) Summoner's Cup",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-visual_style-20261223",
+    "variable": "visual_style",
+    "arm": "graphic_heavy"
+  },
+  "updated_at": "2026-12-29T07:09:27Z",
+  "pack": {
+    "topic": {
+      "title": "리그 오브 레전드 월드 챔피언십",
+      "wiki_title": "리그 오브 레전드 월드 챔피언십",
+      "category": "스포츠",
+      "source": "seed",
+      "angle": "롤드컵은 왜 5판 3선승제일까",
+      "reach": 40.0,
+      "subs": 22.0,
+      "appeal": 0.62,
+      "score": 0.6034,
+      "components": {
+        "appeal": 0.62,
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.591,
+        "evidence": 0.6,
+        "performance": 0.504,
+        "stimulus": 0.35,
+        "explore": 0.402
+      },
+      "explain": "매력 0.62 · 관심 0.45 · 적합 1.00 · 신선도 0.59 · 근거 0.60 · 성과prior 0.50(n=2) · 탐색 0.40 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.6434,
+        "components": {
+          "appeal": 0.62,
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 0.591,
+          "evidence": 1.0,
+          "performance": 0.504,
+          "stimulus": 0.35,
+          "explore": 0.402
+        },
+        "explain": "매력 0.62 · 관심 0.45 · 적합 1.00 · 신선도 0.59 · 근거 1.00 · 성과prior 0.50(n=2) · 탐색 0.40 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 리그 오브 레전드 월드 챔피언십",
+        "url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EA%B7%B8_%EC%98%A4%EB%B8%8C_%EB%A0%88%EC%A0%84%EB%93%9C_%EC%9B%94%EB%93%9C_%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD",
+        "published": "2026-12-18",
+        "fetched_at": "2026-12-29",
+        "text": "리그 오브 레전드 월드 챔피언십(League of Legends World Championship)은 라이엇 게임즈가 주최하는 리그 오브 레전드 대회이며, 한국에서 비공식 명칭으로 롤드컵이라고도 불린다. 1년을 주기로 시즌당 1회가 진행되며, 각 국가별 리그에서 상위권을 차지한 팀들이 선발되어 해당 시즌의 세계 최강팀을 가리는 대회이다.\n대회 시스템\n대회 시스템은 2024년 기준\n출전 팀\n출전 팀은 8개의 지역 총 20팀으로 메이저 지역 시드와 마이너 지역 대표들이 출전하여 스위스 스테이지(12팀)와 플레이-인 스테이지(8팀) 참가 팀을 나눈다.\nLCK(대한민국), LPL(중국)은 4팀 모두 스위스 스테이지에 출전한다.\nLEC(유럽/중동/아프리카), LCS(북아메리카)은 2팀이 스위스 스테이지에 진출하며, 3번 시드는 플레이-인 스테이지에 참가한다.\nPCS(대만/홍콩/동남아시아), VCS(베트남은) 플레이-인 스테이지에 2팀 출전한다.\nLLA(라틴아메리카), CBLOL(브라질) 서머 시즌 우승팀이 플레이-인 스테이지에 1팀 출전한다.\n플레이-인 스테이지\n그룹 스테이지는 LEC, LCS 3번 시드 팀, PCS, VCS 서머 시즌 우승/준우승 4팀과 LLA, CBLOL 서머 시즌 우승 2팀이 모여 두 조로 나뉘어 더블 엘리미네이션 방식으로 치른다. 각 조 1, 2위는 녹아웃 토너먼트에 진출한다.\n녹아웃 토너먼트에서 각 조 1위 2팀, 2위 팀 2팀끼리 붙어 이긴 2팀이 스위스 스테이지에 진출한다.\n스위스 스테이지\n스위스 스테이지에 직행한 12팀과 플레이-인 스테이지를 거쳐 최종 진출한 4팀이 스위스 리그를 치른다.\n총 5라운드로 진행하여 3승을 달성한 8팀이 결승 토너먼트에 진출한다.\n단판전으로 진행하며 다음 라운드 진행시, 이전 라운드들의 누적 승률을 기준으로 같은 승률 팀끼리 대결을 펼친다.\n3라운드부터 2승 또는 2패를 달성한 팀은 진출전 또는 탈락전을 치르며(5라운드는 최종전) 3전 2선승제로 진행한다.\n결승 토너먼트\n결승 토너먼트는 8강전부터 결승전까지 치른다. (3-4위전 없음)\n모든 경기는 5전 3선승제로 이루어진다.\n역대 리그 오브 레전드 월드 챔피언십\n리그 오브 레전드 월드 챔피언십 MVP",
+        "lang": "ko",
+        "wiki_title": "리그 오브 레전드 월드 챔피언십",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — League of Legends World Championship",
+        "url": "https://en.wikipedia.org/wiki/League_of_Legends_World_Championship",
+        "published": "2026-12-28",
+        "fetched_at": "2026-12-29",
+        "text": "The League of Legends World Championship (commonly abbreviated as Worlds) is the annual professional League of Legends world championship tournament hosted by Riot Games and is the culmination of each season. Teams compete for the champion title, the 22-pound (10-kilogram) Summoner's Cup, and a multi-million-dollar championship prize. In 2018, the final was watched by 99.6 million people, breaking 2017's final's viewer record. The tournament has been praised for its ceremonial performances, while receiving attention worldwide due to its dramatic and emotional nature.\nThe League of Legends World Championship has gained success and popularity, making it among the world's most watched tournaments, as well as the most watched esports event in the world.\nThe tournament rotates its venues across different major countries and regions each year, with the next edition set to take place in Japan and South Korea in 2027. South Korea's T1 is the most successful team in the tournament's history, having won six world championships.\nTournament format\nSince the 2023 edition, the tournament features three stages: play-in stage, Swiss stage, and knockout stage. Depending on the number of teams competing, the play-in stage format may differ. For the 2026 edition, the play-in stage consists of four teams in a GSL-style double elimination bracket, with the winner advancing to the Swiss stage.\n16 teams form the swiss stage, where a draw is held every round to determine every team's opponents. For the first round, no teams from the same region can face each other, but may do so in succeeding rounds; teams may not also face each other twice. The eight teams that achieve three wins advance to the knockout stage, while those that incur three losses are eliminated. All matches in the first two rounds and amongst teams with a 1–1 record in the third round are best-of-ones, while advancement and elimination series are best-of-three.\nThe knockout stage is a single-elimination bracket, comprising the quarterfinals, semifinals, and finals. A draw is held for the quarterfinals, where teams that finish with an undefeated Swiss stage record are put up against teams with a 3–2 record; other teams are drawn randomly.\nHistory\nSeason 1 (2011)\nThe Season 1 Championship was held in June 2011 at Dreamhack Summer 2011, and featured a US$100,000 tournament prize pool. 8 teams from Europe, North America, Southeast Asia participated in the championship. Over 1.6 million viewers watched the streaming broadcast of the event, with a peak of over 210,069 simultaneous viewers in the final. Maciej \"Shushei\" Ratuszniak of the winning team Fnatic was named the most valuable player (MVP) of the tournament.\nSeason 2 (2012)\nAfter Season 1, Riot announced that US$5,000,000 would be paid out over Season 2. Of this $5 million, $2 million went to Riot's partners including the IGN Pro League and other major esports associations. Another $2 million went to Riot's Season 2 qualifiers and championship. The final $1 million went to other organizers who applied to Riot to host independent League of Legends tournaments.\nThe Season 2 World Championship was held in early October 2012 in Los Angeles, California to conclude the US$5 million season. Twelve qualifying teams from around the world participated in the championship, which boasted the largest prize pool in the history of esports tournaments at the time at US$2 million, with US$1 million going to the champions. The group stage, quarterfinal, and semifinal matches took place between 4 and 6 October. The grand final took place a week after, on 13 October in the University of Southern California's Galen Center in front of 10,000 fans, and were broadcast in 13 different languages. In the grand final, Taiwan's professional team Taipei Assassins triumphed over South Korea's Azubu Frost 3 to 1 and claimed the US$1 million in prize money.\nOver 8 million viewers tuned in to the Season 2 World Championship broadcast, with a maximum of 1.1 million concurrent viewers during the grand finale, making the Season 2 World Championship the most watched esports event in history at the time.\nSeason 3 (2013)\nThe Season 3 World Championship was held in late 2013 in Los Angeles, California. 14 teams from North America, Korea, China, Southeast Asia, Europe, and one of the emerging League of Legends territories measured up at the World Playoffs after having qualified through their regional competitions. The grand final was held in the Staples Center on 4 October 2013, where Korean team SK Telecom T1 defeated the Chinese team Royal Club, granting them the title of the Season 3 world champions, the Summoner's Cup and the $1 million prize.\nThe Season 3 World Championship grand final broadcast on 4 October was watched by 32 million people with a peak concurrent viewership of 8.5 million. The numbers once again beat the previous records for esports viewership.\n2014\nThe 2014 World Championship featured 16 teams competing for a $2.13 million prize pool, with 14 teams qualifying from the primary League of Legends regions (China, Europe, North America, Korea and Taiwan/SEA) and two international wildcard teams. Riot stopped numbering seasons and instead simply used the year for the 2014 and future championships.\nThe group stage began on 18 September in Taipei and concluded on 28 September in Singapore with eight teams advancing to the bracket stage. The bracket stage started on 3 October in Busan, South Korea, and concluded on 19 October with the grand final hosted at the 45,000-seats Seoul World Cup Stadium, where South Korean team Samsung Galaxy White beat the Chinese team Star Horn Royal Club to become the 2014 League of Legends world champions. Support player Cho \"Mata\" Se-hyeong was named the tournament most valuable player (MVP).\nAmerican band Imagine Dragons contributed the theme song \"Warriors\" for the tournament, and performed live on the grand final stage in South Korea. All games were made available for free via live streaming.\nThe 2014 World Championship games were streamed live by 40 broadcast partners and cast in 19 languages. The grand final was watched by 27 million people, with concurrent viewership peaking at over 11 million viewers.\n2015\nAfter the 2014 season, Riot Games introduced a number of changes to competitive League of Legends. The number of teams in the League Championship Series was increased from 8 to 10 in both the North America and Europe regions.",
+        "lang": "en",
+        "wiki_title": "League of Legends World Championship",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:2019 League of Legends World Championship Finals - Opening Ceremony.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/2019_League_of_Legends_World_Championship_Finals_-_Opening_Ceremony.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/2019_League_of_Legends_World_Championship_Finals_-_Opening_Ceremony.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:2019_League_of_Legends_World_Championship_Finals_-_Opening_Ceremony.png",
+        "width": 1255,
+        "height": 687,
+        "license": "CC BY 3.0",
+        "artist": "G2 Esports",
+        "caption": "A photograph of the holographics used during the opening ceremony of the 2019 League of Legends World Championship Finals.",
+        "id": "P1"
+      },
+      {
+        "file": "File:Crowd prior to 2014 Worlds quarterfinals - 1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Crowd_prior_to_2014_Worlds_quarterfinals_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Crowd_prior_to_2014_Worlds_quarterfinals_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Crowd_prior_to_2014_Worlds_quarterfinals_-_1.jpg",
+        "width": 1600,
+        "height": 1067,
+        "license": "CC BY 4.0",
+        "artist": "꿈키움",
+        "caption": "2014 LoL Worlds Quarterfinals",
+        "id": "P2"
+      },
+      {
+        "file": "File:Stage at 2014 Worlds quarterfinals - 1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Stage_at_2014_Worlds_quarterfinals_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Stage_at_2014_Worlds_quarterfinals_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Stage_at_2014_Worlds_quarterfinals_-_1.jpg",
+        "width": 1600,
+        "height": 1067,
+        "license": "CC BY 4.0",
+        "artist": "꿈키움",
+        "caption": "2014 LoL Worlds Quarterfinals",
+        "id": "P3"
+      },
+      {
+        "file": "File:Cosplay at 2014 Worlds quarterfinals.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Cosplay_at_2014_Worlds_quarterfinals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Cosplay_at_2014_Worlds_quarterfinals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Cosplay_at_2014_Worlds_quarterfinals.jpg",
+        "width": 1600,
+        "height": 1067,
+        "license": "CC BY 4.0",
+        "artist": "꿈키움",
+        "caption": "2014 LoL Worlds quarterfinals",
+        "id": "P4"
+      },
+      {
+        "file": "File:Stage at 2014 Worlds quarterfinals - 2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Stage_at_2014_Worlds_quarterfinals_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Stage_at_2014_Worlds_quarterfinals_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Stage_at_2014_Worlds_quarterfinals_-_2.jpg",
+        "width": 1600,
+        "height": 1067,
+        "license": "CC BY 4.0",
+        "artist": "꿈키움",
+        "caption": "2014 LoL Worlds Quarterfinals",
+        "id": "P5"
+      },
+      {
+        "file": "File:Crowd prior to 2014 Worlds quarterfinals - 2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Crowd_prior_to_2014_Worlds_quarterfinals_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Crowd_prior_to_2014_Worlds_quarterfinals_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Crowd_prior_to_2014_Worlds_quarterfinals_-_2.jpg",
+        "width": 1600,
+        "height": 1067,
+        "license": "CC BY 4.0",
+        "artist": "꿈키움",
+        "caption": "2014 LoL Worlds Quarterfinals",
+        "id": "P6"
+      },
+      {
+        "file": "File:Prior to 2014 Worlds quarterfinals.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Prior_to_2014_Worlds_quarterfinals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Prior_to_2014_Worlds_quarterfinals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Prior_to_2014_Worlds_quarterfinals.jpg",
+        "width": 1600,
+        "height": 1040,
+        "license": "CC BY 4.0",
+        "artist": "꿈키움",
+        "caption": "2014 LoL Worlds Quarterfinals",
+        "id": "P7"
+      },
+      {
+        "file": "File:Star Horn Royal Club at 2014 Worlds quarterfinals.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Star_Horn_Royal_Club_at_2014_Worlds_quarterfinals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Star_Horn_Royal_Club_at_2014_Worlds_quarterfinals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Star_Horn_Royal_Club_at_2014_Worlds_quarterfinals.jpg",
+        "width": 1600,
+        "height": 1021,
+        "license": "CC BY 4.0",
+        "artist": "꿈키움",
+        "caption": "2014 LoL Worlds Quarterfinals",
+        "id": "P8"
+      },
+      {
+        "file": "File:2014 Worlds quarterfinals -1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/2014_Worlds_quarterfinals_-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/2014_Worlds_quarterfinals_-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:2014_Worlds_quarterfinals_-1.jpg",
+        "width": 1600,
+        "height": 1067,
+        "license": "CC BY 4.0",
+        "artist": "꿈키움",
+        "caption": "2014 LoL Worlds Quarterfinals",
+        "id": "P9"
+      },
+      {
+        "file": "File:Edward Gaming at 2014 Worlds quarterfinals.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Edward_Gaming_at_2014_Worlds_quarterfinals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Edward_Gaming_at_2014_Worlds_quarterfinals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Edward_Gaming_at_2014_Worlds_quarterfinals.jpg",
+        "width": 1600,
+        "height": 1079,
+        "license": "CC BY 4.0",
+        "artist": "꿈키움",
+        "caption": "2014 LoL Worlds Quarterfinals",
+        "id": "P10"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-29T07:01:10Z"
+  }
+}

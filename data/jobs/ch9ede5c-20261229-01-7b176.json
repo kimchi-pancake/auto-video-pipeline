@@ -1,0 +1,688 @@
+{
+  "id": "ch9ede5c-20261229-01-7b176",
+  "channel": "웃짬",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-29T07:11:49Z",
+  "topic": {
+    "title": "국채",
+    "wiki_title": "국채",
+    "category": "국가부채",
+    "source": "seed",
+    "angle": "국가가 빚을 갚지 못하면 무슨 일?",
+    "reach": 34.0,
+    "subs": 38.0,
+    "appeal": 0.72,
+    "score": 0.6966,
+    "components": {
+      "appeal": 0.72,
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.56,
+      "stimulus": 0.35,
+      "explore": 0.349
+    },
+    "explain": "매력 0.72 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.56(n=1) · 탐색 0.35 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.7366,
+      "components": {
+        "appeal": 0.72,
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 0.56,
+        "stimulus": 0.35,
+        "explore": 0.349
+      },
+      "explain": "매력 0.72 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.56(n=1) · 탐색 0.35 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-29T07:11:49Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-29T07:11:49Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-29T07:13:38Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-29T07:17:33Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "surprising_fact",
+      "first_line": "나라가 못 갚는 건 돈이 없어서가 아닙니다",
+      "screen_text": "국가 부도의 진짜 조건\n외화로 빚졌을 때",
+      "title": "국가가 빚을 못 갚는 진짜 조건은 외화 부채다",
+      "promise": "아르헨티나가 디폴트를 선언한 이유와, 외화로 빚질 때만 생기는 위험을 알게 됩니다.",
+      "evidence_quote": "2000년에 아르헨티나가 디폴트(채무불이행)을 선언한 경우가 있는데, 이것은 아르헨티나가 미국을 상대로 미국 달러를 기준으로 빌린 채무(공적 대외 채무)가 지급 불가능하게 되었기 때문",
+      "eval": {
+        "score": 0.934,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.9,
+          "type_variety": 0.3
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "surprising_fact",
+        "first_line": "나라가 못 갚는 건 돈이 없어서가 아닙니다",
+        "screen_text": "국가 부도의 진짜 조건\n외화로 빚졌을 때",
+        "title": "국가가 빚을 못 갚는 진짜 조건은 외화 부채다",
+        "promise": "아르헨티나가 디폴트를 선언한 이유와, 외화로 빚질 때만 생기는 위험을 알게 됩니다.",
+        "evidence_quote": "2000년에 아르헨티나가 디폴트(채무불이행)을 선언한 경우가 있는데, 이것은 아르헨티나가 미국을 상대로 미국 달러를 기준으로 빌린 채무(공적 대외 채무)가 지급 불가능하게 되었기 때문",
+        "eval": {
+          "score": 0.934,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "영국의 중앙은행은 전쟁 빚을 모으다 태어났습니다",
+        "screen_text": "중앙은행의 시작은\n국채 판매였습니다",
+        "title": "잉글랜드 은행은 국채 청약자 1268명에서 시작됐다",
+        "promise": "국채를 팔던 민간인 모임이 어떻게 국가의 돈줄을 쥔 중앙은행이 됐는지 알게 됩니다.",
+        "evidence_quote": "In 1694, William III of England used a syndicate of 1268 investors to purchase debt to fund the Nine Years' War. This syndicate was granted a Royal charter, becoming the Bank of England.",
+        "eval": {
+          "score": 0.9079,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "빚을 못 갚을 나라에 투자자들이 더 높은 이자를 요구합니다",
+        "screen_text": "위험한 국채일수록\n이자가 높아집니다",
+        "title": "위험한 나라의 국채 금리가 높아지는 구조",
+        "promise": "국채 금리가 오르면 누가 이득을 보고 누가 손해를 보는지 알게 됩니다.",
+        "evidence_quote": "Bondholders generally demand higher yields from riskier bonds",
+        "eval": {
+          "score": 0.9059,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "자기 돈으로 빚진 나라는 파산할 수 없습니다",
+        "screen_text": "국채는 돈을 찍어\n갚을 수 있습니다",
+        "title": "국가가 자기 돈으로 빚지면 부도가 안 나는 이유",
+        "promise": "자국 통화 국채와 외화 국채의 결정적 차이, 그리고 진짜 디폴트가 터지는 조건을 알게 됩니다.",
+        "evidence_quote": "일본처럼 자국민으로부터 자국 통화로 채무를 한 경우 형식상 디폴트는 있을 수 없다.",
+        "eval": {
+          "score": 0.8993,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.83,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "미국 국채는 하루에 9,000억 달러가 거래됩니다",
+        "screen_text": "하루 9,000억 달러\n미국 국채 시장",
+        "title": "하루 9,000억 달러가 오가는 미국 국채 시장의 정체",
+        "promise": "세계에서 가장 큰 국채 시장이 왜 이렇게 거래가 많은지, 그 규모의 의미를 알게 됩니다.",
+        "evidence_quote": "Today, the market for US government bonds (known as US Treasury securities) is the largest and most liquid market for government securities in the world, averaging $900bn in transactions per day.",
+        "eval": {
+          "score": 0.8755,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "그리스와 독일 국채 금리차, 260%까지 벌어졌습니다",
+        "screen_text": "그리스 국채\n독일보다 260%",
+        "title": "국채 금리 260% 차이, 그리스에서 벌어진 일",
+        "promise": "국채 금리가 벌어지는 게 왜 위험 신호인지, 투자자들이 무엇을 보고 도망가는지 알게 됩니다.",
+        "evidence_quote": "during the Greek government-debt crisis, the spread (difference) in yields between two and ten-year Greek and German government bonds peaked at 260% and 40%, respectively.",
+        "eval": {
+          "score": 0.8489,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "국가 부도는 돈이 없어서 나는 게 아닙니다",
+    "structure": "의외의 사실형",
+    "target_seconds": 50,
+    "category": "국가부채",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "나라가 못 갚는 건 돈이 없어서가 아닙니다. 조건은 빚이 어느 통화로 적혀 있느냐입니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P2"
+        },
+        "claims": [
+          {
+            "text": "국가가 채무불이행에 빠지는 경우는 외국에서 외국 통화로 빚을 진 경우다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "국가가 채무 불이행에 빠질 경우는 외국에서 외국 통화로 빚을 지는 경우이다."
+          }
+        ]
+      },
+      {
+        "narration": "일본처럼 자국민에게 자국 통화로 빚졌다면, 형식상 디폴트는 있을 수 없습니다. 필요하면 돈을 더 찍어 갚으면 되니까요.",
+        "visual": {
+          "type": "text",
+          "headline": "자국 통화 빚은 못 갚는 게 아닙니다",
+          "sub": "필요하면 돈을 더 찍으면 됩니다"
+        },
+        "claims": [
+          {
+            "text": "자국민에게 자국 통화로 빚진 경우 형식상 디폴트는 있을 수 없다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "일본처럼 자국민으로부터 자국 통화로 채무를 한 경우 형식상 디폴트는 있을 수 없다."
+          },
+          {
+            "text": "정부는 필요하면 화폐를 더 만들어 만기 채권을 상환할 수 있다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "the government can if necessary create additional currency in order to redeem the bond at maturity"
+          }
+        ]
+      },
+      {
+        "narration": "그런데 2000년, 아르헨티나는 갚지 못했습니다. 미국에 달러로 빌린 공적 대외 채무였습니다.",
+        "visual": {
+          "type": "stat",
+          "big": "2000년",
+          "small": "아르헨티나 디폴트 선언"
+        },
+        "claims": [
+          {
+            "text": "2000년 아르헨티나는 미국에 달러로 빌린 공적 대외 채무를 갚지 못해 디폴트를 선언했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "2000년에 아르헨티나가 디폴트(채무불이행)을 선언한 경우가 있는데, 이것은 아르헨티나가 미국을 상대로 미국 달러를 기준으로 빌린 채무(공적 대외 채무)가 지급 불가능하게 되었기 때문"
+          }
+        ]
+      },
+      {
+        "narration": "달러는 아르헨티나가 찍을 수 없습니다. 모아둔 달러, 외환보유액을 꺼내 써야 합니다.",
+        "visual": {
+          "type": "steps",
+          "title": "달러 빚의 작동 방식",
+          "items": [
+            "달러로 빚을 낸다",
+            "달러를 찍을 수 없다",
+            "모아둔 달러로 갚는다"
+          ]
+        },
+        "claims": [
+          {
+            "text": "외화로 발행한 국채는 화폐를 찍어 상환할 수 없고 외환보유액을 써야 한다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "if a government bond is issued in a foreign currency then the government cannot simply create additional currency to redeem the bond, but must instead use its foreign currency reserves."
+          }
+        ]
+      },
+      {
+        "narration": "그런데 자국 통화 빚이라고 늘 안전한 건 아닙니다. 1998년 러시아는 돈을 찍을 수 있었는데도 갚지 않기로 했습니다.",
+        "visual": {
+          "type": "stat",
+          "big": "1998년",
+          "small": "러시아, 자국 통화 빚 갚지 않기로"
+        },
+        "claims": [
+          {
+            "text": "러시아는 1998년 자국 통화 채무를 화폐 발행 대신 디폴트하기로 선택했다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "There have been instances where a government has chosen to default on its domestic currency debt rather than create additional currency, such as Russia in 1998 (the \"ruble crisis\")."
+          }
+        ]
+      },
+      {
+        "narration": "아르헨티나는 달러로 빚졌습니다. 갚을 돈을 스스로 만들 수 없었으니, 남은 선택은 디폴트였습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P1"
+        },
+        "claims": [
+          {
+            "text": "아르헨티나는 달러로 빌린 채무가 지급 불가능해지자 디폴트를 선언했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "아르헨티나가 미국을 상대로 미국 달러를 기준으로 빌린 채무(공적 대외 채무)가 지급 불가능하게 되었기 때문"
+          }
+        ]
+      }
+    ],
+    "description": "자국 통화로 빚지면 정부는 화폐를 찍어 갚을 수 있지만, 외화로 빚지면 외환보유액을 꺼내 써야 합니다. 2000년 아르헨티나의 디폴트가 그 차이를 보여줍니다.",
+    "hashtags": [
+      "국채",
+      "국가부채",
+      "아르헨티나",
+      "디폴트",
+      "외환보유액"
+    ],
+    "reviewed": true,
+    "draft_narration": [
+      "나라가 못 갚는 건 돈이 없어서가 아닙니다. 조건은 빚이 어느 통화로 적혀 있느냐입니다.",
+      "일본이 자국민에게 엔화로 빚졌다면 디폴트는 형식상 있을 수 없습니다. 돈을 찍어 갚으면 되니까요.",
+      "그런데 2000년 아르헨티나는 갚지 못했습니다. 미국에 달러로 빌린 공적 대외 채무였습니다.",
+      "달러는 아르헨티나가 찍을 수 없습니다. 직접 모아둔 달러, 외환보유액을 꺼내 써야 합니다.",
+      "그래서 경제가 불안한 나라는 더 안정적인 나라 돈으로 빚을 냅니다. 그리스 위기 때 독일과의 금리 차이는 2년물에서 260퍼센트까지 벌어졌습니다.",
+      "부도의 조건은 빚의 크기가 아니라, 내가 찍을 수 없는 돈으로 빚졌는지입니다."
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "국가가 채무불이행에 빠지는 경우는 외국에서 외국 통화로 빚을 진 경우다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 국채",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EC%B1%84",
+        "published": "2026-12-26",
+        "checked_at": "2026-12-29",
+        "quote": "국가가 채무 불이행에 빠질 경우는 외국에서 외국 통화로 빚을 지는 경우이다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "자국민에게 자국 통화로 빚진 경우 형식상 디폴트는 있을 수 없다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 국채",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EC%B1%84",
+        "published": "2026-12-26",
+        "checked_at": "2026-12-29",
+        "quote": "일본처럼 자국민으로부터 자국 통화로 채무를 한 경우 형식상 디폴트는 있을 수 없다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 1,
+        "text": "정부는 필요하면 화폐를 더 만들어 만기 채권을 상환할 수 있다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Government bond",
+        "source_url": "https://en.wikipedia.org/wiki/Government_bond",
+        "published": "2026-12-28",
+        "checked_at": "2026-12-29",
+        "quote": "the government can if necessary create additional currency in order to redeem the bond at maturity",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 2,
+        "text": "2000년 아르헨티나는 미국에 달러로 빌린 공적 대외 채무를 갚지 못해 디폴트를 선언했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 국채",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EC%B1%84",
+        "published": "2026-12-26",
+        "checked_at": "2026-12-29",
+        "quote": "2000년에 아르헨티나가 디폴트(채무불이행)을 선언한 경우가 있는데, 이것은 아르헨티나가 미국을 상대로 미국 달러를 기준으로 빌린 채무(공적 대외 채무)가 지급 불가능하게 되었기 때문",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 3,
+        "text": "외화로 발행한 국채는 화폐를 찍어 상환할 수 없고 외환보유액을 써야 한다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Government bond",
+        "source_url": "https://en.wikipedia.org/wiki/Government_bond",
+        "published": "2026-12-28",
+        "checked_at": "2026-12-29",
+        "quote": "if a government bond is issued in a foreign currency then the government cannot simply create additional currency to redeem the bond, but must instead use its foreign currency reserves.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 4,
+        "text": "러시아는 1998년 자국 통화 채무를 화폐 발행 대신 디폴트하기로 선택했다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Government bond",
+        "source_url": "https://en.wikipedia.org/wiki/Government_bond",
+        "published": "2026-12-28",
+        "checked_at": "2026-12-29",
+        "quote": "There have been instances where a government has chosen to default on its domestic currency debt rather than create additional currency, such as Russia in 1998 (the \"ruble crisis\").",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C7",
+        "scene": 5,
+        "text": "아르헨티나는 달러로 빌린 채무가 지급 불가능해지자 디폴트를 선언했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 국채",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EC%B1%84",
+        "published": "2026-12-26",
+        "checked_at": "2026-12-29",
+        "quote": "아르헨티나가 미국을 상대로 미국 달러를 기준으로 빌린 채무(공적 대외 채무)가 지급 불가능하게 되었기 때문",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 334,
+      "est_seconds": 39.8,
+      "scenes": 6,
+      "avg_new_tokens_per_scene": 11.8,
+      "max_scene_similarity": 0.17,
+      "visual_mix": {
+        "photo": 2,
+        "text": 1,
+        "steps": 1,
+        "stat": 2
+      },
+      "target_seconds_declared": 50,
+      "structure": "의외의 사실형"
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "국가가 채무불이행에 빠지는 경우는 외국에서 외국 통화로 빚을 진 경우다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 국채",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EC%B1%84",
+      "published": "2026-12-26",
+      "checked_at": "2026-12-29",
+      "quote": "국가가 채무 불이행에 빠질 경우는 외국에서 외국 통화로 빚을 지는 경우이다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "자국민에게 자국 통화로 빚진 경우 형식상 디폴트는 있을 수 없다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 국채",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EC%B1%84",
+      "published": "2026-12-26",
+      "checked_at": "2026-12-29",
+      "quote": "일본처럼 자국민으로부터 자국 통화로 채무를 한 경우 형식상 디폴트는 있을 수 없다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 1,
+      "text": "정부는 필요하면 화폐를 더 만들어 만기 채권을 상환할 수 있다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Government bond",
+      "source_url": "https://en.wikipedia.org/wiki/Government_bond",
+      "published": "2026-12-28",
+      "checked_at": "2026-12-29",
+      "quote": "the government can if necessary create additional currency in order to redeem the bond at maturity",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 2,
+      "text": "2000년 아르헨티나는 미국에 달러로 빌린 공적 대외 채무를 갚지 못해 디폴트를 선언했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 국채",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EC%B1%84",
+      "published": "2026-12-26",
+      "checked_at": "2026-12-29",
+      "quote": "2000년에 아르헨티나가 디폴트(채무불이행)을 선언한 경우가 있는데, 이것은 아르헨티나가 미국을 상대로 미국 달러를 기준으로 빌린 채무(공적 대외 채무)가 지급 불가능하게 되었기 때문",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 3,
+      "text": "외화로 발행한 국채는 화폐를 찍어 상환할 수 없고 외환보유액을 써야 한다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Government bond",
+      "source_url": "https://en.wikipedia.org/wiki/Government_bond",
+      "published": "2026-12-28",
+      "checked_at": "2026-12-29",
+      "quote": "if a government bond is issued in a foreign currency then the government cannot simply create additional currency to redeem the bond, but must instead use its foreign currency reserves.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 4,
+      "text": "러시아는 1998년 자국 통화 채무를 화폐 발행 대신 디폴트하기로 선택했다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Government bond",
+      "source_url": "https://en.wikipedia.org/wiki/Government_bond",
+      "published": "2026-12-28",
+      "checked_at": "2026-12-29",
+      "quote": "There have been instances where a government has chosen to default on its domestic currency debt rather than create additional currency, such as Russia in 1998 (the \"ruble crisis\").",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C7",
+      "scene": 5,
+      "text": "아르헨티나는 달러로 빌린 채무가 지급 불가능해지자 디폴트를 선언했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 국채",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EC%B1%84",
+      "published": "2026-12-26",
+      "checked_at": "2026-12-29",
+      "quote": "아르헨티나가 미국을 상대로 미국 달러를 기준으로 빌린 채무(공적 대외 채무)가 지급 불가능하게 되었기 때문",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-visual_style-20261221",
+    "variable": "visual_style",
+    "arm": "graphic_heavy"
+  },
+  "updated_at": "2026-12-29T07:17:33Z",
+  "pack": {
+    "topic": {
+      "title": "국채",
+      "wiki_title": "국채",
+      "category": "국가부채",
+      "source": "seed",
+      "angle": "국가가 빚을 갚지 못하면 무슨 일?",
+      "reach": 34.0,
+      "subs": 38.0,
+      "appeal": 0.72,
+      "score": 0.6966,
+      "components": {
+        "appeal": 0.72,
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.56,
+        "stimulus": 0.35,
+        "explore": 0.349
+      },
+      "explain": "매력 0.72 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.56(n=1) · 탐색 0.35 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.7366,
+        "components": {
+          "appeal": 0.72,
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 0.56,
+          "stimulus": 0.35,
+          "explore": 0.349
+        },
+        "explain": "매력 0.72 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.56(n=1) · 탐색 0.35 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 국채",
+        "url": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EC%B1%84",
+        "published": "2026-12-26",
+        "fetched_at": "2026-12-29",
+        "text": "국채(國債, 영어: government bond 또는 sovereign bond)는 국가가 국회의 의결 및 승인 절차를 거쳐 공공 및 재정 투.융자 자금의 조성을 목적으로 발행하는 채권이다.\n개요\n국채는 발행시 상환 기간과 금리가 정해져 있어, 구입자는 이에 따른 이자를 받을 수 있다. 상환 기한이 끝나면, 원금인 국채 발행 시 금액(액면 금액 또는 액면가라고 한다)이 지불된다. 국채는 다른 채권과 마찬가지로 발행된 후에도 시장에서 판매하므로 가격은 항상 변하고 있다. 부채 : 가격과 그 반대로 국채 금리(장기 금리)는 세계정세와 국채를 발행하고 있는 국가의 사회 동향, 경제 상황을 반영하기 때문에 정치적으로 매우 중요한 요소이다.\n현대에 있어서는 국가에 대한 융자이기 때문에 비교적 안전한 투자 방법이 될 수도 있다. 2000년에 아르헨티나가 디폴트(채무불이행)을 선언한 경우가 있는데, 이것은 아르헨티나가 미국을 상대로 미국 달러를 기준으로 빌린 채무(공적 대외 채무)가 지급 불가능하게 되었기 때문에 디폴트를 선언한 사태가 된 것이고, 일본처럼 자국민으로부터 자국 통화로 채무를 한 경우 형식상 디폴트는 있을 수 없다. 국가가 채무 불이행에 빠질 경우는 외국에서 외국 통화로 빚을 지는 경우이다.\n역사\n국채를 둘러싼 정책은, 광의의 근대화인 대항해 시대 이래, 오랫동안 사회 문제의 축이 되어 왔다. 군주가 발행하는 공채는 군주의 사적 채무인지, 국가의 공적 채무인지에 대한 구별이 애매했다. 상환되는 원자본금이 반드시 보증되지 않았고, 자금 융통이 곤란한 군주에 의해 자의적으로 채권 포기를 당할 위험성뿐만이 아니라, 그 다음의 군주가 선대의 채무를 계승하지 않는 등의 이유로 자주 디폴트에 빠졌다. 그 때문에, 공채는 상환 기한이 단기 리스크를 반영해 이율이 높았고, 그러므로 군주가 상환에 어려움을 겪어 디폴트를 반복하는 악순환을 반복하고 있었다. 절대 왕정의 시대에는 유럽의 군주는 자주 전쟁을 벌였으며, 그러한 전비는 이러한 공채로 조달된 적이 많았다.\n상환 기한이 장기일 경우 금리가 낮은(즉 리스크가 낮은) 국채가 안정되어 발행되는 것은 항구적인 의회가 국가의 세출과 세입, 세금에 관한 권리를 국왕으로부터 탈취, 군주의 사적 재정과 국가의 재정(국고)을 분리하는 시대까지 기다려야 했다. 네덜란드에서는 홀란트 의회가 그런 그것을 먼저 시도하였으며, 네덜란드 국왕은 홀란트 의회가 보증으로 서야만 공채를 발행할 수 있었다.\n최초의 일반적인 국채는 1517년 네덜란드에서 발행했다. 발행 당시 네덜란드란 국가는 없었고, 암스테르담 도시에서 발행한 것이 나중에 네덜란드 국채와 합쳐졌다. 당시 국채 평균 이율은 약 20%에 달했다. 국가 정부가 발행한 최초의 국채는 1694년 잉글랜드 은행이 발행한 것으로 프랑스와의 전쟁에 필요한 자금을 모으기 위해서였다.\n영국은 윌리엄 3세 때 네덜란드의 제도를 도입했고, 국채 발행 시에 상환을 보증할 수 있는 항구적 인세를 만드는 것 등을 실행했다. 명예혁명과 권리장전에 의해, 의회가 국고와 과세를 관리하자, 군주는 의회의 동의없이 과세도 국고로부터의 지출도 실시할 수 없게 되었다. 영국 의회는 콘솔채라고 불리는 단일 국채에 이미 발행필의 복수의 공채를 일원화 해, 금리의 안정화와 유동성을 확보하려 했다. 그리하여 콘솔채는 유럽에서 가장 리스크의 낮은 채권으로 신용되어 각국 국채의 벤치마크 대상이 되었다. 이 과정에서 잉글랜드 은행은 국가의 세출, 세입 계좌를 가지는 유일한 은행으로, 즉 중앙은행으로서의 지위를 확립했다.\n유럽에서는 18세기까지 거듭된 전쟁으로, 제국 정부는 막대한 국채 발행 잔고를 안고 있었다. 영국은 19세기 초반에 국민소득의 수배에 이르는 발행 잔고를 안고 있었다. 그 후, 산업혁명에 의한 활발한 민간투자와 경제성장, 야경국가 정책에 의해 국민소득에 대한 비율을 떨어트렸다.\n국가별\n미국 재무부 채권\n같이 보기\n채권 (금융)\n독립공채표\n지방채\n정부채\n세계국채지수\n각주\n외부 링크\nList of German Government Dollar Gold Bonds",
+        "lang": "ko",
+        "wiki_title": "국채",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Government bond",
+        "url": "https://en.wikipedia.org/wiki/Government_bond",
+        "published": "2026-12-28",
+        "fetched_at": "2026-12-29",
+        "text": "A government bond or sovereign bond is a form of bond issued by a government to support public spending. It generally includes a commitment to pay periodic interest, called coupon payments, and to repay the face value on the maturity date. The ratio of the annual interest payment to the current market price of the bond is called the current yield. The yield tends to decrease when the government budget balance improves.\nFor example, a bondholder invests $20,000, called face value or principal, into a ten-year government bond with a 10% annual coupon; the government would pay the bondholder 10% interest ($2000 in this case) each year and repay the $20,000 original face value at the date of maturity (i.e. after ten years).\nGovernment bonds can be denominated in a foreign currency or the government's domestic currency. Countries with less stable economies tend to denominate their bonds in the currency of a country with a more stable economy (i.e. a hard currency).  International credit rating agencies provide ratings for each country's bonds. Bondholders generally demand higher yields from riskier bonds; for example, during the Greek government-debt crisis, the spread (difference) in yields between two and ten-year Greek and German government bonds peaked at 260% and 40%, respectively. Governments close to a default are sometimes referred to as being in a sovereign debt crisis.\nHistory\nOne of the first assets resembling government bonds were the forced loans, or prestiti, that the Republic of Venice first issued in 1172 to fund wars and defence spending. These paid a nominal interest rate of 5% per year on the face value, in two half-yearly instalments, and could be sold in the open market for a lump sum.\nIn 1694, William III of England used a syndicate of 1268 investors to purchase debt to fund the Nine Years' War. This syndicate was granted a Royal charter, becoming the Bank of England. Much of the initial debt issuance by the English government took an unconventional form by current standards, including annuities and lotteries as parts of their design, but alongside these were a number of perpetual bonds offering different coupon rates, and by 1752 these perpetual bonds were consolidated (consols) in a smaller number of distinct stocks offering fixed coupon payments, and the bond market took a more recognisably modern form.\nIn the United States of America, bonds date back to the American Revolution, where private citizens purchased US$27 million of government bonds to help finance the war. Today, the market for US government bonds (known as US Treasury securities) is the largest and most liquid market for government securities in the world, averaging $900bn in transactions per day.\nRisks\nCredit risk\nA government bond in a country's own currency is strictly speaking a risk-free bond, because the government can if necessary create additional currency in order to redeem the bond at maturity. There have been instances where a government has chosen to default on its domestic currency debt rather than create additional currency, such as Russia in 1998 (the \"ruble crisis\"). Furthermore, if a government bond is issued in a foreign currency then the government cannot simply create additional currency to redeem the bond, but must instead use its foreign currency reserves.\nInvestors may use rating agencies to assess credit risk. In the United States, the Securities and Exchange Commission (SEC) has designated ten rating agencies as nationally recognized statistical rating organizations.\nCurrency risk\nIn general, currency risk (or foreign exchange risk) refers to the exposure to exchange rate fluctuations faced by investors when purchasing assets priced in a different currency. For example, a German investor would consider United States bonds to have more currency risk than German bonds (since the dollar may go down relative to the euro); similarly, a United States investor would consider German bonds to have more currency risk than United States bonds (since the euro may go down relative to the dollar). A bond paying in a currency that does not have a history of keeping its value may not be a good deal even if a high interest rate is offered.\nInflation risk\nInflation risk is the risk that changes in the real rate of return (i.e. after adjusting for inflation) realized by an investor will be negative. Inflation is defined as an increase in average price levels, and thus causes a reduction in the purchasing power of money. A bond issued at a fixed interest rate is therefore susceptible to inflation risk (for example, if a bond is purchased at an interest rate of 5%, but the rate of inflation is 4.5%, then the real rate of return is only 0.5%).  Many governments issue inflation-indexed bonds, which protect investors against inflation risk by linking both interest payments and maturity payments to a consumer price index. See, for example, US Treasury Inflation-Protected Securities (TIPS).\nInterest rate risk\nInterest rate risk is defined as the risk that a bond or other fixed-income asset to declines due to fluctuations in interest rates. Interest rates and bond prices have an inverse relationship, so bond prices fall when interest rates rise. For example, suppose an investor purchases a ten-year $1000 bond paying a 3% coupon. If a year later interest rates rise to 4%, then although the bond purchased by the investor still pays a 3% coupon, a $1000 bond issued after the interest rate rise will pay out a 4% coupon, making the original bond less attractive to other investors, unless sold at a discount.\nUnited Kingdom\nIn the UK, government bonds are called gilts. Older issues have names such as \"Treasury Stock\" and newer issues are called \"Treasury Gilt\". There are two main types of gilt: conventional, which have a fixed interest rate and length (maturity) and index-linked, whose interest rate and overall loan amount (principal) are automatically adjusted for inflation. The issuance of gilts is managed by the UK Debt Management Office, an executive agency of HM Treasury. Prior to April 1998, gilts were issued by the Bank of England. Purchase and sales services are managed by Computershare.\nUK gilts have maturities stretching much further into the future than other European government bonds, which has influenced the development of pension and life insurance markets in the respective countries.\nA conventional UK gilt might look like this – \"Treasury stock 3% 2020\".",
+        "lang": "en",
+        "wiki_title": "Government bond",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Soviet Union-1953-Bonds-10-Obverse.png",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Soviet_Union-1953-Bonds-10-Obverse.png/1920px-Soviet_Union-1953-Bonds-10-Obverse.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Soviet_Union-1953-Bonds-10-Obverse.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Soviet_Union-1953-Bonds-10-Obverse.png",
+        "width": 3087,
+        "height": 2223,
+        "license": "Public domain",
+        "artist": "Bonds belonged to my grandmother. I scanned this image",
+        "caption": "Soviet Union bond, 1953, 10 rubles, obverse.",
+        "id": "P1"
+      },
+      {
+        "file": "File:1976 $5000 8% Treasury Note.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/1976_%245000_8%25_Treasury_Note.jpg/1920px-1976_%245000_8%25_Treasury_Note.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/1976_%245000_8%25_Treasury_Note.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:1976_$5000_8%25_Treasury_Note.jpg",
+        "width": 4681,
+        "height": 5179,
+        "license": "Public domain",
+        "artist": "JHerbstman",
+        "caption": "1976 $5,000 8% Treasury Note",
+        "id": "P2"
+      },
+      {
+        "file": "File:First National Bank cancelled checks, 1895-1896 - DPLA - 44f8b422b1525bef2de221a8a74c4b08 (page 295).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/First_National_Bank_cancelled_checks%2C_1895-1896_-_DPLA_-_44f8b422b1525bef2de221a8a74c4b08_%28page_295%29.jpg/1920px-First_National_Bank_cancelled_checks%2C_1895-1896_-_DPLA_-_44f8b422b1525bef2de221a8a74c4b08_%28page_295%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/First_National_Bank_cancelled_checks%2C_1895-1896_-_DPLA_-_44f8b422b1525bef2de221a8a74c4b08_%28page_295%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:First_National_Bank_cancelled_checks,_1895-1896_-_DPLA_-_44f8b422b1525bef2de221a8a74c4b08_(page_295).jpg",
+        "width": 3150,
+        "height": 1387,
+        "license": "Public domain",
+        "artist": "Hogarty, Michael J., author",
+        "caption": "First National Bank cancelled checks, 1895-1896",
+        "id": "P3"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-29T07:11:49Z"
+  }
+}
