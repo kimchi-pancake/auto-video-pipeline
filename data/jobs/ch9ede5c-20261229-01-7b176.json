@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261229-01-7b176",
   "channel": "웃짬",
-  "status": "SCRIPT_READY",
+  "status": "SCHEDULED",
   "created_at": "2026-12-29T07:11:49Z",
   "topic": {
     "title": "국채",
@@ -60,6 +60,36 @@
       "status": "SCRIPT_READY",
       "at": "2026-12-29T07:17:33Z",
       "note": "대본·주장 검증 완료"
+    },
+    {
+      "status": "ASSETS_READY",
+      "at": "2026-12-29T07:18:49Z",
+      "note": "장면 자료 6개 확보"
+    },
+    {
+      "status": "RENDERING",
+      "at": "2026-12-29T07:18:49Z",
+      "note": "합성 시작"
+    },
+    {
+      "status": "QUALITY_CHECK",
+      "at": "2026-12-29T07:19:43Z",
+      "note": "합성 완료"
+    },
+    {
+      "status": "READY_TO_UPLOAD",
+      "at": "2026-12-29T07:19:49Z",
+      "note": "품질 검사 통과"
+    },
+    {
+      "status": "UPLOADING",
+      "at": "2026-12-29T07:20:47Z",
+      "note": "업로드 시작"
+    },
+    {
+      "status": "SCHEDULED",
+      "at": "2026-12-29T07:21:27Z",
+      "note": "예약공개 12-29 20:00"
     }
   ],
   "attempts": {},
@@ -569,20 +599,197 @@
       "note": "출처 본문에서 인용 확인"
     }
   ],
-  "assets": null,
-  "files": {},
-  "qc": null,
+  "assets": [
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:1976 $5000 8% Treasury Note.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:1976_$5000_8%25_Treasury_Note.jpg",
+          "license": "Public domain",
+          "artist": "JHerbstman",
+          "caption": "1976 $5,000 8% Treasury Note"
+        }
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Soviet Union-1953-Bonds-10-Obverse.png",
+          "page": "https://commons.wikimedia.org/wiki/File:Soviet_Union-1953-Bonds-10-Obverse.png",
+          "license": "Public domain",
+          "artist": "Bonds belonged to my grandmother. I scanned this image",
+          "caption": "Soviet Union bond, 1953, 10 rubles, obverse."
+        }
+      }
+    }
+  ],
+  "files": {
+    "video": "/tmp/v2_work/ch9ede5c-20261229-01-7b176/out/video.mp4",
+    "thumbnail": "/tmp/v2_work/ch9ede5c-20261229-01-7b176/out/thumbnail_shorts.jpg",
+    "ass": "/tmp/v2_work/ch9ede5c-20261229-01-7b176/out/subtitles.ass",
+    "bgm": "lovely.mp3",
+    "voice": "supertonic-3:M1",
+    "cues": [
+      [
+        0.0,
+        2.65
+      ],
+      [
+        2.65,
+        5.104
+      ],
+      [
+        5.104,
+        10.138
+      ],
+      [
+        10.138,
+        12.234
+      ],
+      [
+        12.234,
+        15.183
+      ],
+      [
+        15.183,
+        17.764
+      ],
+      [
+        17.764,
+        20.041
+      ],
+      [
+        20.041,
+        22.835
+      ],
+      [
+        22.835,
+        25.668
+      ],
+      [
+        25.668,
+        30.243
+      ],
+      [
+        30.243,
+        32.12
+      ],
+      [
+        32.12,
+        36.24
+      ]
+    ]
+  },
+  "qc": {
+    "passed": true,
+    "failed": [],
+    "checks": [
+      {
+        "name": "claims_verified",
+        "ok": true,
+        "detail": "7개 중 미검증 0개"
+      },
+      {
+        "name": "photo_licenses",
+        "ok": true,
+        "detail": "사진 2장, 라이선스 기록 누락 0장"
+      },
+      {
+        "name": "not_duplicate",
+        "ok": true,
+        "detail": "최근 제목과 최대 유사도 0.19"
+      },
+      {
+        "name": "visual_fallbacks",
+        "ok": true,
+        "detail": "대체된 장면 0개"
+      },
+      {
+        "name": "playable",
+        "ok": true,
+        "detail": "36.8s"
+      },
+      {
+        "name": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "name": "duration",
+        "ok": true,
+        "detail": "36.8s (허용 8~75초)"
+      },
+      {
+        "name": "audio_stream",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "first_frame",
+        "ok": true,
+        "detail": "밝기 182/편차 49; 밝기 182/편차 49"
+      },
+      {
+        "name": "last_frame",
+        "ok": true,
+        "detail": "밝기 159/편차 39"
+      },
+      {
+        "name": "no_long_silence",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "audible",
+        "ok": true,
+        "detail": "평균 -19.5dB"
+      },
+      {
+        "name": "subtitle_sync",
+        "ok": true,
+        "detail": "자막 27개, 마지막 36.4s / 영상 36.8s"
+      }
+    ]
+  },
   "youtube": {
-    "video_id": null,
-    "scheduled_at": null,
-    "privacy": null
+    "video_id": "EXpPcxg9rco",
+    "scheduled_at": "2026-12-29T20:00:00+09:00",
+    "privacy": "private"
   },
   "experiment": {
     "id": "웃짬-visual_style-20261221",
     "variable": "visual_style",
     "arm": "graphic_heavy"
   },
-  "updated_at": "2026-12-29T07:17:33Z",
+  "updated_at": "2026-12-29T07:21:27Z",
   "pack": {
     "topic": {
       "title": "국채",
@@ -684,5 +891,28 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-12-29T07:11:49Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Why Countries Default on Debt",
+      "summary": "Argentina borrowed in dollars. It couldn't create the money to repay, so default was the only option.",
+      "sentences": [
+        "A country defaulting isn't always about lacking money.",
+        "It depends on what currency the debt is denominated in.",
+        "If Japan owes its own citizens in its own currency, formal default is impossible.",
+        "It can just print more money to repay.",
+        "But in 2000, Argentina defaulted.",
+        "It owed public external debt to the U.S. in dollars.",
+        "Argentina cannot print dollars.",
+        "It must spend its foreign exchange reserves.",
+        "But domestic currency debt isn't always safe.",
+        "In 1998, Russia defaulted even though it could print money.",
+        "Argentina borrowed in dollars.",
+        "It couldn't create the money to repay, so default was the only option."
+      ]
+    }
   }
 }
