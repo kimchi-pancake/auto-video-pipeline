@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20261229-01-71108",
   "channel": "도개",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-29T07:01:10Z",
   "topic": {
     "title": "리그 오브 레전드 월드 챔피언십",
@@ -90,6 +90,11 @@
       "status": "SCHEDULED",
       "at": "2026-12-29T07:22:27Z",
       "note": "예약공개 12-29 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-29T19:59:59Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -757,7 +762,7 @@
     "variable": "visual_style",
     "arm": "graphic_heavy"
   },
-  "updated_at": "2026-12-29T07:22:27Z",
+  "updated_at": "2026-12-29T19:59:59Z",
   "pack": {
     "topic": {
       "title": "리그 오브 레전드 월드 챔피언십",
