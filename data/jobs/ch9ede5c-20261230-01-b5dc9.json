@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261230-01-b5dc9",
   "channel": "웃짬",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-30T06:19:54Z",
   "topic": {
     "title": "아편 전쟁",
@@ -90,6 +90,11 @@
       "status": "SCHEDULED",
       "at": "2026-12-30T06:34:51Z",
       "note": "예약공개 12-30 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-30T19:35:23Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -902,7 +907,7 @@
     "variable": "visual_style",
     "arm": "photo_heavy"
   },
-  "updated_at": "2026-12-30T06:34:51Z",
+  "updated_at": "2026-12-30T19:35:23Z",
   "pack": {
     "topic": {
       "title": "아편 전쟁",
