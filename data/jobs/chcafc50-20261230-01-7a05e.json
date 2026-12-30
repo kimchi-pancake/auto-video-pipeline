@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20261230-01-7a05e",
   "channel": "도개",
-  "status": "SCRIPT_READY",
+  "status": "SCHEDULED",
   "created_at": "2026-12-30T06:10:06Z",
   "topic": {
     "title": "한강의 기적",
@@ -60,6 +60,36 @@
       "status": "SCRIPT_READY",
       "at": "2026-12-30T06:18:04Z",
       "note": "대본·주장 검증 완료"
+    },
+    {
+      "status": "ASSETS_READY",
+      "at": "2026-12-30T06:33:39Z",
+      "note": "장면 자료 6개 확보"
+    },
+    {
+      "status": "RENDERING",
+      "at": "2026-12-30T06:33:39Z",
+      "note": "합성 시작"
+    },
+    {
+      "status": "QUALITY_CHECK",
+      "at": "2026-12-30T06:34:08Z",
+      "note": "합성 완료"
+    },
+    {
+      "status": "READY_TO_UPLOAD",
+      "at": "2026-12-30T06:34:11Z",
+      "note": "품질 검사 통과"
+    },
+    {
+      "status": "UPLOADING",
+      "at": "2026-12-30T06:34:52Z",
+      "note": "업로드 시작"
+    },
+    {
+      "status": "SCHEDULED",
+      "at": "2026-12-30T06:35:14Z",
+      "note": "예약공개 12-30 20:00"
     }
   ],
   "attempts": {},
@@ -705,20 +735,197 @@
       "note": "출처 본문에서 인용 확인"
     }
   ],
-  "assets": null,
-  "files": {},
-  "qc": null,
+  "assets": [
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:South Korea's GDP (PPP) growth from 1911 to 2008.png",
+          "page": "https://commons.wikimedia.org/wiki/File:South_Korea%27s_GDP_(PPP)_growth_from_1911_to_2008.png",
+          "license": "Public domain",
+          "artist": "Cantus",
+          "caption": "South Korea GDP (PPP) evolution from 1911 to 2008 in millions of 1990 International dollars. Source: Angus Maddison. South Korean flag from File:Flag of South K"
+        }
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:South Korea GDP (PPP).png",
+          "page": "https://commons.wikimedia.org/wiki/File:South_Korea_GDP_(PPP).png",
+          "license": "CC0",
+          "artist": "Alexalein",
+          "caption": "South Korea GDP (PPP) evolution from 1911 to 2008 in millions of 1990 International dollars: log scale. Source: Angus Maddison. South Korean flag from File:Flag"
+        }
+      }
+    }
+  ],
+  "files": {
+    "video": "/tmp/v2_work/chcafc50-20261230-01-7a05e/out/video.mp4",
+    "thumbnail": "/tmp/v2_work/chcafc50-20261230-01-7a05e/out/thumbnail_shorts.jpg",
+    "ass": "/tmp/v2_work/chcafc50-20261230-01-7a05e/out/subtitles.ass",
+    "bgm": "lovely.mp3",
+    "voice": "supertonic-3:M1",
+    "cues": [
+      [
+        0.0,
+        3.798
+      ],
+      [
+        3.798,
+        8.201
+      ],
+      [
+        8.201,
+        10.781
+      ],
+      [
+        10.781,
+        15.521
+      ],
+      [
+        15.521,
+        18.138
+      ],
+      [
+        18.138,
+        19.837
+      ],
+      [
+        19.837,
+        25.469
+      ],
+      [
+        25.469,
+        26.938
+      ],
+      [
+        26.938,
+        31.331
+      ],
+      [
+        31.331,
+        34.694
+      ],
+      [
+        34.694,
+        38.114
+      ],
+      [
+        38.114,
+        42.588
+      ]
+    ]
+  },
+  "qc": {
+    "passed": true,
+    "failed": [],
+    "checks": [
+      {
+        "name": "claims_verified",
+        "ok": true,
+        "detail": "11개 중 미검증 0개"
+      },
+      {
+        "name": "photo_licenses",
+        "ok": true,
+        "detail": "사진 2장, 라이선스 기록 누락 0장"
+      },
+      {
+        "name": "not_duplicate",
+        "ok": true,
+        "detail": "최근 제목과 최대 유사도 0.20"
+      },
+      {
+        "name": "visual_fallbacks",
+        "ok": true,
+        "detail": "대체된 장면 0개"
+      },
+      {
+        "name": "playable",
+        "ok": true,
+        "detail": "43.1s"
+      },
+      {
+        "name": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "name": "duration",
+        "ok": true,
+        "detail": "43.1s (허용 8~75초)"
+      },
+      {
+        "name": "audio_stream",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "first_frame",
+        "ok": true,
+        "detail": "밝기 214/편차 56; 밝기 214/편차 56"
+      },
+      {
+        "name": "last_frame",
+        "ok": true,
+        "detail": "밝기 66/편차 48"
+      },
+      {
+        "name": "no_long_silence",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "audible",
+        "ok": true,
+        "detail": "평균 -19.4dB"
+      },
+      {
+        "name": "subtitle_sync",
+        "ok": true,
+        "detail": "자막 27개, 마지막 42.7s / 영상 43.1s"
+      }
+    ]
+  },
   "youtube": {
-    "video_id": null,
-    "scheduled_at": null,
-    "privacy": null
+    "video_id": "LERSPIpo-Hc",
+    "scheduled_at": "2026-12-30T20:00:00+09:00",
+    "privacy": "private"
   },
   "experiment": {
     "id": "도개-visual_style-20261223",
     "variable": "visual_style",
     "arm": "photo_heavy"
   },
-  "updated_at": "2026-12-30T06:18:04Z",
+  "updated_at": "2026-12-30T06:35:14Z",
   "pack": {
     "topic": {
       "title": "한강의 기적",
@@ -808,5 +1015,28 @@
     "evidence": 0.733,
     "ok": true,
     "built_at": "2026-12-30T06:10:06Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Miracle on the Han: Built by Miners & Migrant Workers",
+      "summary": "Exports surpassed $10 billion in 1977. That growth was upheld by Koreans in German mines and Middle East sites.",
+      "sentences": [
+        "The foundation of that growth was earned by Koreans working in Germany and the Middle East.",
+        "In 1953, per capita GDP was $67.",
+        "But high growth rates alone weren't reassuring.",
+        "Despite 8.5% average growth, foreign reserves could run dry anytime.",
+        "Korea produced not a single drop of oil.",
+        "So the country sent its people abroad.",
+        "Under the Korea-Germany agreement, nurses and miners went to Germany; their earnings became foreign currency.",
+        "Moreover, the economy fluctuated often.",
+        "14 of Park Chung-hee's 74 quarters saw negative growth.",
+        "Vietnam War and Middle East foreign currency sustained the nation.",
+        "Exports exceeded $10 billion in 1977.",
+        "That curve was upheld by those in German mines and Middle East sites."
+      ]
+    }
   }
 }

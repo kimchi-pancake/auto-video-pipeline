@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261230-01-b5dc9",
   "channel": "웃짬",
-  "status": "SCRIPT_READY",
+  "status": "SCHEDULED",
   "created_at": "2026-12-30T06:19:54Z",
   "topic": {
     "title": "아편 전쟁",
@@ -60,6 +60,36 @@
       "status": "SCRIPT_READY",
       "at": "2026-12-30T06:31:52Z",
       "note": "대본·주장 검증 완료"
+    },
+    {
+      "status": "ASSETS_READY",
+      "at": "2026-12-30T06:32:53Z",
+      "note": "장면 자료 6개 확보"
+    },
+    {
+      "status": "RENDERING",
+      "at": "2026-12-30T06:32:53Z",
+      "note": "합성 시작"
+    },
+    {
+      "status": "QUALITY_CHECK",
+      "at": "2026-12-30T06:33:30Z",
+      "note": "합성 완료"
+    },
+    {
+      "status": "READY_TO_UPLOAD",
+      "at": "2026-12-30T06:33:33Z",
+      "note": "품질 검사 통과"
+    },
+    {
+      "status": "UPLOADING",
+      "at": "2026-12-30T06:34:11Z",
+      "note": "업로드 시작"
+    },
+    {
+      "status": "SCHEDULED",
+      "at": "2026-12-30T06:34:51Z",
+      "note": "예약공개 12-30 20:00"
     }
   ],
   "attempts": {},
@@ -664,20 +694,215 @@
       "note": "출처 본문에서 인용 확인"
     }
   ],
-  "assets": null,
-  "files": {},
-  "qc": null,
+  "assets": [
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Opium imports into China 1650–1880-ar.png",
+          "page": "https://commons.wikimedia.org/wiki/File:Opium_imports_into_China_1650%E2%80%931880-ar.png",
+          "license": "Public domain",
+          "artist": "Original: TilmannR. Derivative work: أحمد ناجي",
+          "caption": "مخطط لواردات الأفيون إلى الصين من 1650 إلى 1880"
+        }
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Opium Wars.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Opium_Wars.jpg",
+          "license": "CC BY 4.0",
+          "artist": "Upendra Bhojani",
+          "caption": "The First Opium War (1839–1842) erupted when the Qing dynasty of China attempted to suppress the massive inflow of opium, imported largely by British merchants "
+        }
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Peace between England and China by John Doyle - large.png",
+          "page": "https://commons.wikimedia.org/wiki/File:Peace_between_England_and_China_by_John_Doyle_-_large.png",
+          "license": "Public domain",
+          "artist": "John Doyle",
+          "caption": "Peace between ENGLAND and CHINA! Text at bottom:PEACEPIECE between ENGLAND and CHINA! Text from right to left (spelling is as close to original as possible): En"
+        }
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Opium ship.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Opium_ship.jpg",
+          "license": "Public domain",
+          "artist": "Samuel Merwin (text)",
+          "caption": "Opium ship"
+        }
+      }
+    }
+  ],
+  "files": {
+    "video": "/tmp/v2_work/ch9ede5c-20261230-01-b5dc9/out/video.mp4",
+    "thumbnail": "/tmp/v2_work/ch9ede5c-20261230-01-b5dc9/out/thumbnail_shorts.jpg",
+    "ass": "/tmp/v2_work/ch9ede5c-20261230-01-b5dc9/out/subtitles.ass",
+    "bgm": "simple.mp3",
+    "voice": "supertonic-3:M1",
+    "cues": [
+      [
+        0.0,
+        3.695
+      ],
+      [
+        3.695,
+        4.72
+      ],
+      [
+        4.72,
+        6.454
+      ],
+      [
+        6.454,
+        11.155
+      ],
+      [
+        11.155,
+        13.963
+      ],
+      [
+        13.963,
+        18.22
+      ],
+      [
+        18.22,
+        22.589
+      ],
+      [
+        22.589,
+        24.259
+      ],
+      [
+        24.259,
+        25.703
+      ],
+      [
+        25.703,
+        30.28
+      ],
+      [
+        30.28,
+        36.687
+      ],
+      [
+        36.687,
+        38.114
+      ],
+      [
+        38.114,
+        42.937
+      ]
+    ]
+  },
+  "qc": {
+    "passed": true,
+    "failed": [],
+    "checks": [
+      {
+        "name": "claims_verified",
+        "ok": true,
+        "detail": "10개 중 미검증 0개"
+      },
+      {
+        "name": "photo_licenses",
+        "ok": true,
+        "detail": "사진 4장, 라이선스 기록 누락 0장"
+      },
+      {
+        "name": "not_duplicate",
+        "ok": true,
+        "detail": "최근 제목과 최대 유사도 0.16"
+      },
+      {
+        "name": "visual_fallbacks",
+        "ok": true,
+        "detail": "대체된 장면 0개"
+      },
+      {
+        "name": "playable",
+        "ok": true,
+        "detail": "43.5s"
+      },
+      {
+        "name": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "name": "duration",
+        "ok": true,
+        "detail": "43.5s (허용 8~75초)"
+      },
+      {
+        "name": "audio_stream",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "first_frame",
+        "ok": true,
+        "detail": "밝기 26/편차 14; 밝기 31/편차 28"
+      },
+      {
+        "name": "last_frame",
+        "ok": true,
+        "detail": "밝기 138/편차 68"
+      },
+      {
+        "name": "no_long_silence",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "audible",
+        "ok": true,
+        "detail": "평균 -19.4dB"
+      },
+      {
+        "name": "subtitle_sync",
+        "ok": true,
+        "detail": "자막 26개, 마지막 43.1s / 영상 43.5s"
+      }
+    ]
+  },
   "youtube": {
-    "video_id": null,
-    "scheduled_at": null,
-    "privacy": null
+    "video_id": "i9xnaJ6Cuqo",
+    "scheduled_at": "2026-12-30T20:00:00+09:00",
+    "privacy": "private"
   },
   "experiment": {
     "id": "웃짬-visual_style-20261221",
     "variable": "visual_style",
     "arm": "photo_heavy"
   },
-  "updated_at": "2026-12-30T06:31:52Z",
+  "updated_at": "2026-12-30T06:34:51Z",
   "pack": {
     "topic": {
       "title": "아편 전쟁",
@@ -863,5 +1088,29 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-12-30T06:19:54Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Opium War Passed by Just 9 Votes",
+      "summary": "But it didn't end there. Later, the Commons rejected another war, so the PM dissolved Parliament to force it through.",
+      "sentences": [
+        "The Opium War budget passed 271 to 262.",
+        "A margin of just 9 votes.",
+        "It started with a trade deficit.",
+        "Silver drained out buying tea, so Britain smuggled Indian opium.",
+        "By 1838, imports reached 40,000 chests.",
+        "China sent Lin Zexu, who destroyed 21,306 chests of opium.",
+        "Britain saw Qing weakness at the Battle of Chuenpi and chose war.",
+        "Yet Parliament was also opposed.",
+        "An opium war, of all things.",
+        "Gladstone asked if Britain's conscience weighed only 262 votes.",
+        "War began in 1840, ending with the Treaty of Nanking: Hong Kong ceded and $12 million paid.",
+        "But that wasn't the end.",
+        "Later, the Commons rejected another war, so the PM dissolved Parliament to force it through."
+      ]
+    }
   }
 }
