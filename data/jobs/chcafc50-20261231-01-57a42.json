@@ -1,0 +1,992 @@
+{
+  "id": "chcafc50-20261231-01-57a42",
+  "channel": "도개",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-31T06:09:35Z",
+  "topic": {
+    "title": "대한민국의 인터넷",
+    "wiki_title": "대한민국의 인터넷",
+    "category": "첨단기술",
+    "source": "seed",
+    "angle": "한국 초고속 인터넷은 왜 먼저 깔렸나?",
+    "reach": 48.0,
+    "subs": 46.0,
+    "appeal": 0.94,
+    "score": 0.7522,
+    "components": {
+      "appeal": 0.94,
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 0.938,
+      "evidence": 0.6,
+      "performance": 0.511,
+      "stimulus": 0.35,
+      "explore": 0.221
+    },
+    "explain": "매력 0.94 · 관심 0.45 · 적합 1.00 · 신선도 0.94 · 근거 0.60 · 성과prior 0.51(n=4) · 탐색 0.22 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.7922,
+      "components": {
+        "appeal": 0.94,
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.938,
+        "evidence": 1.0,
+        "performance": 0.511,
+        "stimulus": 0.35,
+        "explore": 0.221
+      },
+      "explain": "매력 0.94 · 관심 0.45 · 적합 1.00 · 신선도 0.94 · 근거 1.00 · 성과prior 0.51(n=4) · 탐색 0.22 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-31T06:09:35Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-31T06:09:35Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-31T06:11:04Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-31T06:19:45Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "surprising_fact",
+      "first_line": "국가부도 위기 직후, 28조 원을 인터넷에 넣었습니다",
+      "screen_text": "국가부도 위기\n28조 인터넷 투자",
+      "title": "국가부도 위기 직후, 왜 28조를 인터넷에 넣었나",
+      "promise": "IMF 직후 정부가 28조 원 규모의 정보 인프라 계획을 밀어붙인 배경과 그 결과를 알 수 있다.",
+      "evidence_quote": "4년간 민자 17조 3000억 원을 포함하여 모두 28조 원을 투입하는 정부의 정보 인프라 기본 계획이다",
+      "eval": {
+        "score": 0.9917,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.92,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "surprising_fact",
+        "first_line": "국가부도 위기 직후, 28조 원을 인터넷에 넣었습니다",
+        "screen_text": "국가부도 위기\n28조 인터넷 투자",
+        "title": "국가부도 위기 직후, 왜 28조를 인터넷에 넣었나",
+        "promise": "IMF 직후 정부가 28조 원 규모의 정보 인프라 계획을 밀어붙인 배경과 그 결과를 알 수 있다.",
+        "evidence_quote": "4년간 민자 17조 3000억 원을 포함하여 모두 28조 원을 투입하는 정부의 정보 인프라 기본 계획이다",
+        "eval": {
+          "score": 0.9917,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "아파트 단지가 초고속 인터넷 보급을 앞당겼습니다",
+        "screen_text": "아파트가\n인터넷을 앞당겼다",
+        "title": "한국 초고속 인터넷을 앞당긴 건 아파트 단지였다",
+        "promise": "아파트 중심 주거 구조가 DSL 보급에 어떤 역할을 했는지 알 수 있다.",
+        "evidence_quote": "The large proportion of South Korea's population living in apartment blocks helps the spread of DSL",
+        "eval": {
+          "score": 0.9103,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "problem_solution",
+        "first_line": "연구용이던 인터넷이 1994년 국민에게 열렸습니다",
+        "screen_text": "1994년 코넷\n인터넷 상용화",
+        "title": "연구용이던 인터넷, 1994년 코넷으로 대중화되다",
+        "promise": "연구 목적으로만 쓰이던 인터넷이 1994년 한국통신 코넷을 통해 상용화된 과정을 알 수 있다.",
+        "evidence_quote": "연구 목적으로 일부만 사용할 수 있었던 인터넷은 1994년 한국통신(현 KT)이 코넷(KORNET)이라는 이름으로 인터넷 상용 서비스를 개시하면서 대중화의 발판을 마련하였다",
+        "eval": {
+          "score": 0.9079,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "가입자 37만에서 1000만까지 3년 걸렸습니다",
+        "screen_text": "37만 → 1000만\n3년의 기록",
+        "title": "초고속 인터넷 가입자, 3년 만에 1000만을 넘었다",
+        "promise": "1999년 37만 명에서 2002년 1000만 명까지 늘어난 초고속 인터넷 가입자 추이를 알 수 있다.",
+        "evidence_quote": "서비스를 시작한 이듬해인 1999년 37만 명, 2000년 402만 명, 2001년 781만 명으로 급증했으며, 2002년 10월 1천만 명 고지를 넘어섰다",
+        "eval": {
+          "score": 0.8721,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.86,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "세계 최초 ADSL은 하나로통신이 깔았습니다",
+        "screen_text": "세계 최초 ADSL\n하나로통신",
+        "title": "세계 최초 ADSL은 하나로통신이 먼저 깔았다",
+        "promise": "1999년 한국에서 세계 최초로 ADSL을 상용화한 회사가 어디였는지 알 수 있다.",
+        "evidence_quote": "1999년 4월에 하나로통신이 세계 최초로 ADSL 서비스를 개시했으며",
+        "eval": {
+          "score": 0.8514,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "한국 인터넷이 세계 평균보다 5.6배 빨랐습니다",
+        "screen_text": "25.3Mbps vs 4.5Mbps\n5.6배 차이",
+        "title": "한국 인터넷 속도, 세계 평균의 5.6배였던 이유",
+        "promise": "2014년 한국 평균 인터넷 속도 25.3Mbps가 세계 평균 4.5Mbps와 얼마나 벌어졌는지 알 수 있다.",
+        "evidence_quote": "대한민국의 평균 인터넷 속도는 25.3Mbps로, 전 세계 평균치인 4.5Mbps보다 5.6배가량 빨랐다",
+        "eval": {
+          "score": 0.85,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "국가부도 직후 28조 원, 한국이 인터넷에 건 승부",
+    "structure": "결과 추적형",
+    "target_seconds": 55,
+    "category": "첨단기술",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "국가부도 위기 직후, 28조 원을 인터넷에 넣었습니다.",
+        "visual": {
+          "type": "stat",
+          "big": "28조 원",
+          "small": "1999년 정보 인프라 계획"
+        },
+        "claims": [
+          {
+            "text": "1999년 3월 정부가 28조 원 규모의 정보 인프라 계획을 발표했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "1999년 3월, 정부는 사이버 코리아 21 계획을 발표하였다."
+          },
+          {
+            "text": "이 계획의 총 투입 규모는 28조 원이다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "모두 28조 원을 투입하는 정부의 정보 인프라 기본 계획이다."
+          }
+        ]
+      },
+      {
+        "narration": "1997년 12월 국제통화기금과 양해각서를 맺었습니다. 이듬해 출범한 정부는 정보기술을 경제발전의 핵심으로 삼았습니다. 투자가 얼어붙을 판이라 전망 있는 곳에 몰아준 겁니다.",
+        "visual": {
+          "type": "steps",
+          "title": "왜 하필 정보기술이었나",
+          "items": [
+            "외환위기로 투자 위축",
+            "전망 분야에 집중 투자",
+            "정보 인프라에 28조"
+          ]
+        },
+        "claims": [
+          {
+            "text": "1997년 12월 국가부도 위기 속에 국제통화기금과 양해각서를 체결했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "1997년 12월 3일, 국가부도 위기에 처한 대한민국은 국제 통화 기금으로부터 자금을 지원받는 양해 각서를 체결하였다."
+          },
+          {
+            "text": "인프라 투자가 쇠약해질 상황이라 전망 있는 분야에 집중 투자할 필요가 있었다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "인프라 투자가 쇠약해질 수밖에 없는 상황이었기 때문에 전망있는 분야에 집중 투자할 필요가 있었다."
+          }
+        ]
+      },
+      {
+        "narration": "이름은 사이버 코리아 21. 4년간 민간 자금 17조 3000억 원이 포함됩니다.",
+        "visual": {
+          "type": "stat",
+          "big": "17조 3000억",
+          "small": "민간 자금, 4년간"
+        },
+        "claims": [
+          {
+            "text": "사이버 코리아 21은 4년간 민자 17조 3000억 원을 포함해 모두 28조 원을 투입하는 계획이다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "4년간 민자 17조 3000억 원을 포함하여 모두 28조 원을 투입하는 정부의 정보 인프라 기본 계획이다."
+          },
+          {
+            "text": "이 계획의 이름은 사이버 코리아 21이다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "1999년 3월, 정부는 사이버 코리아 21 계획을 발표하였다."
+          }
+        ]
+      },
+      {
+        "narration": "1999년 4월, 하나로통신이 세계 최초로 에이디에스엘을 열었고, 6월엔 한국통신이 전국망에 뛰어듭니다.",
+        "visual": {
+          "type": "steps",
+          "title": "초고속 인터넷 개화",
+          "items": [
+            "1999년 4월 하나로통신",
+            "세계 최초 에이디에스엘",
+            "6월 한국통신 전국망"
+          ]
+        },
+        "claims": [
+          {
+            "text": "1999년 4월 하나로통신이 세계 최초로 에이디에스엘 서비스를 개시했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "1999년 4월에 하나로통신이 세계 최초로 ADSL 서비스를 개시했으며"
+          },
+          {
+            "text": "1999년 6월 한국통신이 전국적 초고속 인터넷망 구축에 뛰어들었다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "1999년 6월에 한국통신이 ADSL 서비스를 제공하며 전국적 초고속 인터넷망 구축에 뛰어들었다."
+          }
+        ]
+      },
+      {
+        "narration": "가정 내 인터넷 보급률은 2000년 49.8퍼센트, 2010년 95퍼센트.",
+        "visual": {
+          "type": "compare",
+          "title": "가정 내 인터넷 보급률",
+          "a": {
+            "label": "2000년",
+            "value": 49.8
+          },
+          "b": {
+            "label": "2010년",
+            "value": 95
+          },
+          "unit": "%"
+        },
+        "claims": [
+          {
+            "text": "가정 내 인터넷 보급률이 2000년 49.8%에서 2010년 95%로 늘었다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "대한민국의 가정 내 인터넷 보급률은 2000년 49.8%으로 시작해"
+          },
+          {
+            "text": "2010년 가정 내 인터넷 보급률은 95%였다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "대한민국의 가정 내 인터넷 보급률은 95%인 것으로 나타났다."
+          }
+        ]
+      },
+      {
+        "narration": "2011년 12월 초고속 무선 인터넷 보급률은 100.6퍼센트, 경제협력개발기구 34개국 중 1위였습니다. 국민 수보다 가입자가 많다는 뜻입니다.",
+        "visual": {
+          "type": "stat",
+          "big": "100.6%",
+          "small": "경제협력개발기구 34개국 1위"
+        },
+        "claims": [
+          {
+            "text": "2011년 12월 초고속 무선 인터넷 보급률 100.6%로 경제협력개발기구 34개국 중 1위였다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "2011년 12월 기준 대한민국 초고속 무선 인터넷 보급률은 100.6%로 OECD 34개국 가운데 1위를 차지했다."
+          },
+          {
+            "text": "보급률이 100%를 넘었다는 것은 인구보다 가입자가 많다는 뜻이다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "2011년 12월 기준 대한민국 초고속 무선 인터넷 보급률은 100.6%로 OECD 34개국 가운데 1위를 차지했다.",
+            "reclassified": "단정형 해석 → 사실로 검증"
+          }
+        ]
+      }
+    ],
+    "description": "국가부도 위기 직후 정부는 1999년 사이버 코리아 21로 28조 원을 정보 인프라에 투입했습니다. 하나로통신과 한국통신이 초고속 인터넷망을 열면서 가정 내 보급률은 2000년 49.8퍼센트에서 2010년 95퍼센트로 올랐고, 2011년 초고속 무선 인터넷 보급률은 100.6퍼센트로 경제협력개발기구 34개국 중 1위였습니다.",
+    "hashtags": [
+      "초고속인터넷",
+      "정보화정책",
+      "국가부도위기",
+      "한국인터넷",
+      "사이버코리아21"
+    ],
+    "reviewed": true,
+    "draft_narration": [
+      "국가부도 위기 직후, 28조 원을 인터넷에 넣었습니다.",
+      "국제통화기금과 양해각서를 맺은 뒤 출범한 정부는 정보기술을 경제발전의 핵심으로 삼았습니다. 다른 투자가 위축될 상황이라 전망 있는 곳에 몰아준 겁니다.",
+      "그래서 나온 게 사이버 코리아 21. 4년간 민간 자금 17조 3000억 원을 포함해 모두 28조 원을 투입했습니다.",
+      "1999년 4월 하나로통신이 세계 최초로 에이디에스엘을 열었고, 6월엔 한국통신이 전국망에 뛰어들었습니다.",
+      "가정 내 인터넷 보급률은 2000년 49.8퍼센트에서 2010년 95퍼센트가 됐습니다.",
+      "2011년 12월 초고속 무선 인터넷 보급률은 100.6퍼센트. 경제협력개발기구 34개국 가운데 1위, 평균 54.3퍼센트의 두 배 가까웠습니다."
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "1999년 3월 정부가 28조 원 규모의 정보 인프라 계획을 발표했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 대한민국의 인터넷",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9D%B8%ED%84%B0%EB%84%B7",
+        "published": "2026-12-27",
+        "checked_at": "2026-12-31",
+        "quote": "1999년 3월, 정부는 사이버 코리아 21 계획을 발표하였다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 0,
+        "text": "이 계획의 총 투입 규모는 28조 원이다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 대한민국의 인터넷",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9D%B8%ED%84%B0%EB%84%B7",
+        "published": "2026-12-27",
+        "checked_at": "2026-12-31",
+        "quote": "모두 28조 원을 투입하는 정부의 정보 인프라 기본 계획이다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 1,
+        "text": "1997년 12월 국가부도 위기 속에 국제통화기금과 양해각서를 체결했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 대한민국의 인터넷",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9D%B8%ED%84%B0%EB%84%B7",
+        "published": "2026-12-27",
+        "checked_at": "2026-12-31",
+        "quote": "1997년 12월 3일, 국가부도 위기에 처한 대한민국은 국제 통화 기금으로부터 자금을 지원받는 양해 각서를 체결하였다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 1,
+        "text": "인프라 투자가 쇠약해질 상황이라 전망 있는 분야에 집중 투자할 필요가 있었다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 대한민국의 인터넷",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9D%B8%ED%84%B0%EB%84%B7",
+        "published": "2026-12-27",
+        "checked_at": "2026-12-31",
+        "quote": "인프라 투자가 쇠약해질 수밖에 없는 상황이었기 때문에 전망있는 분야에 집중 투자할 필요가 있었다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 2,
+        "text": "사이버 코리아 21은 4년간 민자 17조 3000억 원을 포함해 모두 28조 원을 투입하는 계획이다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 대한민국의 인터넷",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9D%B8%ED%84%B0%EB%84%B7",
+        "published": "2026-12-27",
+        "checked_at": "2026-12-31",
+        "quote": "4년간 민자 17조 3000억 원을 포함하여 모두 28조 원을 투입하는 정부의 정보 인프라 기본 계획이다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 2,
+        "text": "이 계획의 이름은 사이버 코리아 21이다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 대한민국의 인터넷",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9D%B8%ED%84%B0%EB%84%B7",
+        "published": "2026-12-27",
+        "checked_at": "2026-12-31",
+        "quote": "1999년 3월, 정부는 사이버 코리아 21 계획을 발표하였다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C7",
+        "scene": 3,
+        "text": "1999년 4월 하나로통신이 세계 최초로 에이디에스엘 서비스를 개시했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 대한민국의 인터넷",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9D%B8%ED%84%B0%EB%84%B7",
+        "published": "2026-12-27",
+        "checked_at": "2026-12-31",
+        "quote": "1999년 4월에 하나로통신이 세계 최초로 ADSL 서비스를 개시했으며",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C8",
+        "scene": 3,
+        "text": "1999년 6월 한국통신이 전국적 초고속 인터넷망 구축에 뛰어들었다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 대한민국의 인터넷",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9D%B8%ED%84%B0%EB%84%B7",
+        "published": "2026-12-27",
+        "checked_at": "2026-12-31",
+        "quote": "1999년 6월에 한국통신이 ADSL 서비스를 제공하며 전국적 초고속 인터넷망 구축에 뛰어들었다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C9",
+        "scene": 4,
+        "text": "가정 내 인터넷 보급률이 2000년 49.8%에서 2010년 95%로 늘었다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 대한민국의 인터넷",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9D%B8%ED%84%B0%EB%84%B7",
+        "published": "2026-12-27",
+        "checked_at": "2026-12-31",
+        "quote": "대한민국의 가정 내 인터넷 보급률은 2000년 49.8%으로 시작해",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C10",
+        "scene": 4,
+        "text": "2010년 가정 내 인터넷 보급률은 95%였다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 대한민국의 인터넷",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9D%B8%ED%84%B0%EB%84%B7",
+        "published": "2026-12-27",
+        "checked_at": "2026-12-31",
+        "quote": "대한민국의 가정 내 인터넷 보급률은 95%인 것으로 나타났다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C11",
+        "scene": 5,
+        "text": "2011년 12월 초고속 무선 인터넷 보급률 100.6%로 경제협력개발기구 34개국 중 1위였다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 대한민국의 인터넷",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9D%B8%ED%84%B0%EB%84%B7",
+        "published": "2026-12-27",
+        "checked_at": "2026-12-31",
+        "quote": "2011년 12월 기준 대한민국 초고속 무선 인터넷 보급률은 100.6%로 OECD 34개국 가운데 1위를 차지했다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C12",
+        "scene": 5,
+        "text": "보급률이 100%를 넘었다는 것은 인구보다 가입자가 많다는 뜻이다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 대한민국의 인터넷",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9D%B8%ED%84%B0%EB%84%B7",
+        "published": "2026-12-27",
+        "checked_at": "2026-12-31",
+        "quote": "2011년 12월 기준 대한민국 초고속 무선 인터넷 보급률은 100.6%로 OECD 34개국 가운데 1위를 차지했다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 352,
+      "est_seconds": 41.9,
+      "scenes": 6,
+      "avg_new_tokens_per_scene": 13.2,
+      "max_scene_similarity": 0.17,
+      "visual_mix": {
+        "compare": 1,
+        "stat": 3,
+        "steps": 2
+      },
+      "target_seconds_declared": 55,
+      "structure": "결과 추적형"
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "1999년 3월 정부가 28조 원 규모의 정보 인프라 계획을 발표했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 대한민국의 인터넷",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9D%B8%ED%84%B0%EB%84%B7",
+      "published": "2026-12-27",
+      "checked_at": "2026-12-31",
+      "quote": "1999년 3월, 정부는 사이버 코리아 21 계획을 발표하였다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 0,
+      "text": "이 계획의 총 투입 규모는 28조 원이다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 대한민국의 인터넷",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9D%B8%ED%84%B0%EB%84%B7",
+      "published": "2026-12-27",
+      "checked_at": "2026-12-31",
+      "quote": "모두 28조 원을 투입하는 정부의 정보 인프라 기본 계획이다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 1,
+      "text": "1997년 12월 국가부도 위기 속에 국제통화기금과 양해각서를 체결했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 대한민국의 인터넷",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9D%B8%ED%84%B0%EB%84%B7",
+      "published": "2026-12-27",
+      "checked_at": "2026-12-31",
+      "quote": "1997년 12월 3일, 국가부도 위기에 처한 대한민국은 국제 통화 기금으로부터 자금을 지원받는 양해 각서를 체결하였다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 1,
+      "text": "인프라 투자가 쇠약해질 상황이라 전망 있는 분야에 집중 투자할 필요가 있었다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 대한민국의 인터넷",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9D%B8%ED%84%B0%EB%84%B7",
+      "published": "2026-12-27",
+      "checked_at": "2026-12-31",
+      "quote": "인프라 투자가 쇠약해질 수밖에 없는 상황이었기 때문에 전망있는 분야에 집중 투자할 필요가 있었다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 2,
+      "text": "사이버 코리아 21은 4년간 민자 17조 3000억 원을 포함해 모두 28조 원을 투입하는 계획이다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 대한민국의 인터넷",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9D%B8%ED%84%B0%EB%84%B7",
+      "published": "2026-12-27",
+      "checked_at": "2026-12-31",
+      "quote": "4년간 민자 17조 3000억 원을 포함하여 모두 28조 원을 투입하는 정부의 정보 인프라 기본 계획이다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 2,
+      "text": "이 계획의 이름은 사이버 코리아 21이다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 대한민국의 인터넷",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9D%B8%ED%84%B0%EB%84%B7",
+      "published": "2026-12-27",
+      "checked_at": "2026-12-31",
+      "quote": "1999년 3월, 정부는 사이버 코리아 21 계획을 발표하였다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C7",
+      "scene": 3,
+      "text": "1999년 4월 하나로통신이 세계 최초로 에이디에스엘 서비스를 개시했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 대한민국의 인터넷",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9D%B8%ED%84%B0%EB%84%B7",
+      "published": "2026-12-27",
+      "checked_at": "2026-12-31",
+      "quote": "1999년 4월에 하나로통신이 세계 최초로 ADSL 서비스를 개시했으며",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C8",
+      "scene": 3,
+      "text": "1999년 6월 한국통신이 전국적 초고속 인터넷망 구축에 뛰어들었다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 대한민국의 인터넷",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9D%B8%ED%84%B0%EB%84%B7",
+      "published": "2026-12-27",
+      "checked_at": "2026-12-31",
+      "quote": "1999년 6월에 한국통신이 ADSL 서비스를 제공하며 전국적 초고속 인터넷망 구축에 뛰어들었다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C9",
+      "scene": 4,
+      "text": "가정 내 인터넷 보급률이 2000년 49.8%에서 2010년 95%로 늘었다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 대한민국의 인터넷",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9D%B8%ED%84%B0%EB%84%B7",
+      "published": "2026-12-27",
+      "checked_at": "2026-12-31",
+      "quote": "대한민국의 가정 내 인터넷 보급률은 2000년 49.8%으로 시작해",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C10",
+      "scene": 4,
+      "text": "2010년 가정 내 인터넷 보급률은 95%였다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 대한민국의 인터넷",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9D%B8%ED%84%B0%EB%84%B7",
+      "published": "2026-12-27",
+      "checked_at": "2026-12-31",
+      "quote": "대한민국의 가정 내 인터넷 보급률은 95%인 것으로 나타났다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C11",
+      "scene": 5,
+      "text": "2011년 12월 초고속 무선 인터넷 보급률 100.6%로 경제협력개발기구 34개국 중 1위였다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 대한민국의 인터넷",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9D%B8%ED%84%B0%EB%84%B7",
+      "published": "2026-12-27",
+      "checked_at": "2026-12-31",
+      "quote": "2011년 12월 기준 대한민국 초고속 무선 인터넷 보급률은 100.6%로 OECD 34개국 가운데 1위를 차지했다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C12",
+      "scene": 5,
+      "text": "보급률이 100%를 넘었다는 것은 인구보다 가입자가 많다는 뜻이다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 대한민국의 인터넷",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9D%B8%ED%84%B0%EB%84%B7",
+      "published": "2026-12-27",
+      "checked_at": "2026-12-31",
+      "quote": "2011년 12월 기준 대한민국 초고속 무선 인터넷 보급률은 100.6%로 OECD 34개국 가운데 1위를 차지했다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-visual_style-20261223",
+    "variable": "visual_style",
+    "arm": "graphic_heavy"
+  },
+  "updated_at": "2026-12-31T06:19:45Z",
+  "pack": {
+    "topic": {
+      "title": "대한민국의 인터넷",
+      "wiki_title": "대한민국의 인터넷",
+      "category": "첨단기술",
+      "source": "seed",
+      "angle": "한국 초고속 인터넷은 왜 먼저 깔렸나?",
+      "reach": 48.0,
+      "subs": 46.0,
+      "appeal": 0.94,
+      "score": 0.7522,
+      "components": {
+        "appeal": 0.94,
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 0.938,
+        "evidence": 0.6,
+        "performance": 0.511,
+        "stimulus": 0.35,
+        "explore": 0.221
+      },
+      "explain": "매력 0.94 · 관심 0.45 · 적합 1.00 · 신선도 0.94 · 근거 0.60 · 성과prior 0.51(n=4) · 탐색 0.22 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.7922,
+        "components": {
+          "appeal": 0.94,
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 0.938,
+          "evidence": 1.0,
+          "performance": 0.511,
+          "stimulus": 0.35,
+          "explore": 0.221
+        },
+        "explain": "매력 0.94 · 관심 0.45 · 적합 1.00 · 신선도 0.94 · 근거 1.00 · 성과prior 0.51(n=4) · 탐색 0.22 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 대한민국의 인터넷",
+        "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EC%9D%B8%ED%84%B0%EB%84%B7",
+        "published": "2026-12-27",
+        "fetched_at": "2026-12-31",
+        "text": "이 문서에서는 대한민국의 인터넷에 대한 현상과 특색에 대해 다룬다.\n한국에서는 약 4,900만 명(인구의 97.0%)이 인터넷을 사용한다. 이 나라는 세계에서 가장 빠른 평균 인터넷 연결 속도를 가지고 있다. 한국은 UN ICT 개발지수 출시 이후 꾸준하게 1위를 기록하고 있다. 정부는 광대역의 급속한 확장과 사용을 촉진하는 정책과 프로그램을 수립했다. 대한민국은 전체 인구의 97.6%가 스마트폰을 보유하고 있으며, 이는 세계에서 가장 높은 수치이다.\n전길남은 한국에 인터넷이 소개되는 데 중요한 역할을 한 것으로 기록되어 있다. 전길남은 인터뷰에서 1982년부터 한국 네트워크 개발 프로젝트를 시작했다고 말했다. 한국에서 세계로 보낸 최초의 인터넷 메시지는 1990년 박현제에 의해 작성되었다.\n역사\n1982년 5월, 전길남 일본 게이오기주쿠 대학 석좌교수 겸 KAIST 전산학과 명예교수가 대한민국 내 처음으로 서울대학교 컴퓨터공학과와 구미 전자기술연구소(KIET)의 두 개의 중형 컴퓨터에 IP 주소를 할당받아 전용선으로 연결하고 이를 패킷 교환 방식으로 연결하는데 성공했다.\n데이콤(현 LG유플러스)이 1986년 PC 통신 '천리안' 서비스를 시작하고 1988년 유료 가입자를 유치하기 시작하면서 PC 통신의 대중화가 시작됐다. 이어 하이텔, 나우누리, 유니텔 등 4대 서비스가 등장하면서 PC 통신 가입자가 350만 명을 돌파하는 등 전성기를 맞았다.\n2000년대 초반은 PC 통신에서 인터넷 서비스로 급속히 전환되던 시기였다. 2003년 '하이텔'이 기존 VT(가상터미널) 기반 PC 통신 서비스와 단절된 완전 인터넷 기반 커뮤니티로 거듭난다고 선언한 게 화제가 됐다. PC 통신과 인터넷을 병행하던 '천리안'과 '나우누리'도 이어 인터넷으로 완전 전향하면서 PC 통신 시대가 막을 내렸다.\n연구 목적으로 일부만 사용할 수 있었던 인터넷은 1994년 한국통신(현 KT)이 코넷(KORNET)이라는 이름으로 인터넷 상용 서비스를 개시하면서 대중화의 발판을 마련하였다. 1997년에는 초고속 인터넷이 도입되면서 고속성장을 거듭하던 PC 통신은 2000년대 초반부터 급속한 내리막길에 들어섰고 그 자리를 포털 서비스가 대체했다. 초고속 인터넷 서비스는 1998년에 시작되었는데, SK브로드밴드에 합병된 두루넷이 시작했고 SK브로드밴드로 이름을 바꾼 하나로통신을 비롯해 한국통신, 드림라인, 데이콤 등도 ADSL 초고속 인터넷 서비스를 상용화하면서 1990년대 말에서 2000년대 초반까지 수많은 '닷컴 1세대' 기업들이 등장했다.\n1990년대 중반으로부터 1년 사이에 대한민국은 인터넷 인프라 구축에 있어서 세계적으로 선구적인 xDSL에 의한 초고속 인터넷 인프라 구축에 성공했지만 한 때 IMF 구제금융 요청 등 경제적 위기 때문에 접속 속도 부분에 있어서 저속 국가로 분류된 적도 있었다.(OECD의 브로드밴드 조사에서는 256kbps 이상이 브로드밴드로 보고 있다. 이 기준에 따르면 대한민국의 인터넷 보급률은 세계 4위)\n2009년 6월 국제 전기 통신 연합(ITU)의 보고에 따르면 대한민국의 가정 내 인터넷 보급률은 2000년 49.8%으로 시작해 2001년 63.2%, 2002년 70.2%, 2005년 74.8%, 2006년 78.4%, 2009년 80.6% 등으로 나타나 해마다 증가해 왔다는 것을 알 수 있다. 2010년 Strategy Analytics의 발표에 따르면 대한민국의 가정 내 인터넷 보급률은 95%인 것으로 나타났다.\n무선 LAN의 보급에 있어서는 스마트폰의 사용량이 증가함에 따라 재검토가 이뤄지고 있으며 2010년 기준 대한민국의 무선 LAN 보급률은 세계 7위(1위 미국, 2위 영국, 3위 프랑스, 4위 독일, 5위 중국, 6위 러시아)이다. 2010년 말 대한민국의 무선 인터넷 보급률은 89.8%였지만 스마트폰 보급이 급증하면서 무선 인터넷 보급률도 가파른 상승곡선을 그렸다. OECD 브로드밴드 통계 보고서에 따르면 2011년 12월 기준 대한민국 초고속 무선 인터넷 보급률은 100.6%로 OECD 34개국 가운데 1위를 차지했다. 이는 OECD 국가 평균 보급률 54.3%에 비해 2배 가까이 높은 수준이었다.\n대한민국은 2007년 7월부터 일정 규모 이상의 사이트를 운영하는 정보통신서비스 제공자가 게시판을 운영할 때에 이용자의 본인 여부를 확인하도록 하는 제한적 본인 확인제를 시행한 적이있었다. 2012년 8월에 이 제도는 위헌 판결을 받았다.\nIT 산업 진흥 정책\n초기(1990년대 후반 ~ 2000년대 전반)\n1997년 12월 3일, 국가부도 위기에 처한 대한민국은 국제 통화 기금으로부터 자금을 지원받는 양해 각서를 체결하였다. 이 사건 이후 1998년 2월에 출범한 김대중 정부는 IT 산업 진흥을 경제발전정책의 핵심으로 삼았다. 금융 위기에 의한 원고 현상 등 대한민국 경제 상황이 악화됨에 따라 인프라 투자가 쇠약해질 수밖에 없는 상황이었기 때문에 전망있는 분야에 집중 투자할 필요가 있었다.\n1999년 3월, 정부는 사이버 코리아 21 계획을 발표하였다. 사이버 코리아 21은 '정보화촉진기본법' 제5조의 규정에 의거하여 1996년 6월에 수립된 '정보화촉진기본계획'을 정보통신부가 수정·보완하여 4년간 민자 17조 3000억 원을 포함하여 모두 28조 원을 투입하는 정부의 정보 인프라 기본 계획이다.\n사이버 코리아 21은 정보화 구축으로 창조적 지식기반국가를 건설하고, 국가경쟁력과 국민 삶의 질을 향상시킬 수 있도록 선진국 수준의 투자를 함으로써 2002년에는 세계 10위 권의 지식정보화 선진국으로 발돋움하는 것을 목표로 하였다.\n이 계획에 따라 인프라 정비·벤처기업 육성·개인용 컴퓨터 보급 등을 적극적으로 추진했다. 각 학교의 전 직원, 전 교실에 컴퓨터가 도입되었고 한국통신 등과 같은 기업에게 저액 고속 인터넷 접속 서비스를 제공하게 했으며, 정부 기관의 전산화도 급속도로 진행하게 했다. 또 IT 기업 고용자 수도 1998년 10월부터 2000년 10월까지 18만 명을 증원했다.\n이 덕분에 대한민국의 인터넷 사용자 수는 1998년 말 310만 명에서 1999년 말 1086만 명, 2000년 말에는 1904만 명으로 급격하게 증가하게 되었다. 2003년 6월 현재 인터넷 사용자 수는 3000만 명에 도달했다.\n대한민국 내 초고속 인터넷 서비스는 1998년 6월 두루넷의 케이블 모뎀 서비스로 시작되었고, 1999년 4월에 하나로통신이 세계 최초로 ADSL 서비스를 개시했으며, 1999년 6월에 한국통신이 ADSL 서비스를 제공하며 전국적 초고속 인터넷망 구축에 뛰어들었다.\n초고속 인터넷 서비스 연간 가입자수 현황을 보면 서비스를 시작한 이듬해인 1999년 37만 명, 2000년 402만 명, 2001년 781만 명으로 급증했으며, 2002년 10월 1천만 명 고지를 넘어섰다.\n현재\n한 가정 당 기본 1대 완비 인터넷 인프라 덕분에 대한민국의 인프라 체계는 세계에서 제일이라 할 수 있을 정도로 큰 규모를 가지고 있다. 이러한 점 덕분에 대한민국의 인터넷 정보 공개성과 그에 대한 평가를 현저히 밀어 올리는 결과가 되었다.\n2014년 11월, 초고속 인터넷 서비스 가입자수는 1921만 명에 이르렀다. 2015년에는 초고속 인터넷 시장이 사실상 포화상태에 달하면서 신규 가입자 증가세는 둔화한 상태지만 최근 수년간 1인·단독가구가 증가하며 신규 가입도 꾸준한 편으로 나타났다. 2016년 7월 미래창조과학부와 한국인터넷진흥원의 조사에 의하면 3세 이상 국민의 인터넷 사용률은 88.3%에 달했다. 특히 10대부터 40대까지는 보급률이 100%에 달하는 것으로 드러났지만, 연령이 높고 소득이 적을수록, 학력 수준이 낮을수록 인터넷 이용률은 낮은 경향을 보였다.\n2015년 1월, 인터넷 평균 접속 속도가 25.3Mbps를 달성하면서 3분기 연속 전 세계 1위를 차지했다. 클라우드 서비스 기업인 아카마이 테크놀로지스 한국 지사가 발표한 2014년 3분기 인터넷 현황(The State of the Internet) 보고서에 따르면 대한민국 2014년 3분기 인터넷 평균 접속 속도는 25.3Mbps로 전 세계 1위를 차지했고 10Mbps 이상 초고속 인터넷 도입률도 81%로 전 세계 1위를 차지했다.\n한국관광공사가 발간한 '2014년 글로벌 온라인 트렌드 보고서'에 따르면 독일의 통계 전문 리서치기업인 스타티스타는 2014년 3분기를 기준으로 세계에서 가장 빠른 인터넷 속도를 갖고 있는 국가로 대한민국을 꼽았다. 대한민국의 평균 인터넷 속도는 25.3Mbps로, 전 세계 평균치인 4.5Mbps보다 5.6배가량 빨랐다.\n인터넷 문화\n지적 소유권, 저작권 관련\n방송국과 레코드 회사의 무료 음악과 동영상 콘텐츠가 보급되고 있다. KBS, MBC, SBS 등 주요 방송국뿐만 아니라, 일부 케이블 방송국까지 인터넷 방송국 스트리밍 방송 서비스를 제공하고 있으며 인터넷 라디오의 청취자 수 또한 일반 라디오 청취자 수보다 많다.\n하지만 2003년 7월부터 저작권법이 개정됨에 따라 디지털 환경하에 방송 출연자 등 저작권자의 권리가 강화되어 지금까지 자유로이 전제할 수 있었던 벅스 뮤직이나 KBS 국제방송 오디오 등 뮤직 비디오가 2004년 10월부터 11월까지 걸쳐 전제할 수 없게 되었다. 특히 벅스 뮤직은 새로운 저작권법을 위반해 서울 지방 재판소에 손해 배상 명령을 받은 바가 있다. 덧붙여, 2007년 4월부터 UCC에 대해서도 규제가 시행되어 KBS, MBC, SBS등 지상파 방송국의 프로그램은 전부 인터넷 상에 업로드할 수 없게 되었다.\n2009년부터 저작권법이 또 강화되어, 각 동영상 사이트와 공유 사이트에 대해 직접적으로 규제가 가해지기 시작했다. 특히 유튜브와 대형 검색 사이트에서의 공유, 자작 영상에 쓰인 BGM, 자작 영상에 우연히 쓰인 1차 저작물 영상이나 음악 또한 저작권 침해 대상이 일부 영상 제작자 및 인터넷 이용자로부터 반발을 사고 있다.\n전자정부\n대한민국에서는 주민등록번호 제도가 일찍이 뿌리를 내리고 있었으며 정부의 적극적인 전산화 정책에 따라 전자 정부화가 진전되고 있다. 또 대한민국에서는 일반적인 게시판이나 시/국회의원의 블로그에도 국민의 의견을 올리는 것이 일반적이며 정치면에서도 2002년 대한민국 대통령 선거에서는 노무현 후보를 지지하는 사람들을 중심으로 노사모를 설립하거나 노무현에 대한 집합적 보도를 한 오마이뉴스 등이 노무현의 당선에 큰 힘을 실어줬다. 이러한 요인들로 인해 노무현 전 대통령은 대한민국에선 사상 최초의 인터넷 대통령이라고도 불리기도 한다.\n휴대전화\n통신 인프라\n2011년 말을 기준으로 대한민국 내 휴대전화 가입자가 5250만 명에 달해 휴대전화 보급률이 100%를 넘었다. 2012년 8월, 대한민국 내 스마트폰 가입자는 3000만 명을 넘어 국민 60%가 스마트폰 사용자인 것으로 조사되었다. 2012년 9월, 모바일을 통한 인터넷 사용이 PC를 통한 인터넷 사용의 30%에 근접했다.\n고속 무선 규격 와이맥스에 포함된 대한민국 중심으로 한 확장 규격인 와이브로의 개발과 국토의 좁음으로 인해 투자비용이 필요없는 TV의 지상파 디지털화 등이 진행되고 있다. 하지만 와이브로 도입으로부터 1년 반 경과한 2009년 5월 와이브로 서비스 가맹자가 대한민국 전체에서 21만 명이라는 실정이 공개되어 와이브로 서비스 자체를 정지한다는 판단의 측면도 있지만 휴대전화로 인한 W-CDMA의 모바일용 확장 규격인 HSDPA에 의해 서비스에 기반한 접속 속도가 와이브로에 의해 느린 점 등이 평판이 좋지 않음을 불러 와이브로의 서비스에 대해 다시 보다는 의견이 있다. 특히 2007년 4월부터 윈도우 모바일을 기반으로 한 PDA과 고기능 단말이 제공되기 시작한 이후 사용자 수도 증가하기 시작했다. 이것으로 인해 서울뿐이였던 액세스 포인트도 서울 교외로 확장해 인구의 1/4에게 보급할 예정이다.\n휴대기기 단말\n2000년 봄부터 자바 애플리케이션의 실행 환경이 도입되어 동영상과 음악을 이용할 수 있게 되었다. 2004년 1월부터 번호 포터빌리티가 개시되어 KT, LG텔레콤, SK텔레콤의 거대 3사의 가입자 간에서 2004년에는 약 300만 명이 이동했다.\n한국의 사이버 문화\n사이버 문화와 인터넷 문화는 새로운 기술의 개발로 생성된 사이버 공간에서의 문화를 뜻한다. 우리는 사이버 문화를 테크노 문화, 인터넷 문화, 인류후기문화(post-human culture), 그리고 고기술 문화라고도 부른다. 이러한 여러 개의 명칭은 사이버 문화의 다양성을 나타내기도 한다. 실제, 사이버 문화는 온라인 커뮤니케이션의 행동과 정체성을 말하는 가상 커뮤니티 문화(virtual community culture), 그리고 사이버 펑크(cyber punk)를 염두에 두고 고안되었다. 한국의 사이버문화는 다른 정의보다 가상 커뮤니티 문화로 정의될 수 있다.\n한국의 사이버문화의 특징\n인터넷상의 가상 커뮤니티에서 한국의 사이버문화는 완전히 소비된다고 말하기에는 이르다고 볼 수 있다. PDP(Personal Broadcasting Platforms)도 가상 커뮤니티에서 큰 역할을 하였지만, 사이버문화가 재생산되고 확산되는 데에 다른 플랫폼들 보다 더 빨리 이뤄졌다. 한국의 사이버문화는 굉장히 공격적이다.",
+        "lang": "ko",
+        "wiki_title": "대한민국의 인터넷",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Internet in South Korea",
+        "url": "https://en.wikipedia.org/wiki/Internet_in_South_Korea",
+        "published": "2026-12-29",
+        "fetched_at": "2026-12-31",
+        "text": "South Korea was one of the first countries in the world to universally adopt broadband Internet connections. As of January 2025, there were about 50.4 million internet users in South Korea, or 97.4% of the population. South Korea long had the world's fastest average internet connection speed, but its global ranking subsequently declined; by late 2022 its average fixed broadband download speed of 171.12 Mbps placed it 34th worldwide according to Ookla's Speedtest data, down from 2nd in 2019. As of mid-2024, it ranked 31st for fixed broadband and 6th for mobile internet speeds. South Korea has consistently ranked first in the United Nations (UN) ICT Development Index since the index's launch. The government established policies and programs that facilitated the rapid expansion and use of broadband. The country has 97.6% of the population owning a smartphone, which is the highest in the world.\nIt is recorded that Kilnam Chon played a major role in the introduction of the Internet to South Korea.\nKilnam Chon said in an interview that in 1982 he started a South Korean network development project.\nThe first Internet message sent from South Korea to the world was done by Hyunje Park in 1990.\nIt is recorded that the e-mail—\"I am Hyunje Park from Korea. Anyone who sees this e-mail, please reply.\"—sent by Hyunje Park received a reply—\"I am Torben at the University of Hawaiʻi, United States. Congratulations. You are now connected to the Internet.\"—soon after.\nNational program\nSouth Korea has the most DSL connections per capita worldwide. ADSL is standard, but VDSL has started growing quickly. ADSL commonly offers speeds of 3 Mbit/s to 8 Mbit/s, with VDSL accordingly faster. The large proportion of South Korea's population living in apartment blocks helps the spread of DSL, as does a high penetration of consumer electronics in general. Many apartment buildings in built-up metropolitan areas have speeds of up to 100 Mbit/s such as the capital Seoul and Incheon. VDSL is commonly found in newer apartments while ADSL is normally found in landed properties where the telephone exchange is far away.\nThe Internet has a higher status for many Koreans than it does in the West and the government actively supports this. According to the Information Technology and Innovation Foundation, South Korea's internet is the most developed in the world. Seoul has been called \"the bandwidth capital of the world\".\nISP and IDC\nThere are three major ISPs: KT Corporation, SK Broadband (previously Hanaro Telecom), and LG Uplus (previously Powercomm and DACOM). They provide broadband and Internet circuit including Ethernet and operating Internet data centers in Seoul. Major MSOs are LG Hellovision, SK Broadband Cable, DLIVE, HCN and CMB.\nInternet speed\nAs of July 25, 2024, South Korea had the 6th fastest mobile internet and 31st fastest broadband speeds at 139Mbit/s and 150Mbit/s respectively.\nReal name policy\nThere was a government-level law to stamp out anonymity in the South Korean internet environment. It was overturned by the constitutional court.\nNetwork Fee policy\nThe government is considering passing a bill, wherein online services (e.g. Netflix, YouTube) will have to pay a 'Network Fee' to ISPs depending on how much internet traffic they generate. It is supposed to compensate ISPs for the increased maintenance costs due to increased internet usage. This bill will also infringe upon net neutrality.\nCyberculture\nInternet addiction\nInternet addiction is very common across the world. Factors of internet addiction be anything online, whether excessively playing video games, compulsive shopping, going back and forth with social media, etc. Major symptoms of internet addiction consist of \"depression, anxiety, isolation, avoidance of work, and some physical conditions of backache, headaches, insomnia, neck pain, etc. Particularly in South Korea, almost 95% of adults own a smartphone which some experts say is becoming increasingly addicted to the Internet. This is because the South Korean environment allows easy access to the internet to almost any online users in the country. Any ages of Koreans can access the internet easily from one neighborhood to another. Almost 20% of the South Korea population are in major risk of internet addiction which advocates to nearly 10 million people according to a 2018 government survey.\nIssues within the community\nIn South Korea, there are places where anyone can access the internet easily at common places known as \"PC Bang\" in American terms known as \"PC Café\". PC Bangs are often \"shiny places with big, comfy chairs, huge screens and fast Internet, all for about a dollar an hour\". Most of the PC Bangs are open 24 hours a day which is a major cause to internet addiction from ages type ranging from young teenagers to adults. A PC Bang owner in Seoul's upmarket Gangnam neighborhood stated the following \"some customers who play too long gets smelly, and other customers start to complain, so we have to ask them to leave\". Due to major issues similarly to the owner stating above, Seoul's Hanyang University psychiatrists who studies internet addiction believes that South Korea is facing a public health crisis.\nSymptoms\nAlthough there's major disagreements whether Internet Addiction causes symptoms, \"most authors agree that the preoccupation with the Internet and withdrawal symptoms (e.g., dysphoria, anxiety, irritability) when unable to access the internet must be present\". Just like many common addictions, symptoms occur whether its alcohol, drugs, gambling, shopping, and many more. Every addiction is unique from one another due to its nature of addiction but behind the addiction are almost too similar due to what it is doing with the brain controlling and manipulating the human to do a certain act based on the type of addiction.\nOther symptoms of internet addiction can consist \"development of tolerance, repeated inability to cut back on Internet use, disregard for the consequences (physical, psychological, and/or social) of overuse, loss of interest in other activities in favor of Internet use, and Internet use as a means of escape or mood elevation (Tao et al., 2010)\". Just like all addictions, there are treatments that are created to treat and solve an addiction.\nOutlook & treatments\n",
+        "lang": "en",
+        "wiki_title": "Internet in South Korea",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Redacted777.png",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Redacted777.png/1920px-Redacted777.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Redacted777.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Redacted777.png",
+        "width": 2200,
+        "height": 3040,
+        "license": "Public domain",
+        "artist": "redacted",
+        "caption": "A redacted document",
+        "id": "P1"
+      },
+      {
+        "file": "File:Korean internet statistics.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Korean_internet_statistics.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Korean_internet_statistics.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Korean_internet_statistics.png",
+        "width": 975,
+        "height": 602,
+        "license": "CC BY 3.0",
+        "artist": "자작 (엑셀2007)",
+        "caption": "대한민국의 인터넷 이용자 수",
+        "id": "P2"
+      },
+      {
+        "file": "File:2017 트위치 파티 후기!! (스트리머분들 사진) (19).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0%21%21_%28%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%A8%B8%EB%B6%84%EB%93%A4_%EC%82%AC%EC%A7%84%29_%2819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0%21%21_%28%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%A8%B8%EB%B6%84%EB%93%A4_%EC%82%AC%EC%A7%84%29_%2819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0!!_(%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%A8%B8%EB%B6%84%EB%93%A4_%EC%82%AC%EC%A7%84)_(19).jpg",
+        "width": 942,
+        "height": 713,
+        "license": "CC BY 4.0",
+        "artist": "카드심리학의 게임하는 매일",
+        "caption": "2017 트위치 파티 후기!! (스트리머분들 사진) 레바님 (1)/ 던님 (2)/ 침착맨님 (3)/ 철면수심님 (4)/ 단군님 (5)/ 서새봄님 (6)/ 스틸로님 (7)/ 공혁준님 (8)/ 오성균님 (9)/ 얍얍님(10) 룩삼님 (11)/ 한동숙님 (12)/ 짬타수아님 (13)/ 플러리",
+        "id": "P3"
+      },
+      {
+        "file": "File:2017 트위치 파티 후기!! (스트리머분들 사진) (15).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0%21%21_%28%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%A8%B8%EB%B6%84%EB%93%A4_%EC%82%AC%EC%A7%84%29_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0%21%21_%28%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%A8%B8%EB%B6%84%EB%93%A4_%EC%82%AC%EC%A7%84%29_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0!!_(%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%A8%B8%EB%B6%84%EB%93%A4_%EC%82%AC%EC%A7%84)_(15).jpg",
+        "width": 942,
+        "height": 713,
+        "license": "CC BY 4.0",
+        "artist": "카드심리학의 게임하는 매일",
+        "caption": "2017 트위치 파티 후기!! (스트리머분들 사진) 레바님 (1)/ 던님 (2)/ 침착맨님 (3)/ 철면수심님 (4)/ 단군님 (5)/ 서새봄님 (6)/ 스틸로님 (7)/ 공혁준님 (8)/ 오성균님 (9)/ 얍얍님(10) 룩삼님 (11)/ 한동숙님 (12)/ 짬타수아님 (13)/ 플러리",
+        "id": "P4"
+      },
+      {
+        "file": "File:2017 트위치 파티 후기!! (스트리머분들 사진) (13).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0%21%21_%28%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%A8%B8%EB%B6%84%EB%93%A4_%EC%82%AC%EC%A7%84%29_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0%21%21_%28%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%A8%B8%EB%B6%84%EB%93%A4_%EC%82%AC%EC%A7%84%29_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0!!_(%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%A8%B8%EB%B6%84%EB%93%A4_%EC%82%AC%EC%A7%84)_(13).jpg",
+        "width": 942,
+        "height": 713,
+        "license": "CC BY 4.0",
+        "artist": "카드심리학의 게임하는 매일",
+        "caption": "2017 트위치 파티 후기!! (스트리머분들 사진) 레바님 (1)/ 던님 (2)/ 침착맨님 (3)/ 철면수심님 (4)/ 단군님 (5)/ 서새봄님 (6)/ 스틸로님 (7)/ 공혁준님 (8)/ 오성균님 (9)/ 얍얍님(10) 룩삼님 (11)/ 한동숙님 (12)/ 짬타수아님 (13)/ 플러리",
+        "id": "P5"
+      },
+      {
+        "file": "File:2017 트위치 파티 후기!! (스트리머분들 사진) (10).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0%21%21_%28%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%A8%B8%EB%B6%84%EB%93%A4_%EC%82%AC%EC%A7%84%29_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0%21%21_%28%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%A8%B8%EB%B6%84%EB%93%A4_%EC%82%AC%EC%A7%84%29_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0!!_(%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%A8%B8%EB%B6%84%EB%93%A4_%EC%82%AC%EC%A7%84)_(10).jpg",
+        "width": 942,
+        "height": 713,
+        "license": "CC BY 4.0",
+        "artist": "카드심리학의 게임하는 매일",
+        "caption": "2017 트위치 파티 후기!! (스트리머분들 사진) 레바님 (1)/ 던님 (2)/ 침착맨님 (3)/ 철면수심님 (4)/ 단군님 (5)/ 서새봄님 (6)/ 스틸로님 (7)/ 공혁준님 (8)/ 오성균님 (9)/ 얍얍님(10) 룩삼님 (11)/ 한동숙님 (12)/ 짬타수아님 (13)/ 플러리",
+        "id": "P6"
+      },
+      {
+        "file": "File:2017 트위치 파티 후기!! (스트리머분들 사진) (8).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0%21%21_%28%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%A8%B8%EB%B6%84%EB%93%A4_%EC%82%AC%EC%A7%84%29_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0%21%21_%28%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%A8%B8%EB%B6%84%EB%93%A4_%EC%82%AC%EC%A7%84%29_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0!!_(%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%A8%B8%EB%B6%84%EB%93%A4_%EC%82%AC%EC%A7%84)_(8).jpg",
+        "width": 942,
+        "height": 713,
+        "license": "CC BY 4.0",
+        "artist": "카드심리학의 게임하는 매일",
+        "caption": "2017 트위치 파티 후기!! (스트리머분들 사진) 레바님 (1)/ 던님 (2)/ 침착맨님 (3)/ 철면수심님 (4)/ 단군님 (5)/ 서새봄님 (6)/ 스틸로님 (7)/ 공혁준님 (8)/ 오성균님 (9)/ 얍얍님(10) 룩삼님 (11)/ 한동숙님 (12)/ 짬타수아님 (13)/ 플러리",
+        "id": "P7"
+      },
+      {
+        "file": "File:2017 트위치 파티 후기!! (스트리머분들 사진) (5).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0%21%21_%28%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%A8%B8%EB%B6%84%EB%93%A4_%EC%82%AC%EC%A7%84%29_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0%21%21_%28%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%A8%B8%EB%B6%84%EB%93%A4_%EC%82%AC%EC%A7%84%29_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0!!_(%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%A8%B8%EB%B6%84%EB%93%A4_%EC%82%AC%EC%A7%84)_(5).jpg",
+        "width": 942,
+        "height": 713,
+        "license": "CC BY 4.0",
+        "artist": "카드심리학의 게임하는 매일",
+        "caption": "2017 트위치 파티 후기!! (스트리머분들 사진) 레바님 (1)/ 던님 (2)/ 침착맨님 (3)/ 철면수심님 (4)/ 단군님 (5)/ 서새봄님 (6)/ 스틸로님 (7)/ 공혁준님 (8)/ 오성균님 (9)/ 얍얍님(10) 룩삼님 (11)/ 한동숙님 (12)/ 짬타수아님 (13)/ 플러리",
+        "id": "P8"
+      },
+      {
+        "file": "File:2017 트위치 파티 후기!! (스트리머분들 사진) (2).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0%21%21_%28%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%A8%B8%EB%B6%84%EB%93%A4_%EC%82%AC%EC%A7%84%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0%21%21_%28%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%A8%B8%EB%B6%84%EB%93%A4_%EC%82%AC%EC%A7%84%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0!!_(%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%A8%B8%EB%B6%84%EB%93%A4_%EC%82%AC%EC%A7%84)_(2).jpg",
+        "width": 942,
+        "height": 713,
+        "license": "CC BY 4.0",
+        "artist": "카드심리학의 게임하는 매일",
+        "caption": "2017 트위치 파티 후기!! (스트리머분들 사진) 레바님 (1)/ 던님 (2)/ 침착맨님 (3)/ 철면수심님 (4)/ 단군님 (5)/ 서새봄님 (6)/ 스틸로님 (7)/ 공혁준님 (8)/ 오성균님 (9)/ 얍얍님(10) 룩삼님 (11)/ 한동숙님 (12)/ 짬타수아님 (13)/ 플러리",
+        "id": "P9"
+      },
+      {
+        "file": "File:2017 트위치 클럽 파티 후기!! (3).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%81%B4%EB%9F%BD_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0%21%21_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%81%B4%EB%9F%BD_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0%21%21_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%81%B4%EB%9F%BD_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0!!_(3).jpg",
+        "width": 942,
+        "height": 713,
+        "license": "CC BY 4.0",
+        "artist": "카드심리학의 게임하는 매일",
+        "caption": "2017 트위치 클럽 파티 후기!! 따효니님(1) / 룩삼님(2) / 김나성님(3) / 던님(4) / 맹솔지님(5)",
+        "id": "P10"
+      },
+      {
+        "file": "File:2017 트위치 클럽 파티 후기!! (5).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%81%B4%EB%9F%BD_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0%21%21_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%81%B4%EB%9F%BD_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0%21%21_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%ED%81%B4%EB%9F%BD_%ED%8C%8C%ED%8B%B0_%ED%9B%84%EA%B8%B0!!_(5).jpg",
+        "width": 942,
+        "height": 713,
+        "license": "CC BY 4.0",
+        "artist": "카드심리학의 게임하는 매일",
+        "caption": "2017 트위치 클럽 파티 후기!! 따효니님(1) / 룩삼님(2) / 김나성님(3) / 던님(4) / 맹솔지님(5)",
+        "id": "P11"
+      },
+      {
+        "file": "File:2017 트위치 랜파티 게임대난투 후기!! (3).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%EB%9E%9C%ED%8C%8C%ED%8B%B0_%EA%B2%8C%EC%9E%84%EB%8C%80%EB%82%9C%ED%88%AC_%ED%9B%84%EA%B8%B0%21%21_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%EB%9E%9C%ED%8C%8C%ED%8B%B0_%EA%B2%8C%EC%9E%84%EB%8C%80%EB%82%9C%ED%88%AC_%ED%9B%84%EA%B8%B0%21%21_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:2017_%ED%8A%B8%EC%9C%84%EC%B9%98_%EB%9E%9C%ED%8C%8C%ED%8B%B0_%EA%B2%8C%EC%9E%84%EB%8C%80%EB%82%9C%ED%88%AC_%ED%9B%84%EA%B8%B0!!_(3).jpg",
+        "width": 942,
+        "height": 632,
+        "license": "CC BY 4.0",
+        "artist": "카드심리학의 게임하는 매일",
+        "caption": "2017 트위치 랜파티 게임대난투 후기!! 나의 가장 큰 참가목적!! 오예!! ㅋㅋㅋ [ 조은나래님(1) / 캡틴잭님(2)] 김나성님(3) / 맹솔지님(4)",
+        "id": "P12"
+      },
+      {
+        "file": "File:Jinnytty Dec 22, 2020 002.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Jinnytty_Dec_22%2C_2020_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Jinnytty_Dec_22%2C_2020_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Jinnytty_Dec_22,_2020_002.jpg",
+        "width": 1920,
+        "height": 1080,
+        "license": "CC BY 3.0",
+        "artist": "Esfand",
+        "caption": "Esfand Plays Charades with Jinnytty and Berry0314",
+        "id": "P13"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-31T06:09:35Z"
+  }
+}

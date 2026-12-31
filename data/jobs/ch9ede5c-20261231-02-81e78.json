@@ -1,0 +1,936 @@
+{
+  "id": "ch9ede5c-20261231-02-81e78",
+  "channel": "웃짬",
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-31T06:31:25Z",
+  "topic": {
+    "title": "리튬",
+    "wiki_title": "리튬",
+    "category": "에너지자원",
+    "source": "seed",
+    "angle": "전기차보다 먼저 리튬을 둘러싼 전쟁",
+    "reach": 38.0,
+    "subs": 36.0,
+    "appeal": 0.74,
+    "score": 0.7035,
+    "components": {
+      "appeal": 0.74,
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.584,
+      "stimulus": 0.35,
+      "explore": 0.313
+    },
+    "explain": "매력 0.74 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.58(n=2) · 탐색 0.31 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.7435,
+      "components": {
+        "appeal": 0.74,
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 0.584,
+        "stimulus": 0.35,
+        "explore": 0.313
+      },
+      "explain": "매력 0.74 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.58(n=2) · 탐색 0.31 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2026-12-31T06:31:25Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2026-12-31T06:31:25Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2026-12-31T06:33:33Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2026-12-31T06:39:03Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "contrary_result",
+      "first_line": "리튬은 금속인데 물에 뜹니다. 그것도 아주 잘 뜹니다",
+      "screen_text": "물에 뜨는 금속\n리튬의 정체",
+      "title": "금속인데 물에 뜹니다, 리튬이 가진 반전",
+      "promise": "리튬이 왜 금속 중 가장 가벼우며 물에 뜨는 금속 세 가지 중 하나인지 알 수 있습니다.",
+      "evidence_quote": "Lithium can float on the lightest hydrocarbon oils and is one of only three metals that can float on water, the other two being sodium and potassium.",
+      "eval": {
+        "score": 0.9941,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.94,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "contrary_result",
+        "first_line": "리튬은 금속인데 물에 뜹니다. 그것도 아주 잘 뜹니다",
+        "screen_text": "물에 뜨는 금속\n리튬의 정체",
+        "title": "금속인데 물에 뜹니다, 리튬이 가진 반전",
+        "promise": "리튬이 왜 금속 중 가장 가벼우며 물에 뜨는 금속 세 가지 중 하나인지 알 수 있습니다.",
+        "evidence_quote": "Lithium can float on the lightest hydrocarbon oils and is one of only three metals that can float on water, the other two being sodium and potassium.",
+        "eval": {
+          "score": 0.9941,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "리튬 생산량의 4분의 3을 배터리가 먹습니다",
+        "screen_text": "리튬 생산량 4분의 3\n배터리가 먹습니다",
+        "title": "리튬 생산량 4분의 3을 배터리 하나가 먹습니다",
+        "promise": "리튬 수요가 배터리 한 곳에 쏠린 구조가 어떤 의미인지 알 수 있습니다.",
+        "evidence_quote": "Batteries alone consume more than three-quarters of lithium production.",
+        "eval": {
+          "score": 0.9081,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "problem_solution",
+        "first_line": "리튬 광산도 염호도 없지만 기술은 있습니다",
+        "screen_text": "광산도 염호도 없는\n한국의 리튬 기술",
+        "title": "광산도 염호도 없는데 리튬을 바닷물에서 캡니다",
+        "promise": "광산과 염호가 없는 한국이 바닷물에서 리튬을 얻는 기술을 확보한 사실을 알 수 있습니다.",
+        "evidence_quote": "한국이나 유럽에는 리튬 광산이나 염호가 없으나, 한국의 경우 지질자원연구원이 바닷물에서 리튬을 체광하는 기술을 확보했다.",
+        "eval": {
+          "score": 0.9063,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "1954년 수소폭탄 실험, 예상보다 2.5배 강했습니다",
+        "screen_text": "캐슬 브라보\n예상의 2.5배 폭발",
+        "title": "1954년 리튬이 만든 폭발, 예상보다 2.5배 컸습니다",
+        "promise": "7Li가 중성자와 반응하며 캐슬 브라보 폭발력이 예상치를 넘은 원리를 알 수 있습니다.",
+        "evidence_quote": "이는 1954년, 7Li를 포함한 캐슬 브라보(Castle Bravo)의 폭발력이 예상치의 2.5배에 달했던 것에서 볼 수 있었는데",
+        "eval": {
+          "score": 0.8781,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "미국 비축 리튬, 냉전 끝나자 시장에 풀렸습니다",
+        "screen_text": "냉전 비축 리튬\n1993년 시장 유통",
+        "title": "미국이 10년 쌓아둔 리튬, 냉전 끝나자 풀렸습니다",
+        "promise": "냉전기 대량 비축된 리튬이 1993년부터 시장에 유통된 배경과 누가 그 혜택을 봤는지 알 수 있습니다.",
+        "evidence_quote": "1953년부터 1963년까지 리튬은 대량으로 비축되었고, 이는 냉전이 끝난 1993년부터 시장으로 유통되기 시작했다.",
+        "eval": {
+          "score": 0.8515,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "하얀 석유라 불리는 금속, 원래는 폭탄 재료였습니다",
+        "screen_text": "하얀 석유 리튬\n원래 폭탄 재료",
+        "title": "하얀 석유 리튬, 배터리보다 먼저 폭탄에 쓰였습니다",
+        "promise": "리튬이 윤활제·유리 원료에서 수소폭탄 재료로 쓰인 뒤 배터리 핵심 광물이 된 과정을 알 수 있습니다.",
+        "evidence_quote": "미국이 리튬을 통해 획득할 수 있는 삼중수소를 수소 폭탄의 제조에 필요로 하게 되자 상황이 급변했다.",
+        "eval": {
+          "score": 0.8514,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "금속인데 물에 뜹니다. 리튬의 정체",
+    "structure": "의외의 사실형",
+    "target_seconds": 55,
+    "category": "에너지자원",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "리튬은 금속인데 물에 뜹니다. 그것도 아주 잘 뜹니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P1"
+        },
+        "claims": [
+          {
+            "text": "리튬은 금속이면서 물에 뜬다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "Lithium can float on the lightest hydrocarbon oils and is one of only three metals that can float on water, the other two being sodium and potassium."
+          }
+        ]
+      },
+      {
+        "narration": "물에 뜨는 금속은 딱 셋입니다. 리튬, 나트륨, 칼륨.",
+        "visual": {
+          "type": "text",
+          "headline": "물에 뜨는 금속은 셋뿐",
+          "sub": "리튬, 나트륨, 칼륨"
+        },
+        "claims": [
+          {
+            "text": "물에 뜨는 금속은 리튬, 나트륨, 칼륨 세 가지뿐이다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "one of only three metals that can float on water, the other two being sodium and potassium"
+          }
+        ]
+      },
+      {
+        "narration": "왜일까요? 원자 질량이 작고, 원자 반지름은 큽니다. 그래서 금속 중 밀도가 가장 낮습니다.",
+        "visual": {
+          "type": "steps",
+          "title": "금속 중 가장 가볍다",
+          "items": [
+            "원자 질량이 작다",
+            "원자 반지름이 크다",
+            "밀도가 가장 낮다"
+          ]
+        },
+        "claims": [
+          {
+            "text": "원자 질량이 작고 원자 반지름이 커서 밀도가 가장 낮다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "it is the least dense metal and the least dense solid element due to its low atomic mass and large atomic radius"
+          }
+        ]
+      },
+      {
+        "narration": "그 밀도가 0.534입니다. 상온에서 가장 가벼운 고체죠.",
+        "visual": {
+          "type": "stat",
+          "big": "0.534",
+          "small": "리튬 밀도, 세제곱센티미터당 그램"
+        },
+        "claims": [
+          {
+            "text": "리튬은 상온에서 가장 가벼운 고체이며 밀도는 0.534다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "리튬은 상온 상태에서는 가장 가벼운 고체(밀도: 0,534 g/cm3)로"
+          }
+        ]
+      },
+      {
+        "narration": "리튬보다 가벼운 고체는 하나뿐입니다. 영하 260도에서야 굳는 수소입니다.",
+        "visual": {
+          "type": "text",
+          "headline": "리튬보다 가벼운 고체는 수소뿐",
+          "sub": "영하 260도에서야 굳는 수소"
+        },
+        "claims": [
+          {
+            "text": "리튬보다 가벼운 고체는 영하 260도에서 굳는 수소뿐이다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "-260 °C에서 고체를 형성하는 수소만이 더 가볍다(밀도: 0,0763 g/cm3)"
+          }
+        ]
+      },
+      {
+        "narration": "그런데 물에 뜨는 걸로 끝이 아닙니다. 물과 닿으면 급격히 반응합니다. 그래서 등유에 담가 둡니다.",
+        "visual": {
+          "type": "steps",
+          "title": "물에 닿으면 급격히 반응",
+          "items": [
+            "물과 접촉하면 급격히 산화",
+            "공기 중 산소·수증기와 반응",
+            "등유나 파라핀유에 보관"
+          ]
+        },
+        "claims": [
+          {
+            "text": "리튬은 물과 접촉하면 급격히 산화한다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "물과 접촉하면 급격히 산화한다."
+          },
+          {
+            "text": "공기와의 반응을 막기 위해 등유나 파라핀유에 담가 보관한다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "공기를 구성하는 산소나 질소와의 반응을 막기 위해 등유 또는 파라핀유에 담구어 보관한다"
+          }
+        ]
+      },
+      {
+        "narration": "이렇게 다루기 까다로운 금속이, 지금 여러분 주머니 속 배터리의 주인공입니다. 2007년부터 가장 큰 용도가 됐고, 생산량의 4분의 3 넘게가 배터리로 갑니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P11"
+        },
+        "claims": [
+          {
+            "text": "2007년부터 리튬 전지 제조가 가장 중요한 용도가 됐다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "2007년부터는 리튬 전지의 제조가 가장 중요한 용도로 정착되었으며"
+          },
+          {
+            "text": "배터리만 리튬 생산량의 4분의 3 이상을 쓴다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "Batteries alone consume more than three-quarters of lithium production."
+          }
+        ]
+      },
+      {
+        "narration": "물에 뜨는 금속 셋 중에서, 지금 우리 주머니를 채운 건 리튬 하나입니다.",
+        "visual": {
+          "type": "text",
+          "headline": "주머니 속 물에 뜨는 금속",
+          "sub": "물에 뜨는 셋 중 하나"
+        },
+        "claims": [
+          {
+            "text": "리튬은 물에 뜨는 세 금속 중 하나다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "one of only three metals that can float on water, the other two being sodium and potassium"
+          }
+        ]
+      }
+    ],
+    "description": "금속인데 물에 뜨는 리튬. 금속 중 밀도가 가장 낮은 이유와, 물에 닿으면 급격히 반응하는 이 금속이 어떻게 배터리의 주인공이 됐는지 살펴봅니다.",
+    "hashtags": [
+      "리튬",
+      "알칼리금속",
+      "배터리",
+      "에너지자원",
+      "금속"
+    ],
+    "reviewed": true,
+    "draft_narration": [
+      "리튬은 금속인데 물에 뜹니다. 그것도 아주 잘 뜹니다.",
+      "물에 뜨는 금속은 딱 셋입니다. 리튬, 나트륨, 칼륨.",
+      "왜일까요. 리튬은 원자 질량이 작고, 원자 반지름은 큽니다. 그래서 금속 중 밀도가 가장 낮습니다.",
+      "그 밀도가 0.534. 상온에서 가장 가벼운 고체입니다.",
+      "리튬보다 가벼운 고체는 하나뿐입니다. 영하 260도에서야 굳는 수소죠.",
+      "그런데 물에 뜨는 걸로 끝이 아닙니다. 물과 닿으면 급격히 반응합니다. 그래서 등유에 담가 둡니다.",
+      "칼로 잘릴 만큼 무릅니다. 모스 경도는 0.6입니다.",
+      "그런데 이 물에 뜨는 금속이, 지금 여러분 주머니 속 배터리의 주인공입니다. 2007년부터 리튬 전지가 가장 큰 용도가 됐고, 생산량의 4분의 3 넘게가 배터리로 갑니다."
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "리튬은 금속이면서 물에 뜬다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Lithium",
+        "source_url": "https://en.wikipedia.org/wiki/Lithium",
+        "published": "2026-12-29",
+        "checked_at": "2026-12-31",
+        "quote": "Lithium can float on the lightest hydrocarbon oils and is one of only three metals that can float on water, the other two being sodium and potassium.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "물에 뜨는 금속은 리튬, 나트륨, 칼륨 세 가지뿐이다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Lithium",
+        "source_url": "https://en.wikipedia.org/wiki/Lithium",
+        "published": "2026-12-29",
+        "checked_at": "2026-12-31",
+        "quote": "one of only three metals that can float on water, the other two being sodium and potassium",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "원자 질량이 작고 원자 반지름이 커서 밀도가 가장 낮다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Lithium",
+        "source_url": "https://en.wikipedia.org/wiki/Lithium",
+        "published": "2026-12-29",
+        "checked_at": "2026-12-31",
+        "quote": "it is the least dense metal and the least dense solid element due to its low atomic mass and large atomic radius",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 3,
+        "text": "리튬은 상온에서 가장 가벼운 고체이며 밀도는 0.534다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 리튬",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%ED%8A%AC",
+        "published": "2026-12-28",
+        "checked_at": "2026-12-31",
+        "quote": "리튬은 상온 상태에서는 가장 가벼운 고체(밀도: 0,534 g/cm3)로",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 4,
+        "text": "리튬보다 가벼운 고체는 영하 260도에서 굳는 수소뿐이다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 리튬",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%ED%8A%AC",
+        "published": "2026-12-28",
+        "checked_at": "2026-12-31",
+        "quote": "-260 °C에서 고체를 형성하는 수소만이 더 가볍다(밀도: 0,0763 g/cm3)",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 5,
+        "text": "리튬은 물과 접촉하면 급격히 산화한다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 리튬",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%ED%8A%AC",
+        "published": "2026-12-28",
+        "checked_at": "2026-12-31",
+        "quote": "물과 접촉하면 급격히 산화한다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C7",
+        "scene": 5,
+        "text": "공기와의 반응을 막기 위해 등유나 파라핀유에 담가 보관한다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 리튬",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%ED%8A%AC",
+        "published": "2026-12-28",
+        "checked_at": "2026-12-31",
+        "quote": "공기를 구성하는 산소나 질소와의 반응을 막기 위해 등유 또는 파라핀유에 담구어 보관한다",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C8",
+        "scene": 6,
+        "text": "2007년부터 리튬 전지 제조가 가장 중요한 용도가 됐다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 리튬",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%ED%8A%AC",
+        "published": "2026-12-28",
+        "checked_at": "2026-12-31",
+        "quote": "2007년부터는 리튬 전지의 제조가 가장 중요한 용도로 정착되었으며",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C9",
+        "scene": 6,
+        "text": "배터리만 리튬 생산량의 4분의 3 이상을 쓴다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Lithium",
+        "source_url": "https://en.wikipedia.org/wiki/Lithium",
+        "published": "2026-12-29",
+        "checked_at": "2026-12-31",
+        "quote": "Batteries alone consume more than three-quarters of lithium production.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C10",
+        "scene": 7,
+        "text": "리튬은 물에 뜨는 세 금속 중 하나다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Lithium",
+        "source_url": "https://en.wikipedia.org/wiki/Lithium",
+        "published": "2026-12-29",
+        "checked_at": "2026-12-31",
+        "quote": "one of only three metals that can float on water, the other two being sodium and potassium",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 369,
+      "est_seconds": 43.9,
+      "scenes": 8,
+      "avg_new_tokens_per_scene": 10.8,
+      "max_scene_similarity": 0.21,
+      "visual_mix": {
+        "text": 3,
+        "photo": 2,
+        "stat": 1,
+        "steps": 2
+      },
+      "target_seconds_declared": 55,
+      "structure": "의외의 사실형"
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "리튬은 금속이면서 물에 뜬다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Lithium",
+      "source_url": "https://en.wikipedia.org/wiki/Lithium",
+      "published": "2026-12-29",
+      "checked_at": "2026-12-31",
+      "quote": "Lithium can float on the lightest hydrocarbon oils and is one of only three metals that can float on water, the other two being sodium and potassium.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "물에 뜨는 금속은 리튬, 나트륨, 칼륨 세 가지뿐이다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Lithium",
+      "source_url": "https://en.wikipedia.org/wiki/Lithium",
+      "published": "2026-12-29",
+      "checked_at": "2026-12-31",
+      "quote": "one of only three metals that can float on water, the other two being sodium and potassium",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "원자 질량이 작고 원자 반지름이 커서 밀도가 가장 낮다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Lithium",
+      "source_url": "https://en.wikipedia.org/wiki/Lithium",
+      "published": "2026-12-29",
+      "checked_at": "2026-12-31",
+      "quote": "it is the least dense metal and the least dense solid element due to its low atomic mass and large atomic radius",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 3,
+      "text": "리튬은 상온에서 가장 가벼운 고체이며 밀도는 0.534다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 리튬",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%ED%8A%AC",
+      "published": "2026-12-28",
+      "checked_at": "2026-12-31",
+      "quote": "리튬은 상온 상태에서는 가장 가벼운 고체(밀도: 0,534 g/cm3)로",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 4,
+      "text": "리튬보다 가벼운 고체는 영하 260도에서 굳는 수소뿐이다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 리튬",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%ED%8A%AC",
+      "published": "2026-12-28",
+      "checked_at": "2026-12-31",
+      "quote": "-260 °C에서 고체를 형성하는 수소만이 더 가볍다(밀도: 0,0763 g/cm3)",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 5,
+      "text": "리튬은 물과 접촉하면 급격히 산화한다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 리튬",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%ED%8A%AC",
+      "published": "2026-12-28",
+      "checked_at": "2026-12-31",
+      "quote": "물과 접촉하면 급격히 산화한다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C7",
+      "scene": 5,
+      "text": "공기와의 반응을 막기 위해 등유나 파라핀유에 담가 보관한다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 리튬",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%ED%8A%AC",
+      "published": "2026-12-28",
+      "checked_at": "2026-12-31",
+      "quote": "공기를 구성하는 산소나 질소와의 반응을 막기 위해 등유 또는 파라핀유에 담구어 보관한다",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C8",
+      "scene": 6,
+      "text": "2007년부터 리튬 전지 제조가 가장 중요한 용도가 됐다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 리튬",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%ED%8A%AC",
+      "published": "2026-12-28",
+      "checked_at": "2026-12-31",
+      "quote": "2007년부터는 리튬 전지의 제조가 가장 중요한 용도로 정착되었으며",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C9",
+      "scene": 6,
+      "text": "배터리만 리튬 생산량의 4분의 3 이상을 쓴다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Lithium",
+      "source_url": "https://en.wikipedia.org/wiki/Lithium",
+      "published": "2026-12-29",
+      "checked_at": "2026-12-31",
+      "quote": "Batteries alone consume more than three-quarters of lithium production.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C10",
+      "scene": 7,
+      "text": "리튬은 물에 뜨는 세 금속 중 하나다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Lithium",
+      "source_url": "https://en.wikipedia.org/wiki/Lithium",
+      "published": "2026-12-29",
+      "checked_at": "2026-12-31",
+      "quote": "one of only three metals that can float on water, the other two being sodium and potassium",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-visual_style-20261221",
+    "variable": "visual_style",
+    "arm": "graphic_heavy"
+  },
+  "updated_at": "2026-12-31T06:39:03Z",
+  "pack": {
+    "topic": {
+      "title": "리튬",
+      "wiki_title": "리튬",
+      "category": "에너지자원",
+      "source": "seed",
+      "angle": "전기차보다 먼저 리튬을 둘러싼 전쟁",
+      "reach": 38.0,
+      "subs": 36.0,
+      "appeal": 0.74,
+      "score": 0.7035,
+      "components": {
+        "appeal": 0.74,
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.584,
+        "stimulus": 0.35,
+        "explore": 0.313
+      },
+      "explain": "매력 0.74 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.58(n=2) · 탐색 0.31 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.7435,
+        "components": {
+          "appeal": 0.74,
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 0.584,
+          "stimulus": 0.35,
+          "explore": 0.313
+        },
+        "explain": "매력 0.74 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.58(n=2) · 탐색 0.31 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 리튬",
+        "url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%ED%8A%AC",
+        "published": "2026-12-28",
+        "fetched_at": "2026-12-31",
+        "text": "리튬(영어: Lithium 리시엄[*], 문화어: 리티움←독일어: Lithium 리티움[*], 일본어: リチウム 리치우무[*])은 알칼리 금속에 속하는 화학 원소로, 기호는 Li(←라틴어: Lithium 리티움[*])이고 원자 번호는 3이다. 돌을 뜻하는 그리스어 리토스(λίθος, líthos)에서 이름이 유래되었는데, 이유는 나트륨이나 칼륨과는 달리 광석에서 처음으로 발견했기 때문이다. 무르고 은백색이며 부식을 유발한다. 합금으로 열전달이나 전지 등에 사용할 수 있으며, 미네랄 오일에는 리튬 염의 형태로 첨가되어 있는 경우가 많다. 하얀 석유라고 불린다.\n역사\n리튬이 포함된 엽장석(葉長石, petalite)은 브라질의 학자인 조제 보니파시우 데 안드라다 에 시우바(José Bonifácio de Andrada e Silva)가 18세기 말에 발견하였다. 1817년, 스웨덴의 요한 아우구스트 아르프벳손(Johan August Arfwedson)은 우퇴 섬(Utö)에서 발견한 리튬휘석(spodumene, (LiAl[(SiO3)2])과 운모(雲母, K(Li,Al)3[(Al,Si)4O10](F,OH)2)를 분석하던 중 리튬의 존재를 확인하게 되었다. 1818년, 독일의 화학자 크리스티안 고틀로프 그멜린(Christian Gottlob Gmelin)은 리튬 염들을 가열하면 화염이 붉은 색으로 변한다는 것을 알아내었다. 이후 아르프벳손과 그멜린은 리튬을 광석에서 유리시키려는 시도를 했지만 성공하지 못했고, 대신 같은 해에 영국에서 윌리엄 토머스 브란드(William Thomas Brande)와 험프리 데이비(Sir Humphry Davy)가 산화 리튬(Li2O)의 전기 분해를 통해 순수한 리튬을 얻는 데에 성공했다.\n1855년, 로베르트 분젠(Robert Bunsen)과 오거스터스 매티슨(Augustus Matthiessen)은 염화 리튬(LiCl)의 전기 분해로 더 많은 양의 순수 리튬을 추출하는 방법을 터득했고, 1917년, 빌헬름 솅크(Wilhelm Schenk)는 유기 수은 화합물에서 최초의 유기 리튬 화합물을 합성했다. 1923년에는 독일 금속회사(Deutsche Metallgesellschaft, 오늘날의 GEA Group)가 염화 리튬과 염화 칼륨(KCl)의 용액을 전기 분해하는 방법을 사용해 리튬의 상업적 생산을 시작했다.\n2차 대전 직후까지 리튬은 대부분 윤활제로나 유리 공업에서만 쓰였는데, 미국이 리튬을 통해 획득할 수 있는 삼중수소를 수소 폭탄의 제조에 필요로 하게 되자 상황이 급변했다. 산출량은 급격히 증가했고, 노스캐롤라이나주의 킹스 마운튼(Kings Mountain)이 특히 중요한 산출 지역이 되었다. 삼중수소의 짧은 반감기를 의식했기 때문에 1953년부터 1963년까지 리튬은 대량으로 비축되었고, 이는 냉전이 끝난 1993년부터 시장으로 유통되기 시작했다.\n2007년부터는 리튬 전지의 제조가 가장 중요한 용도로 정착되었으며, 소금물의 비교적 저렴한 생산이나 채광업에도 역시 중요한 역할을 한다.\n존재\n지구 내\n지각의 리튬 함유량은 0.006%으로, 아연, 구리, 텅스텐보다는 조금 적으며, 코발트, 주석, 납보다는 조금 더 많다.\n리튬은 높은 반응력 때문에 순수한 형태로는 자연 내에서 발견하기가 무척 힘들다.\n리튬은 몇 가지 광물에 포함되어 있다. 가장 중요한 예로는 리튬 함유량이 최대 9%인 인반석(燐磐石, LiAlPO4F)과 역시 함유량이 비교적 높은 리튬휘석, 운모, 엽장석을 들 수 있다. 덜 흔한 예로는 리튬 함유량이 광물 중에서 제일 높은 빙인운모(氷鱗雲母, cryolithionite, Li3Na3(AlF6)2)나 리티오필라이트(lithiophilite, Li(FeII,MnII)[PO4]), 진왈다이트(zinnwaldite, K(Li,Fe,Al)3[(Al,Si)4O10](F,OH)2)가 있다. 리튬 광물은 많은 규산염 암석에서 발견할 수 있으나, 많은 양이 함유되어 있지는 않으며, 큰 노천 광산도 없다. 리튬을 이들 광물에서 추출하는 작업은 매우 번거로우므로 오늘날에는 리튬이나 리튬 화합물을 구할 때 더 이상 이렇다 할 역할을 하지 않으며, 캐어낸 광물을 갈아서 유리 공업에 사용하는 일은 아직도 있다. 리튬의 비축량은 1300만 톤 이상으로 추정된다.\n리튬 염 중에서도 특히 염화 리튬(LiCl)은 염호(鹽湖)의 소금물에 최대 1%가 함유되어 있다. 비교적 많은 양의 리튬을 얻을 수 있는 곳은 볼리비아(데 우유니 염호, Salar de Uyuni), 칠레(데 아타카마 염호, Salar de Atacama), 아르헨티나, 미국(노스캐롤라이나와 네바다주), 캐나다, 오스트레일리아, 짐바브웨, 티베트(차카염호)에 있다. 한국이나 유럽에는 리튬 광산이나 염호가 없으나, 한국의 경우 지질자원연구원이 바닷물에서 리튬을 체광하는 기술을 확보했다.\n가장 중요한 리튬 수입원은 탄산 칼륨과 붕사(硼砂, borax)를 얻을 때 남는 리튬 염이다.\n지구 바깥\n빅뱅 이후 수소와 헬륨 외에도 7Li의 상당량이 만들어졌으나, 항성 내에서 리튬과 수소 사이에 일어난 양성자-양성자 연쇄 반응 PP II에 의해 더 무거운 원소로 변화하면서 현재까지 대부분이 사라졌다. 갈색 왜성의 경우는 수소의 핵융합을 불러일으키기에 필요한 75 목성 질량(1,8986·10의 27제곱)에 미달하고 온도도 충분히 높지 않은 까닭에 빅뱅으로 탄생한 리튬을 현재까지도 제대로 보존하고 있다. 따라서 리튬은 지구 외부에서는 흔하지 않은 축에 들고 갈색 왜성의 존재를 규명하는 데 쓰일 수 있다.\n별들은 질량, 나이, 중원소 함량이 비슷하더라도 리튬 분포에서는 차이가 많이 날 수 있는데, 이는 행성의 유무와 관계가 있다. 주위에 행성이 없으면 리튬의 함량이 높고, 반대로 태양과 같이 행성을 가질 경우 함량은 줄어든다.\n배터리 핵심 원재료 중 하나이다.\n리튬의 추출\n리튬을 포함하는 소금물에서 물을 증발시키고 탄산 나트륨을 첨가해 탄산 리튬을 얻는다. 이때 소금물을 리튬 함유량이 0.5%를 초과할 때까지 농축하며, 물에 잘 녹지 않는 탄산 리튬을 건져낸다.\n.\n2008년 미국 이외의 곳에서는 27,400톤의 리튬 광물이 채광되었는데, 이의 대다수는 탄산 리튬이었으며, 약 12,000톤은 칠레에서, 7000톤 정도는 오스트레일리아의 광산에서 산출되었다.\n리튬 금속을 합성하려면 탄산 리튬을 염산과 섞는다. 이산화 탄소는 기체로 흩어지고 염화 리튬이 용해된 상태로 남는다. 이 용액을 진공 증발기 내에서 염화물이 결정체가 될 때까지 농축한다.\n소금물은 부식성이 매우 강하기 때문에, 염화 리튬을 얻을 때 쓰는 도구들은 특수한 강철이나 니켈로 만들어진 것이어야 한다. 352 °C에서 녹게 되는 52%가 염화 리튬, 48%가 염화 칼륨으로 이루어진 공융(共融) 혼합물(eutectic mixture)을 물 대신 녹은 설탕을 전해물로 사용한 전기 분해로 순수 리튬을 유리한다.\n또는:\n.\n전극전위가 더 높은 칼륨은 여기서 같이 분리되지 않으나, 미량의 나트륨이 섞이게 되며, 이는 리튬을 강한 반응제로 만든다. 이런 리튬은 유기화학용으로는 도움이 되나 리튬 전지용으로는 질이 떨어진다. 전해질의 표면에 모이는 액체 리튬은 전해전지에서 내보내기가 비교적 수월하다. 이외에도 염화 리튬을 피리딘 속에서 전기 분해하는 방법이 있으며, 실험실에서 시험하기에 적당하다.\n이차 전지인 리튬 이온 전지는 휴대전화, 노트북 컴퓨터의 전원으로 사용된다.\n속성\n물리적 속성\n리튬은 상온 상태에서는 가장 가벼운 고체(밀도: 0,534 g/cm3)로 -260 °C에서 고체를 형성하는 수소만이 더 가볍다(밀도: 0,0763 g/cm3). 리튬은 다른 알칼리 금속과 마찬가지로 결정체로는 입방정계 형식의 구슬 모양을 이룬다. 알칼리 금속 중에서는 녹는점과 끓는점이 가장 높고, 제일 단단하기도 하지만, 모스 경도 0.6으로 자르는 것이 여전히 용이하다. 리튬 조각은 나이프로 쉽게 절단할 수 있다. 절단면은 은백색의 금속 광택을 가지나 곧 공기중의 산소와 수증기 따위에 의해 산화되며 검은색으로 변한다. 전도율과 열전도율은 높은 편이다(전도율: 구리의 18% 정도).\n리튬에는 마그네슘과 비슷한 점이 있다. 마그네슘은 6각형으로, 리튬은 정육면체 형태로 조합할 때 가장 조밀하지만, 어느 한도까지는 둘을 섞은 고용체(固溶體)를 만들 수 있다. 이런 고용체 내에서는 두 원소 중 수가 더 많은 쪽이 자신의 결정 격자(格子)를 관철시킨다.\n리튬 이온은 -520kJ/mol로 알칼리 메탈 중에서 가장 높은 수화 엔탈피를 가지고 있으며, 이로 인해 물 속에선 완전히 수화물이 되어 물 분자를 강하게 끌어들인다. 이때 리튬 이온은 주위에 두 개의 H2O 분자층을 형성하는데, 가까운 층은 4개의 물 분자로 이루어지고, 이 분자층은 수소 결합을 통해 바깥쪽의 다른 분자들과 다시 연결된다. 이렇게 수소화한 리튬 이온의 지름은 질량은 더 높지만, 수소 분자를 이만큼 세게 끌어당기지 않는 루비듐이나 세슘의 수소화 이온보다도 더 커진다.\n리튬 원소는 독자적으로 기체 형태로 변할 수 있고, 두 원자가 결합해 이중 리튬(Li2) 형태의 기체를 이룰 수도 있다. 이중 리튬의 결합 길이는 267.3pm이며, 결합 에너지는 101 kJ/mol이다. 기체 상태의 리튬은 질량의 1% 정도가 이중 리튬을 형성한다.\n화학적 속성\n리튬은 알칼리 금속 중에서 반응률이 가장 낮음에도 불구하고 여전히 매우 쉽게 반응하고, 열을 발산하면서 다종의 다른 원소들과 화합물을 이룬다. 상온 상태의 완전히 건조한 공기 내에서는 비교적 안정된 편이지만, 습도가 높으면 급격히 수산화 리튬(LiOH) 층을 형성하며, 상온 상태의 건조한 공기 내에서도 다른 알칼리 금속과는 달리 천천히 질소와 반응해 질화 리튬(Li3N)을 형성한다. 물과 접촉하면 급격히 산화한다.\n.\nLi+ 이온의 높은 전하 밀도와 그에 비례해 역시 높은 질화 리튬의 격자 에너지에 의해 이 반응이 가능하다. 리튬은 표준 환원 전위는 −3,04 V이며, 이는 모든 원소 중의 최저치를 기록한다.\n다른 알칼리 금속과 마찬가지로 공기를 구성하는 산소나 질소와의 반응을 막기 위해 등유 또는 파라핀유에 담구어 보관한다. 유리 앰플 안에 넣어 진공 또는 아르곤 대기 하에 보존할 수 있다. 그러나 다른 알칼리 금속처럼 유리 앰플 안에서 용융시켜 보존할 수 없는데 리튬이 유리를 침식하기 때문이다.\n리튬과 마그네슘은 대각 방향 관계(diagonal relationship)를 이루며, 이들의 화합물 들에서도 역시 유사한 점을 발견할 수 있다. Li+와 Mg2+ 이온의 지름은 비슷하다.\n리튬은 나트륨과는 달리 부틸 리튬이나 메틸 리튬 등의 여  러 유기 금속 화합물을 이룰 수 있다. 거의 모든 유기리튬화합물은 대기와 격렬히 반응한다. 베릴륨과 알루미늄, 붕소와 규소 사이의 관계도 이와 유사하다.\n동위 원소\n자연적으로는 안정된 원자인 6Li(7.6%)와 7Li(92.4%)가 존재하며, 반감기가 밀리초(ms) 범위에 드는 방사성의 다른 동위 원소는 인위적으로만 생산할 수 있다.\n6Li는 원자로에서 중수소와의 융합에 필요한 삼중수소의 원료로 쓰인다. 삼중수소는 원자로용 블랭킷(blanket)에서나 또는 수소 폭탄 내에서 헬륨이나 6Li이 중성자로 쏘여 만들어진다.\n.\n이외에도\n7Li을 이용한 핵반응도 가능하지만, 에너지 한도가 높은 탓으로 안전성 보장이 어려워지기 때문에 주로 쓰이지는 않는다.\n6Li는 리튬을 추출할 때부터 이미 핵융합용으로 따로 모으므로, 시중에서 구할 수 있는 리튬은 거의 순수한 7Li이다. 두 동위 원소의 분리는 용해된 리튬 화합물(예로서 에탄올에 용해된 염화 리튬)과 리튬 아말감의 동위 원소 교환을 통해 이룰 수 있다. 이 분리를 통해 얻을 수 있는 6Li의 양은 약 50% 정도이다.\n3단계 수소 폭탄 내에 6Li뿐만 아니라 7Li도 포함되어 있을 경우, 이는 핵융합에서 생기는 빠른 중성자들과 반응한다. 이때 7Li는 에너지를 소비하지만, 동시에 만들어지는 또다른 중성자들과 헬륨, 삼중수소 등의 핵융합과 우라늄 핵분열의 증가로 인해 전체적으로 방출하는 에너지는 오히려 높아진다. 이는 1954년, 7Li를 포함한 캐슬 브라보(Castle Bravo)의 폭발력이 예상치의 2.5배에 달했던 것에서 볼 수 있었는데, 이 예상치는 원래 7Li가 중성자와 반응을 일으키지 않을 경우를 가정한 수치였다.\n7Li는 원자력 발전소에서 붕소의 동위 원소 중 하나인 10B와 중성자의 핵반응을 통해서도 소량이 생산된다.\n6Li과 7Li는 둘 다 차가운 양자 기체(quantum gas)를 이용한 실험에 사용된다. 보스-아인슈타인 응축은 보손 동위 원소 7Li로도 생성할 수 있다.\n6Li은 페르미온이며, 근래에 이 동위 원소로 구성된 이중 리튬의 분자를 초유체로 변형하는 것에 성공했다..\n용도\n대부분의 생산된 리튬 염은 리튬 자체로 환원되기보다는 곧장 탄산 리튬, 수산화 리튬, 염화 리튬, 브로민화 리튬 등의 다른 리튬 화합물을 만드는 데 쓰인다.\n금속\n산출한 리튬 금속의 일부는 탄산 리튬에서 직접 추출할 수 없는 리튬 화합물을 만드는 데 쓰인다. 특히 리튬 유기 화합물인 부틸 리튬이나 리튬과 수소의 화합물인 수소화 리튬(LiH), 수소화 알루미늄 리튬(LiAlH4), 리튬 아미드(LiNH2) 등을 예로 들 수 있다.\n",
+        "lang": "ko",
+        "wiki_title": "리튬",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Lithium",
+        "url": "https://en.wikipedia.org/wiki/Lithium",
+        "published": "2026-12-29",
+        "fetched_at": "2026-12-31",
+        "text": "Lithium (from Ancient Greek: λίθος, líthos, 'stone') is a chemical element; it has symbol Li and atomic number 3. It is a soft, silvery-white alkali metal. Under standard conditions, it is the least dense metal and the least dense solid element due to its low atomic mass and large atomic radius. Like all alkali metals, lithium is highly reactive and flammable, and must be stored in vacuum, inert atmosphere, or inert liquid such as purified kerosene or mineral oil. It exhibits a metallic luster when pure, but quickly corrodes in air to a dull silvery gray, then black tarnish. It does not occur freely in nature, but occurs mainly as pegmatitic minerals, which were once the main source of lithium. Due to its solubility as an ion, it is present in ocean water and is commonly obtained from brines. Lithium metal is isolated electrolytically from a mixture of lithium chloride and potassium chloride.\nThe nucleus of the lithium atom verges on instability, since the two stable lithium isotopes found in nature have among the lowest binding energies per nucleon of all stable nuclides. Because of its relative nuclear instability, lithium is less common in the Solar System than 28 of the first 34 chemical elements even though its nuclei are very light: it is an exception to the trend that heavier nuclei are less common. For related reasons, lithium has important uses in nuclear physics. The transmutation of lithium atoms to helium in 1932 was the first fully human-made nuclear reaction, and lithium deuteride serves as a fusion fuel in staged thermonuclear weapons.\nLithium and its compounds have several industrial applications, including heat-resistant glass and ceramics, lithium grease lubricants, flux additives for iron, steel and aluminium production, lithium metal batteries, and lithium-ion batteries. Batteries alone consume more than three-quarters of lithium production.\nLithium is present in biological systems in trace amounts. Lithium-based drugs are useful as a mood stabilizer and antidepressant in the treatment of mental illness such as bipolar disorder.\nProperties\nAtomic and physical\nThe alkali metals are also called the lithium family, after its leading element. Like the other alkali metals (which are sodium (Na), potassium (K), rubidium (Rb), caesium (Cs), and francium (Fr)), lithium has a single valence electron that, in the presence of solvents, is easily released to form Li+. Because of this, lithium is a good conductor of heat and electricity as well as being chemically reactive, though it is the least reactive of the alkali metals. Lithium's lower reactivity is due to the proximity of its valence electron to its nucleus (the remaining two electrons are in the 1s orbital, much lower in energy, and do not participate in chemical bonds). Molten lithium is significantly more reactive than its solid form.\nLithium metal is soft enough to be cut with a knife. It is silvery-white. In air it oxidizes to lithium oxide. Its melting point of 180.50 °C (453.65 K; 356.90 °F) and its boiling point of 1,342 °C (1,615 K; 2,448 °F) are each the highest of all the alkali metals.\nLithium has the lowest density (0.534 g/cm3) of all metals under standard conditions. Lithium can float on the lightest hydrocarbon oils and is one of only three metals that can float on water, the other two being sodium and potassium.\nLithium's coefficient of thermal expansion is twice that of aluminium and almost four times that of iron. Lithium is superconductive below 400 μK at standard pressure and at higher temperatures (more than 9 K) at very high pressures (>20 GPa). At temperatures below 70 K, lithium, like sodium, undergoes diffusionless phase change transformations. At 4.2 K it has a rhombohedral crystal system (with a nine-layer repeat spacing); at higher temperatures it transforms to face-centered cubic and then body-centered cubic. At liquid-helium temperatures (4 K) the rhombohedral structure is prevalent. Multiple allotropic forms have been identified for lithium at high pressures.\nLithium has a mass specific heat capacity of 3.58 kilojoules per kilogram-kelvin, the highest of all solids. Because of this, lithium metal is often used in coolants for heat transfer applications.\nIsotopes\nNaturally occurring lithium is composed of two stable isotopes, 6Li and 7Li, the latter being the more abundant (95.15% natural abundance). Both natural isotopes have anomalously low nuclear binding energy per nucleon (compared to the neighboring elements on the periodic table, helium and beryllium); lithium is the only low numbered element that can produce net energy through nuclear fission. The two lithium nuclei have lower binding energies per nucleon than any other stable nuclides other than hydrogen-1, deuterium and helium-3. As a result of this, though very light in atomic weight, lithium is less common in the Solar System than 28 of the first 34 chemical elements. Seven radioisotopes have been characterized, the most stable being 8Li with a half-life of 838 ms and 9Li with a half-life of 178 ms. All of the remaining radioactive isotopes have half-lives that are shorter than 8.6 ms. The shortest-lived isotope is 4Li, which decays through proton emission and has a half-life of 7.6 × 10^-23 s. The 6Li isotope is one of only five stable nuclides to have both an odd number of protons and an odd number of neutrons, the other four stable odd-odd nuclides being hydrogen-2, boron-10, nitrogen-14, and tantalum-180m.\nLithium isotopes fractionate substantially during a wide variety of natural processes, including mineral formation (chemical precipitation), metabolism, and ion exchange. Lithium ions substitute for magnesium and iron in octahedral sites in clay minerals, where 6Li is preferred to 7Li, resulting in enrichment of the light isotope in processes of hyperfiltration and rock alteration. The exotic 11Li is known to exhibit a neutron halo, with 2 neutrons orbiting around its nucleus of 3 protons and 6 neutrons. The process known as laser isotope separation can be used to separate lithium isotopes, in particular 7Li from 6Li.\nNuclear weapons manufacture and other nuclear physics applications are a major source of artificial lithium fractionation, with the light isotope 6Li being retained by industry and military stockpiles to such an extent that it has caused slight but measurable change in the 6Li to 7Li ratios in natural sources, such as rivers.",
+        "lang": "en",
+        "wiki_title": "Lithium",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Lithiumcut cropped.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Lithiumcut_cropped.jpg/1920px-Lithiumcut_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Lithiumcut_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Lithiumcut_cropped.jpg",
+        "width": 2069,
+        "height": 2072,
+        "license": "CC BY 3.0",
+        "artist": "Dnn87",
+        "caption": "A freshly cut sample of lithium, with some oxides already formed",
+        "id": "P1"
+      },
+      {
+        "file": "File:Limetal.JPG",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Limetal.JPG/1920px-Limetal.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Limetal.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Limetal.JPG",
+        "width": 4000,
+        "height": 3000,
+        "license": "CC BY 3.0",
+        "artist": "Dnn87",
+        "caption": "Pieces of Lithium metal from the Dennis s.k collection",
+        "id": "P2"
+      },
+      {
+        "file": "File:Burninglithium.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Burninglithium.jpg/1920px-Burninglithium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Burninglithium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Burninglithium.jpg",
+        "width": 2304,
+        "height": 1536,
+        "license": "Public domain",
+        "artist": "Xavier13540 at Chinese Wikipedia",
+        "caption": "​燃燒鋰金屬",
+        "id": "P3"
+      },
+      {
+        "file": "File:Li2+ Modell Ekl Sp.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Li2%2B_Modell_Ekl_Sp.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Li2%2B_Modell_Ekl_Sp.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Li2%2B_Modell_Ekl_Sp.png",
+        "width": 1000,
+        "height": 1000,
+        "license": "CC0",
+        "artist": "DanSy",
+        "caption": "Lithium-Ion",
+        "id": "P4"
+      },
+      {
+        "file": "File:Lithium crystals.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Lithium_crystals.jpg/1920px-Lithium_crystals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Lithium_crystals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Lithium_crystals.jpg",
+        "width": 3844,
+        "height": 2031,
+        "license": "CC BY 4.0",
+        "artist": "范皓程",
+        "caption": "​玻封锂晶体",
+        "id": "P5"
+      },
+      {
+        "file": "File:Lithium (Element - 3) 2.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Lithium_%28Element_-_3%29_2.jpg/1920px-Lithium_%28Element_-_3%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Lithium_%28Element_-_3%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Lithium_(Element_-_3)_2.jpg",
+        "width": 3056,
+        "height": 1661,
+        "license": "CC BY 2.0",
+        "artist": "James St. John",
+        "caption": "Lithium (Li) is the # 3 lightest element (per atom) in the Universe. Most of the matter produced during the Big Bang consisted of hydrogen and helium, but minor",
+        "id": "P6"
+      },
+      {
+        "file": "File:Lithiumcut.JPG",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Lithiumcut.JPG/1920px-Lithiumcut.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Lithiumcut.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Lithiumcut.JPG",
+        "width": 4000,
+        "height": 3000,
+        "license": "CC BY 3.0",
+        "artist": "Dnn87",
+        "caption": "Freshly cut lithium from the Dennis s.k collection",
+        "id": "P7"
+      },
+      {
+        "file": "File:Lithium.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Lithium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Lithium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Lithium.jpg",
+        "width": 1344,
+        "height": 1344,
+        "license": "CC BY 3.0",
+        "artist": "Jurii",
+        "caption": "0.5 grams lithium, 4 cm long, with a lithium nitride layer.",
+        "id": "P8"
+      },
+      {
+        "file": "File:Lithium spectrum visible.png",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Lithium_spectrum_visible.png/1920px-Lithium_spectrum_visible.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Lithium_spectrum_visible.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Lithium_spectrum_visible.png",
+        "width": 7430,
+        "height": 1280,
+        "license": "CC0",
+        "artist": "McZusatz (talk)",
+        "caption": "Lithium spectrum; 400 nm - 700 nm",
+        "id": "P9"
+      },
+      {
+        "file": "File:Lítium Üvegben.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/L%C3%ADtium_%C3%9Cvegben.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/L%C3%ADtium_%C3%9Cvegben.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:L%C3%ADtium_%C3%9Cvegben.jpg",
+        "width": 1227,
+        "height": 1866,
+        "license": "Public domain",
+        "artist": "macihun93",
+        "caption": "Elemi lítium fém, légmentesen zárt, szén-dioxiddal feltöltött üvegben",
+        "id": "P10"
+      },
+      {
+        "file": "File:Lithium Uses Chart 2020.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Lithium_Uses_Chart_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Lithium_Uses_Chart_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Lithium_Uses_Chart_2020.png",
+        "width": 1200,
+        "height": 800,
+        "license": "CC0",
+        "artist": "RealNamesAreFineZ.E.O",
+        "caption": "Pie chart of how much lithium was used and in what way globally 2020, according to the US Government. This was uploaded as a PNG under CC0, and was originally c",
+        "id": "P11"
+      },
+      {
+        "file": "File:Un núcleo atómico de Litio-6 (⁶Li).png",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Un_n%C3%BAcleo_at%C3%B3mico_de_Litio-6_%28%E2%81%B6Li%29.png/1920px-Un_n%C3%BAcleo_at%C3%B3mico_de_Litio-6_%28%E2%81%B6Li%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Un_n%C3%BAcleo_at%C3%B3mico_de_Litio-6_%28%E2%81%B6Li%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Un_n%C3%BAcleo_at%C3%B3mico_de_Litio-6_(%E2%81%B6Li).png",
+        "width": 2828,
+        "height": 2828,
+        "license": "CC0",
+        "artist": "Olaxd18292",
+        "caption": "Litio-6",
+        "id": "P12"
+      },
+      {
+        "file": "File:Lithium-atom by Sede.png",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Lithium-atom_by_Sede.png/1920px-Lithium-atom_by_Sede.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Lithium-atom_by_Sede.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Lithium-atom_by_Sede.png",
+        "width": 7680,
+        "height": 4320,
+        "license": "CC BY 4.0",
+        "artist": "BLEND-Datei: Sede Bilddateien gerendert von: PantheraLeo1359531 😺 (talk)",
+        "caption": "Lithium atom by Sede",
+        "id": "P13"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2026-12-31T06:31:25Z"
+  }
+}
