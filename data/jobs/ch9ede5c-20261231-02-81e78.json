@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20261231-02-81e78",
   "channel": "웃짬",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-31T06:31:25Z",
   "topic": {
     "title": "리튬",
@@ -90,6 +90,11 @@
       "status": "SCHEDULED",
       "at": "2026-12-31T06:43:05Z",
       "note": "예약공개 12-31 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-31T19:53:07Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -949,7 +954,7 @@
     "variable": "visual_style",
     "arm": "graphic_heavy"
   },
-  "updated_at": "2026-12-31T06:43:05Z",
+  "updated_at": "2026-12-31T19:53:07Z",
   "pack": {
     "topic": {
       "title": "리튬",

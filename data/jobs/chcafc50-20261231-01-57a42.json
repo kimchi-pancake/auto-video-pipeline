@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20261231-01-57a42",
   "channel": "도개",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-31T06:09:35Z",
   "topic": {
     "title": "대한민국의 인터넷",
@@ -90,6 +90,11 @@
       "status": "SCHEDULED",
       "at": "2026-12-31T06:43:47Z",
       "note": "예약공개 12-31 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2026-12-31T19:53:05Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -951,7 +956,7 @@
     "variable": "visual_style",
     "arm": "graphic_heavy"
   },
-  "updated_at": "2026-12-31T06:43:47Z",
+  "updated_at": "2026-12-31T19:53:05Z",
   "pack": {
     "topic": {
       "title": "대한민국의 인터넷",
