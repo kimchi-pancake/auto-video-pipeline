@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20261231-01-57a42",
   "channel": "도개",
-  "status": "SCRIPT_READY",
+  "status": "SCHEDULED",
   "created_at": "2026-12-31T06:09:35Z",
   "topic": {
     "title": "대한민국의 인터넷",
@@ -60,6 +60,36 @@
       "status": "SCRIPT_READY",
       "at": "2026-12-31T06:19:45Z",
       "note": "대본·주장 검증 완료"
+    },
+    {
+      "status": "ASSETS_READY",
+      "at": "2026-12-31T06:41:41Z",
+      "note": "장면 자료 6개 확보"
+    },
+    {
+      "status": "RENDERING",
+      "at": "2026-12-31T06:41:41Z",
+      "note": "합성 시작"
+    },
+    {
+      "status": "QUALITY_CHECK",
+      "at": "2026-12-31T06:42:26Z",
+      "note": "합성 완료"
+    },
+    {
+      "status": "READY_TO_UPLOAD",
+      "at": "2026-12-31T06:42:28Z",
+      "note": "품질 검사 통과"
+    },
+    {
+      "status": "UPLOADING",
+      "at": "2026-12-31T06:43:06Z",
+      "note": "업로드 시작"
+    },
+    {
+      "status": "SCHEDULED",
+      "at": "2026-12-31T06:43:47Z",
+      "note": "예약공개 12-31 20:00"
     }
   ],
   "attempts": {},
@@ -753,20 +783,175 @@
       "note": "출처 본문에서 인용 확인"
     }
   ],
-  "assets": null,
-  "files": {},
-  "qc": null,
+  "assets": [
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "compare"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    }
+  ],
+  "files": {
+    "video": "/tmp/v2_work/chcafc50-20261231-01-57a42/out/video.mp4",
+    "thumbnail": "/tmp/v2_work/chcafc50-20261231-01-57a42/out/thumbnail_shorts.jpg",
+    "ass": "/tmp/v2_work/chcafc50-20261231-01-57a42/out/subtitles.ass",
+    "bgm": "lovely.mp3",
+    "voice": "supertonic-3:M1",
+    "cues": [
+      [
+        0.0,
+        3.523
+      ],
+      [
+        3.523,
+        8.065
+      ],
+      [
+        8.065,
+        12.38
+      ],
+      [
+        12.38,
+        15.797
+      ],
+      [
+        15.797,
+        17.653
+      ],
+      [
+        17.653,
+        21.181
+      ],
+      [
+        21.181,
+        29.509
+      ],
+      [
+        29.509,
+        34.929
+      ],
+      [
+        34.929,
+        42.88
+      ],
+      [
+        42.88,
+        45.233
+      ]
+    ]
+  },
+  "qc": {
+    "passed": true,
+    "failed": [],
+    "checks": [
+      {
+        "name": "claims_verified",
+        "ok": true,
+        "detail": "12개 중 미검증 0개"
+      },
+      {
+        "name": "photo_licenses",
+        "ok": true,
+        "detail": "사진 0장, 라이선스 기록 누락 0장"
+      },
+      {
+        "name": "not_duplicate",
+        "ok": true,
+        "detail": "최근 제목과 최대 유사도 0.08"
+      },
+      {
+        "name": "visual_fallbacks",
+        "ok": true,
+        "detail": "대체된 장면 0개"
+      },
+      {
+        "name": "playable",
+        "ok": true,
+        "detail": "45.7s"
+      },
+      {
+        "name": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "name": "duration",
+        "ok": true,
+        "detail": "45.7s (허용 8~75초)"
+      },
+      {
+        "name": "audio_stream",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "first_frame",
+        "ok": true,
+        "detail": "밝기 37/편차 26; 밝기 46/편차 46"
+      },
+      {
+        "name": "last_frame",
+        "ok": true,
+        "detail": "밝기 46/편차 47"
+      },
+      {
+        "name": "no_long_silence",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "audible",
+        "ok": true,
+        "detail": "평균 -19.5dB"
+      },
+      {
+        "name": "subtitle_sync",
+        "ok": true,
+        "detail": "자막 26개, 마지막 45.4s / 영상 45.7s"
+      }
+    ]
+  },
   "youtube": {
-    "video_id": null,
-    "scheduled_at": null,
-    "privacy": null
+    "video_id": "jP-PyUkAY_I",
+    "scheduled_at": "2026-12-31T20:00:00+09:00",
+    "privacy": "private"
   },
   "experiment": {
     "id": "도개-visual_style-20261223",
     "variable": "visual_style",
     "arm": "graphic_heavy"
   },
-  "updated_at": "2026-12-31T06:19:45Z",
+  "updated_at": "2026-12-31T06:43:47Z",
   "pack": {
     "topic": {
       "title": "대한민국의 인터넷",
@@ -988,5 +1173,26 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2026-12-31T06:09:35Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Right After Bankruptcy Crisis, Korea Bet 28 Trillion Won on the Internet",
+      "summary": "By Dec 2011, Korea's high-speed wireless penetration hit 100.6%, ranking 1st among 34 OECD nations — more subscriptions than people.",
+      "sentences": [
+        "Right after the national bankruptcy crisis, Korea invested 28 trillion won in the internet.",
+        "In Dec 1997, Korea signed an MOU with the IMF.",
+        "The next administration made IT the core of economic development.",
+        "With investment frozen, they poured funds into the most promising sector.",
+        "The plan was called Cyber Korea 21.",
+        "It included 17.3 trillion won in private capital over four years.",
+        "In Apr 1999, Hanaro Telecom launched the world's first ADSL service, and in June, Korea Telecom rolled out a nationwide network.",
+        "Household internet penetration reached 49.8% in 2000 and 95% in 2010.",
+        "By Dec 2011, high-speed wireless penetration hit 100.6%, ranking 1st among 34 OECD countries.",
+        "That means more subscriptions than the population."
+      ]
+    }
   }
 }
