@@ -1,0 +1,825 @@
+{
+  "id": "ch9ede5c-20270101-01-6ac11",
+  "channel": "웃짬",
+  "status": "SCRIPT_READY",
+  "created_at": "2027-01-01T06:56:09Z",
+  "topic": {
+    "title": "일대일로",
+    "wiki_title": "일대일로",
+    "category": "국제정세",
+    "source": "seed",
+    "angle": "일대일로는 왜 부채 함정이라 불리나",
+    "reach": 40.0,
+    "subs": 44.0,
+    "appeal": 0.84,
+    "score": 0.7258,
+    "components": {
+      "appeal": 0.84,
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.438,
+      "stimulus": 0.35,
+      "explore": 0.315
+    },
+    "explain": "매력 0.84 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.44(n=3) · 탐색 0.31 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.7658,
+      "components": {
+        "appeal": 0.84,
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 0.438,
+        "stimulus": 0.35,
+        "explore": 0.315
+      },
+      "explain": "매력 0.84 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.44(n=3) · 탐색 0.31 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2027-01-01T06:56:09Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2027-01-01T06:56:09Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2027-01-01T06:57:32Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2027-01-01T07:03:14Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "result_first",
+      "first_line": "빌린 돈을 못 갚아 항구를 99년 넘겼습니다",
+      "screen_text": "항구를 99년 넘긴\n스리랑카",
+      "title": "돈 못 갚아 항구를 99년 넘긴 스리랑카",
+      "promise": "함반토타 항구가 어떻게 99년 조차로 넘어갔는지, 그 대출과 상환 구조를 봅니다.",
+      "evidence_quote": "실제로 일대일로 참여국 중 하나인 스리랑카는 2010년 중국자본의 대출을 받아 남부에 함반토타 항구를 건설한 바 있는데, 대출 상환이 힘들어지자 결국 중국에 99년간 해당 항구를 조차하였다.",
+      "eval": {
+        "score": 0.9923,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.92,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "result_first",
+        "first_line": "빌린 돈을 못 갚아 항구를 99년 넘겼습니다",
+        "screen_text": "항구를 99년 넘긴\n스리랑카",
+        "title": "돈 못 갚아 항구를 99년 넘긴 스리랑카",
+        "promise": "함반토타 항구가 어떻게 99년 조차로 넘어갔는지, 그 대출과 상환 구조를 봅니다.",
+        "evidence_quote": "실제로 일대일로 참여국 중 하나인 스리랑카는 2010년 중국자본의 대출을 받아 남부에 함반토타 항구를 건설한 바 있는데, 대출 상환이 힘들어지자 결국 중국에 99년간 해당 항구를 조차하였다.",
+        "eval": {
+          "score": 0.9923,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "배보다 비싼 철도로 유럽과 무역하겠다고 했습니다",
+        "screen_text": "배 대신 철도\n일대일로",
+        "title": "배보다 비싼 철도, 유럽이 거부한 이유",
+        "promise": "해운 대신 철도를 택한 구상이 왜 비용과 경로에서 밀리는지, 유럽이 등을 돌린 이유를 짚습니다.",
+        "evidence_quote": "보통 현재 한국이나 일본 그리고 중국이 유럽과 무역을 하는 데 해양의 선적들을 사용한다. 그런데 일대일로는 철도로 무역을 하는 것이다. 해양의 선적보다 훨씬 비용이 많이 들며 유럽과 무역을 하는 데 러시아 모스크바를 거쳐야만 하기 때문에 유럽에서 거부하고 있기 때문에 사실상 불가능하다.",
+        "eval": {
+          "score": 0.9352,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "실크로드라는 이름 뒤에 과잉 설비가 숨어 있습니다",
+        "screen_text": "실크로드 뒤에 숨은\n과잉 설비",
+        "title": "실크로드라는 이름 뒤에 숨은 과잉 설비",
+        "promise": "일대일로가 왜 중국의 과잉 생산능력 문제와 묶여 있는지 설명합니다.",
+        "evidence_quote": "이 계획은 중국이 국제 사회에서 더 큰 역할을 노리는 한편, 철강산업처럼 중국 내 생산능력이 필요 이상으로 과다한 분야의 문제를 해소하는 데 있다.",
+        "eval": {
+          "score": 0.9201,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 0.4,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "일대일로가 '부채 함정'이라는 말, 연구계는 반박합니다",
+        "screen_text": "부채 함정이라 불린\n일대일로",
+        "title": "일대일로 '부채 함정' 비난, 근거는 있었나",
+        "promise": "부채 함정이라는 비난이 왜 나왔는지, 그리고 연구자들이 어디를 반박하는지 알 수 있습니다.",
+        "evidence_quote": "Accusations that China uses the BRI for \"debt-trap diplomacy\" are widely disputed by researchers.",
+        "eval": {
+          "score": 0.9089,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.93,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "인구 63%를 덮는데 GDP는 29%입니다",
+        "screen_text": "인구 63%, GDP 29%\n일대일로",
+        "title": "인구 63%, GDP 29%…일대일로의 정체",
+        "promise": "일대일로가 겨냥한 지역의 인구와 경제 규모가 얼마나 어긋나는지 숫자로 확인합니다.",
+        "evidence_quote": "공식 중국 통계에 따르면, 일대일로 계획은 세계 인구 63%에 해당하는 44억 인구를 대상으로 하고, 이와 관련한 GDP는 세계 GDP의 29%인 21조 달러에 달한다.",
+        "eval": {
+          "score": 0.9042,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.88,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "돈은 중국이 빌려주고, 공사도 중국이 합니다",
+        "screen_text": "빌려주고 짓는 건\n전부 중국",
+        "title": "일대일로, 이익은 어디로 가는 구조인가",
+        "promise": "일대일로 자금이 참여국에 남는지 중국으로 돌아가는지, 대출·시공 구조를 따져봅니다.",
+        "evidence_quote": "인프라를 건설할 때 중국인 노동자와 중국 기업만을 사용해 해당국의 현지고용이나 경기부양같은 부분에서는 이익이 전혀 없고, 자금까지 공여가 아닌 대출의 형태라 결론적으로 오히려 참여국에 부담이 가고 중국에만 큰 이익이 가는 계획이다.",
+        "eval": {
+          "score": 0.8517,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "빌린 돈 못 갚아 항구를 99년 내준 나라",
+    "structure": "결과 추적형",
+    "target_seconds": 50,
+    "category": "국제정세",
+    "bgm_mood": "tense",
+    "scenes": [
+      {
+        "narration": "빌린 돈을 못 갚아 항구를 99년 넘겼습니다. 스리랑카, 함반토타 항구입니다.",
+        "visual": {
+          "type": "stat",
+          "big": "99년",
+          "small": "함반토타 항구 조차 기간"
+        },
+        "claims": [
+          {
+            "text": "스리랑카는 대출 상환에 어려움을 겪은 끝에 함반토타 항구를 중국에 99년간 조차했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "대출 상환이 힘들어지자 결국 중국에 99년간 해당 항구를 조차하였다."
+          }
+        ]
+      },
+      {
+        "narration": "2010년, 스리랑카는 중국 자본을 빌려 남부에 이 항구를 지었습니다. 항구는 생겼는데, 갚을 돈이 문제였습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P1"
+        },
+        "claims": [
+          {
+            "text": "함반토타 항구는 2010년 중국 자본 대출로 남부에 건설됐다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "스리랑카는 2010년 중국자본의 대출을 받아 남부에 함반토타 항구를 건설한 바 있는데"
+          },
+          {
+            "text": "대출 상환이 어려워진 것이 이후 조차로 이어졌다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "대출 상환이 힘들어지자 결국 중국에 99년간 해당 항구를 조차하였다."
+          }
+        ]
+      },
+      {
+        "narration": "이 사업은 일대일로입니다. 중국이 돈을 빌려주고, 중국 기업과 중국인 노동자가 짓고, 완공 뒤 빚을 받습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P2"
+        },
+        "claims": [
+          {
+            "text": "일대일로는 참여국 정부에 중국이 돈을 빌려주는 구조다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "참여국의 인프라 건설을 위해 해당국의 정부에 중국의 돈을 빌려준다."
+          },
+          {
+            "text": "시공은 중국 기업과 중국인 노동자가 맡고, 완공 뒤 빚을 상환받는다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "해당 인프라 건설은 전적으로 중국의 기업이 실행하며, 중국인 노동자들을 고용한다."
+          }
+        ]
+      },
+      {
+        "narration": "갚지 못하면요? 항만 이용권을 중국에 넘겨줘야 한다는 비판이 나옵니다.",
+        "visual": {
+          "type": "steps",
+          "title": "빚을 못 갚으면",
+          "items": [
+            "중국 자본 대출",
+            "상환 어려움",
+            "이용권 공여·조차"
+          ]
+        },
+        "claims": [
+          {
+            "text": "부채를 상환하지 못하면 항만 등 기반시설 이용권을 중국에 넘겨줘야 한다는 비판이 제기된다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "참여국이 중국에게 부채를 상환하지 못한다면 항만 등 일대일로로 지은 기반시설의 이용권을 중국에 공여해야 하는데"
+          }
+        ]
+      },
+      {
+        "narration": "부채 함정 외교라는 말도 돕니다. 다만 연구자들은 논쟁 중이라고 봅니다. 라오스와 파키스탄도 빚이 불었습니다.",
+        "visual": {
+          "type": "text",
+          "headline": "부채 함정 외교, 논쟁 중",
+          "sub": "라오스·파키스탄 부채 폭증"
+        },
+        "claims": [
+          {
+            "text": "부채 함정 외교라는 비판은 연구자들 사이에서 논쟁이 되는 주장이다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "Accusations that China uses the BRI for \"debt-trap diplomacy\" are widely disputed by researchers."
+          },
+          {
+            "text": "라오스와 파키스탄은 최근 국가부채 폭증에 시달리고 있다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "라오스, 파키스탄은 최근 국가부채의 폭증에 시달리고 있으며"
+          }
+        ]
+      },
+      {
+        "narration": "중국이 인도양 항구를 노린다는 비판도 있습니다. 어느 해석이 맞든, 확인되는 사실은 하나입니다. 스리랑카는 빚 대신 항구를 99년 내줬습니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P3"
+        },
+        "claims": [
+          {
+            "text": "중국이 일대일로를 명목으로 인도양 방향 항구를 확보하려 한다는 비판이 있다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "이러한 전략을 통해 중국이 일대일로를 명목으로 인도양 방향으로 나가는 항구를 확보하기 위한 계획을 실행하는거 아니냐는 비판이 있다."
+          },
+          {
+            "text": "함반토타 항구는 99년간 중국에 조차됐다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "대출 상환이 힘들어지자 결국 중국에 99년간 해당 항구를 조차하였다."
+          }
+        ]
+      }
+    ],
+    "description": "2010년 중국 자본으로 지은 스리랑카 함반토타 항구가 대출 상환에 어려움을 겪은 끝에 99년 조차로 넘어간 과정과, 일대일로의 대출·시공·상환 구조를 살펴봅니다.",
+    "hashtags": [
+      "일대일로",
+      "스리랑카",
+      "함반토타",
+      "국제정세",
+      "항만"
+    ],
+    "reviewed": true,
+    "draft_narration": [
+      "빌린 돈을 못 갚아 항구를 99년 넘겼습니다. 스리랑카 함반토타 항구입니다.",
+      "2010년, 스리랑카는 중국 자본을 빌려 이 항구를 지었습니다. 문제는 갚는 일이었습니다.",
+      "일대일로의 골자는 이렇습니다. 중국이 돈을 빌려주고, 중국 기업과 중국인 노동자가 짓습니다. 그리고 빚을 받습니다.",
+      "갚지 못하면요? 항만 이용권을 중국에 넘겨줘야 한다는 비판이 나옵니다.",
+      "부채 함정 외교라는 말이 돕니다. 연구자들은 이 표현이 논쟁 중이라고 봅니다. 라오스와 파키스탄은 부채가 폭증했고, 절반 넘는 빚이 중국 자본이라는 지적이 있습니다.",
+      "중국이 인도양으로 나가는 항구를 확보하려는 것 아니냐는 비판이 있습니다. 그 비판이 가리키는 숫자가, 99년입니다."
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "스리랑카는 대출 상환에 어려움을 겪은 끝에 함반토타 항구를 중국에 99년간 조차했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 일대일로",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EB%8C%80%EC%9D%BC%EB%A1%9C",
+        "published": "2026-12-31",
+        "checked_at": "2027-01-01",
+        "quote": "대출 상환이 힘들어지자 결국 중국에 99년간 해당 항구를 조차하였다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "함반토타 항구는 2010년 중국 자본 대출로 남부에 건설됐다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 일대일로",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EB%8C%80%EC%9D%BC%EB%A1%9C",
+        "published": "2026-12-31",
+        "checked_at": "2027-01-01",
+        "quote": "스리랑카는 2010년 중국자본의 대출을 받아 남부에 함반토타 항구를 건설한 바 있는데",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 1,
+        "text": "대출 상환이 어려워진 것이 이후 조차로 이어졌다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 일대일로",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EB%8C%80%EC%9D%BC%EB%A1%9C",
+        "published": "2026-12-31",
+        "checked_at": "2027-01-01",
+        "quote": "대출 상환이 힘들어지자 결국 중국에 99년간 해당 항구를 조차하였다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 2,
+        "text": "일대일로는 참여국 정부에 중국이 돈을 빌려주는 구조다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 일대일로",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EB%8C%80%EC%9D%BC%EB%A1%9C",
+        "published": "2026-12-31",
+        "checked_at": "2027-01-01",
+        "quote": "참여국의 인프라 건설을 위해 해당국의 정부에 중국의 돈을 빌려준다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 2,
+        "text": "시공은 중국 기업과 중국인 노동자가 맡고, 완공 뒤 빚을 상환받는다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 일대일로",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EB%8C%80%EC%9D%BC%EB%A1%9C",
+        "published": "2026-12-31",
+        "checked_at": "2027-01-01",
+        "quote": "해당 인프라 건설은 전적으로 중국의 기업이 실행하며, 중국인 노동자들을 고용한다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 3,
+        "text": "부채를 상환하지 못하면 항만 등 기반시설 이용권을 중국에 넘겨줘야 한다는 비판이 제기된다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 일대일로",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EB%8C%80%EC%9D%BC%EB%A1%9C",
+        "published": "2026-12-31",
+        "checked_at": "2027-01-01",
+        "quote": "참여국이 중국에게 부채를 상환하지 못한다면 항만 등 일대일로로 지은 기반시설의 이용권을 중국에 공여해야 하는데",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C7",
+        "scene": 4,
+        "text": "부채 함정 외교라는 비판은 연구자들 사이에서 논쟁이 되는 주장이다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Belt and Road Initiative",
+        "source_url": "https://en.wikipedia.org/wiki/Belt_and_Road_Initiative",
+        "published": "2026-12-31",
+        "checked_at": "2027-01-01",
+        "quote": "Accusations that China uses the BRI for \"debt-trap diplomacy\" are widely disputed by researchers.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C8",
+        "scene": 4,
+        "text": "라오스와 파키스탄은 최근 국가부채 폭증에 시달리고 있다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 일대일로",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EB%8C%80%EC%9D%BC%EB%A1%9C",
+        "published": "2026-12-31",
+        "checked_at": "2027-01-01",
+        "quote": "라오스, 파키스탄은 최근 국가부채의 폭증에 시달리고 있으며",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C9",
+        "scene": 5,
+        "text": "중국이 일대일로를 명목으로 인도양 방향 항구를 확보하려 한다는 비판이 있다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 일대일로",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EB%8C%80%EC%9D%BC%EB%A1%9C",
+        "published": "2026-12-31",
+        "checked_at": "2027-01-01",
+        "quote": "이러한 전략을 통해 중국이 일대일로를 명목으로 인도양 방향으로 나가는 항구를 확보하기 위한 계획을 실행하는거 아니냐는 비판이 있다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C10",
+        "scene": 5,
+        "text": "함반토타 항구는 99년간 중국에 조차됐다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 일대일로",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EB%8C%80%EC%9D%BC%EB%A1%9C",
+        "published": "2026-12-31",
+        "checked_at": "2027-01-01",
+        "quote": "대출 상환이 힘들어지자 결국 중국에 99년간 해당 항구를 조차하였다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 346,
+      "est_seconds": 41.2,
+      "scenes": 6,
+      "avg_new_tokens_per_scene": 12.3,
+      "max_scene_similarity": 0.18,
+      "visual_mix": {
+        "photo": 3,
+        "stat": 1,
+        "steps": 1,
+        "text": 1
+      },
+      "target_seconds_declared": 50,
+      "structure": "결과 추적형"
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "스리랑카는 대출 상환에 어려움을 겪은 끝에 함반토타 항구를 중국에 99년간 조차했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 일대일로",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EB%8C%80%EC%9D%BC%EB%A1%9C",
+      "published": "2026-12-31",
+      "checked_at": "2027-01-01",
+      "quote": "대출 상환이 힘들어지자 결국 중국에 99년간 해당 항구를 조차하였다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "함반토타 항구는 2010년 중국 자본 대출로 남부에 건설됐다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 일대일로",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EB%8C%80%EC%9D%BC%EB%A1%9C",
+      "published": "2026-12-31",
+      "checked_at": "2027-01-01",
+      "quote": "스리랑카는 2010년 중국자본의 대출을 받아 남부에 함반토타 항구를 건설한 바 있는데",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 1,
+      "text": "대출 상환이 어려워진 것이 이후 조차로 이어졌다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 일대일로",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EB%8C%80%EC%9D%BC%EB%A1%9C",
+      "published": "2026-12-31",
+      "checked_at": "2027-01-01",
+      "quote": "대출 상환이 힘들어지자 결국 중국에 99년간 해당 항구를 조차하였다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 2,
+      "text": "일대일로는 참여국 정부에 중국이 돈을 빌려주는 구조다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 일대일로",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EB%8C%80%EC%9D%BC%EB%A1%9C",
+      "published": "2026-12-31",
+      "checked_at": "2027-01-01",
+      "quote": "참여국의 인프라 건설을 위해 해당국의 정부에 중국의 돈을 빌려준다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 2,
+      "text": "시공은 중국 기업과 중국인 노동자가 맡고, 완공 뒤 빚을 상환받는다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 일대일로",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EB%8C%80%EC%9D%BC%EB%A1%9C",
+      "published": "2026-12-31",
+      "checked_at": "2027-01-01",
+      "quote": "해당 인프라 건설은 전적으로 중국의 기업이 실행하며, 중국인 노동자들을 고용한다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 3,
+      "text": "부채를 상환하지 못하면 항만 등 기반시설 이용권을 중국에 넘겨줘야 한다는 비판이 제기된다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 일대일로",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EB%8C%80%EC%9D%BC%EB%A1%9C",
+      "published": "2026-12-31",
+      "checked_at": "2027-01-01",
+      "quote": "참여국이 중국에게 부채를 상환하지 못한다면 항만 등 일대일로로 지은 기반시설의 이용권을 중국에 공여해야 하는데",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C7",
+      "scene": 4,
+      "text": "부채 함정 외교라는 비판은 연구자들 사이에서 논쟁이 되는 주장이다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Belt and Road Initiative",
+      "source_url": "https://en.wikipedia.org/wiki/Belt_and_Road_Initiative",
+      "published": "2026-12-31",
+      "checked_at": "2027-01-01",
+      "quote": "Accusations that China uses the BRI for \"debt-trap diplomacy\" are widely disputed by researchers.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C8",
+      "scene": 4,
+      "text": "라오스와 파키스탄은 최근 국가부채 폭증에 시달리고 있다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 일대일로",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EB%8C%80%EC%9D%BC%EB%A1%9C",
+      "published": "2026-12-31",
+      "checked_at": "2027-01-01",
+      "quote": "라오스, 파키스탄은 최근 국가부채의 폭증에 시달리고 있으며",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C9",
+      "scene": 5,
+      "text": "중국이 일대일로를 명목으로 인도양 방향 항구를 확보하려 한다는 비판이 있다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 일대일로",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EB%8C%80%EC%9D%BC%EB%A1%9C",
+      "published": "2026-12-31",
+      "checked_at": "2027-01-01",
+      "quote": "이러한 전략을 통해 중국이 일대일로를 명목으로 인도양 방향으로 나가는 항구를 확보하기 위한 계획을 실행하는거 아니냐는 비판이 있다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C10",
+      "scene": 5,
+      "text": "함반토타 항구는 99년간 중국에 조차됐다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 일대일로",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EB%8C%80%EC%9D%BC%EB%A1%9C",
+      "published": "2026-12-31",
+      "checked_at": "2027-01-01",
+      "quote": "대출 상환이 힘들어지자 결국 중국에 99년간 해당 항구를 조차하였다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-visual_style-20261221",
+    "variable": "visual_style",
+    "arm": "photo_heavy"
+  },
+  "updated_at": "2027-01-01T07:03:14Z",
+  "pack": {
+    "topic": {
+      "title": "일대일로",
+      "wiki_title": "일대일로",
+      "category": "국제정세",
+      "source": "seed",
+      "angle": "일대일로는 왜 부채 함정이라 불리나",
+      "reach": 40.0,
+      "subs": 44.0,
+      "appeal": 0.84,
+      "score": 0.7258,
+      "components": {
+        "appeal": 0.84,
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.438,
+        "stimulus": 0.35,
+        "explore": 0.315
+      },
+      "explain": "매력 0.84 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.44(n=3) · 탐색 0.31 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.7658,
+        "components": {
+          "appeal": 0.84,
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 0.438,
+          "stimulus": 0.35,
+          "explore": 0.315
+        },
+        "explain": "매력 0.84 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.44(n=3) · 탐색 0.31 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 일대일로",
+        "url": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EB%8C%80%EC%9D%BC%EB%A1%9C",
+        "published": "2026-12-31",
+        "fetched_at": "2027-01-01",
+        "text": "일대일로(중국어 간체자: 一带一路, 정체자: 一帶一路, 병음: Yídài yílù, 영어: One Belt One Road, OBOR) 또는 실크로드 경제 벨트와 21세기 해상 실크로드(중국어 간체자: 丝绸之路经济带和21世纪海上丝绸之路, 정체자: 絲綢之路經濟帶和21世紀海上絲綢之路, 병음: Sīchóu zhī lù jīngjìdài hé èrshíyī shìjì hǎishàng sīchóu zhī lù, 영어: Belt and Road Initiative, BRI, B&R)는 2014년 11월 중화인민공화국에서 개최한 아시아 태평양 경제 협력체 정상 회의에서 시진핑 총서기가 제창한 경제권 구상이다. 이는 기존 해양 선적 무역을 줄이고, 유럽과 철도로 무역을 하겠다는 구상이다. 이 구상은 크게 두 가지로 이루어지는데, 하나는 육지 기반의 실크로드 경제벨트로 철도를 이용하여 무역을 하겠다는 것이고, 다른 하나는 해상 기반의 21세기 해상 실크로드 계획이다. 이 계획은 중국이 국제 사회에서 더 큰 역할을 노리는 한편, 철강산업처럼 중국 내 생산능력이 필요 이상으로 과다한 분야의 문제를 해소하는 데 있다. 공식 중국 통계에 따르면, 일대일로 계획은 세계 인구 63%에 해당하는 44억 인구를 대상으로 하고, 이와 관련한 GDP는 세계 GDP의 29%인 21조 달러에 달한다.\n역사\n2013년에 시진핑은 카자흐스탄의 나자르바예프 대학교에서, 샤오핑은 인도네시아 의회에서 일대일로 구상을 연설하였다. 이 연설에서 그들은, 중국 서부에서 중앙 아시아를 거쳐 유럽으로 이어지는 \"실크로드 경제 벨트\"(\"일대\"의 의미)와 중국 연안에서 동남아, 스리랑카, 아라비아 반도의 해안, 아프리카 동해안을 잇는 \"21 세기 해상 실크로드\"(\"일로\"의 의미)의 두 지역에서 인프라 정비, 무역 촉진, 자금의 왕래를 촉진하겠다는 계획을 밝혔다.\n2015년 5월 8일에는 시진핑 러시아 대통령 블라디미르 푸틴과 회담하고 일대 일로를 유라시아 경제 연합과 연계 시킨다고 하는 공동 성명을 발표했다.\n2015년 11월 17일에 블라디미르 푸틴 러시아 대통령은 미국 주도하는 환 태평양 경제 동반자 협정을 비판하고 중국의 실크로드 경제 벨트와 러시아 유라시아 경제 연합의 협력이 아시아 태평양의 번영을 가져다 줄 것이라는 기고문을 발표했다.\n2016년 6월에는 상트 페테르부르크 국제 경제 포럼에서 푸틴은 \"대 유라시아 파트너십\" 구상을 선보였으며, 그 첫 단계로 중국 실크로드 경제 벨트와 유라시아 경제 연합의 통합을 발표하였다.\n2016년 6월 블라디미르 푸틴이 중국을 방문했을 때, 중러 공동 포괄적 파트너십 구상 연구에 대한 추진이 이루어졌고, 교섭 협의 개시에 합의했다.\n개요\n일대 일로 구상의 루트에는 북극해 항로, 북미 항로도 포함되어 있다. 러시아 무르만스크의 부두를 개발하고 유럽에서 동아시아까지 철도로 무역을 하겠다는 것이다.\n또한 중국, 러시아를 잇는 고속철도 구상도 있다. 바로 글로벌 물류 전략이다.\n중화인민공화국 정부의 리커창 국무원 총리는 적극적으로 관련국을 방문하고 지지를 호소하고 있다. 이미 약 60대상국 외에도 ASEAN, EU, 아랍 연맹, 아프리카 연합, 아시아 협력 대화(영문:Asia Cooperation Dialogue, ACD), 상하이 협력기구 등 많은 국제 조직이 지지를 표명하고 있다. 리커창 총리는 '일대일로'의 건설과 지역 개발 개방을 결합시켜 새로운 유라시아 랜드 브리지(새로운 유라시아 대륙 교량 (Eurasian Land Bridge) 육통관 기지의 건설을 강화할 필요가 있다\"고 하였다.\n참여국별 현황\n주도 국가\n중국\n서명 국가\n회담에만 참여하는 국가\n조선민주주의인민공화국\n이모저모\n이탈리아는 G7 중에 유일하게 참여한 국가이며, 2019년 3월 23일 중국과 일대일로 양해각서(MOU)를 체결하였다.  이로써 중국은 이탈리아 동북부 트리에스테 항구와 서북부 제노바 항구의 개발투자에 참여할 길을 열었다.\n이란은 경제제재로 인해 2017년 전체 수출의 31%, 수입의 37%를 중국에게 의존하고 있으며 철도 개량작업이 진행 중이다.\n아프리카 국가 중에서 일대일로에 서명하지 않은 국가는 모리셔스와 에스와티니, 두 나라 뿐이다.\n남아메리카 국가 중에서 일대일로에 서명하지 않은 국가는 브라질, 콜롬비아, 파라과이, 세 나라 뿐이다.\n발생하고 있는 문제점\n이 계획의 골자는\n참여국의 인프라 건설을 위해 해당국의 정부에 중국의 돈을 빌려준다.\n해당 인프라 건설은 전적으로 중국의 기업이 실행하며, 중국인 노동자들을 고용한다.\n건설이 끝나면 빚을 상환받는다.\n라는 내용인데, 인프라를 건설할 때 중국인 노동자와 중국 기업만을 사용해 해당국의 현지고용이나 경기부양같은 부분에서는 이익이 전혀 없고, 자금까지 공여가 아닌 대출의 형태라 결론적으로 오히려 참여국에 부담이 가고 중국에만 큰 이익이 가는 계획이다.\n참여국이 중국에게 부채를 상환하지 못한다면 항만 등 일대일로로 지은 기반시설의 이용권을 중국에 공여해야 하는데, 이러한 전략을 통해 중국이 일대일로를 명목으로 인도양 방향으로 나가는 항구를 확보하기 위한 계획을 실행하는거 아니냐는 비판이 있다.\n실제로 일대일로 참여국 중 하나인 스리랑카는 2010년 중국자본의 대출을 받아 남부에 함반토타 항구를 건설한 바 있는데, 대출 상환이 힘들어지자 결국 중국에 99년간 해당 항구를 조차하였다.\n보통 현재 한국이나 일본 그리고 중국이 유럽과 무역을 하는 데 해양의 선적들을 사용한다. 그런데 일대일로는 철도로 무역을 하는 것이다. 해양의 선적보다 훨씬 비용이 많이 들며 유럽과 무역을 하는 데 러시아 모스크바를 거쳐야만 하기 때문에 유럽에서 거부하고 있기 때문에 사실상 불가능하다. 그래서 일대일로라는 유럽까지의 무역은 겉으로만 보이는 목적이며 사실상은 개발도상국인 중국이 다른 개발도상국들에게 돈을 빌려주고 개발도상국들에게서 선진국들의 영향력을 줄이려고 하는 목적으로 보이고 있다.\n또한 일대일로에 참여한 다른 국가인 라오스, 파키스탄은 최근 국가부채의 폭증에 시달리고 있으며, 부채의 절반 이상이 일대일로 계획을 위해 빌린 중국 자본이라고 한다. 말레이시아는 전체 인구의 20 퍼센트가 안되는 중국계가 국부의 80 퍼센트가량을 점유하면서 사회적 문제가 되고 있으며, 2019년 1월말에는 동부해안철도 사업을 중단하였다.\n몰디브는 해상무역의 거점에 위치하여 일대일로의 중요지인데, 이브라힘 아미어 몰디브 신임재무장관은 중국과의 계약체결부터 터무니 없는 사실을 지적하며, 사업에 부정부패의 의혹이 있다고 제기하였다.\n금융기관\n아시아 인프라 투자은행이나 신개발은행, 실크로드 기금(Silk Road Fund) 등을 통해 자금을 조달하고 있다. 중화인민공화국은 개발 도상국에 대한 경제 원조를 통해 위안화의 국제 준비 통화화를 목표로, 자국을 중심으로 한 세계 경제권을 구축하고 있다.\n아시아 인프라 투자 은행 (AIIB)\n2013년 10월에 중국에 의해서 제안된 아시아 인프라 투자 은행은 기반 시설에 관한 프로젝트에 투자하는 것을 주 업무로 하는 은행이다. 2015년에 중국은 1조 위안 (1600억 달러)의 기반 시설 프로젝트를 이미 건설하고 있거나 계획하고 있다고 밝혔다. 2015년 6월 29일에 공식 출범했으며, 1000억 달러에 이르는데, 자금 중 75%는 아시아나 오세아니아 국가에서 나올 것이라 하였다. 중국은 가장 지분이 크며 30%를 출자하였고 26%의 투표권을 가지고 있다.\n신개발은행\n신개발은행(新開發銀行, 영어: New Development Bank BRICS, NDB BRICS)은 BRICS 5개국 (브라질, 러시아, 인도, 중국, 남아프리카 공화국)이 운영하는 국제 개발 금융 기관이다. 이 은행은 신흥 5개국 시장의 재정 및 개발의 더 큰 협력 관계를 육성하기 위해 설립되었다. 본부는 중국 상하이에 있으며, 초대 행장은 인도의 카마트 씨이다. 2015년 7월 21일 공식 출범하였다.\n실크로드 기금\n실크로드 기금은 일대일로 계획에 해당하는 국가들에 자금을 지원하기 위해 만들어진 중국 정부 주도의 투자 기금이다. 2014년 11월 시진핑은 400억 달러의 개발 자금을 조달할 계획을 발표하였다. 이는 일대일로 프로젝트를 처음 시작했을 때, 마련한 자금과는 구분되는 추가의 새로운 자금이다. 이 기금은 프로젝트에 돈을 빌려주기보다는 투자하는 것을 목표로 하고 있다. 파키스탄의 Karot 수력발전소가 첫번째 투자 계획이 될 것이다.\n같이 보기\n아시아 인프라 투자 은행 (AIIB)\n유라시아 경제 연합 (EAEU)\n실크로드 기금\n비단길 (실크로드)\n중국-파키스탄 경제 회랑\n중국몽\n도광양회\n화평굴기\n자유롭고 열린 인도 태평양\n각주",
+        "lang": "ko",
+        "wiki_title": "일대일로",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Belt and Road Initiative",
+        "url": "https://en.wikipedia.org/wiki/Belt_and_Road_Initiative",
+        "published": "2026-12-31",
+        "fetched_at": "2027-01-01",
+        "text": "The Belt and Road Initiative (BRI or B&R), also known as One Belt One Road (Chinese: 一带一路; pinyin: Yīdài Yīlù) and sometimes called the New Silk Road, is a global infrastructure and economic development strategy pursued by the government of China since 2013. It includes projects in more than 150 countries spanning ports, railways, highways, power stations, aviation, and telecommunications.\nChinese leader Xi Jinping announced the initiative during visits to Kazakhstan and Indonesia in 2013. It consists of six overland economic corridors, known collectively as the Silk Road Economic Belt, and the sea-based 21st Century Maritime Silk Road. Flagship projects include the China–Pakistan Economic Corridor, the Boten–Vientiane railway, the Jakarta-Bandung high-speed rail line, and the ports of Piraeus, Hambantota, and Gwadar.\nSupporters describe the BRI as a way to close infrastructure gaps and boost trade and growth in developing economies. Critics have raised concerns about its environmental impact, governance and labor standards, debt sustainability, and the dual-use potential of some infrastructure. Accusations that China uses the BRI for \"debt-trap diplomacy\" are widely disputed by researchers.\nBackground\nChina's overseas investment dates to the 1950s, with projects in North Korea, Vietnam, and several African countries. Africa, where China backed independence movements, received 58% of Chinese economic aid between 1956 and 1969. These investments stayed small because of the Mao-era emphasis on self-reliance. After Deng Xiaoping launched reform and opening up in December 1978, China began moving toward a market economy. Under Jiang Zemin, the Go Out policy encouraged Chinese construction firms to work abroad. The BRI expanded that policy and also built on Jiang's China Western Development program.\nXi Jinping first announced the concept as the \"Silk Road Economic Belt\" in a speech at Nazarbayev University in Astana, Kazakhstan, on 7 September 2013. The following month, in a speech in Indonesia, he proposed a \"21st-Century Maritime Silk Road\" to deepen cooperation with Southeast Asia and beyond.\nInitiative name\nThe official name for the initiative is the Silk Road Economic Belt and 21st-Century Maritime Silk Road Development Strategy (丝绸之路经济带和21世纪海上丝绸之路发展战略), which was initially abbreviated as the One Belt One Road (Chinese: 一带一路) or the OBOR strategy. The English translation has been changed to the Belt and Road Initiative (BRI) since 2016, when the Chinese government considered the emphasis on the words \"one\" and \"strategy\" were prone to misinterpretation and suspicion, so they opted for the more inclusive term \"initiative\" in its translation. However, \"One Belt One Road\" is still the reference term in Chinese-language media.\nObjectives\nThe BRI is a large-scale development strategy intended to expand infrastructure and trade connectivity across many countries. For China, it opens new markets for Chinese firms, moves excess industrial capacity overseas, secures access to resources, and strengthens ties with partner countries. Chinese loans usually fund projects built by Chinese companies, so the initiative generates its own export demand. Its overland routes are also meant to help China's less developed western regions catch up with the east. For developing countries, the BRI offers infrastructure, finance, and technical assistance that can ease their economic disadvantages relative to Western countries, with potential gains in employment and poverty reduction.\nThe initiative has been compared to the post-war Marshall Plan. Simon Curtis and Ian Klaus describe it as the largest infrastructure investment by a great power since then. China deliberately keeps the initiative's framing flexible so it can adapt to new priorities. For example, it added a \"Health Silk Road\" during the COVID-19 pandemic.\nMany analysts also see the BRI as a way to extend Chinese political influence, and some frame it through Halford Mackinder's heartland theory. Official Chinese media play down these strategic dimensions. Domestically, the initiative also guides the policies of Chinese provinces and ministries. Economist Keyu Jin argues that, besides advancing China's strategic interests, it reflects the CCP's vision of a \"community of shared future\". A 2025 study of China in the Middle East describes the BRI as a soft-power instrument that works through digital, cultural, and educational projects.\nSecurity concerns are part of the picture as well. The BRI has been linked to China's efforts to reduce its exposure to choke points such as the Strait of Malacca (the \"Malacca dilemma\") and to blunt the U.S. island chain strategy. A 2023 AidData study found that some overseas ports with heavy BRI investment raise dual-use concerns and could suit future Chinese naval bases. David H. Shinn and Joshua Eisenman argue that China seeks to strengthen its strategic position and reduce U.S. military influence. In their view, however, BRI activity is unlikely to lead to American-style overseas bases, and dual-use ports may be a way of avoiding the need for purely military facilities.\nAcademics Lyle Goldstein and Vitaly Kozyrev write that China's initial motivations for the BRI included its \"desire to stabilize the global economic system by reducing the risks of the hegemonic neoliberal model.\" In contrast to the neoliberal model, the BRI places greater emphasis on building public infrastructure and connectivity.\nDeveloping Xinjiang is also a stated goal. The region borders eight countries and lies on the main overland routes to Central Asia. Some analysts argue that the Chinese government regards radical Islamic influences from BRI partner states as threats to the initiative. They link these concerns to the government's policies in the region.\nAfter 2014, BRI implementation has emphasized the \"five connectivities\" of policy coordination, infrastructure connectivity, trade facilitation, financial integration, and people-to-people exchanges.\nLeadership\nA leading group was formed sometime in late 2014, and its leadership line-up publicized on 1 February 2015. This steering committee reports directly into the State Council of China and is composed of several political heavyweights, evidence of the importance of the program to the government.",
+        "lang": "en",
+        "wiki_title": "Belt and Road Initiative",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Our Brothers from China are doing everything they can.presently,they are fixing the road going to sinoe county photo taking by J.Roland Sobah - panoramio.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Our_Brothers_from_China_are_doing_everything_they_can.presently%2Cthey_are_fixing_the_road_going_to_sinoe_county_photo_taking_by_J.Roland_Sobah_-_panoramio.jpg/1920px-Our_Brothers_from_China_are_doing_everything_they_can.presently%2Cthey_are_fixing_the_road_going_to_sinoe_county_photo_taking_by_J.Roland_Sobah_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Our_Brothers_from_China_are_doing_everything_they_can.presently%2Cthey_are_fixing_the_road_going_to_sinoe_county_photo_taking_by_J.Roland_Sobah_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Our_Brothers_from_China_are_doing_everything_they_can.presently,they_are_fixing_the_road_going_to_sinoe_county_photo_taking_by_J.Roland_Sobah_-_panoramio.jpg",
+        "width": 3968,
+        "height": 2976,
+        "license": "CC BY 3.0",
+        "artist": "Mr.R.Sobah",
+        "caption": "Our Brothers from China are doing everything they can.presently,they are fixing the road going to sinoe county photo taking by J.Roland Sobah",
+        "id": "P1"
+      },
+      {
+        "file": "File:One Belt, One Road, South Lake Park, Panzhou, Guizhou, China, 1 November 2019.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/One_Belt%2C_One_Road%2C_South_Lake_Park%2C_Panzhou%2C_Guizhou%2C_China%2C_1_November_2019.jpg/1920px-One_Belt%2C_One_Road%2C_South_Lake_Park%2C_Panzhou%2C_Guizhou%2C_China%2C_1_November_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/One_Belt%2C_One_Road%2C_South_Lake_Park%2C_Panzhou%2C_Guizhou%2C_China%2C_1_November_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:One_Belt,_One_Road,_South_Lake_Park,_Panzhou,_Guizhou,_China,_1_November_2019.jpg",
+        "width": 4000,
+        "height": 3000,
+        "license": "CC BY 3.0",
+        "artist": "Huangdan2060",
+        "caption": "One Belt, One Road Slogan in South Lake Park, Panzhou, Guizhou, China, on 1 November 2019.",
+        "id": "P2"
+      },
+      {
+        "file": "File:China Belt Road Initiative Landkarte Projekte 2018.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/China_Belt_Road_Initiative_Landkarte_Projekte_2018.jpg/1920px-China_Belt_Road_Initiative_Landkarte_Projekte_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/China_Belt_Road_Initiative_Landkarte_Projekte_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:China_Belt_Road_Initiative_Landkarte_Projekte_2018.jpg",
+        "width": 2067,
+        "height": 1724,
+        "license": "CC BY 4.0",
+        "artist": "Lena Appenzeller, Sabine Hecher, Janine Sack",
+        "caption": "A map of the most important projects of China's Belt and Road Initiative in Asia, Africa, and Europe as of 2018. Green: railway line (solid: existing; dotted: p",
+        "id": "P3"
+      },
+      {
+        "file": "File:Bahngüterverkehr Deutschland China.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Bahng%C3%BCterverkehr_Deutschland_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Bahng%C3%BCterverkehr_Deutschland_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Bahng%C3%BCterverkehr_Deutschland_China.jpg",
+        "width": 1004,
+        "height": 1900,
+        "license": "CC BY 4.0",
+        "artist": "Appenzeller/Hecher/Sack",
+        "caption": "Grafik: Bahngüterverkehr Deutschland - China und Warenverkehr insgesamt nach Kosten und Transportdauer",
+        "id": "P4"
+      },
+      {
+        "file": "File:China Belt Road Initiative Landkarte Projekte 2018 (cropped).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/China_Belt_Road_Initiative_Landkarte_Projekte_2018_%28cropped%29.jpg/1920px-China_Belt_Road_Initiative_Landkarte_Projekte_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/China_Belt_Road_Initiative_Landkarte_Projekte_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:China_Belt_Road_Initiative_Landkarte_Projekte_2018_(cropped).jpg",
+        "width": 2035,
+        "height": 1016,
+        "license": "CC BY 4.0",
+        "artist": "Appenzeller/Hecher/Sack",
+        "caption": "Landkarte / Grafik: Chinas Belt and Road-Initiative - eine Übersicht der wichtigsten Projekte in Asien, Afrika und Europa, Stand 2018",
+        "id": "P5"
+      },
+      {
+        "file": "File:Chrome Legacy Window 12-Mar-24 234009.bmp.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Chrome_Legacy_Window_12-Mar-24_234009.bmp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Chrome_Legacy_Window_12-Mar-24_234009.bmp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Chrome_Legacy_Window_12-Mar-24_234009.bmp.jpg",
+        "width": 1082,
+        "height": 742,
+        "license": "CC0",
+        "artist": "GOLDSROBI",
+        "caption": "Belt and Road Initiative - the economies",
+        "id": "P6"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2027-01-01T06:56:08Z"
+  }
+}

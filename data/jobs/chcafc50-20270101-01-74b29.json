@@ -1,0 +1,800 @@
+{
+  "id": "chcafc50-20270101-01-74b29",
+  "channel": "도개",
+  "status": "SCRIPT_READY",
+  "created_at": "2027-01-01T06:43:51Z",
+  "topic": {
+    "title": "웹툰",
+    "wiki_title": "웹툰",
+    "category": "대중문화",
+    "source": "seed",
+    "angle": "웹툰은 왜 세로로만 그리게 됐나",
+    "reach": 38.0,
+    "subs": 30.0,
+    "appeal": 0.68,
+    "score": 0.6773,
+    "components": {
+      "appeal": 0.68,
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.543,
+      "stimulus": 0.35,
+      "explore": 0.265
+    },
+    "explain": "매력 0.68 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.54(n=5) · 탐색 0.26 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.7173,
+      "components": {
+        "appeal": 0.68,
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 0.543,
+        "stimulus": 0.35,
+        "explore": 0.265
+      },
+      "explain": "매력 0.68 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.54(n=5) · 탐색 0.26 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2027-01-01T06:43:51Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2027-01-01T06:43:51Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2027-01-01T06:45:18Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2027-01-01T06:53:58Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "problem_solution",
+      "first_line": "웹툰은 왜 옆으로 넘기지 않고 아래로만 내릴까요?",
+      "screen_text": "웹툰은 왜 아래로만\n내릴까요",
+      "title": "웹툰이 옆으로 넘기지 않고 아래로만 내리는 이유",
+      "promise": "화면 크기와 스크롤바가 세로 읽기를 표준으로 만든 과정을 알 수 있습니다.",
+      "evidence_quote": "한 화면에 다 들어오지 않는 것은 브라우저의 스크롤바를 아래로 내리면서 볼 수 있기 때문에",
+      "eval": {
+        "score": 0.9935,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.94,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "problem_solution",
+        "first_line": "웹툰은 왜 옆으로 넘기지 않고 아래로만 내릴까요?",
+        "screen_text": "웹툰은 왜 아래로만\n내릴까요",
+        "title": "웹툰이 옆으로 넘기지 않고 아래로만 내리는 이유",
+        "promise": "화면 크기와 스크롤바가 세로 읽기를 표준으로 만든 과정을 알 수 있습니다.",
+        "evidence_quote": "한 화면에 다 들어오지 않는 것은 브라우저의 스크롤바를 아래로 내리면서 볼 수 있기 때문에",
+        "eval": {
+          "score": 0.9935,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "종이 만화는 한눈에, 웹툰은 한 컷씩 봅니다",
+        "screen_text": "한눈에 보는 만화 vs\n한 컷씩 보는 웹툰",
+        "title": "종이 만화와 웹툰, 보는 방식이 이렇게 다릅니다",
+        "promise": "출판만화와 웹툰의 컷 구성 차이가 시각적 집중도를 어떻게 바꾸는지 알 수 있습니다.",
+        "evidence_quote": "그러나 이는 여러 컷을 한꺼번에 보는 출판만화보다 한 컷씩 보는 웹툰이 시각적으로 집중도를 높이는 효과를 가져온다고 할 수 있다.",
+        "eval": {
+          "score": 0.9126,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.97,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "세로 스크롤에 감정을 싣는 건 화면 기술 덕분입니다",
+        "screen_text": "스크롤 감정을 만드는\n화면 갱신 기술",
+        "title": "웹툰의 감정 연출은 화면 갱신 기술에서 시작됐습니다",
+        "promise": "화면 갱신 속도가 웹툰의 영화적 연출을 가능하게 한 원리를 알 수 있습니다.",
+        "evidence_quote": "스크롤링에 따라 실간 그림이 리프레시되어야 작가의 의도대로 웹 만화 속에 감정이 묻어날 수 있기 때문이다.",
+        "eval": {
+          "score": 0.9095,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "세로 웹툰은 스마트폰보다 먼저 나왔습니다",
+        "screen_text": "스마트폰보다 먼저\n나온 세로 웹툰",
+        "title": "세로 웹툰은 스마트폰 등장 전에 이미 자리 잡았습니다",
+        "promise": "세로 스크롤 형식이 스마트폰 이전에 어떻게 자리 잡았는지 알 수 있습니다.",
+        "evidence_quote": "2004년 강풀은 미디어 다음에 <순정만화>를 발표해 세로 스크롤 만화에 새로운 혁신을 불러 일으켰다.",
+        "eval": {
+          "score": 0.8739,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.88,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "웹툰은 원래 가로로 읽는 만화였습니다",
+        "screen_text": "웹툰은 원래\n가로로 읽었다",
+        "title": "웹툰은 처음부터 세로가 아니었습니다",
+        "promise": "초기 온라인 만화가 인쇄만화처럼 가로로 읽혔다는 사실과 세로로 바뀐 과정을 알 수 있습니다.",
+        "evidence_quote": "가로의 구독포맷을 지니며, 인쇄만화의 펼치면 방식을 재현한다.",
+        "eval": {
+          "score": 0.8471,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.87,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "강풀의 웹툰 한 화가 20페이지 분량까지 늘었습니다",
+        "screen_text": "웹툰 한 화\n20페이지 분량",
+        "title": "강풀의 순정만화 한 화가 20페이지 분량까지 늘었습니다",
+        "promise": "강풀의 순정만화가 세로 스크롤 분량을 얼마나 늘렸는지 알 수 있습니다.",
+        "evidence_quote": "6페이지를 기본으로 많을 경우 20페이지에 가까운 분량의 스크롤 되었다.",
+        "eval": {
+          "score": 0.8195,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 0.5,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "웹툰은 왜 아래로만 내릴까, 세로 스크롤의 비밀",
+    "structure": "질문 해결형",
+    "target_seconds": 55,
+    "category": "대중문화",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "웹툰은 왜 옆으로 넘기지 않고 아래로만 내릴까요?",
+        "visual": {
+          "type": "photo",
+          "id": "P3"
+        },
+        "claims": []
+      },
+      {
+        "narration": "모니터 면적은 한정돼 있습니다. 다 안 들어오는 그림은 스크롤바로 내려야 보이죠. 그래서 웹툰은 세로로 길어졌습니다.",
+        "visual": {
+          "type": "steps",
+          "title": "세로가 된 이유",
+          "items": [
+            "화면 면적 한정",
+            "스크롤바로 아래로",
+            "세로로 긴 웹툰"
+          ]
+        },
+        "claims": [
+          {
+            "text": "모니터 면적이 한정돼 있고 스크롤바를 내려야 나머지가 보이기 때문에 웹툰은 세로로 긴 형태가 됐다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "모니터의 면적이 한정되어 있고, 한 화면에 다 들어오지 않는 것은 브라우저의 스크롤바를 아래로 내리면서 볼 수 있기 때문에 웹툰은 자연히 세로로 긴 형태를 띠게 되었다."
+          }
+        ]
+      },
+      {
+        "narration": "그런데 1990년대 액정은 동영상도 어려울 만큼 느렸습니다. 눈에 연속으로 보이려면 1초에 15~30번은 바뀌어야 했죠.",
+        "visual": {
+          "type": "stat",
+          "big": "1초에 15~30번",
+          "small": "화면이 바뀌어야 자연스럽다"
+        },
+        "claims": [
+          {
+            "text": "1990년대 초창기 액정 화면은 동영상을 보기 어려울 만큼 갱신이 느렸다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "1990년대까지만 하더라도 초창기 LCD는 리프레시 타임이 너무 느려 동영상을 보기 어려울 정도였다."
+          },
+          {
+            "text": "화면은 1초에 최소 15~30회 이상 갱신돼야 사람 눈에 연속으로 보인다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "화면이 최소한 1초에 15-30회 이상 리프레시되어야 한다."
+          }
+        ]
+      },
+      {
+        "narration": "화면이 빨라진 뒤, 2004년 강풀은 기본 6쪽, 많게는 20쪽 가까이를 세로로 이어 붙였습니다.",
+        "visual": {
+          "type": "compare",
+          "title": "한 화면에 이어 붙인 분량",
+          "a": {
+            "label": "기본",
+            "value": 6
+          },
+          "b": {
+            "label": "많을 때",
+            "value": 20
+          },
+          "unit": "쪽"
+        },
+        "claims": [
+          {
+            "text": "2004년 강풀은 세로 스크롤 만화로 기본 6쪽에서 많게는 20쪽 가까운 분량을 이어 붙였다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "2004년 강풀은 미디어 다음에 <순정만화>를 발표해 세로 스크롤 만화에 새로운 혁신을 불러 일으켰다. 6페이지를 기본으로 많을 경우 20페이지에 가까운 분량의 스크롤 되었다."
+          }
+        ]
+      },
+      {
+        "narration": "한 칸씩 차례로 드러나는 그림. 위에서 아래로 흐르니, 카메라가 위아래로 움직이는 영화의 틸트 기법처럼 보입니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P3"
+        },
+        "claims": [
+          {
+            "text": "웹툰은 여러 컷을 한꺼번에 보여주기보다 한 컷씩 보여주는 경우가 많다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "웹툰식 연출은 상하 스크롤 읽기로, 여러 컷 외에 한 컷씩 보여지는 경우가 다수이며"
+          },
+          {
+            "text": "스크롤로 보는 웹툰은 모든 장면이 영화의 틸트 기법처럼 연출된다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "웹툰의 성격상 자연적으로 모든 장면이 영화의 틸트 기법을 연출하게 된다는 것이다."
+          }
+        ]
+      },
+      {
+        "narration": "모니터 때문에 길어진 만화는 스마트폰에 딱 맞았습니다. 2004년 네이버가 웹툰을 열었고, 지금은 전 세계에서 읽힙니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P9"
+        },
+        "claims": [
+          {
+            "text": "웹툰은 스마트폰으로 읽도록 만들어졌고 한국 밖에서도 인기가 커졌다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "usually meant to be read on smartphones. While webtoons were mostly unknown outside of South Korea during their inception, there has been a surge in popularity internationally"
+          },
+          {
+            "text": "네이버는 2004년 웹툰 서비스를 시작했다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "Naver with the launch of Naver Webtoon in 2004"
+          }
+        ]
+      }
+    ],
+    "description": "화면 크기와 스크롤바, 그리고 화면 갱신 속도가 웹툰을 세로 읽기로 굳혀 온 과정을 따라갑니다. 2004년 강풀의 세로 스크롤 만화가 그 형식을 어떻게 넓혔는지도 함께 봅니다.",
+    "hashtags": [
+      "웹툰",
+      "세로스크롤",
+      "웹툰역사",
+      "강풀",
+      "네이버웹툰"
+    ],
+    "reviewed": true,
+    "draft_narration": [
+      "웹툰은 왜 옆으로 넘기지 않고 아래로만 내릴까요?",
+      "모니터 면적은 한정돼 있고, 다 안 들어오는 그림은 스크롤바를 내려야 보입니다. 그래서 웹툰은 세로로 길어졌죠.",
+      "출판 만화는 여러 칸을 한 화면에 놓지만, 웹툰은 한 칸씩 보여줍니다. 그림이 위에서 아래로 흐르니 영화의 틸트 기법처럼 보입니다.",
+      "그런데 화면이 빠르게 갱신돼야 이게 됩니다. 1990년대 액정은 동영상도 어려울 만큼 느렸죠. 1초에 15~30번은 바뀌어야 자연스럽죠.",
+      "화면이 빨라지자, 강풀은 2004년 6쪽에서 20쪽 가까운 세로 스크롤을 이어 붙였습니다.",
+      "이 세로 형식은 스마트폰과 만났습니다. 2004년 네이버가 웹툰을 열었고, 지금은 세계에서 읽힙니다."
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 1,
+        "text": "모니터 면적이 한정돼 있고 스크롤바를 내려야 나머지가 보이기 때문에 웹툰은 세로로 긴 형태가 됐다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 웹툰",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9B%B9%ED%88%B0",
+        "published": "2026-12-27",
+        "checked_at": "2027-01-01",
+        "quote": "모니터의 면적이 한정되어 있고, 한 화면에 다 들어오지 않는 것은 브라우저의 스크롤바를 아래로 내리면서 볼 수 있기 때문에 웹툰은 자연히 세로로 긴 형태를 띠게 되었다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 2,
+        "text": "1990년대 초창기 액정 화면은 동영상을 보기 어려울 만큼 갱신이 느렸다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 웹툰",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9B%B9%ED%88%B0",
+        "published": "2026-12-27",
+        "checked_at": "2027-01-01",
+        "quote": "1990년대까지만 하더라도 초창기 LCD는 리프레시 타임이 너무 느려 동영상을 보기 어려울 정도였다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 2,
+        "text": "화면은 1초에 최소 15~30회 이상 갱신돼야 사람 눈에 연속으로 보인다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 웹툰",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9B%B9%ED%88%B0",
+        "published": "2026-12-27",
+        "checked_at": "2027-01-01",
+        "quote": "화면이 최소한 1초에 15-30회 이상 리프레시되어야 한다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 3,
+        "text": "2004년 강풀은 세로 스크롤 만화로 기본 6쪽에서 많게는 20쪽 가까운 분량을 이어 붙였다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 웹툰",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9B%B9%ED%88%B0",
+        "published": "2026-12-27",
+        "checked_at": "2027-01-01",
+        "quote": "2004년 강풀은 미디어 다음에 <순정만화>를 발표해 세로 스크롤 만화에 새로운 혁신을 불러 일으켰다. 6페이지를 기본으로 많을 경우 20페이지에 가까운 분량의 스크롤 되었다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 4,
+        "text": "웹툰은 여러 컷을 한꺼번에 보여주기보다 한 컷씩 보여주는 경우가 많다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 웹툰",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9B%B9%ED%88%B0",
+        "published": "2026-12-27",
+        "checked_at": "2027-01-01",
+        "quote": "웹툰식 연출은 상하 스크롤 읽기로, 여러 컷 외에 한 컷씩 보여지는 경우가 다수이며",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 4,
+        "text": "스크롤로 보는 웹툰은 모든 장면이 영화의 틸트 기법처럼 연출된다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 웹툰",
+        "source_url": "https://ko.wikipedia.org/wiki/%EC%9B%B9%ED%88%B0",
+        "published": "2026-12-27",
+        "checked_at": "2027-01-01",
+        "quote": "웹툰의 성격상 자연적으로 모든 장면이 영화의 틸트 기법을 연출하게 된다는 것이다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C7",
+        "scene": 5,
+        "text": "웹툰은 스마트폰으로 읽도록 만들어졌고 한국 밖에서도 인기가 커졌다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Webtoon",
+        "source_url": "https://en.wikipedia.org/wiki/Webtoon",
+        "published": "2026-12-29",
+        "checked_at": "2027-01-01",
+        "quote": "usually meant to be read on smartphones. While webtoons were mostly unknown outside of South Korea during their inception, there has been a surge in popularity internationally",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C8",
+        "scene": 5,
+        "text": "네이버는 2004년 웹툰 서비스를 시작했다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Webtoon",
+        "source_url": "https://en.wikipedia.org/wiki/Webtoon",
+        "published": "2026-12-29",
+        "checked_at": "2027-01-01",
+        "quote": "Naver with the launch of Naver Webtoon in 2004",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 343,
+      "est_seconds": 40.8,
+      "scenes": 6,
+      "avg_new_tokens_per_scene": 12.7,
+      "max_scene_similarity": 0.08,
+      "visual_mix": {
+        "photo": 3,
+        "stat": 1,
+        "steps": 1,
+        "compare": 1
+      },
+      "target_seconds_declared": 55,
+      "structure": "질문 해결형"
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 1,
+      "text": "모니터 면적이 한정돼 있고 스크롤바를 내려야 나머지가 보이기 때문에 웹툰은 세로로 긴 형태가 됐다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 웹툰",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9B%B9%ED%88%B0",
+      "published": "2026-12-27",
+      "checked_at": "2027-01-01",
+      "quote": "모니터의 면적이 한정되어 있고, 한 화면에 다 들어오지 않는 것은 브라우저의 스크롤바를 아래로 내리면서 볼 수 있기 때문에 웹툰은 자연히 세로로 긴 형태를 띠게 되었다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 2,
+      "text": "1990년대 초창기 액정 화면은 동영상을 보기 어려울 만큼 갱신이 느렸다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 웹툰",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9B%B9%ED%88%B0",
+      "published": "2026-12-27",
+      "checked_at": "2027-01-01",
+      "quote": "1990년대까지만 하더라도 초창기 LCD는 리프레시 타임이 너무 느려 동영상을 보기 어려울 정도였다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 2,
+      "text": "화면은 1초에 최소 15~30회 이상 갱신돼야 사람 눈에 연속으로 보인다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 웹툰",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9B%B9%ED%88%B0",
+      "published": "2026-12-27",
+      "checked_at": "2027-01-01",
+      "quote": "화면이 최소한 1초에 15-30회 이상 리프레시되어야 한다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 3,
+      "text": "2004년 강풀은 세로 스크롤 만화로 기본 6쪽에서 많게는 20쪽 가까운 분량을 이어 붙였다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 웹툰",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9B%B9%ED%88%B0",
+      "published": "2026-12-27",
+      "checked_at": "2027-01-01",
+      "quote": "2004년 강풀은 미디어 다음에 <순정만화>를 발표해 세로 스크롤 만화에 새로운 혁신을 불러 일으켰다. 6페이지를 기본으로 많을 경우 20페이지에 가까운 분량의 스크롤 되었다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 4,
+      "text": "웹툰은 여러 컷을 한꺼번에 보여주기보다 한 컷씩 보여주는 경우가 많다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 웹툰",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9B%B9%ED%88%B0",
+      "published": "2026-12-27",
+      "checked_at": "2027-01-01",
+      "quote": "웹툰식 연출은 상하 스크롤 읽기로, 여러 컷 외에 한 컷씩 보여지는 경우가 다수이며",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 4,
+      "text": "스크롤로 보는 웹툰은 모든 장면이 영화의 틸트 기법처럼 연출된다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 웹툰",
+      "source_url": "https://ko.wikipedia.org/wiki/%EC%9B%B9%ED%88%B0",
+      "published": "2026-12-27",
+      "checked_at": "2027-01-01",
+      "quote": "웹툰의 성격상 자연적으로 모든 장면이 영화의 틸트 기법을 연출하게 된다는 것이다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C7",
+      "scene": 5,
+      "text": "웹툰은 스마트폰으로 읽도록 만들어졌고 한국 밖에서도 인기가 커졌다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Webtoon",
+      "source_url": "https://en.wikipedia.org/wiki/Webtoon",
+      "published": "2026-12-29",
+      "checked_at": "2027-01-01",
+      "quote": "usually meant to be read on smartphones. While webtoons were mostly unknown outside of South Korea during their inception, there has been a surge in popularity internationally",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C8",
+      "scene": 5,
+      "text": "네이버는 2004년 웹툰 서비스를 시작했다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Webtoon",
+      "source_url": "https://en.wikipedia.org/wiki/Webtoon",
+      "published": "2026-12-29",
+      "checked_at": "2027-01-01",
+      "quote": "Naver with the launch of Naver Webtoon in 2004",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-visual_style-20261223",
+    "variable": "visual_style",
+    "arm": "photo_heavy"
+  },
+  "updated_at": "2027-01-01T06:53:58Z",
+  "pack": {
+    "topic": {
+      "title": "웹툰",
+      "wiki_title": "웹툰",
+      "category": "대중문화",
+      "source": "seed",
+      "angle": "웹툰은 왜 세로로만 그리게 됐나",
+      "reach": 38.0,
+      "subs": 30.0,
+      "appeal": 0.68,
+      "score": 0.6773,
+      "components": {
+        "appeal": 0.68,
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.543,
+        "stimulus": 0.35,
+        "explore": 0.265
+      },
+      "explain": "매력 0.68 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.54(n=5) · 탐색 0.26 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.7173,
+        "components": {
+          "appeal": 0.68,
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 0.543,
+          "stimulus": 0.35,
+          "explore": 0.265
+        },
+        "explain": "매력 0.68 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.54(n=5) · 탐색 0.26 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 웹툰",
+        "url": "https://ko.wikipedia.org/wiki/%EC%9B%B9%ED%88%B0",
+        "published": "2026-12-27",
+        "fetched_at": "2027-01-01",
+        "text": "웹툰(한국어식 영어: webtoon)은 웹(web)과 카툰(cartoon, 만화)의 합성어로,  웹 만화 플랫폼을 통칭한다. 21세기 초반에 현재의 형식을 갖추기 시작하여 현재 대한민국에서 큰 규모의 독자층을 유지하고 있으며 스낵컬처 문화를 보여주는 대표 사례이다.  최초의 웹툰으로는 1985년에 연재된 에릭 밀리킨(Eric Millikin)의 'Witches and Stitches'라고 주장이 있다. 그러나 이것은 시기적으로 맞지 않는데 웹이 1989년 팀 버너스가 최초로 구축했기 때문이고 90년대 들어서야 모자이크 웹브라우저 등이 등장하면서 확산되었기 때문이다.\n용어\n웹툰 용어는 1999년 초 개국한 아마추어 만화작가들의 만화를 인터넷에서 서비스하는 인터넷만화방송사이트인 애니비에스(AniBS)（대표 한정선)에서 처음 만들어 사용했다. 웹툰 용어를 만든 청주교육대학교 한정혜 교수(애니비에스 기술고문)로 용어 생성 당시에 한국에서는 다른 나라와는 다르게 애니메이션 만화나 만화책을 구분하지 않고 뭉뚱그려 cartoon이라고 불렀다. 웹툰으로 작명한 이유는 comic보다 cartoon이 웹이랑 잘 맞았으며, 웹으로 만화서비스를 하는데 짧은 만평부터 만화까지 널리 포괄할 수 있었기 때문이라고 전한다. 이 서비스로 2000년 7월 24일 제７회 멀티미디어 기술대상에서 정보통신부 장관상을 수상했다.[2] 이후 닷컴 버블과 함께 2000년대에 웹툰이라는 용어 자체는 대중화되었으며(당시 KBS 뉴스를 보면 화면 뒤에 AniBS를 소개하고 있다), 2000년에 웹툰 용어를 만들어낸 애니비에스(AniBS) 당시 기술고문이였던 한정혜교수가 가지고 있다가 [웹툰]상표권 유지를 하지 않았기에 누구나 쓸수 있다.[3]\n2000년 8월 8일 천리안에서 온라인으로 만화를 제공하는 서비스를 제공하기 시작하면서 ‘웹(Web)’과 ‘카툰(Cartoon)’을 합하여 ‘천리안 웹툰’으로 명명한 것이 웹툰이라는 말의 시초라는 주장이 있다.\n다만 만화전문 인터넷방송 애니비에스가 1999년에 이미 웹툰 서비스를 하고 있었다.\n대부분의 국가에서 webtoon의 상표권 등록을 거절하고 있는데, 일반화된 명사로 여겨지기 때문이다. 다만 네이버는 문자 webtoon과 지그재그 형태로 내려오는 사각형 도안을 합쳐서 상표권을 등록했다.\n웹툰의 역사\n세대별 발전\n온라인 만화의 발전 단계를 한창완, 이승진 저 ‘디지털 플랫폼에 따른 맞춤만화 모델링 연구’를 참고하여 세대별로 분류하면 아래와 같으며, 이중 오늘날 우리에게 익숙한 웹툰은 2세대에 해당한다고 볼 수 있다.\n0세대\n고유한 인터넷상의 인터페이스 모델링으로, 원작과 동일한 모습의 단순 스캔형식이다. 가로의 구독포맷을 지니며, 인쇄만화의 펼치면 방식을 재현한다. 또한 포털사이트 자체뷰어로 서비스한다. 0세대의 기능은 자동넘김과, 초당 넘김의 두 가지 단순 기능만을 지녔다. 이때당시 세계최초의 웹툰은 에릭 밀리킨(Eric Millikin)의 'Witches and Stitches' 다.\n1세대\n기존의 0세대 만화에 플래시 효과를 삽입하였다. 애니메이션 효과가 삽입되어 0세대의 단순, 반복적인 클릭행위에 이벤트를 부여하여 긴장감을 고조시켰다. 또 다른 변형 발전된 모습으로, 칸 구분 효과를 보이며, 한 칸 한 칸 씩 나열된 만화형식을 보인 1.15세대 디지털 만화를 얘기할 수 있다. 이는 한 칸식 칸 위주로 나열시키며, 단순한 플래시 기능과, 자체 편집기능인 Zoom-in, Zoom-out을 통해 칸의 긴장감과 시간적 흐름을 보이기 시작한다.\n2세대\n온라인 플랫폼에 맞도록 처음 기획부터 디지털화한다. 즉 우리가 알고 있는 웹툰의 방식이다. 스크롤 방식의 전제하에 새로운 포맷으로 기획하는 만화의 형식이다. 스크롤 방식의 만화는 시간의 흐름을 이용할 수 있기 때문에 영화적 표현이 가능하며, 페이드 인,아웃과 같은 효과를 극적으로 사용할 수 있다는 장점이 있다. 이러한 스크롤 방식의 읽기가 가능해진 것은 픽셀 업데이트, 바로 리프레시 타임의 시술 발전에 기반한다. 1990년대까지만 하더라도 초창기 LCD는 리프레시 타임이 너무 느려 동영상을 보기 어려울 정도였다. 리프레시 타임은 실시간 업데이트되는 시간으로, 화면이 최소한 1초에 15-30회 이상 리프레시되어야 한다. 그래야만 인간의 영상 인식이 불연속적인 장면을 연속적인 것으로 자연스럽게 인식할 수 있다. 이 기술은 잔상효과를 극대화시켜 마치 연속된 장면을 보는 것처럼 느끼게 하는 것인데 두루마리 형식의 읽기에서 이 기술력은 작가의 의도를 잘 표현하여 독자의 감정을 이끌어 낼 수 있는 기반을 마련해준다. 스크롤링에 따라 실간 그림이 리프레시되어야 작가의 의도대로 웹 만화 속에 감정이 묻어날 수 있기 때문이다. 2000년대 들어서서 리프레시 타임은 빨라졌고, 이를 기반으로 비로소 장편 웹 만화가 창작될 수 있었던 것이다. 또한 2000년대에 들어서면서 긴 호흡을 가지고 연재하는 장편 서사의 웹 만화가 출현할 수 있게 된것이다. 초창기에는 단지 세로 포맷의 1-4칸의 스크롤 만화였지만, 2004년 강풀은 미디어 다음에 <순정만화>를 발표해 세로 스크롤 만화에 새로운 혁신을 불러 일으켰다. 6페이지를 기본으로 많을 경우 20페이지에 가까운 분량의 스크롤 되었다.\n3세대\n책의 이동성을 고려한 E-book(전자책), 모바일 네트워킹을 지니는 스마트폰과 태블릿 PC의 등장으로 인터넷 환경은 무선 모바일로 전향중인 추세이다. E 잉크를 사용하는 E-book은 흑백으로서 배터리의 시간이 길다는 장점과 장시간 사용해도 눈의 피로감이 적다는 장점이 있으며, LED, LCD를 사용하는 태블릿 PC, 스마트폰은 무선 모바일 인터넷이 가능하며 언제 어디서나 온라인 만화를 볼 수 있다는 장점을 지닌다.\n전망\n앞으로는 움직임과 소리, 특수효과까지 결합된 새로운 형식의 파괴력 있는 웹툰이 등장할 것으로 전망한다. 우리 인터넷 환경과 네티즌이 함께 만든 새로운 문화유전자 웹툰의 경쟁력 있는 진화는 아직 끝나지 않은 셈이다.\n활용범위의 발전\n만화의 가치사슬\n만화의 가치사슬은 크게 출판 시장인 1차시장, 콘텐츠 서비스 및 상품시장인 2차,3차 시장으로 분류된다. 웹툰의 등장은 이러한 만화의 가치사슬, 특히 1차 시장에 변화를 가져왔다.\n1차 시장: 출판시장은 만화콘텐츠가 제작되어 가장 먼저 유통되는 시장이며 대부분의 경우 이 시장에서 형성된 만화 콘텐츠의 지명도나 인기를 기반으로 타 장르의 문화콘텐츠로 재활용된다. 그러나 웹툰(webtoon)의 등장으로 디지털만화나 모바일 만화가 기존의 만화 1차 유통시장인 출판만화와 동시에 제공되는 사례가 증가하고 있으며 오히려 최근에는 만화 콘텐츠의 새로운 1차 유통 시장으로도 주목을 받고 있다.\n2차, 3차 시장: 만화콘텐츠의 또 다른 유통 방식으로는 극장용, TV 애니메이션, 광고 등 영상물에 활용되는 사례가 있다. 영상물로 제작된 만화는 TV, 극장 등의 매체를 통해 해당 콘텐츠에 대한 인지도를 확대하고 이러한 매스미디어의 힘을 빌어 만화 등장인물의 캐릭터 이미지를 상품에 적용하여 소비자의 제품에 대한 구매 의욕을 높이는 역할을 한다. 이러한 과정을 통해 만화콘텐츠는 더 큰 부가가치를 창출하는 캐릭터상품화(머천다이징) 시장으로 만화콘텐츠 활용 범위를 넓혀나갈 수 있는 입지를 구축하게 된다.캐릭터 상품화(머천다이징)시장은 만화 주인공들의 이미지를 완구, 게임, 의류, 식품, 가구, 침구, 문구와 같은 다양한 상품에 적용하고 이들 캐릭터의 인지도와 인기를 기반으로 “상품 판매량 확대”라는 시너지 효과를 창출하는 것을 목적으로 한다. 인기 캐릭터 상품의 경우, 전통적인 만화 시장인 출판만화 시장이나 뉴미디어 만화 시장, 영상물 시장의 매출을 능가하는 막대한 경제적 효과를 얻을 수 있다.\n위와 같은 2차 3차 시장으로의 진출은 만화콘텐츠의 One Source Multi Use적 성격을 보여주며, 웹툰 또한 전통적인 만화 못지 않게 영화, 게임, 애니메이션, 연극, 뮤지컬 등의 다양한 장르에 원작으로 쓰이고 있다.\nOSMU\n최신 트렌드의 발빠른 반영, 마니아들의 양산, 로맨스, 공포, 스릴러, 코믹 등 다양한 장르의 자유로운 수용 및 변주라는 특징으로 인해 웹툰은 드라마, 영화 등 다양한 매체의 러브콜을 받고 있으며, 아래의 표는 웹툰이 원작인 문화산업들이다.\n매체별 발전\n웹\n극초창기의 웹툰으로는 1999년에 딴지일보에서 연재된 웹툰인 존나깨군이 있다. 존나깨군은 연재형태가 매우 특이한데 김어준이 이우일에게 접근하여 \"급여는 주지 않는 대신 아무렇게나 마구 연재해라\"라는, 기괴하고도 파격적인 조건을 제시했는데 이우일이 이에 응했다.\n초기의 웹툰은 일상적인 소재로 짧은 내용의 비연속적 서사구조를 가지고 개인 사이트를 중심으로 발생되었다. 그러나 2004년 강풀의 <순정만화>가 포털사이트 ‘다음’에 연재되며, 초기의 웹툰은 소규모 공유 공간에서 공간의 확장이 이루어졌다. 이후 아래와 같은 여러 포털 사이트에서 각각의 자체적 웹툰이 등장하였고 텍스트의 양은 증가하였다.\n스마트폰, 태블릿 PC\n스마트폰과 태블릿 PC의 등장은 무선인터넷의 확산 및 자율성, 애플리케이션 사용으로 인한 인터넷 접속의 간소화, 소셜 네트워크 이용으로 인한 정보교환의 용이성 등의 결과를 보여주고 있다. 태블릿의 등장으로 화면의 사이즈가 대형화되고 해상도가 개선되는 등 서비스 환경이 개선되어 웹스토어 기반의 모바일 만화 서비스 시장의 가능성은 더욱 커지고 있으며, 이들 기기의 ‘이동성’은 웹툰 구독의 장소, 시간의 자율성을 확보하게 해 주었다. 예를 들어, ‘이동성’은 직장인의 출퇴근 시간, 학생들의 쉬는 시간 등의 웹툰 구독을 가능하게 할 뿐 아니라 웹툰의 업데이트와 동시에 실시간 웹툰 구독을 가능하게 해 주었다. 한편, SNS를 이용하여 실시간으로 인기 있는 웹툰의 소식을 교류할 수 있으며, 작가는 실시간으로 반응 및 작품에 대한 평가도 얻을 수 있다.\n위와 같은 추세에 따라, 각종 인터넷 포털들은 모바일 용 웹툰 애플리케이션을 제공하고 있으며, 단순히 웹에서 모바일로 웹툰을 옮겨오는 것에서 더 나아가, 만화를 편집해서 보내는 문자메시지 서비스로 이용자가 만화 콘텐츠를 가공해 자신만의 작품으로 만들어 전송할 수 있는 ‘모툰’과 같은 신개념 만화메시지 서비스도 출시되고 있는 추세다.\n웹툰의 연출 방식\n컷 구성 – 종스크롤방식\n모니터의 면적이 한정되어 있고, 한 화면에 다 들어오지 않는 것은 브라우저의 스크롤바를 아래로 내리면서 볼 수 있기 때문에 웹툰은 자연히 세로로 긴 형태를 띠게 되었다. 모양, 크기, 구성이 다양하게 존재하여 컷들의 조화를 중시하는 출판 만화와 달리 웹툰식 연출은 상하 스크롤 읽기로, 여러 컷 외에 한 컷씩 보여지는 경우가 다수이며, 이는 애니메이션 등의 영상연출 시 스토리보드의 프레임형태의 레이아웃에 가깝다. 그러나 이는 여러 컷을 한꺼번에 보는 출판만화보다 한 컷씩 보는 웹툰이 시각적으로 집중도를 높이는 효과를 가져온다고 할 수 있다.이러한 컷 구성은 작가의 개성이 잘 반영되는 분야이다.\n연속되는 반복 프레임\n출판만화 또한 반복 컷을 사용하는 연출이 존재하지만, 이는 한정된 공간의 종이 위에 연출을 하여야 하기 때문에 연속적이고 점진적인 반복 컷을 연출로 사용하기엔 한계가 있다. 이에 비해 웹툰의 경우는 웹의 확장을 통해 점진적이고 연속적인 연출이 훨씬 자유롭다. 이를 통해 웹툰은 직접적이고 역동적인 이미지를 산출하고 있다. 특히 우리가 주목해야 할 점은 계속 스크롤바를 내리면서 감상하게 되는 웹툰의 성격상 자연적으로 모든 장면이 영화의 틸트 기법을 연출하게 된다는 것이다. 영화에서 틸트란 카메라 헤드를 상하로 부채꼴로 그리며 촬영하는 기법으로서 예를 들어 천신만고 끝에 대기업에 입사된 사람을 보여준 후 카메라를 틸트업하여 대기업 사옥빌딩의 꼭대기까지 보여준다면 대기업의 위용과 그곳에 근무하게 된 사람의 자신감을 보여줄 수 있고, 반대로 빌딩 옥상의 살인자를 보여준 후 틸트다운하여 거리에 쓰러진 피살자를 보여주면 두 사람간의 관계를 나타낼 수 있다. 웹툰은, 성격상 연속적으로 스크롤바의 이동에 맞춰 그림이 컴퓨터 아래에서 위로 흘러가는 형식이라 우리의 눈은 특정 화면의 꼭대기에서 시작하여 점점 더 화면의 아래쪽으로 내려가며 감상하게 되는 형국이 된다. 즉, 어떤 화면도 화면 전체가 한번에 눈에 들어오지 않으며 언제나 화면 위쪽부분부터 조금씩 베일을 벗기듯이 아래쪽으로 영역을 넓혀가며 볼 수 있는, 그러다가 마지막에 이르러 그 장면의 전체가 보이는 형식이 된다. 그렇기에 우리는 항상 대부분의 컷을 영화의 틸트기법으로 그려진 화면 혹은 장면으로 보는 셈이 되는 것이다.\n양방향 소통 방식 – 피드백(댓글)\n박동숙과 전경란에 따르면, '디지털 서사'란 단순히 컴퓨터와 같은 디지털 미디어를 통해 전달 및 저장할 수 있도록 구성된 서사가 아니라 컴퓨터가 일종의 수행공간(space of performance)의 역할을 하는 서사를 말한다. 기존의 서사는 작가가 완성한 서사를 독자가 전달받는 방식으로 구현되었지만, 디지털 서사는 컴퓨터라는 공간에서 '독자'가 어떤 행위를 수행함으로써 서사의 구성에 참여하는 방식으로 구현된다는 뜻이다. 대부분의 포털사이트에서 제공하는 웹툰에는 댓글을 달 수 있는 공간이 있다.",
+        "lang": "ko",
+        "wiki_title": "웹툰",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Webtoon",
+        "url": "https://en.wikipedia.org/wiki/Webtoon",
+        "published": "2026-12-29",
+        "fetched_at": "2027-01-01",
+        "text": "Webtoons (Korean: 웹툰; RR: Weptun) are a type of episodic digital comics that originated in South Korea usually meant to be read on smartphones. While webtoons were mostly unknown outside of South Korea during their inception, there has been a surge in popularity internationally thanks to the easy online accessibility and variety of free digital comics. Today, Webtoons make roughly $5.91 billion globally. In the country, as digital comics have emerged as a popular medium, print publication of comics has decreased. The amount of material published in webtoon form has now reached an equal amount as that published offline.\nFormat\nWebtoons usually feature a few of common traits: each episode is published on one long, vertical strip (making use of an infinite canvas rather than multiple pages so that it is easier to read on a smartphone or computer); some feature music and animations that play during each chapter; and unlike the majority of East Asian comics, they are usually in color instead of black-and-white since they are published digitally on a website or app rather than physically in a magazine. In the case of South Korea, there are also different censorship laws for materials published online than in print which has led to more comics that are erotic and sexually explicit being produced and published as webtoons.\nRevenue model\nLike other online publications, there are a variety of payment models used for webtoons. Some offer a limited set of chapters for free and charge for the rest. Others allow only a certain number of chapters to be read per day without payment.\nCreators of webtoons can earn money from ads displayed on their series. Until 2019, amateur creators could earn money from the credit that was given by their fans. The money that the pro and amateur creators receive depends on the number of page views.\nHistory\nWhile there have been webcomics uploaded and hosted by individual creators since the mid-to-late 1990s, the advent of the webtoon model dates back to 2000, when Lycos Korea, the Korean version of the American search engine Lycos, launched the comic Bang section in their portal site. Yahoo! Korea followed suit with a similar service called Cartoon Sesang two years later. By the year of 2002, based on the Cultural Industry Promoting Law, the predecessor of the Korea Creative Content Agency was established and started to support the comic and related industries as a whole.\nThe Korean web portal Daum created a webtoon service known as Daum Webtoon in 2003 and was later followed by Naver with the launch of Naver Webtoon in 2004. These services regularly release webtoons that are available for free. According to David Welsh of Bloomberg, comics account for a quarter of all book sales in South Korea, while more than 3 million Korean users paid to access online comic and 10 million users read free webtoons.\nSouth Korea's first webtoon is Uninhabited Island (Korean: 무인도; Hanja: 無人島; RR: Muindo) by Han Hee-jak in 1996.\nAs of July 2014, Naver had published 520 webtoons while Daum had published 434. Since the early 2010s, services such as Tappytoon and Spottoon have begun to officially translate webtoons into English while some Korean publishers like Lezhin Comics, Toomics, and TopToon have begun to self translate their works. Examples of popular webtoons that have been translated into English are Lookism, Untouchable, Yumi's Cells, The Sound of Heart, Tales of the Unusual, The Gamer, The God of High School, Girls of the Wild's, Noblesse, and Tower of God. In recent years, these webtoons have been gaining popularity in Western markets, rivalling Japanese manga.\nIn the past, it was divided into two ratings: All (webtoon suitable for all ages) and 18 (No one under 18 is allowed to read this webtoon). From May 2019, the webtoon rating system was implemented. It is said that 10 platforms including Naver and Daum will participate. The ratings are expected to be △ All △ 12 years or older △ 15 years or older △ 19 years old (18 years old) or older.\nGeneration Zero\nThe earliest webtoons were scanned original comics uploaded onto the Internet, usually formatted on a one-page layout.\nFirst generation\nWith the development of technology, authors were able to utilize flash animation effects.\nSecond generation\nEnhanced preloading enabled later authors to adopt a vertical layout with scrolling. In contrast to comics with a dense panel composition, scrolling brings new panels into view. This makes webtoons suitable for gradual and continuous representation, allowing webtoon reading to become more fluid.\nWebtoons are designed and digitized from their initial planning stages specifically to fit online platforms. Operating under the premise of a vertical scrolling format, this distinct form of comic utilizes the scroll function to manipulate the perception of time, enabling cinematic expressions and the dramatic use of effects such as fade-ins and fade-outs.\nThis scroll-based reading method was made possible by advancements in pixel updating technology—specifically, screen refresh rates. Until the 1990s, early LCD monitors had refresh rates that were too slow to smoothly display videos. The refresh rate determines how quickly a screen updates in real time; a display must refresh at least 15 to 30 times per second for human visual perception to smoothly interpret a sequence of discontinuous images as a continuous motion. This technology maximizes the persistence of vision, creating the illusion of a continuous scene. In a scroll-format comic, this technological capability provides the foundation for effectively conveying the creator's intent and evoking emotional responses from readers. This is because real-time images must refresh seamlessly in sync with the user's scrolling for the intended emotional nuances to resonate within the digital canvas.\nWith the arrival of the 2000s, refresh rates significantly improved, finally paving the way for the creation of long-form web comics. This technological leap enabled the emergence of long-narrative webtoons with sustained story arcs. While the earliest web comics were limited to short vertical formats of one to four panels, cartoonist Kang Full revolutionized the vertical scrolling format in 2003 with the release of Soonjeong Manhwa (Love Story) on Media Daum. His work expanded the medium's scale, featuring long-form scrolls that spanned anywhere from a standard six pages to, at times, nearly twenty pages.\nThird generation\n",
+        "lang": "en",
+        "wiki_title": "Webtoon",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:19禁 Webtoon Writer Talk concert in Hyunseo Park 4.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/19%E7%A6%81_Webtoon_Writer_Talk_concert_in_Hyunseo_Park_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/19%E7%A6%81_Webtoon_Writer_Talk_concert_in_Hyunseo_Park_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:19%E7%A6%81_Webtoon_Writer_Talk_concert_in_Hyunseo_Park_4.jpg",
+        "width": 900,
+        "height": 675,
+        "license": "CC BY 2.0 kr",
+        "artist": "보통사람 (seokay85)",
+        "caption": "2015년 07월 27일 부산정보산업진흥원이 부산 콘텐츠코리아 랩(센텀)에서 개최한 '19금 웹툰, 그 은밀한 작업 토크콘서트'중인 모습",
+        "id": "P1"
+      },
+      {
+        "file": "File:19禁 Webtoon Writer Talk concert in Hyunseo Park 3.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/19%E7%A6%81_Webtoon_Writer_Talk_concert_in_Hyunseo_Park_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/19%E7%A6%81_Webtoon_Writer_Talk_concert_in_Hyunseo_Park_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:19%E7%A6%81_Webtoon_Writer_Talk_concert_in_Hyunseo_Park_3.jpg",
+        "width": 900,
+        "height": 1200,
+        "license": "CC BY 2.0 kr",
+        "artist": "보통사람 (seokay85)",
+        "caption": "2015년 07월 27일 부산정보산업진흥원이 부산 콘텐츠코리아 랩(센텀)에서 개최한 '19금 웹툰, 그 은밀한 작업 토크콘서트'에서 진행중인 박현서",
+        "id": "P2"
+      },
+      {
+        "file": "File:What's wrong with secretary Kim.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/What%27s_wrong_with_secretary_Kim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/What%27s_wrong_with_secretary_Kim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:What%27s_wrong_with_secretary_Kim.jpg",
+        "width": 900,
+        "height": 637,
+        "license": "CC0",
+        "artist": "Roma Miclat",
+        "caption": "Comparação entre o kdrama What's wrong with secretary Kim e a versão em webtoon",
+        "id": "P3"
+      },
+      {
+        "file": "File:2014-03-16 10.42.30 최광모.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/2014-03-16_10.42.30_%EC%B5%9C%EA%B4%91%EB%AA%A8.jpg/1920px-2014-03-16_10.42.30_%EC%B5%9C%EA%B4%91%EB%AA%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/2014-03-16_10.42.30_%EC%B5%9C%EA%B4%91%EB%AA%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:2014-03-16_10.42.30_%EC%B5%9C%EA%B4%91%EB%AA%A8.jpg",
+        "width": 2448,
+        "height": 3264,
+        "license": "CC0",
+        "artist": "최광모 (Choe Kwangmo)",
+        "caption": "Taken by Choe Kwangmo with iPhone",
+        "id": "P4"
+      },
+      {
+        "file": "File:Seohyun at Kakao Talk The Game in January 2016 01.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Seohyun_at_Kakao_Talk_The_Game_in_January_2016_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Seohyun_at_Kakao_Talk_The_Game_in_January_2016_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Seohyun_at_Kakao_Talk_The_Game_in_January_2016_01.jpg",
+        "width": 1321,
+        "height": 859,
+        "license": "CC BY 4.0",
+        "artist": "Seo Pretty",
+        "caption": "Seohyun at Kakao Talk The Game on January 19, 2016.",
+        "id": "P5"
+      },
+      {
+        "file": "File:Navercam.JPG",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Navercam.JPG/1920px-Navercam.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Navercam.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Navercam.JPG",
+        "width": 3648,
+        "height": 2736,
+        "license": "CC0",
+        "artist": "아라",
+        "caption": "NHN이 디자인하고 알파캠이 제조한 네이버캠",
+        "id": "P6"
+      },
+      {
+        "file": "File:서울 톨게이트 입갤 전에 NHN 본사 ^1 - panoramio.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/%EC%84%9C%EC%9A%B8_%ED%86%A8%EA%B2%8C%EC%9D%B4%ED%8A%B8_%EC%9E%85%EA%B0%A4_%EC%A0%84%EC%97%90_NHN_%EB%B3%B8%EC%82%AC_%5E1_-_panoramio.jpg/1920px-%EC%84%9C%EC%9A%B8_%ED%86%A8%EA%B2%8C%EC%9D%B4%ED%8A%B8_%EC%9E%85%EA%B0%A4_%EC%A0%84%EC%97%90_NHN_%EB%B3%B8%EC%82%AC_%5E1_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/%EC%84%9C%EC%9A%B8_%ED%86%A8%EA%B2%8C%EC%9D%B4%ED%8A%B8_%EC%9E%85%EA%B0%A4_%EC%A0%84%EC%97%90_NHN_%EB%B3%B8%EC%82%AC_%5E1_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:%EC%84%9C%EC%9A%B8_%ED%86%A8%EA%B2%8C%EC%9D%B4%ED%8A%B8_%EC%9E%85%EA%B0%A4_%EC%A0%84%EC%97%90_NHN_%EB%B3%B8%EC%82%AC_%5E1_-_panoramio.jpg",
+        "width": 2592,
+        "height": 1936,
+        "license": "CC BY 3.0",
+        "artist": "이명민 (Collapsar NM. L…",
+        "caption": "서울 톨게이트 입갤 전에 NHN 본사 #1",
+        "id": "P7"
+      },
+      {
+        "file": "File:서울 톨게이트 입갤 전에 NHN 본사 ^2 - panoramio.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/%EC%84%9C%EC%9A%B8_%ED%86%A8%EA%B2%8C%EC%9D%B4%ED%8A%B8_%EC%9E%85%EA%B0%A4_%EC%A0%84%EC%97%90_NHN_%EB%B3%B8%EC%82%AC_%5E2_-_panoramio.jpg/1920px-%EC%84%9C%EC%9A%B8_%ED%86%A8%EA%B2%8C%EC%9D%B4%ED%8A%B8_%EC%9E%85%EA%B0%A4_%EC%A0%84%EC%97%90_NHN_%EB%B3%B8%EC%82%AC_%5E2_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/%EC%84%9C%EC%9A%B8_%ED%86%A8%EA%B2%8C%EC%9D%B4%ED%8A%B8_%EC%9E%85%EA%B0%A4_%EC%A0%84%EC%97%90_NHN_%EB%B3%B8%EC%82%AC_%5E2_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:%EC%84%9C%EC%9A%B8_%ED%86%A8%EA%B2%8C%EC%9D%B4%ED%8A%B8_%EC%9E%85%EA%B0%A4_%EC%A0%84%EC%97%90_NHN_%EB%B3%B8%EC%82%AC_%5E2_-_panoramio.jpg",
+        "width": 2592,
+        "height": 1936,
+        "license": "CC BY 3.0",
+        "artist": "이명민 (Collapsar NM. L…",
+        "caption": "서울 톨게이트 입갤 전에 NHN 본사 #2",
+        "id": "P8"
+      },
+      {
+        "file": "File:Naver HQ.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Naver_HQ.jpg/1920px-Naver_HQ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Naver_HQ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Naver_HQ.jpg",
+        "width": 3024,
+        "height": 4032,
+        "license": "CC BY 2.0 kr",
+        "artist": "revi",
+        "caption": "The Green Factory; Naver Headquarter in Seongnam.",
+        "id": "P9"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2027-01-01T06:43:51Z"
+  }
+}
