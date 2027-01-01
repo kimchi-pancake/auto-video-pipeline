@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20270101-01-74b29",
   "channel": "도개",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2027-01-01T06:43:51Z",
   "topic": {
     "title": "웹툰",
@@ -90,6 +90,11 @@
       "status": "SCHEDULED",
       "at": "2027-01-01T07:07:34Z",
       "note": "예약공개 01-01 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2027-01-01T19:54:09Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -832,7 +837,7 @@
     "variable": "visual_style",
     "arm": "photo_heavy"
   },
-  "updated_at": "2027-01-01T07:07:34Z",
+  "updated_at": "2027-01-01T19:54:09Z",
   "pack": {
     "topic": {
       "title": "웹툰",
