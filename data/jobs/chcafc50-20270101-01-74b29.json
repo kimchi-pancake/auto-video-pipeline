@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20270101-01-74b29",
   "channel": "도개",
-  "status": "SCRIPT_READY",
+  "status": "SCHEDULED",
   "created_at": "2027-01-01T06:43:51Z",
   "topic": {
     "title": "웹툰",
@@ -60,6 +60,36 @@
       "status": "SCRIPT_READY",
       "at": "2027-01-01T06:53:58Z",
       "note": "대본·주장 검증 완료"
+    },
+    {
+      "status": "ASSETS_READY",
+      "at": "2027-01-01T07:05:24Z",
+      "note": "장면 자료 6개 확보"
+    },
+    {
+      "status": "RENDERING",
+      "at": "2027-01-01T07:05:24Z",
+      "note": "합성 시작"
+    },
+    {
+      "status": "QUALITY_CHECK",
+      "at": "2027-01-01T07:06:10Z",
+      "note": "합성 완료"
+    },
+    {
+      "status": "READY_TO_UPLOAD",
+      "at": "2027-01-01T07:06:14Z",
+      "note": "품질 검사 통과"
+    },
+    {
+      "status": "UPLOADING",
+      "at": "2027-01-01T07:06:54Z",
+      "note": "업로드 시작"
+    },
+    {
+      "status": "SCHEDULED",
+      "at": "2027-01-01T07:07:34Z",
+      "note": "예약공개 01-01 20:00"
     }
   ],
   "attempts": {},
@@ -609,20 +639,200 @@
       "note": "출처 본문에서 인용 확인"
     }
   ],
-  "assets": null,
-  "files": {},
-  "qc": null,
+  "assets": [
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:What's wrong with secretary Kim.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:What%27s_wrong_with_secretary_Kim.jpg",
+          "license": "CC0",
+          "artist": "Roma Miclat",
+          "caption": "Comparação entre o kdrama What's wrong with secretary Kim e a versão em webtoon"
+        }
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "compare"
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:What's wrong with secretary Kim.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:What%27s_wrong_with_secretary_Kim.jpg",
+          "license": "CC0",
+          "artist": "Roma Miclat",
+          "caption": "Comparação entre o kdrama What's wrong with secretary Kim e a versão em webtoon"
+        }
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Naver HQ.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Naver_HQ.jpg",
+          "license": "CC BY 2.0 kr",
+          "artist": "revi",
+          "caption": "The Green Factory; Naver Headquarter in Seongnam."
+        }
+      }
+    }
+  ],
+  "files": {
+    "video": "/tmp/v2_work/chcafc50-20270101-01-74b29/out/video.mp4",
+    "thumbnail": "/tmp/v2_work/chcafc50-20270101-01-74b29/out/thumbnail_shorts.jpg",
+    "ass": "/tmp/v2_work/chcafc50-20270101-01-74b29/out/subtitles.ass",
+    "bgm": "lovely.mp3",
+    "voice": "supertonic-3:M1",
+    "cues": [
+      [
+        0.0,
+        3.039
+      ],
+      [
+        3.039,
+        4.96
+      ],
+      [
+        4.96,
+        7.722
+      ],
+      [
+        7.722,
+        9.924
+      ],
+      [
+        9.924,
+        14.117
+      ],
+      [
+        14.117,
+        18.204
+      ],
+      [
+        18.204,
+        24.699
+      ],
+      [
+        24.699,
+        26.605
+      ],
+      [
+        26.605,
+        31.989
+      ],
+      [
+        31.989,
+        35.426
+      ],
+      [
+        35.426,
+        39.719
+      ]
+    ]
+  },
+  "qc": {
+    "passed": true,
+    "failed": [],
+    "checks": [
+      {
+        "name": "claims_verified",
+        "ok": true,
+        "detail": "8개 중 미검증 0개"
+      },
+      {
+        "name": "photo_licenses",
+        "ok": true,
+        "detail": "사진 3장, 라이선스 기록 누락 0장"
+      },
+      {
+        "name": "not_duplicate",
+        "ok": true,
+        "detail": "최근 제목과 최대 유사도 0.05"
+      },
+      {
+        "name": "visual_fallbacks",
+        "ok": true,
+        "detail": "대체된 장면 0개"
+      },
+      {
+        "name": "playable",
+        "ok": true,
+        "detail": "40.2s"
+      },
+      {
+        "name": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "name": "duration",
+        "ok": true,
+        "detail": "40.2s (허용 8~75초)"
+      },
+      {
+        "name": "audio_stream",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "first_frame",
+        "ok": true,
+        "detail": "밝기 152/편차 82; 밝기 152/편차 82"
+      },
+      {
+        "name": "last_frame",
+        "ok": true,
+        "detail": "밝기 109/편차 62"
+      },
+      {
+        "name": "no_long_silence",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "audible",
+        "ok": true,
+        "detail": "평균 -19.5dB"
+      },
+      {
+        "name": "subtitle_sync",
+        "ok": true,
+        "detail": "자막 25개, 마지막 39.8s / 영상 40.2s"
+      }
+    ]
+  },
   "youtube": {
-    "video_id": null,
-    "scheduled_at": null,
-    "privacy": null
+    "video_id": "yZR1RUvMJZY",
+    "scheduled_at": "2027-01-01T20:00:00+09:00",
+    "privacy": "private"
   },
   "experiment": {
     "id": "도개-visual_style-20261223",
     "variable": "visual_style",
     "arm": "photo_heavy"
   },
-  "updated_at": "2027-01-01T06:53:58Z",
+  "updated_at": "2027-01-01T07:07:34Z",
   "pack": {
     "topic": {
       "title": "웹툰",
@@ -796,5 +1006,27 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2027-01-01T06:43:51Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Why Webtoons Scroll Vertically: The Secret Behind It",
+      "summary": "Comics lengthened for monitors fit smartphones perfectly. Naver launched Webtoon in 2004; now read worldwide.",
+      "sentences": [
+        "Why do webtoons scroll down instead of flipping sideways?",
+        "Monitor space is limited.",
+        "Art that doesn't fit requires scrolling down to see.",
+        "That's why webtoons became vertically long.",
+        "But 1990s LCDs were too slow even for video.",
+        "Screens needed to refresh 15 to 30 times per second for smooth motion.",
+        "Once screens got faster, Kang Full linked 6 panels vertically, sometimes nearly 20, in 2004.",
+        "Panels reveal sequentially, one by one.",
+        "Flowing top to bottom resembles a camera tilt in film.",
+        "Comics lengthened for monitors fit smartphones perfectly.",
+        "Naver launched Webtoon in 2004, now read worldwide."
+      ]
+    }
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20270101-01-6ac11",
   "channel": "웃짬",
-  "status": "SCRIPT_READY",
+  "status": "SCHEDULED",
   "created_at": "2027-01-01T06:56:09Z",
   "topic": {
     "title": "일대일로",
@@ -60,6 +60,36 @@
       "status": "SCRIPT_READY",
       "at": "2027-01-01T07:03:14Z",
       "note": "대본·주장 검증 완료"
+    },
+    {
+      "status": "ASSETS_READY",
+      "at": "2027-01-01T07:04:20Z",
+      "note": "장면 자료 6개 확보"
+    },
+    {
+      "status": "RENDERING",
+      "at": "2027-01-01T07:04:20Z",
+      "note": "합성 시작"
+    },
+    {
+      "status": "QUALITY_CHECK",
+      "at": "2027-01-01T07:05:14Z",
+      "note": "합성 완료"
+    },
+    {
+      "status": "READY_TO_UPLOAD",
+      "at": "2027-01-01T07:05:18Z",
+      "note": "품질 검사 통과"
+    },
+    {
+      "status": "UPLOADING",
+      "at": "2027-01-01T07:06:14Z",
+      "note": "업로드 시작"
+    },
+    {
+      "status": "SCHEDULED",
+      "at": "2027-01-01T07:06:54Z",
+      "note": "예약공개 01-01 20:00"
     }
   ],
   "attempts": {},
@@ -670,20 +700,212 @@
       "note": "출처 본문에서 인용 확인"
     }
   ],
-  "assets": null,
-  "files": {},
-  "qc": null,
+  "assets": [
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Our Brothers from China are doing everything they can.presently,they are fixing the road going to sinoe county photo taking by J.Roland Sobah - panoramio.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Our_Brothers_from_China_are_doing_everything_they_can.presently,they_are_fixing_the_road_going_to_sinoe_county_photo_taking_by_J.Roland_Sobah_-_panoramio.jpg",
+          "license": "CC BY 3.0",
+          "artist": "Mr.R.Sobah",
+          "caption": "Our Brothers from China are doing everything they can.presently,they are fixing the road going to sinoe county photo taking by J.Roland Sobah"
+        }
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:One Belt, One Road, South Lake Park, Panzhou, Guizhou, China, 1 November 2019.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:One_Belt,_One_Road,_South_Lake_Park,_Panzhou,_Guizhou,_China,_1_November_2019.jpg",
+          "license": "CC BY 3.0",
+          "artist": "Huangdan2060",
+          "caption": "One Belt, One Road Slogan in South Lake Park, Panzhou, Guizhou, China, on 1 November 2019."
+        }
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "text"
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:China Belt Road Initiative Landkarte Projekte 2018.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:China_Belt_Road_Initiative_Landkarte_Projekte_2018.jpg",
+          "license": "CC BY 4.0",
+          "artist": "Lena Appenzeller, Sabine Hecher, Janine Sack",
+          "caption": "A map of the most important projects of China's Belt and Road Initiative in Asia, Africa, and Europe as of 2018. Green: railway line (solid: existing; dotted: p"
+        }
+      }
+    }
+  ],
+  "files": {
+    "video": "/tmp/v2_work/ch9ede5c-20270101-01-6ac11/out/video.mp4",
+    "thumbnail": "/tmp/v2_work/ch9ede5c-20270101-01-6ac11/out/thumbnail_shorts.jpg",
+    "ass": "/tmp/v2_work/ch9ede5c-20270101-01-6ac11/out/subtitles.ass",
+    "bgm": "simple.mp3",
+    "voice": "supertonic-3:M1",
+    "cues": [
+      [
+        0.0,
+        2.866
+      ],
+      [
+        2.866,
+        4.738
+      ],
+      [
+        4.738,
+        9.453
+      ],
+      [
+        9.453,
+        12.052
+      ],
+      [
+        12.052,
+        13.636
+      ],
+      [
+        13.636,
+        19.332
+      ],
+      [
+        19.332,
+        20.644
+      ],
+      [
+        20.644,
+        24.029
+      ],
+      [
+        24.029,
+        26.023
+      ],
+      [
+        26.023,
+        28.324
+      ],
+      [
+        28.324,
+        30.764
+      ],
+      [
+        30.764,
+        33.581
+      ],
+      [
+        33.581,
+        36.545
+      ],
+      [
+        36.545,
+        39.636
+      ]
+    ]
+  },
+  "qc": {
+    "passed": true,
+    "failed": [],
+    "checks": [
+      {
+        "name": "claims_verified",
+        "ok": true,
+        "detail": "10개 중 미검증 0개"
+      },
+      {
+        "name": "photo_licenses",
+        "ok": true,
+        "detail": "사진 3장, 라이선스 기록 누락 0장"
+      },
+      {
+        "name": "not_duplicate",
+        "ok": true,
+        "detail": "최근 제목과 최대 유사도 0.04"
+      },
+      {
+        "name": "visual_fallbacks",
+        "ok": true,
+        "detail": "대체된 장면 0개"
+      },
+      {
+        "name": "playable",
+        "ok": true,
+        "detail": "40.2s"
+      },
+      {
+        "name": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "name": "duration",
+        "ok": true,
+        "detail": "40.2s (허용 8~75초)"
+      },
+      {
+        "name": "audio_stream",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "first_frame",
+        "ok": true,
+        "detail": "밝기 27/편차 17; 밝기 33/편차 31"
+      },
+      {
+        "name": "last_frame",
+        "ok": true,
+        "detail": "밝기 201/편차 26"
+      },
+      {
+        "name": "no_long_silence",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "audible",
+        "ok": true,
+        "detail": "평균 -19.1dB"
+      },
+      {
+        "name": "subtitle_sync",
+        "ok": true,
+        "detail": "자막 28개, 마지막 39.8s / 영상 40.2s"
+      }
+    ]
+  },
   "youtube": {
-    "video_id": null,
-    "scheduled_at": null,
-    "privacy": null
+    "video_id": "Stvk_rM9cjI",
+    "scheduled_at": "2027-01-01T20:00:00+09:00",
+    "privacy": "private"
   },
   "experiment": {
     "id": "웃짬-visual_style-20261221",
     "variable": "visual_style",
     "arm": "photo_heavy"
   },
-  "updated_at": "2027-01-01T07:03:14Z",
+  "updated_at": "2027-01-01T07:06:54Z",
   "pack": {
     "topic": {
       "title": "일대일로",
@@ -821,5 +1043,30 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2027-01-01T06:56:08Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Sri Lanka Leased Port to China for 99 Years Over Debt",
+      "summary": "Critics say China targets Indian Ocean ports. Whatever the view, one fact stands: Sri Lanka leased its port for 99 years to settle debt.",
+      "sentences": [
+        "Sri Lanka leased its port for 99 years after failing to repay loans.",
+        "This is Sri Lanka's Hambantota Port.",
+        "In 2010, Sri Lanka borrowed Chinese capital to build this port in the south.",
+        "The port was built, but repaying the debt became the problem.",
+        "This project is part of the Belt and Road Initiative.",
+        "China lends money, Chinese firms and workers build it, then China collects the debt.",
+        "What if they can't pay?",
+        "Critics say Sri Lanka had to hand over port rights to China.",
+        "The term 'debt-trap diplomacy' is also used.",
+        "However, researchers say the debate is ongoing.",
+        "Laos and Pakistan also saw their debts swell.",
+        "Critics also claim China is targeting Indian Ocean ports.",
+        "Whichever interpretation is correct, one fact is confirmed.",
+        "Sri Lanka leased the port for 99 years in lieu of debt repayment."
+      ]
+    }
   }
 }
