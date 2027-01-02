@@ -1,7 +1,7 @@
 {
   "id": "ch9ede5c-20270102-01-d7d2d",
   "channel": "웃짬",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2027-01-02T06:12:47Z",
   "topic": {
     "title": "브렉시트",
@@ -90,6 +90,11 @@
       "status": "SCHEDULED",
       "at": "2027-01-02T06:24:42Z",
       "note": "예약공개 01-02 20:00"
+    },
+    {
+      "status": "PUBLISHED",
+      "at": "2027-01-02T18:26:31Z",
+      "note": "공개 확인"
     }
   ],
   "attempts": {},
@@ -861,7 +866,7 @@
     "variable": "visual_style",
     "arm": "graphic_heavy"
   },
-  "updated_at": "2027-01-02T06:24:42Z",
+  "updated_at": "2027-01-02T18:26:31Z",
   "pack": {
     "topic": {
       "title": "브렉시트",
