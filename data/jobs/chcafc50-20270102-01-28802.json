@@ -1,7 +1,7 @@
 {
   "id": "chcafc50-20270102-01-28802",
   "channel": "도개",
-  "status": "SCRIPT_READY",
+  "status": "SCHEDULED",
   "created_at": "2027-01-02T06:00:38Z",
   "topic": {
     "title": "한지",
@@ -60,6 +60,36 @@
       "status": "SCRIPT_READY",
       "at": "2027-01-02T06:10:32Z",
       "note": "대본·주장 검증 완료"
+    },
+    {
+      "status": "ASSETS_READY",
+      "at": "2027-01-02T06:22:54Z",
+      "note": "장면 자료 6개 확보"
+    },
+    {
+      "status": "RENDERING",
+      "at": "2027-01-02T06:22:54Z",
+      "note": "합성 시작"
+    },
+    {
+      "status": "QUALITY_CHECK",
+      "at": "2027-01-02T06:23:51Z",
+      "note": "합성 완료"
+    },
+    {
+      "status": "READY_TO_UPLOAD",
+      "at": "2027-01-02T06:23:57Z",
+      "note": "품질 검사 통과"
+    },
+    {
+      "status": "UPLOADING",
+      "at": "2027-01-02T06:24:42Z",
+      "note": "업로드 시작"
+    },
+    {
+      "status": "SCHEDULED",
+      "at": "2027-01-02T06:25:22Z",
+      "note": "예약공개 01-02 20:00"
     }
   ],
   "attempts": {},
@@ -674,20 +704,205 @@
       "note": "출처 본문에서 인용 확인"
     }
   ],
-  "assets": null,
-  "files": {},
-  "qc": null,
+  "assets": [
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Seoul-Insadong-Papers.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Seoul-Insadong-Papers.jpg",
+          "license": "CC BY 2.0",
+          "artist": "jared",
+          "caption": "Hand pressed papers in Insadong, Seoul, Korea"
+        }
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "steps"
+      }
+    },
+    {
+      "kind": "anim",
+      "meta": {
+        "type": "stat"
+      }
+    },
+    {
+      "kind": "image",
+      "meta": {
+        "type": "photo",
+        "photo": {
+          "file": "File:Seoul-Korean-Hangul-Insadong-Papers.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Seoul-Korean-Hangul-Insadong-Papers.jpg",
+          "license": "CC BY 2.0",
+          "artist": "jared",
+          "caption": "Hangul on korean papers in Insadong, Seoul, Korea"
+        }
+      }
+    }
+  ],
+  "files": {
+    "video": "/tmp/v2_work/chcafc50-20270102-01-28802/out/video.mp4",
+    "thumbnail": "/tmp/v2_work/chcafc50-20270102-01-28802/out/thumbnail_shorts.jpg",
+    "ass": "/tmp/v2_work/chcafc50-20270102-01-28802/out/subtitles.ass",
+    "bgm": "lovely.mp3",
+    "voice": "supertonic-3:M1",
+    "cues": [
+      [
+        0.0,
+        3.912
+      ],
+      [
+        3.912,
+        5.969
+      ],
+      [
+        5.969,
+        7.644
+      ],
+      [
+        7.644,
+        11.661
+      ],
+      [
+        11.661,
+        14.162
+      ],
+      [
+        14.162,
+        16.673
+      ],
+      [
+        16.673,
+        20.519
+      ],
+      [
+        20.519,
+        21.972
+      ],
+      [
+        21.972,
+        24.204
+      ],
+      [
+        24.204,
+        26.68
+      ],
+      [
+        26.68,
+        31.149
+      ],
+      [
+        31.149,
+        35.703
+      ],
+      [
+        35.703,
+        38.123
+      ],
+      [
+        38.123,
+        40.583
+      ]
+    ]
+  },
+  "qc": {
+    "passed": true,
+    "failed": [],
+    "checks": [
+      {
+        "name": "claims_verified",
+        "ok": true,
+        "detail": "10개 중 미검증 0개"
+      },
+      {
+        "name": "photo_licenses",
+        "ok": true,
+        "detail": "사진 2장, 라이선스 기록 누락 0장"
+      },
+      {
+        "name": "not_duplicate",
+        "ok": true,
+        "detail": "최근 제목과 최대 유사도 0.05"
+      },
+      {
+        "name": "visual_fallbacks",
+        "ok": true,
+        "detail": "대체된 장면 0개"
+      },
+      {
+        "name": "playable",
+        "ok": true,
+        "detail": "41.1s"
+      },
+      {
+        "name": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "name": "duration",
+        "ok": true,
+        "detail": "41.1s (허용 8~75초)"
+      },
+      {
+        "name": "audio_stream",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "first_frame",
+        "ok": true,
+        "detail": "밝기 34/편차 17; 밝기 40/편차 32"
+      },
+      {
+        "name": "last_frame",
+        "ok": true,
+        "detail": "밝기 170/편차 39"
+      },
+      {
+        "name": "no_long_silence",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "audible",
+        "ok": true,
+        "detail": "평균 -19.6dB"
+      },
+      {
+        "name": "subtitle_sync",
+        "ok": true,
+        "detail": "자막 30개, 마지막 40.7s / 영상 41.1s"
+      }
+    ]
+  },
   "youtube": {
-    "video_id": null,
-    "scheduled_at": null,
-    "privacy": null
+    "video_id": "i_e6uDrBw_A",
+    "scheduled_at": "2027-01-02T20:00:00+09:00",
+    "privacy": "private"
   },
   "experiment": {
     "id": "도개-visual_style-20261223",
     "variable": "visual_style",
     "arm": "graphic_heavy"
   },
-  "updated_at": "2027-01-02T06:10:32Z",
+  "updated_at": "2027-01-02T06:25:22Z",
   "pack": {
     "topic": {
       "title": "한지",
@@ -897,5 +1112,30 @@
     "evidence": 1.0,
     "ok": true,
     "built_at": "2027-01-02T06:00:37Z"
+  },
+  "i18n": {
+    "done": {
+      "localized": true
+    },
+    "en": {
+      "title": "Why Hanji Waits for the 100th Human Touch",
+      "summary": "The final 100th step belongs to a person. That's why it's called Baekji, the hundred-times paper.",
+      "sentences": [
+        "Hanji undergoes 99 processes, then a person adds the 100th touch.",
+        "What task is repeated 99 times?",
+        "The material is dak tree bark.",
+        "After peeling and drying, soaking in running water for 10 hours turns it white.",
+        "Boiling in lye and pounding separates the fibers.",
+        "Then, sticky dak pulp root juice is mixed in.",
+        "It doesn't glue them; it keeps fibers afloat.",
+        "Now, the paper is formed on a screen.",
+        "Once dry, it's pounded with a mallet to smooth wrinkles.",
+        "This pounding reduces ink bleeding.",
+        "This paper printed the Mugujeonggwang Daedaranigyeong Sutra in 704.",
+        "Joseon official Shin Wi said paper lasts 1,000 years, silk 500.",
+        "So the final 100th step is for a human.",
+        "That's why Hanji is called Baekji, the hundred-times paper."
+      ]
+    }
   }
 }
