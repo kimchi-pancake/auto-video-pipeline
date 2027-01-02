@@ -1,0 +1,790 @@
+{
+  "id": "ch9ede5c-20270102-01-d7d2d",
+  "channel": "웃짬",
+  "status": "SCRIPT_READY",
+  "created_at": "2027-01-02T06:12:47Z",
+  "topic": {
+    "title": "브렉시트",
+    "wiki_title": "브렉시트",
+    "category": "국제정세",
+    "source": "seed",
+    "angle": "브렉시트는 왜 경제보다 이민이 쟁점이었나?",
+    "reach": 37.0,
+    "subs": 38.0,
+    "appeal": 0.75,
+    "score": 0.6931,
+    "components": {
+      "appeal": 0.75,
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.427,
+      "stimulus": 0.35,
+      "explore": 0.288
+    },
+    "explain": "매력 0.75 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.43(n=3) · 탐색 0.29 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.7331,
+      "components": {
+        "appeal": 0.75,
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 0.427,
+        "stimulus": 0.35,
+        "explore": 0.288
+      },
+      "explain": "매력 0.75 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.43(n=3) · 탐색 0.29 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2027-01-02T06:12:47Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2027-01-02T06:12:47Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2027-01-02T06:14:33Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2027-01-02T06:20:29Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "surprising_fact",
+      "first_line": "1975년에도 같은 투표를 했고 67%가 잔류했습니다",
+      "screen_text": "브렉시트는\n두 번째 투표였다",
+      "title": "영국은 브렉시트를 왜 두 번 물었나",
+      "promise": "1975년과 2016년, 같은 질문에 영국이 다르게 답한 배경을 알게 됩니다.",
+      "evidence_quote": "약 67%가 잔류에 투표하면서 유럽 경제 공동체에 잔류하는 것으로 결론이 내려졌다.",
+      "eval": {
+        "score": 0.9889,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 1.0,
+          "no_greeting": 1.0,
+          "novel": 0.89,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "surprising_fact",
+        "first_line": "1975년에도 같은 투표를 했고 67%가 잔류했습니다",
+        "screen_text": "브렉시트는\n두 번째 투표였다",
+        "title": "영국은 브렉시트를 왜 두 번 물었나",
+        "promise": "1975년과 2016년, 같은 질문에 영국이 다르게 답한 배경을 알게 됩니다.",
+        "evidence_quote": "약 67%가 잔류에 투표하면서 유럽 경제 공동체에 잔류하는 것으로 결론이 내려졌다.",
+        "eval": {
+          "score": 0.9889,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 1.0,
+            "no_greeting": 1.0,
+            "novel": 0.89,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "스코틀랜드와 런던은 잔류를 원했지만 끌려나갔습니다",
+        "screen_text": "런던은 잔류\n잉글랜드는 탈퇴",
+        "title": "같은 나라인데 런던만 잔류를 택했습니다",
+        "promise": "브렉시트 투표에서 지역별로 누가 잔류를 원했고 누가 탈퇴를 원했는지 알게 됩니다.",
+        "evidence_quote": "스코틀랜드와 북아일랜드, 런던은 큰 표차로 유럽 연합 잔류를 지지했다.",
+        "eval": {
+          "score": 0.9104,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "hidden_tech",
+        "first_line": "유럽 공동체는 원래 경제만 다루는 기구였습니다",
+        "screen_text": "경제 공동체가\n유럽연합이 된 날",
+        "title": "유럽 공동체가 유럽연합으로 바뀐 순간",
+        "promise": "경제 공동체로 출발한 유럽이 정치 기구로 바뀐 시점과 조약을 알게 됩니다.",
+        "evidence_quote": "마스트리흐트 조약의 결과에 따라 1993년 11월 1일 EEC는 유럽연합(EU)이 되었다.",
+        "eval": {
+          "score": 0.9069,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "12.6%를 얻고도 의석은 딱 1석이었습니다",
+        "screen_text": "12.6% 득표\n의석은 1석",
+        "title": "브렉시트를 부른 당, 12.6% 얻고 1석",
+        "promise": "유럽연합 탈퇴를 밀어낸 영국 독립당의 득표율과 의석수를 알게 됩니다.",
+        "evidence_quote": "2015년 영국 총선에서 UKIP는 12.6% 득표율을 기록하였으며, 지역구에선 처음으로 의석을 하나 챙기게 되었다.",
+        "eval": {
+          "score": 0.9039,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.88,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "result_first",
+        "first_line": "탈퇴를 막으려던 총리가 탈퇴 투표로 물러났습니다",
+        "screen_text": "브렉시트 투표\n그리고 총리 사퇴",
+        "title": "잔류를 지지한 총리가 브렉시트로 사퇴했습니다",
+        "promise": "2016년 투표 결과가 영국 정권에 어떤 즉각적 변화를 만들었는지 알게 됩니다.",
+        "evidence_quote": "The result led to Cameron's sudden resignation, his replacement by May",
+        "eval": {
+          "score": 0.8519,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.92,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "유럽연합 탈퇴를 처음 공약한 건 노동당이었습니다",
+        "screen_text": "브렉시트는\n노동당 공약이었다",
+        "title": "탈퇴를 먼저 외친 쪽은 보수가 아니었습니다",
+        "promise": "유럽연합 탈퇴 주장이 어느 정당에서 시작돼 어떻게 옮겨갔는지 알게 됩니다.",
+        "evidence_quote": "1983년 영국 총선에서 야당이였던 노동당은 EEC 탈퇴를 공약으로 삼았다.",
+        "eval": {
+          "score": 0.8448,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.85,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "브렉시트는 두 번째 투표였다, 답이 바뀐 이유",
+    "structure": "비교형",
+    "target_seconds": 55,
+    "category": "국제정세",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "1975년에도 같은 투표를 했습니다. 67%가 잔류를 택했습니다. 그런데 2016년, 같은 질문이 다시 나옵니다.",
+        "visual": {
+          "type": "stat",
+          "big": "67%",
+          "small": "브렉시트는 두 번째 투표였습니다"
+        },
+        "claims": [
+          {
+            "text": "1975년 국민투표에서 약 67%가 잔류에 투표했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "약 67%가 잔류에 투표하면서 유럽 경제 공동체에 잔류하는 것으로 결론이 내려졌다."
+          },
+          {
+            "text": "2016년에 유럽연합 탈퇴 여부를 묻는 국민투표가 다시 열렸다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "2016년 영국 유럽 연합 회원국 국민투표를 통해 다시 한번 유럽 연합에서 탈퇴해야 하는지 여부를 묻는 투표가 있었다."
+          }
+        ]
+      },
+      {
+        "narration": "2016년엔 51.9 대 48.1. 탈퇴가 이겼습니다. 투표율은 72.2%였습니다.",
+        "visual": {
+          "type": "compare",
+          "title": "2016년 국민투표 득표율",
+          "a": {
+            "label": "탈퇴",
+            "value": 51.9
+          },
+          "b": {
+            "label": "잔류",
+            "value": 48.1
+          },
+          "unit": "%"
+        },
+        "claims": [
+          {
+            "text": "2016년 투표에서 탈퇴 51.9%, 잔류 48.1%, 투표율 72.2%로 탈퇴가 확정됐다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "72.2%의 투표율에 51.9%의 찬성(17,410,742표), 반대 48.1%(16,141,241표), 기권(26,033표)로 영국의 유럽 연합 탈퇴가 확정되었고"
+          }
+        ]
+      },
+      {
+        "narration": "그런데 1975년 질문은 공동 시장에 남을 것인가였습니다. 경제 모임이었죠.",
+        "visual": {
+          "type": "text",
+          "headline": "1975년 질문은 공동 시장",
+          "sub": "유럽 공동체에 남을 것인가"
+        },
+        "claims": [
+          {
+            "text": "1975년 투표의 질문은 유럽 공동체(공동 시장) 잔류 여부였다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "귀하는 영국이 유럽 공동체(공동 시장)에 남아야 한다고 생각하십니까?"
+          }
+        ]
+      },
+      {
+        "narration": "1993년, 마스트리흐트 조약으로 이 공동체가 유럽연합이 됩니다. 경제 모임이 정치 기구로 바뀝니다.",
+        "visual": {
+          "type": "steps",
+          "title": "질문의 대상이 바뀌었다",
+          "items": [
+            "1975년 공동 시장",
+            "1993년 유럽연합 출범",
+            "정치 기구로 확대"
+          ]
+        },
+        "claims": [
+          {
+            "text": "마스트리흐트 조약으로 1993년 11월 1일 유럽 공동체가 유럽연합이 됐다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "마스트리흐트 조약의 결과에 따라 1993년 11월 1일 EEC는 유럽연합(EU)이 되었다."
+          },
+          {
+            "text": "경제 공동체로 출발한 조직이 정치 기구로 발전했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "순수 경제 공동체로서 시작된 EEC는 곧 정치 기구로 발전했으며 이에 따라 이름이 바뀌게 된 것이다."
+          }
+        ]
+      },
+      {
+        "narration": "그사이 탈퇴를 내건 정당도 커졌습니다. 2014년 유럽의회 선거에서 영국독립당이 27.5%로 제1당이 됩니다.",
+        "visual": {
+          "type": "stat",
+          "big": "27.5%",
+          "small": "2014년 영국독립당 유럽의회 득표율"
+        },
+        "claims": [
+          {
+            "text": "2014년 유럽의회 선거에서 영국독립당이 27.5%로 영국 내 제1당이 됐다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "2014년 유럽 의회 선거에선 27.5% 득표로 영국내 제1당으로 성장했다."
+          },
+          {
+            "text": "영국독립당은 유럽회의주의 정당이다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "유럽회의주의적 정치 정당인 영국 독립당(UKIP)도 1990년대 초기에 결성되었다."
+          }
+        ]
+      },
+      {
+        "narration": "1975년에 찬성한 건 공동 시장이었고, 2016년에 반대한 건 정치 기구로 바뀐 연합이었습니다. 질문의 대상이 바뀌었다는 해석이 나옵니다.",
+        "visual": {
+          "type": "text",
+          "headline": "같은 질문이 아니었습니다",
+          "sub": "공동 시장에서 정치 기구로"
+        },
+        "claims": [
+          {
+            "text": "두 투표는 표면상 같은 질문이었지만 실제 대상이 경제 공동체에서 정치 기구로 바뀌었다는 해석",
+            "kind": "interpretation",
+            "source": "S1",
+            "quote": "순수 경제 공동체로서 시작된 EEC는 곧 정치 기구로 발전했으며"
+          }
+        ]
+      }
+    ],
+    "description": "1975년 67%가 잔류를 택했던 투표와 2016년 51.9%가 탈퇴를 택한 투표. 같은 질문처럼 보였지만 실제로 물었던 대상이 공동 시장에서 정치 기구로 바뀌어 있었다는 배경을 정리합니다.",
+    "hashtags": [
+      "브렉시트",
+      "영국",
+      "유럽연합",
+      "국제정세",
+      "경제사"
+    ],
+    "reviewed": true,
+    "draft_narration": [
+      "1975년 영국은 국민투표를 했습니다. 67%가 잔류를 택했습니다. 그런데 2016년, 같은 질문이 또 나옵니다.",
+      "2016년 결과는 51.9 대 48.1. 탈퇴가 이겼습니다. 잔류는 48%에 그쳤습니다.",
+      "왜죠? 1975년 질문은 공동 시장에 남을 것인가였습니다. 그런데 1993년 마스트리흐트 조약으로 유럽연합이 됩니다.",
+      "1975년엔 주요 정당과 언론이 모두 잔류를 지지했습니다. 내각 23명 중 반대는 7명뿐이었죠.",
+      "그런데 2014년, 영국독립당이 유럽의회 선거에서 27.5%로 제1당이 됩니다.",
+      "질문은 같아 보였지만 대상이 달랐습니다. 1975년엔 시장, 2016년엔 정치 기구가 된 연합. 같은 나라가 다르게 답한 건 질문 자체가 달라졌기 때문입니다."
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "1975년 국민투표에서 약 67%가 잔류에 투표했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 브렉시트",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A0%89%EC%8B%9C%ED%8A%B8",
+        "published": "2026-12-30",
+        "checked_at": "2027-01-02",
+        "quote": "약 67%가 잔류에 투표하면서 유럽 경제 공동체에 잔류하는 것으로 결론이 내려졌다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 0,
+        "text": "2016년에 유럽연합 탈퇴 여부를 묻는 국민투표가 다시 열렸다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 브렉시트",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A0%89%EC%8B%9C%ED%8A%B8",
+        "published": "2026-12-30",
+        "checked_at": "2027-01-02",
+        "quote": "2016년 영국 유럽 연합 회원국 국민투표를 통해 다시 한번 유럽 연합에서 탈퇴해야 하는지 여부를 묻는 투표가 있었다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 1,
+        "text": "2016년 투표에서 탈퇴 51.9%, 잔류 48.1%, 투표율 72.2%로 탈퇴가 확정됐다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 브렉시트",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A0%89%EC%8B%9C%ED%8A%B8",
+        "published": "2026-12-30",
+        "checked_at": "2027-01-02",
+        "quote": "72.2%의 투표율에 51.9%의 찬성(17,410,742표), 반대 48.1%(16,141,241표), 기권(26,033표)로 영국의 유럽 연합 탈퇴가 확정되었고",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 2,
+        "text": "1975년 투표의 질문은 유럽 공동체(공동 시장) 잔류 여부였다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 브렉시트",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A0%89%EC%8B%9C%ED%8A%B8",
+        "published": "2026-12-30",
+        "checked_at": "2027-01-02",
+        "quote": "귀하는 영국이 유럽 공동체(공동 시장)에 남아야 한다고 생각하십니까?",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 3,
+        "text": "마스트리흐트 조약으로 1993년 11월 1일 유럽 공동체가 유럽연합이 됐다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 브렉시트",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A0%89%EC%8B%9C%ED%8A%B8",
+        "published": "2026-12-30",
+        "checked_at": "2027-01-02",
+        "quote": "마스트리흐트 조약의 결과에 따라 1993년 11월 1일 EEC는 유럽연합(EU)이 되었다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 3,
+        "text": "경제 공동체로 출발한 조직이 정치 기구로 발전했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 브렉시트",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A0%89%EC%8B%9C%ED%8A%B8",
+        "published": "2026-12-30",
+        "checked_at": "2027-01-02",
+        "quote": "순수 경제 공동체로서 시작된 EEC는 곧 정치 기구로 발전했으며 이에 따라 이름이 바뀌게 된 것이다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C7",
+        "scene": 4,
+        "text": "2014년 유럽의회 선거에서 영국독립당이 27.5%로 영국 내 제1당이 됐다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 브렉시트",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A0%89%EC%8B%9C%ED%8A%B8",
+        "published": "2026-12-30",
+        "checked_at": "2027-01-02",
+        "quote": "2014년 유럽 의회 선거에선 27.5% 득표로 영국내 제1당으로 성장했다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C8",
+        "scene": 4,
+        "text": "영국독립당은 유럽회의주의 정당이다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 브렉시트",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A0%89%EC%8B%9C%ED%8A%B8",
+        "published": "2026-12-30",
+        "checked_at": "2027-01-02",
+        "quote": "유럽회의주의적 정치 정당인 영국 독립당(UKIP)도 1990년대 초기에 결성되었다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C9",
+        "scene": 5,
+        "text": "두 투표는 표면상 같은 질문이었지만 실제 대상이 경제 공동체에서 정치 기구로 바뀌었다는 해석",
+        "kind": "interpretation",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 브렉시트",
+        "source_url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A0%89%EC%8B%9C%ED%8A%B8",
+        "published": "2026-12-30",
+        "checked_at": "2027-01-02",
+        "quote": "순수 경제 공동체로서 시작된 EEC는 곧 정치 기구로 발전했으며",
+        "verified": true,
+        "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+      }
+    ],
+    "eval": {
+      "chars": 346,
+      "est_seconds": 41.2,
+      "scenes": 6,
+      "avg_new_tokens_per_scene": 12.5,
+      "max_scene_similarity": 0.18,
+      "visual_mix": {
+        "compare": 1,
+        "steps": 1,
+        "text": 2,
+        "stat": 2
+      },
+      "target_seconds_declared": 55,
+      "structure": "비교형"
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "1975년 국민투표에서 약 67%가 잔류에 투표했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 브렉시트",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A0%89%EC%8B%9C%ED%8A%B8",
+      "published": "2026-12-30",
+      "checked_at": "2027-01-02",
+      "quote": "약 67%가 잔류에 투표하면서 유럽 경제 공동체에 잔류하는 것으로 결론이 내려졌다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 0,
+      "text": "2016년에 유럽연합 탈퇴 여부를 묻는 국민투표가 다시 열렸다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 브렉시트",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A0%89%EC%8B%9C%ED%8A%B8",
+      "published": "2026-12-30",
+      "checked_at": "2027-01-02",
+      "quote": "2016년 영국 유럽 연합 회원국 국민투표를 통해 다시 한번 유럽 연합에서 탈퇴해야 하는지 여부를 묻는 투표가 있었다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 1,
+      "text": "2016년 투표에서 탈퇴 51.9%, 잔류 48.1%, 투표율 72.2%로 탈퇴가 확정됐다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 브렉시트",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A0%89%EC%8B%9C%ED%8A%B8",
+      "published": "2026-12-30",
+      "checked_at": "2027-01-02",
+      "quote": "72.2%의 투표율에 51.9%의 찬성(17,410,742표), 반대 48.1%(16,141,241표), 기권(26,033표)로 영국의 유럽 연합 탈퇴가 확정되었고",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 2,
+      "text": "1975년 투표의 질문은 유럽 공동체(공동 시장) 잔류 여부였다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 브렉시트",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A0%89%EC%8B%9C%ED%8A%B8",
+      "published": "2026-12-30",
+      "checked_at": "2027-01-02",
+      "quote": "귀하는 영국이 유럽 공동체(공동 시장)에 남아야 한다고 생각하십니까?",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 3,
+      "text": "마스트리흐트 조약으로 1993년 11월 1일 유럽 공동체가 유럽연합이 됐다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 브렉시트",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A0%89%EC%8B%9C%ED%8A%B8",
+      "published": "2026-12-30",
+      "checked_at": "2027-01-02",
+      "quote": "마스트리흐트 조약의 결과에 따라 1993년 11월 1일 EEC는 유럽연합(EU)이 되었다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 3,
+      "text": "경제 공동체로 출발한 조직이 정치 기구로 발전했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 브렉시트",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A0%89%EC%8B%9C%ED%8A%B8",
+      "published": "2026-12-30",
+      "checked_at": "2027-01-02",
+      "quote": "순수 경제 공동체로서 시작된 EEC는 곧 정치 기구로 발전했으며 이에 따라 이름이 바뀌게 된 것이다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C7",
+      "scene": 4,
+      "text": "2014년 유럽의회 선거에서 영국독립당이 27.5%로 영국 내 제1당이 됐다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 브렉시트",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A0%89%EC%8B%9C%ED%8A%B8",
+      "published": "2026-12-30",
+      "checked_at": "2027-01-02",
+      "quote": "2014년 유럽 의회 선거에선 27.5% 득표로 영국내 제1당으로 성장했다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C8",
+      "scene": 4,
+      "text": "영국독립당은 유럽회의주의 정당이다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 브렉시트",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A0%89%EC%8B%9C%ED%8A%B8",
+      "published": "2026-12-30",
+      "checked_at": "2027-01-02",
+      "quote": "유럽회의주의적 정치 정당인 영국 독립당(UKIP)도 1990년대 초기에 결성되었다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C9",
+      "scene": 5,
+      "text": "두 투표는 표면상 같은 질문이었지만 실제 대상이 경제 공동체에서 정치 기구로 바뀌었다는 해석",
+      "kind": "interpretation",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 브렉시트",
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A0%89%EC%8B%9C%ED%8A%B8",
+      "published": "2026-12-30",
+      "checked_at": "2027-01-02",
+      "quote": "순수 경제 공동체로서 시작된 EEC는 곧 정치 기구로 발전했으며",
+      "verified": true,
+      "note": "해석/전망 — 사실 주장 아님(본문에서 단정 표현 금지)"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "웃짬-visual_style-20261221",
+    "variable": "visual_style",
+    "arm": "graphic_heavy"
+  },
+  "updated_at": "2027-01-02T06:20:29Z",
+  "pack": {
+    "topic": {
+      "title": "브렉시트",
+      "wiki_title": "브렉시트",
+      "category": "국제정세",
+      "source": "seed",
+      "angle": "브렉시트는 왜 경제보다 이민이 쟁점이었나?",
+      "reach": 37.0,
+      "subs": 38.0,
+      "appeal": 0.75,
+      "score": 0.6931,
+      "components": {
+        "appeal": 0.75,
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.427,
+        "stimulus": 0.35,
+        "explore": 0.288
+      },
+      "explain": "매력 0.75 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.43(n=3) · 탐색 0.29 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.7331,
+        "components": {
+          "appeal": 0.75,
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 0.427,
+          "stimulus": 0.35,
+          "explore": 0.288
+        },
+        "explain": "매력 0.75 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.43(n=3) · 탐색 0.29 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 브렉시트",
+        "url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A0%89%EC%8B%9C%ED%8A%B8",
+        "published": "2026-12-30",
+        "fetched_at": "2027-01-02",
+        "text": "브렉시트(Brexit)는 영국이 유럽 연합을 탈퇴한다는 의미로, 영국(Britain)과 탈퇴(exit)를 합쳐서 만든 합성어이다.\n1975년 영국에서는 유럽 경제 공동체(EEC)의 잔류 여부를 묻는 국민투표가 실시됐다. 약 67%가 잔류에 투표하면서 유럽 경제 공동체에 잔류하는 것으로 결론이 내려졌다.\n2016년 영국 유럽 연합 회원국 국민투표를 통해 다시 한번 유럽 연합에서 탈퇴해야 하는지 여부를 묻는 투표가 있었다. 영국 의회는 2015년 영국의 유럽 연합 탈퇴 국민투표법이 통과되자 국민 투표를 준비했다.\n2016년 6월 열린 영국 국민투표 개표 결과 72.2%의 투표율에 51.9%의 찬성(17,410,742표), 반대 48.1%(16,141,241표), 기권(26,033표)로 영국의 유럽 연합 탈퇴가 확정되었고, 2020년 1월 31일 23시부로 유럽 연합에서 정식으로 탈퇴하였다.\n1975년 국민투표\n1975년 영국은 자국이 EEC에 잔류할 것인지에 관한 국민투표를 실시하게 된다. 투표 전 주요 정당들과 유수 언론들은 모두 EEC 회원국 유지에 힘을 실었다. 그러나 여당이었던 노동당 내부에선 상당한 분열이 일어났는데, 1975년 4월 26일 하루동안 열린 당 집회에서 반대 여부를 묻는 표결에 당 지도부가 2:1의 비율로 반대한다고 했기 때문이었다. 내각에서도 친유럽주의 강경파 성향의 장관과 유럽회의주의 강경파 성향의 장관으로 분열되는 모습을 보이자, 해럴드 윌슨 수상은 구성 관례 중 하나인 내각 연대 책임을 중단하고 장관들이 한쪽 입장에 대해 대중적으로 캠페인을 벌일 수 있게 허용했다. 내각 일원 23인 중 7인은 EEC 회원국 유지에 반대했다.\n1975년 6월 5일, 영국의 전 선거구 유권자는 다음과 같은 질문에 가부를 표했다.\n\"귀하는 영국이 유럽 공동체(공동 시장)에 남아야 한다고 생각하십니까?\"\nDo you think the UK should stay in the European Community (Common Market)?\n투표가 이뤄진 결과, 셰틀랜드 제도와 아우터헤브리디스를 제외한 영국 전역의 대다수 행정구에서 '찬성 (Yes)' 표가 다수를 차지했다. 이 같은 결과에 따라 영국은 EEC 회원국으로 남게 되었다.\n중간기\n1983년 영국 총선에서 야당이였던 노동당은 EEC 탈퇴를 공약으로 삼았다. 하지만 마거릿 대처의 보수당 정권에게 크게 패배하며, 노동당은 당론을 EEC 탈퇴에서 잔류로 방향을 바꾼다.\n마스트리흐트 조약의 결과에 따라 1993년 11월 1일 EEC는 유럽연합(EU)이 되었다. 순수 경제 공동체로서 시작된 EEC는 곧 정치 기구로 발전했으며 이에 따라 이름이 바뀌게 된 것이다.\n1994년 제임스 골드스미스에 의해 창당된 '국민투표당'이 1997년 영국 총선에 참가하면서 영국의 유럽연합 잔류 여부에 대한 국민투표를 주장했다. 547개의 지역구에 후보를 등록하였고 선거에서는 득표수 810,860표로 총 2.6%의 득표율을 기록하여 한 의석도 건지지 못하고 재정난이 겹치면서 해산되었다.\n유럽회의주의적 정치 정당인 영국 독립당(UKIP)도 1990년대 초기에 결성되었다. UKIP는 2004년 유럽 의회 선거에 참가해 영국내 3당 위치에 오르게 되었고, 2009년 유럽 의회 선거에서는 영국내 제2당으로, 2014년 유럽 의회 선거에선 27.5% 득표로 영국내 제1당으로 성장했다. 이는 1910년 12월 영국 총선 이래 노동당이나 보수당보다도 더 많은 득표율을 기록한 전국선거이다.\n2015년 영국 총선에서 UKIP는 12.6% 득표율을 기록하였으며, 지역구에선 처음으로 의석을 하나 챙기게 되었다.\n2016년 국민투표\n2012년 데이비드 캐머런 영국 총리는 유럽연합 탈퇴를 묻는 국민투표 요구를 거부하였으나, 국민들의 요구가 있다면 가까운 미래에 실시 할 수 있다고 제안하였다. BBC에 따르면, 캐머런 총리는 유럽연합 회원국으로서의 영국의 위치를 확고히 하고자하는 필요성은 영국 국민들의 깊은 가슴속 지지를 받고 있지만 전술적이고 전략적인 인내심이 요구된다고 하였다.\n2013년 1월 캐머런 총리는 2015년 총선에서 보수당이 집권한다면, 재교섭안으로서 2017년 말까지 유럽연합 탈퇴 여부를 묻는 주민투표를 실시할 것이라고 발표하였다. 보수당은 2015년 영국 총선에서 승리하였고, 곧 영국 국회엔 유럽연합 주민투표 법안이 발의되었다. 당내의 양심투표 요구가 강해짐에 따라 캐머런 총리 본인은 개혁 약속을 받아낸 후 유럽 연합 잔류를 지지하였음에도, 내각 관료와 보수당 내 국회의원들에게 양심에 따라 찬반캠페인에 자유롭게 참여해도 된다고 허락하였다.\n2016년 2월 22일 캐머런 총리는 영국 하원에서 국민투표가 2016년 6월 23일에 열릴 것이며, 국민투표에 따라 영국의 유럽연합 탈퇴가 결정될 수 있을 것에 대비해 리스본 조약의 제50조에 따른 법적 검토를 시작하였다고 발표했다. 캐머런 총리는 리스본 조약에 따라 국민투표에서 유럽연합 탈퇴가 결정되면 개표결과가 발표되는 바로 그 순간부터 2년간의 탈퇴 협상이 시작된다고 말했다.\n찬반 진영\n영국내 정치 정당 별로 찬반이 나뉘었는데, 보수당의 경우 양심투표를 결정함에 따라 당론적으로는 중립이 선언되었다. 노동당과 자유민주당, 녹색당, 스코틀랜드 국민당, 플라이드 컴리, 신페인, 얼스터 연합주의자당, 사회민주노동당, 북아일랜드 연합당 등 좌파 진영과 지역 민족주의 정당들은 유럽연합 잔류를 지지하고 있다. 반면, 영국 독립당과 민주연합당, 전통 연합주의자의 목소리, 이익보다는 국민 우선 연합과 같은 포퓰리스트나 브리튼 민족주의 정당 내지 극좌 정당들이 유럽연합 탈퇴를 지지하고 있다.\n유럽연합 탈퇴 측의 공식 투표 캠페인 공식 명칭은 《탈퇴에 투표를》(Vote Leave)이다. 그 외에도 《Leave.EU》, 《Grassroots Out》, 《Better Off Out》 등의 캠페인도 동시다발적으로 진행되었다. 또한 유럽연합과 관련 없는 영연방 자유이동기구와 같은 단체도 유럽연합 탈퇴 측의 운동에 가세했다.\n유럽연합 잔류 측의 공식 투표 캠페인 공식 명칭은 《유럽 속에서 더 강한 영국》(Britain Stronger in Europe)으로, 스튜어트 로스가 대표를 맡았다. 그 외에 각 정당들이 구성한 《Conservatives In》, 《Labour in for Britain》, 《#INtogether》, 《Greens for a Better Europe》등과 시민단체가 구성한 《Scientists for EU》, 《Environmentalists For Europe》, 《Universities for Europe》 《Another Europe is Possible.》 등이 있다.\n개표 결과\nBBC에 따르면 개표는 2016년 6월 23일 자정부터 시작해 공식 결과는 이르면 6월 24일 아침에 나올 것이라고 보았다. 지브롤터는 시간대 상 영국에서 가장 먼저 투표를 시작해서 마치는 지역이기 때문에 개표 결과도 가장 먼저 발표할 것으로 예상되었고, 유럽연합 잔류가 압도적인 것으로 나왔다. 그러나 곧 잉글랜드 지역에서 개표가 시작되면서 개표 결과가 유럽 연합 탈퇴 쪽으로 기울기 시작했다. 반면 스코틀랜드와 북아일랜드, 런던은 큰 표차로 유럽 연합 잔류를 지지했다. 개표가 진행됨에 따라 BBC는 유럽 연합 탈퇴 진영이 국민투표에서 승리할 것으로 예상했다고 잠정 발표하였다.\n6월 24일 아침 영국의 국민투표 공식 개표 결과, 유럽연합 탈퇴 찬성에 52%, 유럽연합 잔류 찬성에는 48%로 확정되었다.\n유럽 연합 탈퇴 절차\n리스본 조약 50조에 따르면 유럽 연합 회원국은 해당 국가의 헌법적 요구를 만족시키는 방법으로 유럽 연합을 탈퇴를 결정할 수 있다. 일단 회원국이 유럽 연합 탈퇴를 유럽 이사회에 통보하면, 탈퇴 신청국과 유럽 연합 간의 탈퇴 협상이 시작되며 향후 유럽 연합과의 외교 관계 등을 설정하게 된다. 모든 협상은 유럽 의회의 승인과 더불어 유럽 연합 인구의 최소 65% 이상을 대변하는 국가들로부터 72%의 찬성을 받아야 체결된다. 탈퇴 협상이 완료되든 완료되지 않든 협상 기간은 2년이며, 유럽 이사회가 만장일치로 동의할 경우에 연장할 수 있다. 영국은 유럽 연합과 이러한 협상 과정을 거치지 않고 1972년에 영국 의회가 제정한 '유럽 공동체법'을 폐지함으로써 탈퇴할 수도 있다.\n탈퇴 협상은 EU 측에서는 히 버르호프스타트가, 영국 측에서는 테리사 메이와 내각 구성원들이 맡게 되었다. 2016년 7월 14일에는 테리사 메이 영국 총리에 의해 영국 유럽 연합 탈퇴부가 설립되었다. 2020년 1월 24일에는 유럽 연합과 영국 양측이 영국의 유럽 연합 탈퇴에 관한 협정에 서명했다. 2020년 1월 31일을 기해 영국은 유럽 연합에서 탈퇴했다.\n영향\n경제\n영국 재무부는 유럽연합에 잔류하는 것이 자국 무역에 큰 이점으로 작용하기 때문에 유럽연합에서 탈퇴한다면 경제상황이 나빠질 것으로 예상했다.\n분리 독립 운동\n국민투표의 여론조사 결과 영국 전체에서는 찬반이 유사했지만 스코틀랜드 주민들은 유럽연합의 회원국으로 남는 것을 지지하는 여론이 높았다. 스코틀랜드 정치권은 브렉시트가 성사되면 독립을 재추진할 것이라 밝혔다. 역시 투표 결과에서도 스코틀랜드에서는 EU 잔류가 우세했지만 잉글랜드와 웨일스에서 탈퇴가 우세하였다.\n스코틀랜드 국민당 소속 스코틀랜드 자치정부 수반 니컬라 스터전은 영국의 EU 탈퇴가 확정되자 스코틀랜드의 독립을 요구했다.\n프랑스와의 국경 문제\n오드프랑스의 주 장관인 자비에 베르트랑은 2016년 2월에 \"영국이 유럽 연합에서 탈퇴한다면, 칼레에서 도버로 오가는 육로 교통로(채널 터널)의 자유로운 통행도 없을 것\"이라고 말했다. 같은 달 프랑스의 경제산업부 장관 에마뉘엘 마크롱도 유럽 연합 탈퇴시 통행 협정이 위협받게 될 것이라고 지적하였다. 이 주장은 르 투케 협약(Le Touquet treaty)이 무산되어 양국 관계가 급격히 냉각될 것이라는 이유 때문에 논란이 됐다. 영국의 유럽 연합 탈퇴가 확정되자, 자비에 베르트랑은 프랑수아 올랑드에게 르 투케 협약의 재협상을 요구했다.\n뉴질랜드 이민 및 이주 여부\n영국이 유럽 연합 곁을 떠나게 하자, 뉴질랜드로 대거 이주한다는 문의 전화가 많이 나온다. 해당 문의 전화 발생 빈도는 브렉시트 이전 당시 대비 무려 9배나 증가한 것으로 나왔다.\n각주\n같이 보기\n그렉시트\n외부 링크\n위키미디어 공용에 브렉시트 관련 미디어 분류가 있습니다.\n〈브렉시트〉. 《두산세계대백과사전》. (주)두산.",
+        "lang": "ko",
+        "wiki_title": "브렉시트",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Brexit",
+        "url": "https://en.wikipedia.org/wiki/Brexit",
+        "published": "2027-01-02",
+        "fetched_at": "2027-01-02",
+        "text": "Brexit (; a portmanteau of \"Britain\" and \"exit\") was the withdrawal of the United Kingdom (UK) from the European Union (EU).\nBrexit took place at 23:00 GMT on 31 January 2020 (00:00 1 February 2020 CET). The UK, which joined the EU precursor, the European Communities (EC), on 1 January 1973, is the only EU member state to have withdrawn, although four overseas territories of member states had previously ceased to exercise membership. Following Brexit, EU law and the Court of Justice of the European Union no longer have primacy over British law, but the UK remains bound by obligations in treaties it has with other countries around the world, including many with EU member states and with the EU itself. The European Union (Withdrawal) Act 2018 retains relevant EU law as domestic law, which the UK can amend or repeal.\nThe EU and its institutions developed gradually after their establishment. Throughout the period of British membership, Eurosceptic groups had existed in the UK, opposing aspects of the EU and its predecessors. The Labour prime minister Harold Wilson's pro-EC government held a referendum on continued EC membership in 1975, in which 67.2% voted to stay. Despite growing political opposition by a minority of UK politicians to further European integration aimed at \"ever closer union\" between 1975 and 2016, from factions of the Conservative Party in the 1980s–2000s, no further referendums on the issue were held.\nBy the mid-2010s, the growing popularity of the UK Independence Party (UKIP), as well as pressure from Eurosceptics within his own party, persuaded the Conservative prime minister David Cameron to promise a referendum on British membership of the EU if the Conservatives were returned to government in 2015. Following the 2015 general election, which produced a small and unexpected Conservative majority, the government renegotiated terms of EU membership and held the promised referendum on continued EU membership on 23 June 2016. Supporters of the Remain campaign included Cameron, the future prime ministers Theresa May, Liz Truss, Keir Starmer and Andy Burnham, and the former prime ministers John Major, Tony Blair and Gordon Brown; supporters of the Leave campaign included the future prime ministers Boris Johnson and Rishi Sunak. The electorate voted to leave the EU by a slight margin, with a 51.9% share of the vote, all regions of England and Wales except Greater London voting in favour of Brexit, and Scotland, Northern Ireland and the British Overseas Territory of Gibraltar voting to remain. The result led to Cameron's sudden resignation, his replacement by May, and four years of negotiations with the EU over the terms of departure and future relations, completed under a Johnson-led government, with the Conservatives in office.\nThe negotiation was both politically challenging and deeply divisive, leading to two snap general elections in 2017 and 2019. One proposal under the second May ministry was overwhelmingly rejected by the UK Parliament, causing great uncertainty and leading to postponement of the withdrawal date to avoid a no-deal Brexit. The UK officially left the European Union on 31 January 2020 after a withdrawal deal was passed by Parliament, but continued to participate in many EU institutions (including the single market and customs union) during an eleven-month transition period during which it was hoped that details of the post-Brexit relationship could be agreed and implemented. Trade deal negotiations continued within days of the scheduled end of the transition period, and the EU–UK Trade and Cooperation Agreement was signed on 30 December 2020. The effects of Brexit in the UK are in part determined by the cooperation agreement, which provisionally applied from 1 January 2021, until it formally came into force on 1 May 2021.\nTimeline\nFollowing a UK-wide referendum on 23 June 2016, in which 51.89 per cent voted in favour of leaving the EU and 48.11 per cent voted to remain a member state, David Cameron resigned as prime minister. On 29 March 2017, the new British government led by Theresa May chose to formally notify the EU of the country's intention to withdraw from the EU in two years' time, despite there being no agreement among UK politicians on objectives for post-Brexit relations with the EU. The withdrawal, originally scheduled for 29 March 2019, was subsequently delayed by the deadlock in the British parliament after the June 2017 general election. This resulted in a hung parliament in which the Conservatives lost their majority but remained the largest party. This deadlock eventually led to three extensions of the UK's Article 50 process.\nThe deadlock was resolved after a subsequent general election was held in December 2019. In that election, Conservatives who campaigned in support of a \"hard-Brexit\" withdrawal agreement led by Boris Johnson won an overall majority of 80 seats. After the December 2019 election, the British parliament finally ratified the withdrawal agreement with the European Union (Withdrawal Agreement) Act 2020. The UK left the EU at the end of 31 January 2020 CET (11 p.m. GMT). This began a transition period that ended on 31 December 2020 CET (11 p.m. GMT), during which the UK and EU negotiated their future relationship. During the transition, the UK remained subject to EU law and remained part of the European Union Customs Union and the European single market. However, it was no longer part of the EU's political bodies or institutions.\nThe withdrawal had been advocated by mostly right-wing and conservative hard Eurosceptics and opposed by pro-Europeanists mostly from the rest of the political spectrum. In 1973, the UK joined the European Communities (EC) – principally the European Economic Community (EEC) – and its continued membership was endorsed in the 1975 membership referendum. In the 1970s and 1980s, withdrawal from the EC was advocated mainly by the political left, e.g. in the Labour Party's 1983 election manifesto. The 1992 Maastricht Treaty, which founded the EU, was ratified by the British parliament in 1993 but was not put to a referendum.",
+        "lang": "en",
+        "wiki_title": "Brexit",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:2016 Events montage 16-grid version.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2016_Events_montage_16-grid_version.jpg/1920px-2016_Events_montage_16-grid_version.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/2016_Events_montage_16-grid_version.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:2016_Events_montage_16-grid_version.jpg",
+        "width": 4096,
+        "height": 3698,
+        "license": "CC BY 4.0",
+        "artist": "From a variety of images credited above.",
+        "caption": "16 major events of 2016. From top to bottom, left to right: 2016 United States presidential election 2016 South Korean political scandal / Impeachment of Park G",
+        "id": "P1"
+      },
+      {
+        "file": "File:Outside broadcast unit from NBC at Parliament in London (48705279047).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Outside_broadcast_unit_from_NBC_at_Parliament_in_London_%2848705279047%29.jpg/1920px-Outside_broadcast_unit_from_NBC_at_Parliament_in_London_%2848705279047%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Outside_broadcast_unit_from_NBC_at_Parliament_in_London_%2848705279047%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Outside_broadcast_unit_from_NBC_at_Parliament_in_London_(48705279047).jpg",
+        "width": 3024,
+        "height": 4032,
+        "license": "CC BY 2.0",
+        "artist": "Steve Nimmons from UK",
+        "caption": "Press pack in full frenzy as Boris Johnson announces closure of British Parliament for 5 weeks",
+        "id": "P2"
+      },
+      {
+        "file": "File:Press pack outside UK Supreme Court in London.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Press_pack_outside_UK_Supreme_Court_in_London.jpg/1920px-Press_pack_outside_UK_Supreme_Court_in_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Press_pack_outside_UK_Supreme_Court_in_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Press_pack_outside_UK_Supreme_Court_in_London.jpg",
+        "width": 4032,
+        "height": 3024,
+        "license": "CC BY 2.0",
+        "artist": "Steve Nimmons",
+        "caption": "Journalists assembled outside the Supreme Court in London as legal debates continue in case brought by Gina Miller challenging Boris Johnson's decision to proro",
+        "id": "P3"
+      },
+      {
+        "file": "File:Eu and united kingdom direction.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Eu_and_united_kingdom_direction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Eu_and_united_kingdom_direction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Eu_and_united_kingdom_direction.png",
+        "width": 1250,
+        "height": 833,
+        "license": "CC0",
+        "artist": "Elionas",
+        "caption": "Eu and united kingdom direction image",
+        "id": "P4"
+      },
+      {
+        "file": "File:Not for EU.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Not_for_EU.jpg/1920px-Not_for_EU.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Not_for_EU.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Not_for_EU.jpg",
+        "width": 3060,
+        "height": 3487,
+        "license": "Public domain",
+        "artist": "The C of E",
+        "caption": "A \"Not for EU\" label on a chicken product in Belfast, Northern Ireland",
+        "id": "P5"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2027-01-02T06:12:46Z"
+  }
+}

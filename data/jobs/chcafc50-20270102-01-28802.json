@@ -1,0 +1,901 @@
+{
+  "id": "chcafc50-20270102-01-28802",
+  "channel": "도개",
+  "status": "SCRIPT_READY",
+  "created_at": "2027-01-02T06:00:38Z",
+  "topic": {
+    "title": "한지",
+    "wiki_title": "한지",
+    "category": "역사유산",
+    "source": "seed",
+    "angle": "한지는 왜 닥나무 껍질로 만드나",
+    "reach": 36.0,
+    "subs": 38.0,
+    "appeal": 0.74,
+    "score": 0.6881,
+    "components": {
+      "appeal": 0.74,
+      "interest": 0.45,
+      "fit": 1.0,
+      "novelty": 1.0,
+      "evidence": 0.6,
+      "performance": 0.474,
+      "stimulus": 0.35,
+      "explore": 0.181
+    },
+    "explain": "매력 0.74 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.47(n=11) · 탐색 0.18 · 자극 0.35",
+    "evidence": 1.0,
+    "rescored": {
+      "score": 0.7281,
+      "components": {
+        "appeal": 0.74,
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 1.0,
+        "performance": 0.474,
+        "stimulus": 0.35,
+        "explore": 0.181
+      },
+      "explain": "매력 0.74 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.47(n=11) · 탐색 0.18 · 자극 0.35"
+    }
+  },
+  "history": [
+    {
+      "status": "NEW",
+      "at": "2027-01-02T06:00:38Z",
+      "note": "created"
+    },
+    {
+      "status": "RESEARCHING",
+      "at": "2027-01-02T06:00:38Z",
+      "note": "소재 선정·자료 수집"
+    },
+    {
+      "status": "VERIFIED",
+      "at": "2027-01-02T06:02:28Z",
+      "note": "훅 확정"
+    },
+    {
+      "status": "SCRIPT_READY",
+      "at": "2027-01-02T06:10:32Z",
+      "note": "대본·주장 검증 완료"
+    }
+  ],
+  "attempts": {},
+  "error": null,
+  "lease": null,
+  "retry_after": null,
+  "hook": {
+    "chosen": {
+      "type": "hidden_tech",
+      "first_line": "한지는 99번 손질하고 사람이 100번째 손을 댑니다",
+      "screen_text": "한지 99번\n손질의 비밀",
+      "title": "한지 99번 손질, 마지막은 사람 손입니다",
+      "promise": "베고 찌고 삶고 두들기는 아흔아홉 번의 공정과 '백지(百紙)'라는 이름의 유래를 알게 됩니다.",
+      "evidence_quote": "닥나무를 베고, 찌고, 삶고, 말리고, 벗기고, 다시 삶고, 두들기고, 고르게 썩고, 뜨고, 말리는 아흔아홉 번의 손질을 거친 후 마지막 사람이 백 번째로 만진다 하여 한지를 백지(百紙)라고 부르기도 하였다.",
+      "eval": {
+        "score": 0.9111,
+        "components": {
+          "grounded": 1.0,
+          "first_line_len": 1.0,
+          "title_len": 1.0,
+          "specific": 1.0,
+          "no_hype": 1.0,
+          "stakes": 0.3,
+          "no_greeting": 1.0,
+          "novel": 0.95,
+          "type_variety": 1.0
+        }
+      }
+    },
+    "candidates": [
+      {
+        "type": "hidden_tech",
+        "first_line": "한지는 99번 손질하고 사람이 100번째 손을 댑니다",
+        "screen_text": "한지 99번\n손질의 비밀",
+        "title": "한지 99번 손질, 마지막은 사람 손입니다",
+        "promise": "베고 찌고 삶고 두들기는 아흔아홉 번의 공정과 '백지(百紙)'라는 이름의 유래를 알게 됩니다.",
+        "evidence_quote": "닥나무를 베고, 찌고, 삶고, 말리고, 벗기고, 다시 삶고, 두들기고, 고르게 썩고, 뜨고, 말리는 아흔아홉 번의 손질을 거친 후 마지막 사람이 백 번째로 만진다 하여 한지를 백지(百紙)라고 부르기도 하였다.",
+        "eval": {
+          "score": 0.9111,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.95,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "number_gap",
+        "first_line": "국내 한지 공장, 2009년 기준 26곳만 남았습니다",
+        "screen_text": "남은 한지 공장\n26곳",
+        "title": "2009년 국내 한지 공장, 26곳만 남았습니다",
+        "promise": "서양식 기계 종이 도입과 새마을운동을 거치며 한지 산업이 줄어든 과정을 알게 됩니다.",
+        "evidence_quote": "As of 2009, twenty-six hanji mills remain operational in South Korea.",
+        "eval": {
+          "score": 0.9057,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.9,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "comparison",
+        "first_line": "비단은 500년, 한지는 1000년을 갑니다",
+        "screen_text": "비단 500년\n한지 1000년",
+        "title": "비단은 500년, 한지는 1000년 갑니다",
+        "promise": "신위가 남긴 '종이는 천 년, 비단은 오백 년'이라는 말의 근거와 한지의 보존성을 알게 됩니다.",
+        "evidence_quote": "조선 후기의 문신 신위가 남긴 ‘종이는 천 년을 가고 비단은 오백 년을 간다(紙一千年 絹五百)’이라는 말에서 보듯이",
+        "eval": {
+          "score": 0.9039,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.88,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "contrary_result",
+        "first_line": "한지에 넣는 닥풀은 풀이 아니라 섬유를 띄우는 재료입니다",
+        "screen_text": "한지에 넣는\n닥풀의 정체",
+        "title": "한지에 넣는 닥풀, 접착제가 아닙니다",
+        "promise": "닥풀(황촉규 뿌리 점액)이 섬유를 물에 고르게 띄워 종이를 뜨게 하는 원리를 알게 됩니다.",
+        "evidence_quote": "This mucilage is not a glue, nor does it hold the fibers together.",
+        "eval": {
+          "score": 0.8796,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 0.5,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 1.0
+          }
+        }
+      },
+      {
+        "type": "surprising_fact",
+        "first_line": "한지로 만든 갑옷, 총알도 막았다고 전합니다",
+        "screen_text": "종이 갑옷이\n총알을 막았다",
+        "title": "옻칠한 한지 갑옷, 총알도 막았다고 전합니다",
+        "promise": "한지를 여러 겹 겹쳐 옻칠하면 가죽처럼 단단해져 갑옷으로 쓰인 과정을 알게 됩니다.",
+        "evidence_quote": "옻칠을 입힌 몇 겹의 한지로 만든 지갑(紙甲)은 화살과 총알도 뚫지 못했다고 한다.",
+        "eval": {
+          "score": 0.8535,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.94,
+            "type_variety": 0.3
+          }
+        }
+      },
+      {
+        "type": "who_wins",
+        "first_line": "조선은 승려에게 종이를 더 만들라고 압박했습니다",
+        "screen_text": "한지 만드는\n승려의 부담",
+        "title": "조선 정부가 승려에게 한지를 더 만들게 한 이유",
+        "promise": "책과 군수품 수요가 늘면서 종이 생산 부담이 승려들에게 몰린 구조를 알게 됩니다.",
+        "evidence_quote": "However, the Joseon government pressured Buddhist monks to increase their production of hanji that they were already making for Buddhist scriptures since the 15th century.",
+        "eval": {
+          "score": 0.8514,
+          "components": {
+            "grounded": 1.0,
+            "first_line_len": 1.0,
+            "title_len": 1.0,
+            "specific": 1.0,
+            "no_hype": 1.0,
+            "stakes": 0.3,
+            "no_greeting": 1.0,
+            "novel": 0.91,
+            "type_variety": 0.3
+          }
+        }
+      }
+    ]
+  },
+  "script": {
+    "title": "한지는 왜 아흔아홉 번 손질하고 백 번째 손을 기다릴까",
+    "structure": "의외의 사실형",
+    "target_seconds": 55,
+    "category": "역사유산",
+    "bgm_mood": "calm",
+    "scenes": [
+      {
+        "narration": "한지는 아흔아홉 번 손질하고, 사람이 백 번째 손을 댑니다. 무슨 일을 아흔아홉 번이나 했을까요.",
+        "visual": {
+          "type": "stat",
+          "big": "아흔아홉 번 손질",
+          "small": "백 번째는 사람의 손"
+        },
+        "claims": [
+          {
+            "text": "한지는 아흔아홉 번의 손질을 거친 뒤 마지막 사람이 백 번째로 만진다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "아흔아홉 번의 손질을 거친 후 마지막 사람이 백 번째로 만진다 하여 한지를 백지(百紙)라고 부르기도 하였다."
+          }
+        ]
+      },
+      {
+        "narration": "재료는 닥나무 껍질입니다. 껍질을 벗겨 말린 뒤 흐르는 물에 10시간 담그면 흰 껍질이 됩니다.",
+        "visual": {
+          "type": "steps",
+          "title": "닥나무 준비",
+          "items": [
+            "닥나무 베어 찌기",
+            "껍질 벗겨 말리기",
+            "물에 10시간 담그기"
+          ]
+        },
+        "claims": [
+          {
+            "text": "한지의 주원료는 닥나무 껍질이다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "한지의 주원료는 닥나무 껍질과 닥풀, 즉 황촉규(黃蜀葵)이고"
+          },
+          {
+            "text": "껍질을 벗겨 말린 흑피를 흐르는 물에 10시간 담가 백피로 만든다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "흑피를 흐르는 물에 10시간 가량 담궈 백피를 만든다."
+          }
+        ]
+      },
+      {
+        "narration": "잿물에 삶아 두들기면 섬유가 풀립니다. 여기에 닥풀 뿌리의 끈적한 즙을 섞죠. 풀처럼 붙이는 게 아니라, 섬유가 가라앉지 않게 떠받칩니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P2"
+        },
+        "claims": [
+          {
+            "text": "잿물에 삶고 두들겨 섬유를 푼다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "잿물을 만들고, 4~5시간가량 백피를 삶는다. 백피를 두드리는데, 이 과정을 고해(叩解)라 한다."
+          },
+          {
+            "text": "닥풀 즙은 섬유를 붙이는 풀이 아니라 물속에 고르게 떠 있게 하는 물질이다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "Their roots contain a slimy mucus (called dakpul in Korean) which suspends fibers evenly in the slurry"
+          }
+        ]
+      },
+      {
+        "narration": "이제 발로 종이를 뜹니다. 마르면 방망이로 두들겨 주름을 펴죠. 이 두들김이 먹이 번지는 걸 줄여줍니다.",
+        "visual": {
+          "type": "steps",
+          "title": "뜨고 다듬기",
+          "items": [
+            "발로 종이 뜨기",
+            "물 빼고 건조하기",
+            "방망이로 두들기기"
+          ]
+        },
+        "claims": [
+          {
+            "text": "물에 풀린 섬유를 발로 떠서 종이를 만든다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "종이를 발로 뜬다."
+          },
+          {
+            "text": "마른 종이를 방망이로 두들겨 주름을 펴고, 이 과정이 먹이 번짐을 줄인다",
+            "kind": "fact",
+            "source": "S2",
+            "quote": "a method of pounding finished sheets to compact fibers and lessen ink bleed."
+          }
+        ]
+      },
+      {
+        "narration": "그렇게 만든 종이로 704년에 무구정광대다라니경을 찍었습니다. 조선 후기 문신 신위는 종이는 천 년을, 비단은 오백 년을 간다고 했습니다.",
+        "visual": {
+          "type": "stat",
+          "big": "704년",
+          "small": "무구정광대다라니경"
+        },
+        "claims": [
+          {
+            "text": "704년경 세계에서 가장 오래된 목조 인쇄물 중 하나인 무구정광대다라니경이 한지에 제작되었다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "704년경에는 세계에서 가장 오래된 목조 인쇄물 중 하나인 무구정광대다라니경이 제작되었다."
+          },
+          {
+            "text": "신위는 종이는 천 년을 가고 비단은 오백 년을 간다고 말했다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "조선 후기의 문신 신위가 남긴 ‘종이는 천 년을 가고 비단은 오백 년을 간다(紙一千年 絹五百)’이라는 말에서 보듯이"
+          }
+        ]
+      },
+      {
+        "narration": "그래서 마지막 백 번째는 사람 차례입니다. 한지를 백지, 백 번의 종이라 부른 겁니다.",
+        "visual": {
+          "type": "photo",
+          "id": "P1"
+        },
+        "claims": [
+          {
+            "text": "마지막 사람이 백 번째로 만진다 하여 한지를 백지라고 불렀다",
+            "kind": "fact",
+            "source": "S1",
+            "quote": "마지막 사람이 백 번째로 만진다 하여 한지를 백지(百紙)라고 부르기도 하였다."
+          }
+        ]
+      }
+    ],
+    "description": "닥나무 껍질을 물에 담그고, 잿물에 삶고, 두들기고, 발로 뜨는 과정이 아흔아홉 번. 마지막에 사람 손이 백 번째로 닿아 한지를 백지라고도 불렀습니다.",
+    "hashtags": [
+      "한지",
+      "닥나무",
+      "전통종이",
+      "백지",
+      "한지장"
+    ],
+    "reviewed": true,
+    "draft_narration": [
+      "한지는 아흔아홉 번 손질하고, 사람이 백 번째 손을 댑니다. 종이 한 장에 무슨 일이 있었을까요.",
+      "재료는 닥나무 껍질입니다. 껍질을 벗겨 말린 뒤 흐르는 물에 10시간 담급니다. 검은 껍질은 빠지고 흰 속껍질만 남죠.",
+      "잿물에 삶아 두들기면 섬유가 풀립니다. 여기 닥풀 뿌리의 끈적한 즙을 섞죠. 풀처럼 붙이는 게 아니라, 섬유가 가라앉지 않게 떠받칩니다.",
+      "발로 종이를 뜹니다. 말린 뒤 방망이로 두들겨 주름을 펴죠. 이 마무리가 먹이 번짐을 줄여줍니다.",
+      "베고, 찌고, 삶고, 말리고, 벗기고, 두들기고, 뜨고, 말리는 일. 이게 아흔아홉 번이죠.",
+      "마지막에 사람 손이 백 번째로 닿습니다. 그래서 한지를 백지, 백 번의 종이라 불렀습니다."
+    ],
+    "claims_verified": [
+      {
+        "id": "C1",
+        "scene": 0,
+        "text": "한지는 아흔아홉 번의 손질을 거친 뒤 마지막 사람이 백 번째로 만진다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 한지",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A7%80",
+        "published": "2026-12-27",
+        "checked_at": "2027-01-02",
+        "quote": "아흔아홉 번의 손질을 거친 후 마지막 사람이 백 번째로 만진다 하여 한지를 백지(百紙)라고 부르기도 하였다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C2",
+        "scene": 1,
+        "text": "한지의 주원료는 닥나무 껍질이다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 한지",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A7%80",
+        "published": "2026-12-27",
+        "checked_at": "2027-01-02",
+        "quote": "한지의 주원료는 닥나무 껍질과 닥풀, 즉 황촉규(黃蜀葵)이고",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C3",
+        "scene": 1,
+        "text": "껍질을 벗겨 말린 흑피를 흐르는 물에 10시간 담가 백피로 만든다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 한지",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A7%80",
+        "published": "2026-12-27",
+        "checked_at": "2027-01-02",
+        "quote": "흑피를 흐르는 물에 10시간 가량 담궈 백피를 만든다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C4",
+        "scene": 2,
+        "text": "잿물에 삶고 두들겨 섬유를 푼다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 한지",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A7%80",
+        "published": "2026-12-27",
+        "checked_at": "2027-01-02",
+        "quote": "잿물을 만들고, 4~5시간가량 백피를 삶는다. 백피를 두드리는데, 이 과정을 고해(叩解)라 한다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C5",
+        "scene": 2,
+        "text": "닥풀 즙은 섬유를 붙이는 풀이 아니라 물속에 고르게 떠 있게 하는 물질이다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Korean paper",
+        "source_url": "https://en.wikipedia.org/wiki/Korean_paper",
+        "published": "2026-12-27",
+        "checked_at": "2027-01-02",
+        "quote": "Their roots contain a slimy mucus (called dakpul in Korean) which suspends fibers evenly in the slurry",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C6",
+        "scene": 3,
+        "text": "물에 풀린 섬유를 발로 떠서 종이를 만든다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 한지",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A7%80",
+        "published": "2026-12-27",
+        "checked_at": "2027-01-02",
+        "quote": "종이를 발로 뜬다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C7",
+        "scene": 3,
+        "text": "마른 종이를 방망이로 두들겨 주름을 펴고, 이 과정이 먹이 번짐을 줄인다",
+        "kind": "fact",
+        "source_id": "S2",
+        "source_title": "Wikipedia(English) — Korean paper",
+        "source_url": "https://en.wikipedia.org/wiki/Korean_paper",
+        "published": "2026-12-27",
+        "checked_at": "2027-01-02",
+        "quote": "a method of pounding finished sheets to compact fibers and lessen ink bleed.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C8",
+        "scene": 4,
+        "text": "704년경 세계에서 가장 오래된 목조 인쇄물 중 하나인 무구정광대다라니경이 한지에 제작되었다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 한지",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A7%80",
+        "published": "2026-12-27",
+        "checked_at": "2027-01-02",
+        "quote": "704년경에는 세계에서 가장 오래된 목조 인쇄물 중 하나인 무구정광대다라니경이 제작되었다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C9",
+        "scene": 4,
+        "text": "신위는 종이는 천 년을 가고 비단은 오백 년을 간다고 말했다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 한지",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A7%80",
+        "published": "2026-12-27",
+        "checked_at": "2027-01-02",
+        "quote": "조선 후기의 문신 신위가 남긴 ‘종이는 천 년을 가고 비단은 오백 년을 간다(紙一千年 絹五百)’이라는 말에서 보듯이",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      },
+      {
+        "id": "C10",
+        "scene": 5,
+        "text": "마지막 사람이 백 번째로 만진다 하여 한지를 백지라고 불렀다",
+        "kind": "fact",
+        "source_id": "S1",
+        "source_title": "위키백과(한국어) — 한지",
+        "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A7%80",
+        "published": "2026-12-27",
+        "checked_at": "2027-01-02",
+        "quote": "마지막 사람이 백 번째로 만진다 하여 한지를 백지(百紙)라고 부르기도 하였다.",
+        "verified": true,
+        "note": "출처 본문에서 인용 확인"
+      }
+    ],
+    "eval": {
+      "chars": 367,
+      "est_seconds": 43.7,
+      "scenes": 6,
+      "avg_new_tokens_per_scene": 13.7,
+      "max_scene_similarity": 0.1,
+      "visual_mix": {
+        "photo": 2,
+        "steps": 2,
+        "stat": 2
+      },
+      "target_seconds_declared": 55,
+      "structure": "의외의 사실형"
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "scene": 0,
+      "text": "한지는 아흔아홉 번의 손질을 거친 뒤 마지막 사람이 백 번째로 만진다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 한지",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A7%80",
+      "published": "2026-12-27",
+      "checked_at": "2027-01-02",
+      "quote": "아흔아홉 번의 손질을 거친 후 마지막 사람이 백 번째로 만진다 하여 한지를 백지(百紙)라고 부르기도 하였다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C2",
+      "scene": 1,
+      "text": "한지의 주원료는 닥나무 껍질이다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 한지",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A7%80",
+      "published": "2026-12-27",
+      "checked_at": "2027-01-02",
+      "quote": "한지의 주원료는 닥나무 껍질과 닥풀, 즉 황촉규(黃蜀葵)이고",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C3",
+      "scene": 1,
+      "text": "껍질을 벗겨 말린 흑피를 흐르는 물에 10시간 담가 백피로 만든다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 한지",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A7%80",
+      "published": "2026-12-27",
+      "checked_at": "2027-01-02",
+      "quote": "흑피를 흐르는 물에 10시간 가량 담궈 백피를 만든다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C4",
+      "scene": 2,
+      "text": "잿물에 삶고 두들겨 섬유를 푼다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 한지",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A7%80",
+      "published": "2026-12-27",
+      "checked_at": "2027-01-02",
+      "quote": "잿물을 만들고, 4~5시간가량 백피를 삶는다. 백피를 두드리는데, 이 과정을 고해(叩解)라 한다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C5",
+      "scene": 2,
+      "text": "닥풀 즙은 섬유를 붙이는 풀이 아니라 물속에 고르게 떠 있게 하는 물질이다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Korean paper",
+      "source_url": "https://en.wikipedia.org/wiki/Korean_paper",
+      "published": "2026-12-27",
+      "checked_at": "2027-01-02",
+      "quote": "Their roots contain a slimy mucus (called dakpul in Korean) which suspends fibers evenly in the slurry",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C6",
+      "scene": 3,
+      "text": "물에 풀린 섬유를 발로 떠서 종이를 만든다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 한지",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A7%80",
+      "published": "2026-12-27",
+      "checked_at": "2027-01-02",
+      "quote": "종이를 발로 뜬다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C7",
+      "scene": 3,
+      "text": "마른 종이를 방망이로 두들겨 주름을 펴고, 이 과정이 먹이 번짐을 줄인다",
+      "kind": "fact",
+      "source_id": "S2",
+      "source_title": "Wikipedia(English) — Korean paper",
+      "source_url": "https://en.wikipedia.org/wiki/Korean_paper",
+      "published": "2026-12-27",
+      "checked_at": "2027-01-02",
+      "quote": "a method of pounding finished sheets to compact fibers and lessen ink bleed.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C8",
+      "scene": 4,
+      "text": "704년경 세계에서 가장 오래된 목조 인쇄물 중 하나인 무구정광대다라니경이 한지에 제작되었다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 한지",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A7%80",
+      "published": "2026-12-27",
+      "checked_at": "2027-01-02",
+      "quote": "704년경에는 세계에서 가장 오래된 목조 인쇄물 중 하나인 무구정광대다라니경이 제작되었다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C9",
+      "scene": 4,
+      "text": "신위는 종이는 천 년을 가고 비단은 오백 년을 간다고 말했다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 한지",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A7%80",
+      "published": "2026-12-27",
+      "checked_at": "2027-01-02",
+      "quote": "조선 후기의 문신 신위가 남긴 ‘종이는 천 년을 가고 비단은 오백 년을 간다(紙一千年 絹五百)’이라는 말에서 보듯이",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    },
+    {
+      "id": "C10",
+      "scene": 5,
+      "text": "마지막 사람이 백 번째로 만진다 하여 한지를 백지라고 불렀다",
+      "kind": "fact",
+      "source_id": "S1",
+      "source_title": "위키백과(한국어) — 한지",
+      "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A7%80",
+      "published": "2026-12-27",
+      "checked_at": "2027-01-02",
+      "quote": "마지막 사람이 백 번째로 만진다 하여 한지를 백지(百紙)라고 부르기도 하였다.",
+      "verified": true,
+      "note": "출처 본문에서 인용 확인"
+    }
+  ],
+  "assets": null,
+  "files": {},
+  "qc": null,
+  "youtube": {
+    "video_id": null,
+    "scheduled_at": null,
+    "privacy": null
+  },
+  "experiment": {
+    "id": "도개-visual_style-20261223",
+    "variable": "visual_style",
+    "arm": "graphic_heavy"
+  },
+  "updated_at": "2027-01-02T06:10:32Z",
+  "pack": {
+    "topic": {
+      "title": "한지",
+      "wiki_title": "한지",
+      "category": "역사유산",
+      "source": "seed",
+      "angle": "한지는 왜 닥나무 껍질로 만드나",
+      "reach": 36.0,
+      "subs": 38.0,
+      "appeal": 0.74,
+      "score": 0.6881,
+      "components": {
+        "appeal": 0.74,
+        "interest": 0.45,
+        "fit": 1.0,
+        "novelty": 1.0,
+        "evidence": 0.6,
+        "performance": 0.474,
+        "stimulus": 0.35,
+        "explore": 0.181
+      },
+      "explain": "매력 0.74 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 0.60 · 성과prior 0.47(n=11) · 탐색 0.18 · 자극 0.35",
+      "evidence": 1.0,
+      "rescored": {
+        "score": 0.7281,
+        "components": {
+          "appeal": 0.74,
+          "interest": 0.45,
+          "fit": 1.0,
+          "novelty": 1.0,
+          "evidence": 1.0,
+          "performance": 0.474,
+          "stimulus": 0.35,
+          "explore": 0.181
+        },
+        "explain": "매력 0.74 · 관심 0.45 · 적합 1.00 · 신선도 1.00 · 근거 1.00 · 성과prior 0.47(n=11) · 탐색 0.18 · 자극 0.35"
+      }
+    },
+    "sources": [
+      {
+        "title": "위키백과(한국어) — 한지",
+        "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A7%80",
+        "published": "2026-12-27",
+        "fetched_at": "2027-01-02",
+        "text": "한지(韓紙, 문화어: 조선종이, Korean paper 또는 hanji) 또는 닥종이는 한국 고대의 종이로  품질이 매우 우수하였다. 닥종이라는 이름에서 알 수 있듯 삼지닥나무·안피나무·닥나무·뽕나무·꾸지나무 등의 나무껍질의 섬유를 뜬 것이다.\n역사\n한지가 처음 발명된 정확한 시기는 알 수 없으나, 중국의 채륜의 제지술이 삼국시대에 전래되어 개량되고 정착되었으리라 추정된다. 1931년에는 낙랑군의 묘지에서 한지 조각이 발견되었다. 593년 고구려에 제지법이 전해졌으며, 610년 고구려에서 담징이 제묵법과 제지법을 일본에 전하였다. 한지라는 용어는 조선 시대 말엽에 전래된 서양식 기계 종이와 전통 종이를 구분하여 부르게 되면서 생긴 말이다. 704년경에는 세계에서 가장 오래된 목조 인쇄물 중 하나인 무구정광대다라니경이 제작되었다. 중국에서는 신라의 종이를 계림지(鷄林紙)라 하였다.\n고려시대부터 그 명성이 높아 중국인들도 제일 좋은 종이를 ‘고려지(高麗紙)’라 불렀고, 송나라 손목(孫穆)은 《계림유사》에서 고려의 닥종이는 빛이 희고 윤이 나서 사랑스러울 정도라고 극찬하였다. 팔만대장경과 직지심체요절이 제작된 것도 고려시대의 일이다. 조선시대에는 태종대부터 조지서(造紙署)를 설치해 원료 조달과 종이의 규격화, 품질 개량을 위해 국가적 관심사로 관리해오다가 근·현대를 지나오면서 건축양식과 주거환경의 변화, 서양지의 수입으로 전통적인 한지의 명맥은 거의 단절되기에 이르렀다.\n현대에는 한지가 지닌 다양한 특성과 우수성이 주목받으면서 여러 분야에서 활용되고 있다. 한지는 다른 종이에 비해 먹이 적절하게 스며드는 특성이 있어 서예와 동양화의 재료로 널리 사용된다. 또한 새해 인사 카드와 편지지, 편지 봉투, 포장지 등 일상생활에서도 활용되고 있다.\n최근에는 한지가 전통 공예품의 소재로도 새롭게 주목받고 있으며, 대표적인 사례로 닥종이 인형을 들 수 있다. 이처럼 한지는 전통적인 종이의 쓰임새를 넘어 현대 공예와 문화예술 분야에서도 그 가치를 인정받고 있다.\n아울러 2026년 12월 2일 유네스코 인류무형문화유산으로 등재되었다.\n제지법\n한지의 주원료는 닥나무 껍질과 닥풀, 즉 황촉규(黃蜀葵)이고 한지를 만드는 방법은 시대와 지역에 따라 조금씩 다르나, 일반적으로는 다음의 순서를 따른다.\n우선 한지 제작에 사용할 닥나무를 채취하고 찐다(닥무지).\n그 다음 닥나무 껍질을 벗겨 말리는데, 이를 흑피(黑皮)라고 한다.\n흑피를 흐르는 물에 10시간 가량 담궈 백피를 만든다.\n잿물을 만들고, 4~5시간가량 백피를 삶는다.\n백피를 두드리는데, 이 과정을 고해(叩解)라 한다.\n닥풀을 만들어 지료와 닥풀을 섞고, 물에 백피를 해리 시킨다.\n종이를 발로 뜬다.\n물을 말리고 건조 시킨다.\n방망이 질로 각종 주름을 펴주는데, 이를 도침(陶枕)이라 한다.\n이처럼 물과 불, 잿물, 황촉규액 등 자연에서 얻어진 재료를 조화롭게 활용하면서 질긴 속성을 가진 닥나무의 섬유를 손상 시키지 않고 만들기 때문에 두께가 얇아도 질겨 강도가 높고 보존성이 좋은 종이가 탄생한다. 닥나무를 베고, 찌고, 삶고, 말리고, 벗기고, 다시 삶고, 두들기고, 고르게 썩고, 뜨고, 말리는 아흔아홉 번의 손질을 거친 후 마지막 사람이 백 번째로 만진다 하여 한지를 백지(百紙)라고 부르기도 하였다.\n현대에는 생산 원가와 제작 공정의 편의로 닥나무 껍질 대신 동남아시아 등지에서 수입한 펄프를 사용하고, 황촉규 대신 화학 약품인 팜을 사용하는 경우가 많다.\n쓰임\n조상들은 한지의 여러 특성을 이용해서 여러 가지 생활 도구를 만들어 사용했다. 한지는 바람과 추위를 잘 막아주어 방을 따뜻하게 해 주기 때문에 방 안의 벽에는 물론 방문이나 창문에 한지를 발라 창호지로 사용하기도 했다. 이때 한지는 햇빛이 은은하게 스며들게 하고, 방 안의 습도도 조절해주는 역할을 한다.\n한지는 가볍고 질겨서 부채를 만들 때도 사용했다. 부챗살에 한지를 붙이고 그림을 그려, 부채를 만들었다. 또 한지를 여러 겹풀칠로 덧대어 반짇고리나 필통 등의 생활용품도 만들어 사용했다. 한지를 여러 겹을 겹쳐서 옻칠을 하면 가죽처럼 단단하고 질겨져서 그릇 같은 생활 용품이나 전쟁터에서 입는 갑옷도 만들었다. 옻칠을 입힌 몇 겹의 한지로 만든 지갑(紙甲)은 화살과 총알도 뚫지 못했다고 한다.\n조선 후기의 문신 신위가 남긴 ‘종이는 천 년을 가고 비단은 오백 년을 간다(紙一千年 絹五百)’이라는 말에서 보듯이, 한지는 그 제작방법의 특성상 보존성과 내구성이 우수하다. 세계에서 가장 오래된 목판 인쇄물인 신라 시대 《무구정광대다라니경》을 비롯하여 《신라백지묵서대방광불화엄경》, 《대방광불화엄경》 등은 천 년을 견디는 한지의 우수성을 입증하는 유물들로 손꼽힌다.\n종류\n한지는 재료, 용도, 색채, 크기, 두께에 따라 분류되는데, 대표적인 종이들은 다음과 같다.\n고정지(藁精紙): 귀리짚으로 만든 종이\n간지(簡紙): 편지 쓸 때 쓰던 종이\n감지(紺紙): 쪽물 등의 염료로 남색으로 물들인 종이\n선익지(蟬翼紙): 잠자리 날개처럼 아주 얇은 종이\n황지: 한국 북부 고원 지방의 종이\n태지: 해캄을 넣어 만든 한지\n이외에도 용도에 따라 창호지, 복사지, 화선지 등으로 분류할 수 있다.\n한지장\n한지장(韓紙匠)은 2005년에 국가무형문화재 117호로 지정되었다. 초대 한지장은 용인시의 1932년생 남성 류행영(柳行永)으로, 한지의 주요 원료인 닥나무와 황촉규를 직접 재배하고 있으며, 한지 제작 전 과정에 대해 다년 간의 경험을 바탕으로 다양한 한지를 제작하고 있었다. 특히 그동안의 경험과 지식을 바탕으로 한지의 품질 개량을 위해 노력하고 있으며, 그 결과 닥나무를 삶을 때 알칼리도가 높은 고추 줄기를 태운 재를 이용하는 등 다양한 개인적 경험을 축적하고 있었다. 이와 함께 종이를 뜨는 초지(抄紙) 기술 면에서는 전통 제작 방법인 외발뜨기 기술을 지키고 있으며, 특히 천연염료를 이용한 다양한 색지와 얇은 종이, 초상화지라 일컫는 큰 종이를 제작하는 기술이 뛰어난 것으로 평가되었다.\n2010년에는 1937년생 장용훈(張容熏)과 임실군의 1942년생 홍춘수(洪春洙)를 보유자로 인정하였고, 2021년에는 문경시의 1946년생 김삼식(金三植), 의령군의 1947년생 신현세(申鉉世), 괴산군의 1959년생 안치용(安致聳)을 보유자로 인정했다. 이중 안치용은 2013년 작고한 초대 한지장 보유자 류행영의 제자이다.\n갤러리\n관련 단체\n전통한지공예가협회\n한국한지공예협회\n한국한지문화산업발전연합회\n한지개발원\n한지진흥협회\n같이 보기\n선지 (종이) : 중국의 전통 종이\n화지 : 일본의 전통 종이\n각주\n외부 링크\n위키미디어 공용에 한지 관련 미디어 분류가 있습니다.\n지갑(紙甲) - 한국민족문화대백과사전",
+        "lang": "ko",
+        "wiki_title": "한지",
+        "id": "S1"
+      },
+      {
+        "title": "Wikipedia(English) — Korean paper",
+        "url": "https://en.wikipedia.org/wiki/Korean_paper",
+        "published": "2026-12-27",
+        "fetched_at": "2027-01-02",
+        "text": "Korean paper or hanji (Korean: 한지) is traditional handmade paper from Korea. Hanji is made from the inner bark of the paper mulberry (Broussonetia papyrifera; 닥; dak), a tree native to Korea that grows well on its rocky mountainsides. Another crucial material used in its creation is the mucilage that oozes from the roots of Abelmoschus manihot. This substance helps suspend the individual fibers in water.\nTraditional hanji is made in laminated sheets using the we bal method (a sheet formation technique), which allows for multi-directional grain. The process of creating hanji also employs dochim, a method of pounding finished sheets to compact fibers and lessen ink bleed.\nHistory\nAncient\nPapermaking arrived in Korea not long after its beginnings in China. Its origins in Korea are believed to fall somewhere between the 3rd century and the end of the 6th century. At first, paper was made crudely out of hemp and ramie scraps (마지; maji). In 1931, a piece of hanji was found at an archeological dig at a tomb site from the Lelang period (108 BCE–313 CE).\nDuring the Three Kingdoms period (57 BCE–668 CE), each kingdom used paper to record their official histories. In 610, The Buddhist monk Damjing whom Goguryeo presented to Japan was able to make the production method of paper and ink. The world's oldest surviving wood block print is the Buddhist Dharani Sutra called the Pure Light Dharani Sutra. Listed as Korea's National Treasure No. 126, it was printed onto hanji c. 704 and is still in good condition, bearing the papermaker's name. Paper crafts were also developed in the Three Kingdoms period, such as kites and other household items, and continued to flourish as hanji production increased. Silla Kingdom, one of the Three Kingdoms, settled the paper industry deeply into Korean culture, and called it gyerimji.\nGoryeo period\nHanji's golden age peaked in the Goryeo period (918–1392), which saw the rise in quality and use of hanji in conjunction with printmaking. Paper was used to make money, Buddhist texts, and medical and history books. The government encouraged dak cultivation and paper production, and dak was planted countrywide in the 12th century. Often called Goryeoji, hanji became famous in Asia for its strength and luster, and became a heavy trade item to China.\nThe Goryeo period is famous for two major landmarks in Korean printmaking and paper history. One was the carving of the Tripitaka Koreana onto over 80,000 wooden blocks, which contain no errors and are still extant in their original home at Haeinsa, a Buddhist temple in South Gyeongsang Province. It was carved twice, due to its destruction by Mongol invasions in 1232; the final version was completed in 1251. The second accomplishment was the printing in 1377 of Jikji, a guide for students of Buddhism, and the world's oldest extant book printed using metal movable type. Printed onto hanji, it is housed today in the National Library of France, and displays proof of movable metal type well before Gutenberg's time.\nJoseon period\nThe beginning of the Joseon period (1392–1910) saw continued flourishing of the hanji industry as paper permeated daily lives of Koreans through books, household items, and popular items such as fans and tobacco pouches. From the start of the Joseon period in an effort to promote austerity, artificial flowers that had been made from wax and silk were replaced by paper versions. Later, paper flowers were also used to replace other versions for Buddhist rites and festivals.\nVariations of hanji became common, such as colored paper, and paper made from mixed fibers including pine bark, rice straw, and bamboo. This came partly from a need to find new materials beyond dak due to the huge demand for books. The government created an administrative agency devoted to paper production, and also supplied troops with paper armor, which was waterproof, a good insulator, and provided protection against arrows and swords. Oiled hanji was used to make greenhouses c. 1450 because the paper, made of natural materials, could control temperature, humidity, and light effectively. However, the Joseon government pressured Buddhist monks to increase their production of hanji that they were already making for Buddhist scriptures since the 15th century.\nAs the final blow to hanji, western methods of paper mass production were introduced in 1884.\nAfter liberation\nIn the 1970s, the New Village Movement that aimed to modernize Korea rapidly also led to further decimation of the hanji industry, as it eradicated traditional straw-thatched homes that used hanji to cover floors, walls, ceilings, windows, and doors. The most recent threat to the Korean paper industry is the rise of inexpensive paper made in China, where labor costs and overhead are significantly lower than in Korea.\nAs of 2009, twenty-six hanji mills remain operational in South Korea. They make hanji for artists, calligraphers, conservators, temples, and laypeople.\nAn example of modern Hanji Paper art, a unique alchemy of ancient Asian techniques and modern Western imagery by the YUNS can be seen here.\nManufacturing process\nMaterials\nThe two materials mainly used when making hanji is the paper mulberry (called dak in Korean) and the plant formerly known as hibiscus, known in Korea as hwang chok kyu. More than six steps of the manufacturing process deal with mending and preparing these two materials.\nThe paper mulberry is a commonly grown plant in Asia, growing in the feet of mountains that gets a lot of sunlight, reaching a growth height of usually 3 meters. In Korean history, people used the fibers from these trees to make clothes, and they began to use it as the source for paper during the Goryeo dynasty. The Joseon dynasty, which came after Goryeo, recommended people to grow more of these mulberry trees.\nThe hwang chok kyu usually finishes growing in October. Their roots contain a slimy mucus (called dakpul in Korean) which suspends fibers evenly in the slurry and increases viscosity in the vat to facilitate sheet formation. Otherwise, the papermaking fiber, which is denser than water, would settle to the bottom of the vat and clump on the papermaking screen. This mucilage is not a glue, nor does it hold the fibers together.\nProcess\nAncient Koreans usually started making hanji during the winter, because the mucus from Abelmoschus manihot became easily fermented due to the summer heat.",
+        "lang": "en",
+        "wiki_title": "Korean paper",
+        "id": "S2"
+      }
+    ],
+    "photos": [
+      {
+        "file": "File:Seoul-Korean-Hangul-Insadong-Papers.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Seoul-Korean-Hangul-Insadong-Papers.jpg/1920px-Seoul-Korean-Hangul-Insadong-Papers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Seoul-Korean-Hangul-Insadong-Papers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Seoul-Korean-Hangul-Insadong-Papers.jpg",
+        "width": 2848,
+        "height": 2136,
+        "license": "CC BY 2.0",
+        "artist": "jared",
+        "caption": "Hangul on korean papers in Insadong, Seoul, Korea",
+        "id": "P1"
+      },
+      {
+        "file": "File:Seoul-Insadong-Papers.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Seoul-Insadong-Papers.jpg/1920px-Seoul-Insadong-Papers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Seoul-Insadong-Papers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Seoul-Insadong-Papers.jpg",
+        "width": 2848,
+        "height": 2136,
+        "license": "CC BY 2.0",
+        "artist": "jared",
+        "caption": "Hand pressed papers in Insadong, Seoul, Korea",
+        "id": "P2"
+      },
+      {
+        "file": "File:Korea-Seoul-Changgyeonggung-01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Korea-Seoul-Changgyeonggung-01.jpg/1920px-Korea-Seoul-Changgyeonggung-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Korea-Seoul-Changgyeonggung-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Korea-Seoul-Changgyeonggung-01.jpg",
+        "width": 3072,
+        "height": 2304,
+        "license": "CC BY 2.0",
+        "artist": "Stephen Mihalcik",
+        "caption": "Korea-Seoul-Changgyeonggung",
+        "id": "P3"
+      },
+      {
+        "file": "File:Korea-Seoul-Changdeokgung-Buyongjeong-01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Korea-Seoul-Changdeokgung-Buyongjeong-01.jpg/1920px-Korea-Seoul-Changdeokgung-Buyongjeong-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Korea-Seoul-Changdeokgung-Buyongjeong-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Korea-Seoul-Changdeokgung-Buyongjeong-01.jpg",
+        "width": 3072,
+        "height": 2048,
+        "license": "CC BY 2.0",
+        "artist": "karendotcom127",
+        "caption": "Buyongjeong, Changdeokgung",
+        "id": "P4"
+      },
+      {
+        "file": "File:Korean paper-Hanji-02.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Korean_paper-Hanji-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Korean_paper-Hanji-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Korean_paper-Hanji-02.jpg",
+        "width": 1600,
+        "height": 1200,
+        "license": "Public domain",
+        "artist": "Isaac Crumm at English Wikipedia",
+        "caption": "Hanji, Korean paper, A piece of Hanji artwork, photo courtesy of Edirleine Fragoso Trefflich",
+        "id": "P5"
+      },
+      {
+        "file": "File:Korean paper-Hanji-04.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Korean_paper-Hanji-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Korean_paper-Hanji-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Korean_paper-Hanji-04.jpg",
+        "width": 1600,
+        "height": 1200,
+        "license": "Public domain",
+        "artist": "Isaac Crumm at English Wikipedia",
+        "caption": "0",
+        "id": "P6"
+      },
+      {
+        "file": "File:A paper store at Insadong, Seoul-01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/A_paper_store_at_Insadong%2C_Seoul-01.jpg/1920px-A_paper_store_at_Insadong%2C_Seoul-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/A_paper_store_at_Insadong%2C_Seoul-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:A_paper_store_at_Insadong,_Seoul-01.jpg",
+        "width": 2158,
+        "height": 3425,
+        "license": "CC BY 2.0",
+        "artist": "Richard Fisher from London, UK",
+        "caption": "Hanji paper for sale in a paper store at Insadong, Seoul, South-Korea",
+        "id": "P7"
+      },
+      {
+        "file": "File:Korea-Snow in Andong-Papered door in a Hanok-01.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Korea-Snow_in_Andong-Papered_door_in_a_Hanok-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Korea-Snow_in_Andong-Papered_door_in_a_Hanok-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Korea-Snow_in_Andong-Papered_door_in_a_Hanok-01.jpg",
+        "width": 1024,
+        "height": 683,
+        "license": "CC BY 3.0",
+        "artist": "Robert at Picasa",
+        "caption": "A scenry of Andong City, Gyeongsangbuk-do, South Korea",
+        "id": "P8"
+      },
+      {
+        "file": "File:Korea-Gyeongju-Hanji art by Choe Okja-01.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Korea-Gyeongju-Hanji_art_by_Choe_Okja-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Korea-Gyeongju-Hanji_art_by_Choe_Okja-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Korea-Gyeongju-Hanji_art_by_Choe_Okja-01.jpg",
+        "width": 1600,
+        "height": 1200,
+        "license": "CC BY 3.0",
+        "artist": "nzj© at Picasa",
+        "caption": "A scene of Gyeongju, Gyeongsangbuk-do, South Korea on 2007-10-04",
+        "id": "P9"
+      },
+      {
+        "file": "File:Korea-Gyeongju-Hanji art by Choe Okja-02.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Korea-Gyeongju-Hanji_art_by_Choe_Okja-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Korea-Gyeongju-Hanji_art_by_Choe_Okja-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Korea-Gyeongju-Hanji_art_by_Choe_Okja-02.jpg",
+        "width": 1600,
+        "height": 1200,
+        "license": "CC BY 3.0",
+        "artist": "nzj© at Picasa",
+        "caption": "A scene of Gyeongju, Gyeongsangbuk-do, South Korea on 2007-10-04",
+        "id": "P10"
+      },
+      {
+        "file": "File:한지 부채 모음.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/%ED%95%9C%EC%A7%80_%EB%B6%80%EC%B1%84_%EB%AA%A8%EC%9D%8C.jpg/1920px-%ED%95%9C%EC%A7%80_%EB%B6%80%EC%B1%84_%EB%AA%A8%EC%9D%8C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/%ED%95%9C%EC%A7%80_%EB%B6%80%EC%B1%84_%EB%AA%A8%EC%9D%8C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:%ED%95%9C%EC%A7%80_%EB%B6%80%EC%B1%84_%EB%AA%A8%EC%9D%8C.jpg",
+        "width": 5616,
+        "height": 3744,
+        "license": "KOGL Type 1",
+        "artist": "선유민(사진작가)",
+        "caption": "한지 부채 모음",
+        "id": "P11"
+      },
+      {
+        "file": "File:한지 부채 확대.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/%ED%95%9C%EC%A7%80_%EB%B6%80%EC%B1%84_%ED%99%95%EB%8C%80.jpg/1920px-%ED%95%9C%EC%A7%80_%EB%B6%80%EC%B1%84_%ED%99%95%EB%8C%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/%ED%95%9C%EC%A7%80_%EB%B6%80%EC%B1%84_%ED%99%95%EB%8C%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:%ED%95%9C%EC%A7%80_%EB%B6%80%EC%B1%84_%ED%99%95%EB%8C%80.jpg",
+        "width": 3744,
+        "height": 5616,
+        "license": "KOGL Type 1",
+        "artist": "선유민(사진작가)",
+        "caption": "한지 부채 확대",
+        "id": "P12"
+      }
+    ],
+    "evidence": 1.0,
+    "ok": true,
+    "built_at": "2027-01-02T06:00:37Z"
+  }
+}
